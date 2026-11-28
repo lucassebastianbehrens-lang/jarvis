@@ -1,0 +1,59 @@
+{
+ "id": "zt-12-du-gehst-spazieren-und-b",
+ "series": "Stell dir vor",
+ "episode": 12,
+ "title": "Blätter im Wind",
+ "caption": "Stell dir vor, du spazierst im Herbst und jedes Blatt, das du berührst, lässt dich an ein gutes Gefühl denken. 🍂 Was ist deine schönste kleine Erinnerung? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#herbst",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du gehst spazieren und bemerkst, dass jedes Blatt, das du berührst, eine kleine, positive Erinnerung auslöst.",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Du gehst spazieren. Die Luft ist kühl. Laute fallen um dich herum.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Erinnerung",
+   "text": "Du streichst über ein Blatt. Plötzlich riechst du nach frisch gebackenem Brot von Oma.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "zahl": 7,
+   "zahl_label": "Erinnerungen",
+   "pause": 0.5,
+   "text": "Das nächste Blatt. Dann noch eins. Sieben kleine Momente schweben auf."
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 42,
+   "zahl_label": "Erinnerungen",
+   "pause": 1.2,
+   "text": "Vierundzwanzig. Du lächelst, ohne zu wissen warum. Es ist warm."
+  },
+  {
+   "bg": "strasse",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Welches ist dein schönster Herbstmoment? Erzähl es mir.",
+   "pause": 0.0
+  }
+ ]
+}
