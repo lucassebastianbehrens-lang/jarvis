@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "eigen-20261129",
+   "t": 1795962046,
+   "datum": "29.11.2026",
+   "quelle": "Eigenes Tagesangebot",
+   "plattform": false,
+   "url": "",
+   "titel": "10 Produktbeschreibungen für deinen Onlineshop",
+   "original": "Produktbeschreibungen für 10 Shop-Artikel",
+   "auftrag": "Kein passender fremder Auftrag gefunden – eigenes Angebot zum Posten (Kleinanzeigen, Facebook-Gruppen, Instagram, WhatsApp-Status).",
+   "punkte": 0,
+   "warum": "",
+   "preis_eur": 35,
+   "lieferzeit": "Innerhalb von 3 Werktagen nach Erhalt der Produktinfos",
+   "angebot": "Du brauchst bessere Texte für deinen Shop? Lucas und sein KI-Team erstellen 10 klare, ansprechende Produktbeschreibungen – passend zu deinen Artikeln und deiner Zielgruppe. Du erhältst die Texte digital, bereit zum Einfügen. Preis: 35 € für 10 Artikel. Lieferung innerhalb von 3 Werktagen nach Erhalt der Produktinfos. Schreib mir mit einer kurzen Beschreibung oder den Links zu deinen Produkten.\n\nBezahlen per PayPal: https://paypal.me/LucasBehrenski/35EUR",
+   "ergebnis": "Beispiel: „Die Keramiktasse, die deinen Morgen verschönert: robust, angenehm in der Hand und ideal für Kaffee oder Tee. Fassungsvermögen: 300 ml.“",
+   "schritte": [
+    "Produktlinks oder Angaben zu 10 Artikeln senden",
+    "Zielgruppe und gewünschten Ton kurz abstimmen",
+    "Beschreibungen erstellen und digital liefern"
+   ],
+   "paypal": "https://paypal.me/LucasBehrenski/35EUR",
+   "zahlung": "Direkt per PayPal-Link.",
+   "status": "neu"
+  },
+  {
    "id": "fl-40840093",
    "t": 1795875431,
    "datum": "28.11.2026",
@@ -455,11 +480,11 @@
    "status": "neu"
   }
  ],
- "stand": "28.11.2026 23:14",
+ "stand": "29.11.2026 15:20",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 211,
+  "gefunden": 209,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
