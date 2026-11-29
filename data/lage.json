@@ -1,13 +1,13 @@
 {
- "updated": 1795921469,
- "lagebild": "Weltweit dominieren der anhaltende Krieg in der Ukraine und die von den USA angekündigten neuen Zölle gegen die EU und China, während die EU weiterhin um ihr Haushaltsgeld streitet. Diese geopolitischen Spannungen treiben die Preise für Energie und Kraftstoff in Europa nach oben. Für Lucas in Deutschland bedeutet das steigende Spritpreisniveau und eine volatile Börse, die durch die EU‑Finanzdebatten und die US‑Zollmaßnahmen belastet wird.",
+ "updated": 1795941604,
+ "lagebild": "Die von den USA angekündigten neuen Zölle gegen die EU und China dominieren derzeit die globale Wirtschaftslage. Durch die Zölle steigen in Deutschland die Preise für Sprit und andere Importgüter. Die Unsicherheit belastet die deutsche Börse, weil Unternehmen mit höheren Kosten rechnen müssen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 15,
+   "anzahl": 20,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
@@ -55,12 +55,6 @@
    "heiss": 13,
    "meldungen": [
     {
-     "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-     "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Merz fordert weitere Kürzungen der EU-Finanzen",
      "text": "Um mehr als 200 Milliarden Euro ist der EU-Haushaltsentwurf bereits gekürzt worden. Dem Kanzler reicht das aber noch nicht. Außerdem verknüpft Merz die schwierigen Verhandlungen weiterhin mit der Unterstützung für die Ukraine.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-ukraine-100.html",
@@ -70,6 +64,12 @@
      "titel": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
      "text": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von",
      "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+     "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 22,
+   "anzahl": 20,
    "heiss": 6,
    "meldungen": [
     {
@@ -142,7 +142,7 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 21,
-   "heiss": 5,
+   "heiss": 4,
    "meldungen": [
     {
      "titel": "New York feiert 100. Thanksgiving-Parade nach",
@@ -231,12 +231,12 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 10,
+   "anzahl": 11,
    "heiss": 5,
    "meldungen": [
     {
      "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker tre",
+     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker",
      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
      "quelle": "tagesschau"
     },
@@ -276,9 +276,15 @@
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 7,
-   "heiss": 5,
+   "anzahl": 8,
+   "heiss": 6,
    "meldungen": [
+    {
+     "titel": "Was die Wahl in Spanien entscheiden könnte",
+     "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
      "text": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
@@ -308,12 +314,51 @@
      "text": "In Spanien wird an diesem Sonntag gewählt. Eine Niederlage für Premier Pedro Sánchez könnte das Land nach rechts rücken. Das hätte auch Auswirkungen auf die Politik der EU.",
      "url": "https://www.dw.com/de/spaniens-parlamentswahlen-und-die-auswirkungen-auf-europa/a-80075322?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 12,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
+     "text": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
+     "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Wohin steuert Spanien nach der Neuwahlankündigung?",
-     "text": "Ministerpräsident Pedro Sánchez setzt alles auf eine Karte und lässt Spanien vorzeitig wählen. Wohnungskrise, Migration und der Aufstieg der rechtspopulistischen Partei Vox dürften den Wahlkampf prägen.",
-     "url": "https://www.dw.com/de/wohin-steuert-spanien-nach-der-neuwahlankündigung/a-79566009?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Ursachensuche: EU streitet weiter ums Geld",
+     "text": "Druck aus Frankreich, Widerstand aus Deutschland und der Gastgeber mit einer ungewöhnlichen Verhandlungsstrategie. Es gibt mehrere Gründe, warum der EU-Sondergipfel zum Haushalt gescheitert ist. Von Sabrina Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-gipfel-analyse-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz verkündet vorzeitiges Ende des EU-Sondergipfels",
+     "text": "Die Vorstellungen unter den 27 Staats- und Regierungschefs lagen weit auseinander. So weit, dass sie laut Merz den zweiten angesetzten Tag des Gipfels ausfallen lassen. Es geht um viele Milliarden für den EU-Haushalt.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz fordert weitere Kürzungen der EU-Finanzen",
+     "text": "Um mehr als 200 Milliarden Euro ist der EU-Haushaltsentwurf bereits gekürzt worden. Dem Kanzler reicht das aber noch nicht. Außerdem verknüpft Merz die schwierigen Verhandlungen weiterhin mit der Unterstützung für die Ukraine.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-ukraine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
+     "text": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von",
+     "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
+     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -363,84 +408,18 @@
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 12,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Ursachensuche: EU streitet weiter ums Geld",
-     "text": "Druck aus Frankreich, Widerstand aus Deutschland und der Gastgeber mit einer ungewöhnlichen Verhandlungsstrategie. Es gibt mehrere Gründe, warum der EU-Sondergipfel zum Haushalt gescheitert ist. Von Sabrina Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-gipfel-analyse-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz verkündet vorzeitiges Ende des EU-Sondergipfels",
-     "text": "Die Vorstellungen unter den 27 Staats- und Regierungschefs lagen weit auseinander. So weit, dass sie laut Merz den zweiten angesetzten Tag des Gipfels ausfallen lassen. Es geht um viele Milliarden für den EU-Haushalt.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz fordert weitere Kürzungen der EU-Finanzen",
-     "text": "Um mehr als 200 Milliarden Euro ist der EU-Haushaltsentwurf bereits gekürzt worden. Dem Kanzler reicht das aber noch nicht. Außerdem verknüpft Merz die schwierigen Verhandlungen weiterhin mit der Unterstützung für die Ukraine.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-ukraine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
-     "text": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von",
-     "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
-     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Afghanistan",
-   "lat": 33.9,
-   "lon": 67.7,
-   "anzahl": 3,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Mehrere Opfer bei Explosion nahe einer Schule in Afghanistan",
-     "text": "Nahe einer Schule im Osten Afghanistans hat es eine Explosion gegeben. Durch die Detonation sind offenbar mehrere Schüler getötet worden. Die Behörden sprechen von Fahrlässigkeit.",
-     "url": "https://www.tagesschau.de/ausland/asien/explosion-an-schule-in-afghanistan-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mehrere Tote bei Explosion nahe einer Schule in Afghanistan",
-     "text": "Mehrere Tote bei Explosion nahe einer Schule in Afghanistan",
-     "url": "https://www.tagesschau.de/video/video-1691590.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
-     "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
-     "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 6,
-   "heiss": 0,
+   "anzahl": 7,
+   "heiss": 1,
    "meldungen": [
+    {
+     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
      "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
@@ -469,12 +448,6 @@
      "titel": "Malaysia: \"Malakka-Datenstraße\" für KI in China",
      "text": "Leistungsstarke KI-Chips sind in China aufgrund von US-Restriktionen schwer erhältlich. Daher nutzen chinesische Firmen Rechenkapazitäten vorwiegend in Südostasien für ihre KI-Agents. Dies soll nun beendet werden.",
      "url": "https://www.dw.com/de/malaysia-malakka-datenstraße-für-ki-in-china/a-80029459?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "ASEAN und China: Die Grenzen diplomatischer Einigung",
-     "text": "Die Philippinen wollten 2026 einen Verhaltenskodex für das Südchinesische Meer abschließen. Doch China und die ASEAN-Staaten streiten weiter über zentrale Fragen. Warum eine Einigung so schwierig ist.",
-     "url": "https://www.dw.com/de/asean-und-china-die-grenzen-diplomatischer-einigung/a-80002867?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -513,34 +486,43 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 4,
-   "heiss": 0,
+   "land": "Taiwan",
+   "lat": 23.7,
+   "lon": 121.0,
+   "anzahl": 2,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
+     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Sängerin Bonnie Tyler im Alter von 75 Jahren gestorben",
-     "text": "Die britische Sängerin Bonnie Tyler ist tot. Sie starb im Alter von 75 Jahren in einem Krankenhaus in Portugal, wie ihre Familie mitteilte. Zu ihren bekanntesten Hits gehörten \"Total Eclipse of the Heart\" und \"Holding Out for a Hero\".",
-     "url": "https://www.tagesschau.de/kultur/bonnie-tyler-tot-102.html",
+     "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
+     "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
+     "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Afghanistan",
+   "lat": 33.9,
+   "lon": 67.7,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Mehrere Opfer bei Explosion nahe einer Schule in Afghanistan",
+     "text": "Nahe einer Schule im Osten Afghanistans hat es eine Explosion gegeben. Durch die Detonation sind offenbar mehrere Schüler getötet worden. Die Behörden sprechen von Fahrlässigkeit.",
+     "url": "https://www.tagesschau.de/ausland/asien/explosion-an-schule-in-afghanistan-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Schlauchboote im Ärmelkanal: Deutscher Firmenchef soll Schleuser beliefert haben",
-     "text": "Schleuser bringen jährlich Zehntausende Migranten über den Ärmelkanal nach Großbritannien. Bei fast einem Drittel der Überfahrten sollen laut Recherchen von WDR, NDR und SZ zuletzt Boote oder Motoren einer deutschen Firma genutzt worden sei",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/schleuser-aermelkanal-deutschland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
-     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
-     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
+     "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
+     "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
+     "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -615,6 +597,33 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
+     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
+     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schlauchboote im Ärmelkanal: Deutscher Firmenchef soll Schleuser beliefert haben",
+     "text": "Schleuser bringen jährlich Zehntausende Migranten über den Ärmelkanal nach Großbritannien. Bei fast einem Drittel der Überfahrten sollen laut Recherchen von WDR, NDR und SZ zuletzt Boote oder Motoren einer deutschen Firma genutzt worden sei",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/schleuser-aermelkanal-deutschland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
+     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
+     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Südafrika",
    "lat": -30.6,
    "lon": 22.9,
@@ -645,27 +654,6 @@
    ]
   },
   {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
-     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
-     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Schweiz",
    "lat": 46.8,
    "lon": 8.2,
@@ -681,7 +669,7 @@
     {
      "titel": "Union trennt sich von Trainer Lustrinelli",
      "text": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligist trennt sich mit sofortiger Wirkung von seinem Schweizer Cheftrainer.",
-     "url": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
+     "url": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -729,6 +717,27 @@
    ]
   },
   {
+   "land": "Argentinien",
+   "lat": -38.4,
+   "lon": -63.6,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
+     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
+     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
+     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
+     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Japan",
    "lat": 36.2,
    "lon": 138.3,
@@ -769,21 +778,6 @@
      "quelle": "DW"
     }
    ]
-  },
-  {
-   "land": "Brasilien",
-   "lat": -14.2,
-   "lon": -51.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Gewalt gegen Frauen in Brasilien: Auf Streife gegen Femizide",
-     "text": "In Brasilien hat die Zahl der Frauenmorde vergangenes Jahr einen Höchststand erreicht. Eine Spezialeinheit der Polizei soll gefährdete Frauen schützen - unterwegs mit einer Patrouille in Rio de Janeiro. Von Xenia Böttcher.",
-     "url": "https://www.tagesschau.de/ausland/amerika/brasilien-gewalt-gegen-frauen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
@@ -808,11 +802,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Zehn Jahre Friedensvertrag: Kolumbien so polarisiert wie lange nicht",
-   "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-zehn-jahre-friedensvertrag-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Internationaler Gerichtshof: Vorgehen Myanmars gegen Rohingya war Völkermord",
    "url": "https://www.tagesschau.de/ausland/asien/urteil-voelkermord-rohingya-myanmar-100.html",
    "quelle": "tagesschau"
@@ -826,14 +815,19 @@
    "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Jugendlicher überlebt sechs Tage im australischen Outback",
+   "url": "https://www.tagesschau.de/ausland/australien-teenager-wildnis-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 54231,
+   "wert": 53571,
    "einheit": "€",
-   "pct": -0.97,
+   "pct": -1.59,
    "verlauf": [
     55754,
     56132,
@@ -842,20 +836,20 @@
     55161,
     54705,
     54202,
-    54235
+    53589
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1504.03,
+   "wert": 1485.32,
    "einheit": "€",
-   "pct": -1.04
+   "pct": -1.59
   },
   {
    "name": "Solana",
-   "wert": 64.44,
+   "wert": 63.83,
    "einheit": "€",
-   "pct": -1.6
+   "pct": -1.68
   },
   {
    "name": "EUR/CHF",
