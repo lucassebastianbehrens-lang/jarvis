@@ -1,14 +1,20 @@
 {
- "updated": 1795941604,
- "lagebild": "Die von den USA angekündigten neuen Zölle gegen die EU und China dominieren derzeit die globale Wirtschaftslage. Durch die Zölle steigen in Deutschland die Preise für Sprit und andere Importgüter. Die Unsicherheit belastet die deutsche Börse, weil Unternehmen mit höheren Kosten rechnen müssen.",
+ "updated": 1795958888,
+ "lagebild": "Die USA haben neue Zölle gegen die EU und China angekündigt, was das globale Handelsumfeld stark belastet. Diese Zölle treiben die Importpreise in Deutschland nach oben, sodass Verbraucher wie Lucas künftig höhere Preise für alltägliche Güter spüren. Gleichzeitig erhöhen sie den Druck auf die Börsen und lassen die Spritpreise sowie die Kurse an der deutschen Börse schwanken.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 20,
-   "heiss": 14,
+   "anzahl": 21,
+   "heiss": 15,
    "meldungen": [
+    {
+     "titel": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
+     "text": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
      "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
@@ -38,12 +44,6 @@
      "text": "Bereits im April hatten Deutschland und die Ukraine vereinbart, militärisch enger zusammenzuarbeiten - etwa beim Drohnenbau. Verteidigungsminister Pistorius wurde nun konkreter. Mit Blick auf mögliche russische Angriffspläne im All mahnte e",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf russische Schiffe: \"Das kann brandgefährlich für uns alle werden\"",
-     "text": "Die Angriffe auf russische Schiffe sind für die Ukraine ein Erfolg, sagt der Sicherheitsexperte Joachim Weber. Aber sie stellten auch eine Eskalation dar, die Russland zu Gegenmaßnahmen provozieren könnte. Ein Kalkül von Kiew?",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-ostsee-libyen-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 17,
+   "anzahl": 18,
    "heiss": 13,
    "meldungen": [
     {
@@ -93,11 +93,56 @@
    ]
   },
   {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 20,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "New York feiert 100. Thanksgiving-Parade nach",
+     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+     "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
+     "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wetterchaos an Thanksgiving in USA befürchtet",
+     "text": "Extreme Springflut und Überschwemmungen in Kalifornien - Sturmwarnung und viel Regen an der Ostküste. Pünktlich zu Thanksgiving könnte das Wetter die Reise- und Feiertagspläne vieler US-Amerikaner durcheinander bringen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/sturm-usa-152.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
+     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
+     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 20,
-   "heiss": 6,
+   "anzahl": 19,
+   "heiss": 5,
    "meldungen": [
     {
      "titel": "Ursachensuche: EU streitet weiter ums Geld",
@@ -138,57 +183,18 @@
    ]
   },
   {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 21,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "New York feiert 100. Thanksgiving-Parade nach",
-     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
-     "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
-     "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wetterchaos an Thanksgiving in USA befürchtet",
-     "text": "Extreme Springflut und Überschwemmungen in Kalifornien - Sturmwarnung und viel Regen an der Ostküste. Pünktlich zu Thanksgiving könnte das Wetter die Reise- und Feiertagspläne vieler US-Amerikaner durcheinander bringen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/sturm-usa-152.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
-     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Europas größte Satellitenfabrik eröffnet",
-     "text": "Die EU will bis 2030 ein eigenes sicheres Kommunikationsnetz im Weltraum aufbauen. Ziel ist es, unabhängiger von Anbietern wie dem US-Dienst Starlink zu werden. Helfen soll dabei Europas größte Satellitenfabrik - sie wurde nun eröffnet.",
-     "url": "https://www.tagesschau.de/ausland/satellitenfabrik-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 11,
-   "heiss": 6,
+   "anzahl": 12,
+   "heiss": 7,
    "meldungen": [
+    {
+     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
      "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
@@ -218,12 +224,6 @@
      "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
      "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Xi, Trump und Putin: Drei Perspektiven, viele Differenzen",
-     "text": "Es gilt schon vorab als historisch - das erste Dreier-Treffen von Xi, Trump und Putin auf dem APEC-Gipfel in Shenzhen. Doch die Positionen der drei Präsidenten bei den Themen atomare Abrüstung, Iran oder Ukraine klaffen teils auseinander.",
-     "url": "https://www.tagesschau.de/ausland/asien/apec-treffen-xi-putin-trump-themen-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -236,7 +236,7 @@
    "meldungen": [
     {
      "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker",
+     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
      "quelle": "tagesschau"
     },
@@ -276,8 +276,8 @@
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 8,
-   "heiss": 6,
+   "anzahl": 6,
+   "heiss": 5,
    "meldungen": [
     {
      "titel": "Was die Wahl in Spanien entscheiden könnte",
@@ -292,15 +292,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Schiffsunglück vor Ibiza: Tanker mit 7.000 Tonnen Diesel gekentert",
-     "text": "Wegen möglicher Umweltgefahren aktivierten die spanischen Behörden einen Notfallplan: Vor der Küste Ibizas ist ein Tanker mit 7.000 Tonnen Diesel gekentert. Bei dem Unglück kam ein Seemann ums Leben.",
-     "url": "https://www.tagesschau.de/ausland/europa/tanker-ibiza-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
      "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kristina Böker, ARD Madrid, zur Parlamentswahl in Spanien",
+     "text": "Kristina Böker, ARD Madrid, zur Parlamentswahl in Spanien",
+     "url": "https://www.tagesschau.de/video/video-1691946.html",
      "quelle": "tagesschau"
     },
     {
@@ -366,7 +366,7 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 8,
+   "anzahl": 6,
    "heiss": 4,
    "meldungen": [
     {
@@ -388,21 +388,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israels Armee startet Einsatz in von Hamas kontrolliertem Gebiet",
-     "text": "Die israelische Armee hat eigenen Angaben zufolge eine Bodenoffensive mit Panzern im Zentrum des Gazastreifens begonnen. Das Land kontrolliert inzwischen rund 60 bis 70 Prozent des Gazastreifens militärisch.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-gaza-bodenoffensive-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Rätselraten um UN-Sonderberichterstatterin Albanese",
-     "text": "Costa Rica hatte ihr die Einreise verweigert. Anschließend saß die UN-Sonderberichterstatterin für die Palästinensergebiete, Francesca Albanese, am Flughafen der Hauptstadt San José fest. Unklar ist, wie es weitergeht.",
-     "url": "https://www.dw.com/de/rätselraten-um-un-sonderberichterstatterin-albanese/a-80084232?maca=de-rss-de-all-1119-rdf",
+     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
+     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
+     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "News kompakt: Tödlicher Angriff auf Gaza-Helfer",
-     "text": "Zwei Männer wurden bei einem israelischen Luftangriff auf eine Klinik im Gazastreifen getötet. Deutschlands Umweltminister plädiert für Umbau des Rheins. Der DW-Nachrichtenüberblick.",
-     "url": "https://www.dw.com/de/news-kompakt-tödlicher-angriff-auf-gaza-helfer/a-80083580?maca=de-rss-de-all-1119-rdf",
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Israel nach der Wahl: Hoffnung auf eine Regierung ohne Extremisten",
+     "text": "Deutsche Politiker warten ab: Noch ist unklar, wer Israel künftig regiert. Die Sorge gilt auch Gaza: Welche Folgen hätte ein Machtvakuum? Viele hoffen zudem auf eine Regierung ohne religiöse Hardliner.",
+     "url": "https://www.dw.com/de/israel-nach-der-wahl-hoffnung-auf-eine-regierung-ohne-extremisten/a-79795042?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -411,7 +411,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 1,
    "meldungen": [
     {
@@ -424,12 +424,6 @@
      "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
      "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Medienberichte: Trump plant wohl neue Zölle - auch gegen die EU",
-     "text": "Die US-Regierung bereitet offenbar neue Zölle gegenüber China, der EU und weiteren Ländern vor. Der Schritt erfolgt, nachdem die Zölle vom Supreme Court als illegal eingestuft wurden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-122.html",
      "quelle": "tagesschau"
     },
     {
@@ -448,6 +442,12 @@
      "titel": "Malaysia: \"Malakka-Datenstraße\" für KI in China",
      "text": "Leistungsstarke KI-Chips sind in China aufgrund von US-Restriktionen schwer erhältlich. Daher nutzen chinesische Firmen Rechenkapazitäten vorwiegend in Südostasien für ihre KI-Agents. Dies soll nun beendet werden.",
      "url": "https://www.dw.com/de/malaysia-malakka-datenstraße-für-ki-in-china/a-80029459?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "ASEAN und China: Die Grenzen diplomatischer Einigung",
+     "text": "Die Philippinen wollten 2026 einen Verhaltenskodex für das Südchinesische Meer abschließen. Doch China und die ASEAN-Staaten streiten weiter über zentrale Fragen. Warum eine Einigung so schwierig ist.",
+     "url": "https://www.dw.com/de/asean-und-china-die-grenzen-diplomatischer-einigung/a-80002867?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -528,27 +528,6 @@
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
-     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Haushaltsgipfel endet vorzeitig ohne Konsens",
-     "text": "Man sei noch \"Lichtjahre\" von einer Einigung entfernt, sagt Italiens Ministerpräsidentin Meloni. Jetzt wächst der Druck auf die Staats- und Regierungschefs vor dem nächsten Gipfel im Dezember.",
-     "url": "https://www.dw.com/de/eu-haushaltsgipfel-endet-vorzeitig-ohne-konsens/a-80071476?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -624,6 +603,21 @@
    ]
   },
   {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
+     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
+     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Südafrika",
    "lat": -30.6,
    "lon": 22.9,
@@ -639,16 +633,22 @@
    ]
   },
   {
-   "land": "Saudi-Arabien",
-   "lat": 23.9,
-   "lon": 45.1,
-   "anzahl": 1,
-   "heiss": 1,
+   "land": "Griechenland",
+   "lat": 39.1,
+   "lon": 21.8,
+   "anzahl": 2,
+   "heiss": 0,
    "meldungen": [
     {
-     "titel": "Saudi-Arabien verschärft Vorgehen gegen Regimekritiker",
-     "text": "Die Menschenrechtslage in Saudi-Arabien bleibt düster. Allein 2026 fanden bisher 211 Hinrichtungen statt. Nutzt Saudi-Arabien den Iran-Krieg, um politischen Dissens zu unterdrücken?",
-     "url": "https://www.dw.com/de/saudi-arabien-verschärft-vorgehen-gegen-regimekritiker/a-80006017?maca=de-rss-de-all-1119-rdf",
+     "titel": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+     "text": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
+     "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Parthenon-Puzzle gelöst? So sah der Ostgiebel des antiken Meisterwerks wohl aus",
+     "text": "Die Geburt der Göttin Athena über dem Parthenon-Eingang gilt als Meisterwerk der Antike. Ein deutsches Forschungsteam konnte sämtliche Fragmente nun zusammensetzen. Das spektakuläre Ergebnis zeigt eine Frankfurter Schau.",
+     "url": "https://www.dw.com/de/parthenon-puzzle-gelöst-so-sah-der-ostgiebel-des-antiken-meisterwerks-wohl-aus/a-79966471?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -782,11 +782,6 @@
  ],
  "ohne_land": [
   {
-   "titel": "Erdbeben in Kalifornien verursacht leichte Schäden",
-   "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
    "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
    "quelle": "tagesschau"
@@ -799,6 +794,11 @@
   {
    "titel": "Bosnien und Herzogowina: Dodik hebt Sohn auf den Thron",
    "url": "https://www.tagesschau.de/ausland/europa/dodik-bosnien-sohn-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Erdbeben in Kalifornien verursacht leichte Schäden",
+   "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
    "quelle": "tagesschau"
   },
   {
@@ -825,9 +825,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 53571,
+   "wert": 54613,
    "einheit": "€",
-   "pct": -1.59,
+   "pct": 1.03,
    "verlauf": [
     55754,
     56132,
@@ -836,20 +836,20 @@
     55161,
     54705,
     54202,
-    53589
+    54589
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1485.32,
+   "wert": 1516.05,
    "einheit": "€",
-   "pct": -1.59
+   "pct": 0.89
   },
   {
    "name": "Solana",
-   "wert": 63.83,
+   "wert": 65.55,
    "einheit": "€",
-   "pct": -1.68
+   "pct": 1.53
   },
   {
    "name": "EUR/CHF",
