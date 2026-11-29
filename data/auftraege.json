@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40841654",
+   "t": 1795990648,
+   "datum": "29.11.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/content-creation/Toddler-Adventure-Kindness-Storybook",
+   "titel": "Toddler-Adventure-Bilderbuch: Freundlichkeit und neue Freunde",
+   "original": "Toddler Adventure Kindness Storybook",
+   "auftrag": "I want a playful, age-appropriate adventure that toddlers (2–4 years old) can enjoy while gently learning about being kind and making friends. The story should feature memorable characters, a clear beginning-middle-end journey, and plenty of warm, relatable moments a caregiver can discuss while reading aloud.  \n\nWhat I need from you:  \n• A complete manuscript written in simple, rhythmic language perfect for short attention spans.  \n• A brief character list and story outline so I can see the arc at a glance.  \n• One round of light edits after I review the first draft.\n\nKeep the tone lively yet sweet, the vocabulary toddler-friendly, and the message of kindness woven naturally into the adventure rather than spelled out. If you have experience writing picture-book texts, please mention it along with a sample of similar work.",
+   "punkte": 75,
+   "warum": "Eine kurze, digitale Kindergeschichte samt Figurenliste und Gliederung lässt sich aus der Beschreibung erstellen und schnell prüfen, wobei eine Überarbeitungsrunde zusätzlichen Aufwand verursacht.",
+   "preis_eur": 228,
+   "lieferzeit": "5 days",
+   "angebot": "I can create a complete, read-aloud-friendly toddler story with memorable characters, a clear beginning, middle, and end, plus a brief character list and outline. I’ll use simple, rhythmic language and weave kindness naturally into the adventure. The price is €228 fixed, including one round of light edits after your review. I won’t claim experience or provide a sample I haven’t been given; the draft below is a complete original starting point for your review. Delivery: within 5 days. Please review the manuscript before using or publishing it.",
+   "ergebnis": "TITLE: Pip, Puddle, and the Little Blue Boat\n\nCHARACTERS\n- Pip: A curious little duckling who likes to explore.\n- Puddle: A small frog who is shy at first but loves to hop.\n- Dot: A friendly ladybug who spots a way to help.\n\nSTORY OUTLINE\nPip finds a little blue boat and sets off to visit a sunny pond. Along the way, Pip meets Puddle, who is unsure about joining in. When the boat gets stuck near a patch of reeds, the friends work together to free it. They reach the pond and share a happy ride, discovering that adventures are sweeter with a friend.\n\nMANUSCRIPT\n\nPip found a boat.\nA little blue boat.\n\n“Hello, boat!” said Pip.\n“Where shall we go?”\n\nThe boat rocked once.\nThe boat rocked twice.\n\n“To Sunny Pond!” said Pip.\n“Let’s go!”\n\nPip paddled past a pebble.\nPip paddled past a tree.\n\nThen Pip saw a little frog,\nquiet as could be.\n\n“Hello,” said Pip.\n“I’m Pip. What’s your name?”\n\n“I’m Puddle,” said the frog.\n“I like to watch. I don’t know how to ride.”\n\n“There is room,” said Pip.\n“You can sit by me.”\n\nPuddle smiled a little smile.\n“One, two, three!”\n\nThey pushed the boat.\nThey climbed aboard.\nThe little blue boat slid forward.\n\nSwoosh by the grass!\nSplish by the stones!\nTwo happy friends,\nnot all alone.\n\nThen—bump!\nThe boat stopped still.\n\nA tangle of reeds held tight to the bow.\n“Oh dear,” said Pip.\n“What do we do now?”\n\nDot the ladybug fluttered down.\n“I can see a loose reed,” she said.\n“It’s right by the stone.”\n\nPip held the boat.\nPuddle gave a gentle tug.\nDot nudged the reed.\n\nPop!\nThe boat was free.\n\n“Thank you, friends!” said Pip.\n“Thank you, too!” said Dot.\n\nPuddle hopped once.\nPuddle hopped twice.\n“I helped!” said Puddle.\n“I’m glad you’re on our ride.”\n\nThey paddled on together,\nsoft and slow.\nThe sun made sparkles\nwhere the cool waters flow.\n\nAt last they reached Sunny Pond.\nThe water winked hello.\n\nPip, Puddle, and Dot sat close\nand watched the lilies glow.\n\n“Tomorrow,” said Pip,\n“shall we sail again?”\n\n“Yes!” said Puddle.\n“Yes!” said Dot.\n\nThree friends waved goodbye.\nThe little blue boat rocked gently.\n\nOne kind hello.\nOne helping hand.\nA little adventure—\nand friends to share it with.\n\nEND",
+   "schritte": [
+    "Prüfe, ob „5 days“ zu deiner tatsächlichen Lieferzeit passt.",
+    "Lies den Text laut vor und passe Rhythmus oder Wortwahl bei Bedarf an.",
+    "Bestätige, dass eine Runde leichter Überarbeitungen im Festpreis enthalten ist.",
+    "Prüfe den Entwurf vor dem Absenden und verwende keine unbelegten Erfahrungs- oder Referenzangaben."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261129",
    "t": 1795962046,
    "datum": "29.11.2026",
@@ -480,10 +506,10 @@
    "status": "neu"
   }
  ],
- "stand": "29.11.2026 15:20",
+ "stand": "29.11.2026 23:17",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 209,
+  "gefunden": 212,
   "gefiltert": 12,
   "neu": 1
  }
