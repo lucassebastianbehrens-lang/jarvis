@@ -1,0 +1,105 @@
+{
+  "id": "sim-14-duschkopf-mit-durchflussbegren",
+  "titel": [
+    "DUSCHKOPF",
+    "BEGRENZER"
+  ],
+  "frage": [
+    "5 MINUTEN DUSCHE –",
+    "WAS SPART MAN MEHR?"
+  ],
+  "a": {
+    "name": "Normal",
+    "figur": "rad",
+    "dauer_s": 300.0,
+    "menge": 50.0,
+    "info": "≈50 L in 5 Minuten"
+  },
+  "b": {
+    "name": "Begrenzer",
+    "figur": "rad",
+    "dauer_s": 300.0,
+    "menge": 30.0,
+    "info": "≈30 L in 5 Minuten"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "Liter",
+    "zaehler": "Wasserverbrauch",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Normal",
+    "Begrenzer",
+    "Δ 20 L"
+  ],
+  "ergebnis": "etwa {p} % weniger Wasser",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 30 Liter in fünf Minuten!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Unterschied: 10 L/min vs. 6 L/min bei gleicher Duschzeit."
+    },
+    {
+      "phase": "race",
+      "t": "Bei 5 Minuten verbraucht der normale Kopf rund 50 Liter."
+    },
+    {
+      "phase": "race",
+      "t": "Der begrenzte Kopf nutzt nur etwa 30 Liter – 20 Liter Unterschied."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der begrenzte Duschkopf verbraucht etwa {p} Prozent weniger Wasser."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Spare ich wirklich Wasser mit einem Eco‑Duschkopf?",
+    "Nur 30 Liter in fünf Minuten!",
+    "Mythos: Mehr Druck, weniger Wasser?"
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Duschkopf im Test: 40 % Wasser gespart in nur 5 Minuten! 🚿💧 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wasser",
+    "#umweltschutz",
+    "#duschkopf",
+    "#sparsam"
+  ],
+  "quelle": "Umweltbundesamt, Leitfaden Wasserverbrauch; Herstellerangaben (z. B. Grohe EcoSmart); Rechnung aus obigen Werten; Physik, c = 4,2 kJ/(kg·K)",
+  "fakten": [
+    {
+      "satz": "Durchflussrate eines üblichen Duschkopfs liegt bei etwa 9‑12 L/min, durchschnittlich 10 L/min",
+      "wert": "10 L/min",
+      "quelle": "Umweltbundesamt, Leitfaden Wasserverbrauch"
+    },
+    {
+      "satz": "Ein Duschkopf mit Durchflussbegrenzer ist nach Herstellerangaben auf maximal 6 L/min begrenzt",
+      "wert": "6 L/min",
+      "quelle": "Herstellerangaben (z. B. Grohe EcoSmart)"
+    },
+    {
+      "satz": "Wasserverbrauch bei 5 Minuten Nutzung eines normalen Duschkopfs",
+      "wert": "≈50 L (10 L/min × 5 min)",
+      "quelle": "Rechnung aus obigen Werten"
+    },
+    {
+      "satz": "Wasserverbrauch bei 5 Minuten Nutzung eines Duschkopfs mit Durchflussbegrenzer",
+      "wert": "≈30 L (6 L/min × 5 min)",
+      "quelle": "Rechnung aus obigen Werten"
+    },
+    {
+      "satz": "Energieeinsparung beim Erhitzen der 20 L Unterschiedswasser (ΔT≈40 °C) beträgt ca. 0,5 kWh",
+      "wert": "≈0,5 kWh",
+      "quelle": "Physik, c = 4,2 kJ/(kg·K)"
+    }
+  ]
+}
