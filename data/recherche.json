@@ -1,16 +1,47 @@
 {
  "v2": 1,
- "updated": 1795856363,
- "fazit": "",
- "web": "**1. Cantina – AI‑Charakter‑App von Sean Parker** – ermöglicht das Erstellen von Kurz‑Videos, indem man einfach einen Charakter auswählt, einen Prompt eingibt und das Ergebnis in Sekunden erhält【8†L9-L13】【8†L65-L68】  \n\n**2. Luma AI Dream Machine** – verwandelt ein einzelnes Bild per Texteingabe in ein kurzer KI‑animierter Clip; seit ihrer Veröffentlichung vor wenigen Tagen explodiert die Nutzung auf TikTok【1†L45-L48】  \n\n**3. Sora 2 (OpenAI)** – das führende KI‑Video‑Modell für „impossible‑footage“‑Clips (z. B. ein Giraffen‑Auftritt im Times Square) und dominiert die cineastischen Hero‑Formate auf TikTok【21†L39-L44】  \n\n**4. Runway Gen‑4** – liefert konsistente Charaktere über mehrere Shots hinweg und wird für Produkt‑ und Marken‑Storytelling auf TikTok stark eingesetzt【21†L50-L56】  \n\n**5. Kling 2 (Kuaishou)** – erzeugt ultra‑natürliche menschliche Bewegungen; momentan die am häufigsten genutzte KI für realistische Personen‑Clips auf TikTok【21†L59-L65】  \n\n**6. Stable Video 3 (Stability AI)** – Open‑Weight‑Modell für stilisierte Animations‑Loops (Ghibli‑Stil, Wasser‑ und Atem‑Effekte) und treibt die „aesthetic‑loop“‑Trends auf TikTok an【21†L67-L72】  \n\n**7. AI:GO 2.0 (Lablup)** – kostenlose lokale Desktop‑App, die Sprach‑, Bild‑ und Text‑Modelle ohne Cloud ausführt; enthält den „Cowork“-Agenten, der direkt Dateien bearbeiten kann【24†L10-L14】【24†L33-L34】  \n\n**8. KeepPlain** – kostenloser MCP‑Server (veröffentlicht 22 Nov 2026) für Coding‑Agents, speichert Sitzungsverläufe und bietet Git‑Blame‑ähnliche Rückverfolgung von Code‑Änderungen【25†L53-L56】【25†L73-L76】",
+ "updated": 1795942515,
+ "fazit": "Diese sechs Tools decken Video-Generierung, Marketing-Automatisierung, Sicherheit und Agenten-Management ab und lassen sich nahtlos in Lucus bestehende Low-Cost-Infrastruktur integrieren.",
+ "web": "**1. Grok Bot – faceless‑TikTok‑Setup**  \nEin Set aus sechs Grok‑Bots, das jeweils einen Job übernimmt (Story‑Suchen, Skripterstellung, Bild‑/Voice‑Erstellung, Schneiden, Posten & Analyse) und so jeden Tag ein komplett automatisches Short generiert – 4 Mio. Views und $2.9 k Payouts gemeldet 【7†L28-L36】.  \n\n**2. Larry Agent (OpenClaw)**  \nEin OpenClaw‑Agent, der Bilder, Untertitel und Entwürfe für TikTok‑Slideshow‑Videos erstellt; in 5 Tagen 500 k Views und $4 k+ Umsatz (Meme‑Token) erzielte 【1†L4-L8】【10†L63-L68】.  \n\n**3. Revid’s faceless‑TikTok‑Builder**  \nEin “Template‑Tool”, das sechs spezialisierte Bots orchestriert (Scout, Writer, Imagine, Editor, Poster, Analyst) und damit faceless 60‑s‑Longs täglich erstellt – 5 Mio. Views und $4 k+ Umsatz als Beispiel 【6†L1-L8】.  \n\n**4. Maverick Creative – 24‑Agent‑TikTok‑Shop‑System**  \nEin automatisierter Agenten‑Stack, der täglich 300+ shoppable TikTok‑Ads produziert und damit ein $750 k /Jahr‑Marketing‑Team ersetzt 【13†L1-L8】【13†L18-L24】.  \n\n**5. Canva MCP‑Server** (launched Nov 25 2026) – ein offener MCP‑Server, der AI‑Assistenten das Erstellen, Bearbeiten, Suchen und Exportieren von Canva‑Designs (PDF, PNG, PPTX, MP4) ermöglicht 【5†L140-L146】.  \n\n**6. Sandscale MCP** (launched Nov 16 2026) – Cloud‑Sandboxes für AI‑Coding‑Agents mit eigenem MCP‑Server (https://mcp.sandscale.dev/mcp), 100 vCPU‑Std. gratis pro Monat 【5†L152-L158】.  \n\n**7. Hub** (launched Nov 26 2026) – ein self‑hosted Dispatcher für Claude‑Code/Codex‑Sessions; koordiniert mehrere Agenten und Executor‑Instanzen ohne per‑Action‑Approval 【5†L12-L14】.  \n\n**8. AI Text Watermark Checker** (launched Oct 8 2026) – Browser‑basierter Checker, der versteckte Zeichen (ZWSP, BOM, ungewöhnliche Leerzeichen) in Text erkennt; komplett kostenlos 【5†L169-L175】.",
  "neu": [
-  "5e3bddecf3",
-  "1ab6857604",
-  "f9c3da1cec",
-  "63a3a7a6fb",
-  "4a34fa517d"
+  "22c342f6f3",
+  "505cb7513c",
+  "56d34f3b19"
  ],
  "items": [
+  {
+   "titel": "lumreels",
+   "url": "https://github.com/lumtekvn/lumreels",
+   "quelle": "GitHub",
+   "was": "Open-Source-Werkzeug zur Erzeugung von vertikalen KI-Videos (9:16) mit HTML/SVG/CSS-Rendering und Audio.",
+   "nutzen": "Ermöglicht Lucas, ohne teure Render-Farmen oder APIs kostenlose, individuelle TikTok/KI-Videos für seine Agenten-App zu generieren.",
+   "vorschlag": "Als Backend-Render-Engine in die Video-Generierungs-Pipeline der App integrieren, um Groq-Text-Eingaben direkt in MP4s umzuwandeln.",
+   "punkte": 95,
+   "id": "22c342f6f3",
+   "t": 1795942515
+  },
+  {
+   "titel": "Sandscale MCP",
+   "url": "https://mcp.sandscale.dev/mcp",
+   "quelle": "Web-Recherche",
+   "was": "Cloud-Sandboxes mit eigenem MCP-Server für sichere Code-Ausführung durch KI-Agenten.",
+   "nutzen": "Stellt 100 kostenlose vCPU-Stunden monatlich bereit, um skalierte KI-Coding-Aufgaben sicher und kostengünstig auszuführen.",
+   "vorschlag": "Als Execution-Backend für komplexe Coding-Aufgaben in die Agenten-Orchestrierung einbinden, um lokale Ressourcen zu schonen.",
+   "punkte": 82,
+   "id": "505cb7513c",
+   "t": 1795942515
+  },
+  {
+   "titel": "PopAgent",
+   "url": "https://github.com/duzhenxun/pop-agent",
+   "quelle": "GitHub",
+   "was": "Lokale Web-UI zum Monitorieren und Steuern von Coding-Agenten-Streams in Echtzeit.",
+   "nutzen": "Bietet Lucas volle Überwachung und Eingriffsmöglichkeit in die laufenden Hintergrund-Prozesse seiner Automatisierungen.",
+   "vorschlag": "Als zentrales Dashboard in der Jarvis-Web-App einbetten, um aktive Agenten-Sessionen visuell zu überwachen und zu kommentieren.",
+   "punkte": 78,
+   "id": "56d34f3b19",
+   "t": 1795942515
+  },
   {
    "titel": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
