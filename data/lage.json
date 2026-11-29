@@ -1,13 +1,13 @@
 {
- "updated": 1795902359,
- "lagebild": "Der anhaltende Krieg in der Ukraine mit hohen Verlusten und Bedrohungen für die Logistik bleibt das wichtigste globale Geschehen. Gleichzeitig haben die USA neue Zölle gegen die EU und China angekündigt, was die wirtschaftliche Unsicherheit verstärkt. Für Lucas in Deutschland führen diese Entwicklungen zu steigenden Preisen, höheren Spritkosten und einer volatilen Börse.",
+ "updated": 1795921469,
+ "lagebild": "Weltweit dominieren der anhaltende Krieg in der Ukraine und die von den USA angekündigten neuen Zölle gegen die EU und China, während die EU weiterhin um ihr Haushaltsgeld streitet. Diese geopolitischen Spannungen treiben die Preise für Energie und Kraftstoff in Europa nach oben. Für Lucas in Deutschland bedeutet das steigende Spritpreisniveau und eine volatile Börse, die durch die EU‑Finanzdebatten und die US‑Zollmaßnahmen belastet wird.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 23,
-   "heiss": 16,
+   "anzahl": 21,
+   "heiss": 15,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
@@ -51,19 +51,13 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 19,
-   "heiss": 14,
+   "anzahl": 17,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
      "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-     "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -76,6 +70,12 @@
      "titel": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
      "text": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von",
      "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
+     "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 23,
+   "anzahl": 22,
    "heiss": 6,
    "meldungen": [
     {
@@ -146,7 +146,7 @@
    "meldungen": [
     {
      "titel": "New York feiert 100. Thanksgiving-Parade nach",
-     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100. Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
      "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
      "quelle": "tagesschau"
     },
@@ -231,9 +231,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 9,
+   "anzahl": 10,
    "heiss": 5,
    "meldungen": [
+    {
+     "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker tre",
+     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
      "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
@@ -262,12 +268,6 @@
      "titel": "Israel nach der Wahl: Schwierige Sondierungen zwischen Rivalen",
      "text": "In Israel bleibt Gadi Eisenkot nicht mehr viel Zeit, eine Regierung zu bilden. Aktuell laufen die Gespräche mit Netanjahus Likud-Partei. Dabei gibt es große Differenzen - und kaum Alternativen. Von J. Segador.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-netanjahu-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Warum die Stadt Bat Yam Iran verklagt",
-     "text": "Mehr als ein Jahr nach dem verheerenden Raketenangriff auf ein Wohnviertel im israelischen Bat Yam sind viele Familien nicht in ihre Wohnungen zurückgekehrt. Nun hat die Stadt Klage gegen Iran eingereicht. Von Bettina Meier.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-bat-jam-raketenangriff-klage-iran-reportage-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -366,7 +366,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 13,
+   "anzahl": 12,
    "heiss": 1,
    "meldungen": [
     {
@@ -394,15 +394,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "EU-Haushalt: Kampf um bis zu zwei Billionen Euro",
-     "text": "Die Staats- und Regierungschefs der 27 EU-Länder beraten bei einem Sondergipfel in Brüssel über den langfristigen EU-Haushalt. Dabei geht es auch um mögliche neue Einnahmequellen wie etwa eine Digitalsteuer. Von C. Feld.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-digitalsteuer-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
      "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
+     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
      "quelle": "tagesschau"
     }
    ]
@@ -615,33 +615,6 @@
    ]
   },
   {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
-     "text": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von",
-     "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Polen wirft Russland gezielte Provokation vor",
-     "text": "Mehrere Flugkörper sind in den polnischen Luftraum eingedrungen - nach Einschätzung der Regierung eine gezielte Provokation Russlands. Sie könnte in Zusammenhang mit einer Übung der Ukraine-Unterstützer stehen, die derzeit in Polen stattfin",
-     "url": "https://www.tagesschau.de/ausland/europa/absturz-russische-flugobjekte-polen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Südafrika",
    "lat": -30.6,
    "lon": 22.9,
@@ -693,6 +666,48 @@
    ]
   },
   {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
+     "text": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Union trennt sich von Trainer Lustrinelli",
+     "text": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligist trennt sich mit sofortiger Wirkung von seinem Schweizer Cheftrainer.",
+     "url": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
+     "text": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von",
+     "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Ungarn",
    "lat": 47.2,
    "lon": 19.5,
@@ -735,17 +750,23 @@
    ]
   },
   {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 1,
+   "land": "Indien",
+   "lat": 21.0,
+   "lon": 78.0,
+   "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
-     "text": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
-     "quelle": "tagesschau"
+     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
+     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
+     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Indien: Der Mut der Frauen hinter den \"Kakerlaken\"-Protesten",
+     "text": "Trotz Polizeigewalt, Festnahmen und Online-Hetze gehen Frauen in Indien weiter auf die Straße. Sie lassen sich nicht einschüchtern und weigern sich, in die Opferrolle gedrängt zu werden.",
+     "url": "https://www.dw.com/de/indien-der-mut-der-frauen-hinter-den-kakerlaken-protesten/a-79723993?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -763,24 +784,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Südkorea",
-   "lat": 36.5,
-   "lon": 127.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
-     "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
-     "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Erdbeben in Kalifornien verursacht leichte Schäden",
+   "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
    "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
@@ -815,41 +826,36 @@
    "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Jugendlicher überlebt sechs Tage im australischen Outback",
-   "url": "https://www.tagesschau.de/ausland/australien-teenager-wildnis-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 54050,
+   "wert": 54231,
    "einheit": "€",
-   "pct": -1.15,
+   "pct": -0.97,
    "verlauf": [
-    54815,
     55754,
     56132,
     54515,
     55034,
     55161,
     54705,
-    54059
+    54202,
+    54235
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1496.35,
+   "wert": 1504.03,
    "einheit": "€",
-   "pct": -1.73
+   "pct": -1.04
   },
   {
    "name": "Solana",
-   "wert": 64.05,
+   "wert": 64.44,
    "einheit": "€",
-   "pct": -2.67
+   "pct": -1.6
   },
   {
    "name": "EUR/CHF",
