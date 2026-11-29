@@ -74,32 +74,32 @@
     "#laufen",
     "#radfahren"
   ],
-  "quelle": "Umweltbundesamt (2023); American College of Sports Medicine (ACSM) Richtwerte; Verbraucherzentrale (2022)",
+  "quelle": "Compendium of Physical Activities (Ainsworth et al.): MET-Werte; Modellrechnung MET × 70 kg × 0,5 h",
   "fakten": [
     {
       "satz": "MET-Wert für moderates Laufen (ca. 8 km/h) liegt bei etwa 8,0",
       "wert": "8,0 MET",
-      "quelle": "Umweltbundesamt (2023)"
+      "quelle": "Compendium of Physical Activities"
     },
     {
       "satz": "MET-Wert für moderates Radfahren (ca. 16 km/h) liegt bei etwa 6,0",
       "wert": "6,0 MET",
-      "quelle": "Umweltbundesamt (2023)"
+      "quelle": "Compendium of Physical Activities"
     },
     {
       "satz": "Energieverbrauch beim Laufen: 8 MET × 70 kg × 0,5 h ≈ 280 kcal",
       "wert": "≈ 280 kcal",
-      "quelle": "American College of Sports Medicine (ACSM) Richtwerte"
+      "quelle": "Compendium of Physical Activities"
     },
     {
       "satz": "Energieverbrauch beim Radfahren: 6 MET × 70 kg × 0,5 h ≈ 210 kcal",
       "wert": "≈ 210 kcal",
-      "quelle": "American College of Sports Medicine (ACSM) Richtwerte"
+      "quelle": "Compendium of Physical Activities"
     },
     {
       "satz": "Zurückgelegte Strecke in 30 min: Laufen ca. 4 km, Radfahren ca. 8 km (bei den genannten Durchschnittsgeschwindigkeiten)",
       "wert": "4 km / 8 km",
-      "quelle": "Verbraucherzentrale (2022)"
+      "quelle": "eigene Rechnung (Tempo × 0,5 h)"
     }
   ]
 }
