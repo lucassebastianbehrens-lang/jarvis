@@ -1,6 +1,6 @@
 {
- "updated": 1795974224,
- "lagebild": "Der russisch‑ukrainische Krieg bleibt das drängendste globale Ereignis, mit anhaltenden Angriffen und vielen Opfern auf beiden Seiten. Gleichzeitig erhöhen die von den USA angekündigten neuen Zölle gegen die EU und China die Importkosten, sodass die Preise für Verbraucher wie Lucas in Deutschland spürbar steigen. Die anhaltenden Streitigkeiten der EU über finanzielle Mittel können die deutschen Börsenkurse belasten, was direkte Auswirkungen auf Lucas’ Anlageentscheidungen hat.",
+ "updated": 1795988889,
+ "lagebild": "Weltweit stehen die von den USA angekündigten neuen Zölle gegen die EU und China sowie die anhaltenden Spannungen im Ukraine‑Krieg im Fokus. In Deutschland führen diese Zölle und die anhaltende EU‑Gelddebatte zu höheren Energie‑ und Spritpreisen, die Lucas direkt betreffen. Gleichzeitig belasten die geopolitischen Unsicherheiten die deutschen Börsenkurse und damit Lucas’ Geldanlage.",
  "orte": [
   {
    "land": "Russland",
@@ -51,9 +51,15 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 19,
+   "anzahl": 20,
    "heiss": 15,
    "meldungen": [
+    {
+     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
+     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
      "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
@@ -83,11 +89,50 @@
      "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 16,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Brücken-Krieg: Gefahr für Kiew, Probleme für Russlands Logistik",
-     "text": "Kiew, Saporischschja, Odessa - immer wieder greift Russland ukrainische Brücken an. Im Gegenzug schießt die Ukraine vermehrt zurück - auch auf die Krim-Brücke. Dabei geht es beiden Seiten nicht immer nur um militärische Ziele. Von R. Barth.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-bruecken-krieg-100.html",
+     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ursachensuche: EU streitet weiter ums Geld",
+     "text": "Druck aus Frankreich, Widerstand aus Deutschland und der Gastgeber mit einer ungewöhnlichen Verhandlungsstrategie. Es gibt mehrere Gründe, warum der EU-Sondergipfel zum Haushalt gescheitert ist. Von Sabrina Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-gipfel-analyse-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Deutschland baut künftig ukrainische Drohnen",
+     "text": "Bereits im April hatten Deutschland und die Ukraine vereinbart, militärisch enger zusammenzuarbeiten - etwa beim Drohnenbau. Verteidigungsminister Pistorius wurde nun konkreter. Mit Blick auf mögliche russische Angriffspläne im All mahnte e",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
+     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
+     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,8 +141,8 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 19,
-   "heiss": 6,
+   "anzahl": 17,
+   "heiss": 5,
    "meldungen": [
     {
      "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
@@ -141,8 +186,8 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 13,
-   "heiss": 7,
+   "anzahl": 12,
+   "heiss": 6,
    "meldungen": [
     {
      "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
@@ -183,46 +228,46 @@
    ]
   },
   {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 16,
-   "heiss": 5,
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 8,
+   "heiss": 6,
    "meldungen": [
     {
-     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Ursachensuche: EU streitet weiter ums Geld",
-     "text": "Druck aus Frankreich, Widerstand aus Deutschland und der Gastgeber mit einer ungewöhnlichen Verhandlungsstrategie. Es gibt mehrere Gründe, warum der EU-Sondergipfel zum Haushalt gescheitert ist. Von Sabrina Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-gipfel-analyse-100.html",
+     "titel": "Was die Wahl in Spanien entscheiden könnte",
+     "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Deutschland baut künftig ukrainische Drohnen",
-     "text": "Bereits im April hatten Deutschland und die Ukraine vereinbart, militärisch enger zusammenzuarbeiten - etwa beim Drohnenbau. Verteidigungsminister Pistorius wurde nun konkreter. Mit Blick auf mögliche russische Angriffspläne im All mahnte e",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
+     "titel": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
+     "text": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
+     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
-     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
-     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform, Hohe Wahlbeteilung bei Parlamentswahl in Spanien, Gegenseitige Angriffe in russischen Krieg gegen die Ukraine, Referenden in der Schweiz: Abstimmung für e",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692222.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Biathlon: Nawrath und Strelow glänzen zum Abschluss",
-     "text": "Deutschlands Biathleten haben sich im frostigen Kontiolahti auch im abschließenden Sprint über zehn Kilometer stark präsentiert. Philipp Nawrath und Justus Strelow liefen nur knapp am Siegerpodest vorbei.",
-     "url": "https://www.sportschau.de/wintersport/biathlon/nawrath-und-strelow-glaenzen-zum-abschluss,biathlon-sprint-maenner-108.html",
+     "titel": "Spanien wählt: Rechtsruck könnte Sánchez stürzen",
+     "text": "Spanien wählt: Rechtsruck könnte Sánchez stürzen",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692204.html",
      "quelle": "tagesschau"
     }
    ]
@@ -231,12 +276,12 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 10,
+   "anzahl": 11,
    "heiss": 4,
    "meldungen": [
     {
      "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführenden Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
+     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
      "quelle": "tagesschau"
     },
@@ -269,45 +314,6 @@
      "text": "Seit Jahren muss sich Israels Premier wegen Betrugs, Untreue und Bestechlichkeit vor Gericht verantworten. Jetzt haben Richter empfohlen, den letzten Anklagepunkt fallen zu lassen. Netanjahu sieht den ganzen Prozess als gescheitert.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-korruptionsvorwuerfe-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 5,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Was die Wahl in Spanien entscheiden könnte",
-     "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
-     "text": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
-     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kristina Böker, ARD Madrid, zur vorgezogene Parlamentswahl in Spanien",
-     "text": "Kristina Böker, ARD Madrid, zur vorgezogene Parlamentswahl in Spanien",
-     "url": "https://www.tagesschau.de/video/video-1692006.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Spaniens Parlamentswahlen und die Auswirkungen auf Europa",
-     "text": "In Spanien wird an diesem Sonntag gewählt. Eine Niederlage für Premier Pedro Sánchez könnte das Land nach rechts rücken. Das hätte auch Auswirkungen auf die Politik der EU.",
-     "url": "https://www.dw.com/de/spaniens-parlamentswahlen-und-die-auswirkungen-auf-europa/a-80075322?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -396,6 +402,51 @@
    ]
   },
   {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 7,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
+     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+     "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
+     "text": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform, Hohe Wahlbeteilung bei Parlamentswahl in Spanien, Gegenseitige Angriffe in russischen Krieg gegen die Ukraine, Referenden in der Schweiz: Abstimmung für e",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692222.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
+     "text": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692210.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
@@ -458,45 +509,6 @@
      "text": "Die Internationale Walfangkommission hat in Australien über die weltweiten Bestände beraten. Auf ein großes Schutzgebiet konnten sich die Mitglieder nicht verständigen - dafür aber auf andere Maßnahmen. Von Jennifer Johnston.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/australien-walschutz-konferenz-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 5,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-     "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
-     "text": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Union trennt sich von Trainer Lustrinelli",
-     "text": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligist trennt sich mit sofortiger Wirkung von seinem Schweizer Cheftrainer.",
-     "url": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
-     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -780,11 +792,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Bosnien und Herzogowina: Dodik hebt Sohn auf den Thron",
-   "url": "https://www.tagesschau.de/ausland/europa/dodik-bosnien-sohn-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Erdbeben in Kalifornien verursacht leichte Schäden",
    "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
    "quelle": "tagesschau"
@@ -808,14 +815,19 @@
    "titel": "Jugendlicher überlebt sechs Tage im australischen Outback",
    "url": "https://www.tagesschau.de/ausland/australien-teenager-wildnis-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Parlamentswahl in Neuseeland: Regierungspartei und Labour nahezu gleichauf",
+   "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-102.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 54718,
+   "wert": 54252,
    "einheit": "€",
-   "pct": 0.77,
+   "pct": 0.3,
    "verlauf": [
     55754,
     56132,
@@ -824,20 +836,20 @@
     55161,
     54705,
     54202,
-    54729
+    54214
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1510.35,
+   "wert": 1498.55,
    "einheit": "€",
-   "pct": 0.29
+   "pct": 0.0
   },
   {
    "name": "Solana",
-   "wert": 65.62,
+   "wert": 64.55,
    "einheit": "€",
-   "pct": 2.08
+   "pct": 0.65
   },
   {
    "name": "EUR/CHF",
