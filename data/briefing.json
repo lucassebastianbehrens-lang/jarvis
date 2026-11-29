@@ -1,32 +1,26 @@
 {
- "t": 1795874757,
- "datum": "Samstag, 28.11.2026",
- "fazit": "12 Bots erledigten 46 Aufträge (3 mit Fehler), Krypto‑Bot bleibt bei 1.000 €, Memecoin‑Bot leicht plus, ein neuer Auftrag gefunden, 5 neue Tools entdeckt, 6 Wächter‑Probleme, Ava hat selbst gestartet und 5 Agenten wurden repariert.  \nWichtig heute: den neuen Auftrag „Bewerbung und Lebenslauf überarbeiten lassen“ angehen.",
+ "t": 1795961250,
+ "datum": "Sonntag, 29.11.2026",
+ "fazit": "12 Bots haben 46 Aufträge geschafft (2 mit Fehlern), die Krypto‑Bots liegen stabil bei 1 000 €, ein neuer Auftrag („Abenteuerbuch für Kleinkinder“) wurde gefunden und fünf System‑Probleme wurden teilweise selbst behoben. Die wichtigste Sache heute ist, den neuen Auftrag sofort zu prüfen und zu starten.",
  "zeilen": [
-  "🤖 12 Bots haben 46 Aufträge erledigt, 3 mit Fehler.",
+  "🤖 12 Bots haben 46 Aufträge erledigt, 2 mit Fehler.",
   "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 846,59 € (+3,77 € in 24 h), 1 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Bewerbung und Lebenslauf überarbeiten lassen“.",
-  "📚 5 neue Tools/Trends entdeckt – Top: nexu-io/opengame.",
-  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 838,92 € (-7,67 € in 24 h), 2 Trades – Spielgeld",
+  "🔭 1 neue Aufträge gefunden, z. B. „Abenteuerbuch für Kleinkinder“.",
+  "📚 3 neue Tools/Trends entdeckt – Top: lumreels.",
+  "🛡️ Wächter: 5 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada."
  ],
  "bots": [
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
-   "ok": 4,
-   "fehler": 3
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
    "ok": 6,
-   "fehler": 0
+   "fehler": 2
   },
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
    "ok": 6,
    "fehler": 0
   },
@@ -37,15 +31,27 @@
    "fehler": 0
   },
   {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 6,
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "Agentin Ada",
+   "icon": "🛰️",
+   "ok": 5,
    "fehler": 0
   },
   {
    "name": "Postbote Paul",
    "icon": "📮",
-   "ok": 6,
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "YouTuber Yannik",
+   "icon": "📺",
+   "ok": 3,
    "fehler": 0
   },
   {
@@ -55,15 +61,15 @@
    "fehler": 0
   },
   {
-   "name": "Scout Sam",
-   "icon": "🔭",
+   "name": "Funker Fritz",
+   "icon": "📡",
    "ok": 2,
    "fehler": 0
   },
   {
-   "name": "Butler Bruno",
-   "icon": "🎩",
-   "ok": 1,
+   "name": "Scout Sam",
+   "icon": "🔭",
+   "ok": 2,
    "fehler": 0
   },
   {
@@ -73,15 +79,9 @@
    "fehler": 0
   },
   {
-   "name": "Baumeister Bob",
-   "icon": "🏗️",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Prüferin Paula",
-   "icon": "✅",
-   "ok": 1,
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 0,
    "fehler": 0
   }
  ],
@@ -94,41 +94,45 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 846.59,
-   "diff": 3.77,
-   "trades": 1,
+   "wert": 838.92,
+   "diff": -7.67,
+   "trades": 2,
    "gewinner": 1,
-   "pnl": 3.77
+   "pnl": -7.67
   }
  },
  "neu": [
   {
-   "titel": "nexu-io/opengame",
-   "nutzen": "",
-   "url": "https://github.com/nexu-io/opengame"
+   "titel": "lumreels",
+   "nutzen": "Ermöglicht Lucas, ohne teure Render-Farmen oder APIs kostenlose, individuelle TikTok/KI-Videos für seine Agenten-App zu generieren.",
+   "url": "https://github.com/lumtekvn/lumreels"
   },
   {
-   "titel": "alesha-pro/llm.asm",
-   "nutzen": "",
-   "url": "https://github.com/alesha-pro/llm.asm"
+   "titel": "Sandscale MCP",
+   "nutzen": "Stellt 100 kostenlose vCPU-Stunden monatlich bereit, um skalierte KI-Coding-Aufgaben sicher und kostengünstig auszuführen.",
+   "url": "https://mcp.sandscale.dev/mcp"
   },
   {
-   "titel": "qianyiai/KuroCat",
-   "nutzen": "",
-   "url": "https://github.com/qianyiai/KuroCat"
-  },
-  {
-   "titel": "Indigo-0167/universal-game-mod-manager",
-   "nutzen": "",
-   "url": "https://github.com/Indigo-0167/universal-game-mod-manager"
-  },
-  {
-   "titel": "Basil0879/steam-game-idler",
-   "nutzen": "",
-   "url": "https://github.com/Basil0879/steam-game-idler"
+   "titel": "PopAgent",
+   "nutzen": "Bietet Lucas volle Überwachung und Eingriffsmöglichkeit in die laufenden Hintergrund-Prozesse seiner Automatisierungen.",
+   "url": "https://github.com/duzhenxun/pop-agent"
   }
  ],
  "verlauf": [
+  {
+   "t": 1795874757,
+   "datum": "Samstag, 28.11.2026",
+   "fazit": "12 Bots erledigten 46 Aufträge (3 mit Fehler), Krypto‑Bot bleibt bei 1.000 €, Memecoin‑Bot leicht plus, ein neuer Auftrag gefunden, 5 neue Tools entdeckt, 6 Wächter‑Probleme, Ava hat selbst gestartet und 5 Agenten wurden repariert.  \nWichtig heute: den neuen Auftrag „Bewerbung und Lebenslauf überarbeiten lassen“ angehen.",
+   "zeilen": [
+    "🤖 12 Bots haben 46 Aufträge erledigt, 3 mit Fehler.",
+    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 846,59 € (+3,77 € in 24 h), 1 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Bewerbung und Lebenslauf überarbeiten lassen“.",
+    "📚 5 neue Tools/Trends entdeckt – Top: nexu-io/opengame.",
+    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1795791386,
    "datum": "Freitag, 27.11.2026",
