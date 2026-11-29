@@ -55,6 +55,7 @@ Die Bausteine laden in Nummern-Reihenfolge; ein Baustein darf beim Laden nur Din
 | Wächter Willi | `waechter.py` | stündlich | `data/status.json` |
 | Trader Toni | `paper.py` | alle 15 Min | `data/paper.json` |
 | Meme-Makler Max | `agents.py` | stündlich | `data/agents.json` |
+| Royale (6 Bots × 50 € Spielgeld, stündlicher Rauswurf) | `royale.py` | stündlich 9:00–18:30 | `data/royale.json` |
 | Scout Sam | `auftraege.py` | täglich | `data/auftraege.json` |
 | Postbote Paul | `ideen.py` | alle 15 Min | `data/ideen.json` |
 | Regisseurin Rita | `video_auto.py` + `video/` | täglich | Videos |

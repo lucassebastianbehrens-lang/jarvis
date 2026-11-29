@@ -44,6 +44,17 @@ async def route(r):
                 "vorschlag": {"name": "Bea", "rolle": "bauer", "auftrag": "Shop für Haushaltsbücher", "warum": "digital", "budget": 9},
                 "kinder": [{"id": "K-AB12", "name": "Kai", "rolle": "vermarkter", "status": "lebt", "einnahmen": 5, "ausgegeben": 1, "budget": 8, "schritte": [{"text": "Video geplant"}]}],
                 "log": [{"t": int(time.time()), "text": "Stufe normal → sparsam"}]}), content_type="application/json")
+        if n == "royale.json":
+            t0 = int(time.time())
+            bots = {nm: {"info": "Test", "cash": 50, "open": {}, "alive": True, "value": 50, "trades": 0, "wins": 0, "out": None}
+                    for nm in ("Sniper", "Runner", "Grad Watch", "Momentum", "Dip Buyer", "Trending")}
+            bots["Runner"]["value"] = 127.29
+            bots["Trending"].update(alive=False, value=0, out={"hour": 10, "value": 41.39, "to": "Runner"})
+            return await r.fulfill(body=json.dumps({"day": "2026-11-30", "phase": "läuft", "start": 300, "value": 377.29, "leader": "Runner",
+                "bots": bots, "cuts": [{"hour": 10, "out": "Trending", "value": 41.39, "to": "Runner"}], "updated": t0,
+                "equity": [[t0 - 600, 50, 50, 50, 50, 50, 50], [t0, 50, 127.29, 50, 50, 50, 0]],
+                "log": [{"t": t0, "bot": "Trending", "kind": "Rausgeflogen", "sym": "Trending", "eur": 41.39, "pnl": None, "note": "41.39 € → Runner"}],
+                "history": []}), content_type="application/json")
         if n == "lage.json":
             return await r.fulfill(body=LAGE, content_type="application/json")
         f = ROOT / "data" / n
@@ -117,6 +128,8 @@ async def main():
 
         # Automaton: Topf, Stufe, Kinder, Klonen nur per Ja
         await pg.click("nav button[data-t=trading]"); await pg.wait_for_timeout(400)
+        ro = await pg.inner_text("#royale")
+        check("Royale: Führender, Rauswurf und nächster Cut sichtbar", all(x in ro for x in ["Runner", "127,29", "raus um 10:00", "nächster Rauswurf 11:00"]), ro[:200])
         a = await pg.inner_text("#automaton")
         check("Automaton: Topf + Stufe + Kind sichtbar", all(x in a for x in ["31,50", "Sparsam", "Kai"]), a[:200])
         await pg.click("[data-klon=ja]"); await pg.wait_for_timeout(400)

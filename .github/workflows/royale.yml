@@ -1,0 +1,35 @@
+name: Royale
+# 6 Memecoin-Bots × 50 € Spielgeld, stündlicher Rauswurf 10–14 Uhr, Ende 18:30 (Berlin). Kein echtes Geld.
+on:
+  schedule:
+    - cron: "3 7-17 * * *"   # jede Stunde 8–19 Uhr Berlin; außerhalb 9:00–18:30 endet der Lauf sofort
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: royale
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 62
+    steps:
+      - uses: actions/checkout@v4
+      - name: Royale (Spielgeld)
+        env:
+          ROYALE_MIN: "55"
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+        run: |
+          git config user.name "jarvis-bot"
+          git config user.email "jarvis-bot@users.noreply.github.com"
+          push() {
+            [ -f data/royale.json ] || return 0
+            git add data/royale.json
+            git diff --cached --quiet && return 0
+            git commit -qm "Royale Update"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          }
+          python3 bot/royale.py & PID=$!
+          while kill -0 "$PID" 2>/dev/null; do sleep 60; push; done
+          push

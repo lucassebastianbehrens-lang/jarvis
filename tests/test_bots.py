@@ -288,6 +288,41 @@ with tempfile.TemporaryDirectory() as d:
     check("Automaton: ohne PayPal-Schlüssel läuft Jarvis normal", s["modus"] == "normal" and "PayPal" in s["hinweis"])
     jlib.ROOT = _root
 
+
+# Royale: 6 Bots × 50 €, Rauswurf 10–14 Uhr, Geld an den Führenden, 18:30 Ende (ohne Internet)
+import royale as R
+from datetime import datetime as _dt
+R.A.notify = lambda t: None
+R.A.rugcheck = lambda a: (True, "RugCheck ok")
+R.scan = lambda S: None
+_ts = lambda h, m=0: _dt(2026, 11, 30, h, m, tzinfo=R.TZ).timestamp()
+def _pair(sym, usd, age_h=1, ch5=5, ch1=20, liq=50000, mc=300000, now=None):
+    return {"baseToken": {"symbol": sym}, "priceUsd": str(usd), "liquidity": {"usd": liq}, "marketCap": mc,
+            "volume": {"h1": 300000, "m5": 60000}, "priceChange": {"m5": ch5, "h1": ch1, "h6": ch1},
+            "txns": {"m5": {"buys": 40, "sells": 10}}, "dexId": "raydium",
+            "pairCreatedAt": (now - age_h * 3600) * 1000}
+S = R.step({"phase": "wartet", "history": []}, now=_ts(8, 30), P={})
+check("Royale: vor 9 Uhr kein Start", S["phase"] == "wartet")
+S = R.step(S, now=_ts(9, 0), P={})
+check("Royale: 9 Uhr Start mit 6 × 50 €", S["phase"] == "läuft" and len(S["bots"]) == 6 and abs(R.total(S) - 300) < 0.01)
+n0 = _ts(9, 5); S["watch"] = ["A"]; S["usd_eur"] = 1.0
+S = R.step(S, now=n0, P={"A": _pair("AAA", 1.0, now=n0)})
+kaeufer = [n for n, b in S["bots"].items() if "A" in b["open"]]
+check("Royale: passende Strategien kaufen 60 % ihres Geldes", kaeufer and all(abs(S["bots"][n]["open"]["A"]["cost"] - 30) < 0.01 for n in kaeufer), str(kaeufer))
+S = R.step(S, now=n0 + 600, P={"A": _pair("AAA", 0.5, now=n0)})
+check("Royale: Stop-Loss verkauft (kein Wiederkauf dank Sperre)", not any("A" in S["bots"][n]["open"] for n in kaeufer) and any(l["kind"] == "Verkauft" and "Stop" in l["note"] for l in S["log"]))
+S["bots"]["Runner"]["cash"] += 20; schwach = min(S["bots"], key=lambda n: R.bot_value(S["bots"][n]))
+vor = R.bot_value(S["bots"]["Runner"]); geld = R.bot_value(S["bots"][schwach])
+S = R.step(S, now=_ts(10, 1), P={})
+check("Royale: 10 Uhr fliegt der Kleinste raus, Geld an den Führenden",
+      not S["bots"][schwach]["alive"] and abs(R.bot_value(S["bots"]["Runner"]) - vor - geld) < 0.01 and abs(R.total(S) - (vor + geld + sum(R.bot_value(b) for n, b in S["bots"].items() if n not in ("Runner", schwach)))) < 0.01)
+S = R.step(S, now=_ts(14, 5), P={})
+check("Royale: nach 14 Uhr nur noch 1 Bot", len(R.alive(S)) == 1 and len(S["cuts"]) == 5)
+S = R.step(S, now=_ts(18, 31), P={})
+check("Royale: 18:30 vorbei, Sieger im Verlauf", S["phase"] == "vorbei" and S["history"][0]["winner"] == "Runner")
+S = R.step(S, now=_ts(19, 0) + 86400 - 11 * 3600 + 3600, P={})
+check("Royale: nächster Tag startet neu", S["phase"] == "läuft" and len(R.alive(S)) == 6 and S["history"])
+
 # Alle Bots lassen sich übersetzen, alle Daten sind gültiges JSON
 for f in sorted([*(ROOT / "bot").glob("*.py"), *(ROOT / "video").glob("*.py")]):
     try:
