@@ -21,13 +21,13 @@
  },
  "figuren": {
   "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
-  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Jessy": "a real whole fresh strawberry standing upright like a little character, glossy red strawberry skin with yellow seeds, green leaf crown on top, two big googly eyes and a small painted smile on the strawberry skin, tiny stubby green stick arms and legs, a tiny pink sweatband, the strawberry itself is the whole character, no hair, no human face, no doll, no head on a body, vegetable toy photo",
   "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
   "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
  },
  "scenes": [
   {
-   "p": "a cartoon strawberry fruit mascot: its whole body is one big shiny red strawberry with yellow seeds and a green leaf crown, short stubby cartoon arms and legs, wearing a tiny pink sweatband, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, standing in a cozy kitchen next to a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no realistic face, vegetable toy photo, smiling warmly, holding a small plate with strawberry cake, warm kitchen light",
+   "p": "a real whole fresh strawberry standing upright like a little character, glossy red strawberry skin with yellow seeds, green leaf crown on top, two big googly eyes and a small painted smile on the strawberry skin, tiny stubby green stick arms and legs, a tiny pink sweatband, the strawberry itself is the whole character, no hair, no human face, no doll, no head on a body, vegetable toy photo, standing in a cozy kitchen next to a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no realistic face, vegetable toy photo, smiling warmly, holding a small plate with strawberry cake, warm kitchen light",
    "lines": [
     {
      "s": "Erzähler",
@@ -42,7 +42,7 @@
      "t": "Ich dachte, nach dem harten Training braucht ihr was Süßes."
     }
    ],
-   "seed": 901
+   "seed": 1401
   },
   {
    "p": "a real whole uncut avocado standing upright like a little character, bumpy dark green avocado skin, egg-shaped, two big googly eyes and a small painted smile on the avocado skin, tiny stubby green stick arms and legs, a small green knitted scarf, the avocado itself is the whole character, no hair, no realistic face, no torso, vegetable toy photo, toy-like mascot, the character is literally a walking avocado, no realistic face, no skin, no hair, no neck, toy-like mascot, sitting at the kitchen table, sweating, eating a small piece of cake in panic, wide eyes",
@@ -81,7 +81,7 @@
    "seed": 923
   },
   {
-   "p": "a cartoon strawberry fruit mascot: its whole body is one big shiny red strawberry with yellow seeds and a green leaf crown, short stubby cartoon arms and legs, wearing a tiny pink sweatband, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, walking toward a wooden shelf in the living room, looking at a framed picture on the wall, dramatic close-up",
+   "p": "a real whole fresh strawberry standing upright like a little character, glossy red strawberry skin with yellow seeds, green leaf crown on top, two big googly eyes and a small painted smile on the strawberry skin, tiny stubby green stick arms and legs, a tiny pink sweatband, the strawberry itself is the whole character, no hair, no human face, no doll, no head on a body, vegetable toy photo, walking toward a wooden shelf in the living room, looking at a framed picture on the wall, dramatic close-up",
    "lines": [
     {
      "s": "Erzähler",
@@ -96,10 +96,10 @@
      "t": "Das ist Opa Radieschen. Warum fragst du?"
     }
    ],
-   "seed": 934
+   "seed": 1434
   },
   {
-   "p": "a cartoon strawberry fruit mascot: its whole body is one big shiny red strawberry with yellow seeds and a green leaf crown, short stubby cartoon arms and legs, wearing a tiny pink sweatband, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, standing completely frozen in front of the picture frame, tiny stubby arms dropping, wide shocked eyes, dramatic lighting",
+   "p": "a real whole fresh strawberry standing upright like a little character, glossy red strawberry skin with yellow seeds, green leaf crown on top, two big googly eyes and a small painted smile on the strawberry skin, tiny stubby green stick arms and legs, a tiny pink sweatband, the strawberry itself is the whole character, no hair, no human face, no doll, no head on a body, vegetable toy photo, standing completely frozen in front of the picture frame, tiny stubby arms dropping, wide shocked eyes, dramatic lighting",
    "lines": [
     {
      "s": "Erzähler",
@@ -114,7 +114,7 @@
      "t": "Jessy? Ist alles in Ordnung mit dir?"
     }
    ],
-   "seed": 945
+   "seed": 1445
   }
  ]
 }
