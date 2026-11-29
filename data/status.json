@@ -1,66 +1,66 @@
 {
- "updated": 1795891940,
+ "updated": 1795912212,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
-   "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet"
-  },
-  {
-   "name": "Trader Toni",
-   "ok": false,
-   "info": "letzter Lauf vor 7 h (erwartet alle 2 h) → selbst gestartet"
-  },
-  {
-   "name": "Meme-Makler Max",
-   "ok": false,
-   "info": "letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet"
-  },
-  {
-   "name": "Forscherin Frieda",
-   "ok": true,
-   "info": "ok · vor 10 h"
-  },
-  {
-   "name": "Agentin Ada",
-   "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
-  },
-  {
-   "name": "Butler Bruno",
-   "ok": true,
-   "info": "ok · vor 5 h"
-  },
-  {
-   "name": "Scout Sam",
-   "ok": true,
-   "info": "ok · vor 5 h"
-  },
-  {
-   "name": "Postbote Paul",
-   "ok": false,
-   "info": "letzter Lauf vor 7 h (erwartet alle 2 h) → selbst gestartet"
-  },
-  {
-   "name": "Regisseurin Rita",
    "ok": true,
    "info": "ok · vor 3 h"
   },
   {
+   "name": "Trader Toni",
+   "ok": false,
+   "info": "letzter Lauf vor 4 h (erwartet alle 2 h) → selbst gestartet"
+  },
+  {
+   "name": "Meme-Makler Max",
+   "ok": false,
+   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
+  },
+  {
+   "name": "Forscherin Frieda",
+   "ok": true,
+   "info": "ok · vor 16 h"
+  },
+  {
+   "name": "Agentin Ada",
+   "ok": true,
+   "info": "ok · vor 3 h"
+  },
+  {
+   "name": "Butler Bruno",
+   "ok": true,
+   "info": "ok · vor 10 h"
+  },
+  {
+   "name": "Scout Sam",
+   "ok": true,
+   "info": "ok · vor 2 h"
+  },
+  {
+   "name": "Postbote Paul",
+   "ok": false,
+   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
+  },
+  {
+   "name": "Regisseurin Rita",
+   "ok": true,
+   "info": "ok · vor 46 Min"
+  },
+  {
    "name": "Baumeister Bob",
    "ok": true,
-   "info": "ok · vor 22 h"
+   "info": "ok · vor 28 h"
   },
   {
    "name": "Prüferin Paula",
    "ok": true,
-   "info": "ok · vor 22 h"
+   "info": "ok · vor 28 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": false,
-   "info": "zuletzt vor 394 Min aktualisiert"
+   "info": "zuletzt vor 249 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -74,10 +74,8 @@
   }
  ],
  "repariert": [
-  "Automaton Ava",
   "Trader Toni",
   "Meme-Makler Max",
-  "Agentin Ada",
   "Postbote Paul"
  ],
  "verlauf": [
@@ -149,6 +147,11 @@
   {
    "t": 1795891940,
    "ok": 8,
+   "n": 14
+  },
+  {
+   "t": 1795912212,
+   "ok": 10,
    "n": 14
   }
  ]
