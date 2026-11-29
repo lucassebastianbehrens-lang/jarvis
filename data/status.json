@@ -1,56 +1,66 @@
 {
- "updated": 1795941588,
+ "updated": 1795974207,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
-   "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Trader Toni",
    "ok": false,
-   "info": "letzter Lauf vor 7 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 8 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Meme-Makler Max",
    "ok": false,
-   "info": "letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 8 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 24 h"
+   "info": "ok · vor 9 h"
   },
   {
    "name": "Agentin Ada",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 19 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 10 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Postbote Paul",
    "ok": true,
-   "info": "ok · vor 40 Min"
+   "info": "ok · vor 50 Min"
   },
   {
    "name": "Regisseurin Rita",
    "ok": true,
-   "info": "ok · vor 9 h"
+   "info": "ok · vor 1 h"
+  },
+  {
+   "name": "YouTuber Yannik",
+   "ok": true,
+   "info": "ok · vor 6 h"
+  },
+  {
+   "name": "Funker Fritz",
+   "ok": true,
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": false,
-   "info": "zuletzt vor 433 Min aktualisiert"
+   "info": "zuletzt vor 502 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -64,7 +74,6 @@
   }
  ],
  "repariert": [
-  "Automaton Ava",
   "Trader Toni",
   "Meme-Makler Max",
   "Agentin Ada"
@@ -149,6 +158,11 @@
    "t": 1795941588,
    "ok": 7,
    "n": 12
+  },
+  {
+   "t": 1795974207,
+   "ok": 10,
+   "n": 14
   }
  ]
 }
