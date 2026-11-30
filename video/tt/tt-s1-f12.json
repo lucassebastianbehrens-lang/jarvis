@@ -1,0 +1,138 @@
+{
+ "id": "tt-s1-f12",
+ "series": "Früchte-Drama",
+ "episode": 12,
+ "title": "Die Kette der Wahrheit 🔗👵",
+ "caption": "Folge 12: Die Kette enthüllt ein dunkles Geheimnis aus der Vergangenheit! 😱 Folge mir für Teil 13!",
+ "hashtags": [
+  "#früchtedrama",
+  "#kiserie",
+  "#obstdrama",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "WER IST OMA RHABARBER? FOLGE MIR FÜR TEIL 13!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Gino": "de-DE-ConradNeural",
+  "Rosa": "de-DE-SeraphinaMultilingualNeural",
+  "Jessy": "de-DE-AmalaNeural",
+  "Avo": "de-DE-KillianNeural"
+ },
+ "figuren": {
+  "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
+  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
+  "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
+ },
+ "scenes": [
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes, shiny red-violet onion skin, tiny stubby green stick arms, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot, holding a golden necklace with a tiny radish pendant and staring at it in total disbelief",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Rosa starrte auf das Amulett in ihrer Hand, als hätte sie ein Gespenst gesehen."
+    },
+    {
+     "s": "Rosa",
+     "t": "Diese Kette... die hatte nur mein Großvater Radieschen anfertigen lassen!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Die Sekunden dehnten sich wie zäher Kaugummi unter den herbstlichen Bäumen."
+    }
+   ],
+   "seed": 2601
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, trembling slightly and reaching out a hand",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Jessy holte tief Luft und versuchte, ihre zitternde Stimme zu kontrollieren."
+    },
+    {
+     "s": "Jessy",
+     "t": "Rosa, bitte... ich wollte dir das alles schon viel früher erklären."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Doch bevor ein weiteres Wort über ihre Lippen kam, geschah das Unerwartete."
+    }
+   ],
+   "seed": 2602
+  },
+  {
+   "p": "a long pinkish-green rhubarb stalk character standing upright with cartoon glasses and a small knitted shawl, tiny stubby stick arms, the character is literally a walking rhubarb stalk, no realistic face, toy-like mascot, stepping out from behind a park hedge with a walking cane",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Knackendes Holz kündigte unerwarteten Besuch direkt hinter der Hecke an."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Kind, das ist lange her... Zeit, dass endlich die ganze Wahrheit ans Licht kommt!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Oma Rhabarber stützte sich auf ihren Gehstock und trat in den Kreis."
+    }
+   ],
+   "seed": 2603
+  },
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes wide open in sheer shock, shiny red-violet onion skin, tiny stubby green stick arms, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot, turning around to face the new arrival",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Rosas Zwiebelschalen färbten sich vor lauter Verblüffung dunkelrot."
+    },
+    {
+     "s": "Rosa",
+     "t": "Oma?! Was machst du denn mitten im Park? Wovon redest du da überhaupt?!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Die alten Blätter raschelten leise im windigen Stadtpark."
+    }
+   ],
+   "seed": 2604
+  },
+  {
+   "p": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie, the character is literally a walking avocado, no realistic face, toy-like mascot, falling backward out of a bush in slow motion",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Im Gebüsch nebenan entging Avo bei diesem Satz natürlich absolut gar nichts."
+    },
+    {
+     "s": "Avo",
+     "t": "Ja klar. Und ich bin ein fahrender Dönerstand! Jetzt wird es wild."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Er lehnte sich so weit vor, dass er beinahe das Gleichgewicht verlor."
+    }
+   ],
+   "seed": 2605
+  },
+  {
+   "p": "a long pinkish-green rhubarb stalk character standing upright with cartoon glasses and a small knitted shawl, tiny stubby stick arms, the character is literally a walking rhubarb stalk, no realistic face, toy-like mascot, pointing a wooden cane directly at Jessy and Rosa",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Oma Rhabarber hob ihren Stock und blickte streng zwischen den beiden Frauen hin und her."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Weil ihr beide denselben Vater hattet! Jessy ist deine Schwester, Rosa!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Die Welt schien für einen kurzen Augenblick komplett stillzustehen."
+    }
+   ],
+   "seed": 2606
+  }
+ ]
+}
