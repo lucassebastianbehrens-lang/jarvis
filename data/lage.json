@@ -1,12 +1,12 @@
 {
- "updated": 1796025616,
- "lagebild": "Der weltweit wichtigste aktuelle Ereignis ist, dass die USA neue Zölle angekündigt haben – auch gegen die EU und China. Diese Entscheidung wirkt sich unmittelbar auf Deutschland aus und lässt die Preise für Konsumgüter sowie die Börsenkurse für Lucas steigen. Damit muss Lucas besonders die Entwicklungen an den deutschen Märkten und an den Tankstellen im Auge behalten.",
+ "updated": 1796052952,
+ "lagebild": "Weltweit dominieren der Ukraine-Krieg und die neuen US‑Zölle auf EU‑Waren.  \nDiese Spannungen treiben die Energiepreise an und erhöhen die Benzinpreise in Deutschland.  \nGleichzeitig belastet die US‑Zollpolitik die deutsche Börse, was die Kurse der exportorientierten Unternehmen schwächt.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 20,
+   "anzahl": 19,
    "heiss": 15,
    "meldungen": [
     {
@@ -51,8 +51,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 18,
-   "heiss": 13,
+   "anzahl": 16,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
@@ -93,61 +93,16 @@
    ]
   },
   {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 18,
-   "heiss": 6,
-   "meldungen": [
-    {
-     "titel": "Kanzler Merz in Rom: Nach Papstaudienz folgt Treffen mit Meloni",
-     "text": "Nach Helmut Kohl vor fast 30 Jahren wird heute mit Friedrich Merz wieder ein katholischer Bundeskanzler zu einer Privataudienz im Vatikan empfangen. Später trifft Merz dann Italiens Regierungschefin Meloni.",
-     "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Deutschland baut künftig ukrainische Drohnen",
-     "text": "Bereits im April hatten Deutschland und die Ukraine vereinbart, militärisch enger zusammenzuarbeiten - etwa beim Drohnenbau. Verteidigungsminister Pistorius wurde nun konkreter. Mit Blick auf mögliche russische Angriffspläne im All mahnte e",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
-     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
-     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 18,
-   "heiss": 5,
+   "anzahl": 23,
+   "heiss": 8,
    "meldungen": [
     {
-     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+     "titel": "USA melden Zerstörung von iranischer Seedrohne",
+     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -183,12 +138,69 @@
    ]
   },
   {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 25,
+   "heiss": 7,
+   "meldungen": [
+    {
+     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Deutschland baut künftig ukrainische Drohnen",
+     "text": "Bereits im April hatten Deutschland und die Ukraine vereinbart, militärisch enger zusammenzuarbeiten - etwa beim Drohnenbau. Verteidigungsminister Pistorius wurde nun konkreter. Mit Blick auf mögliche russische Angriffspläne im All mahnte e",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
+     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
+     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
+     "text": "Die Inflationsrate in Deutschland ist auch im zweiten Monat des Tankrabatts gesunken. Im November lagen die Verbraucherpreise um 2,6 Prozent über dem Niveau des Vorjahresmonats - nach 2,8 Prozent im Oktober.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 9,
-   "heiss": 7,
+   "anzahl": 14,
+   "heiss": 11,
    "meldungen": [
+    {
+     "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
+     "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+     "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Spaniens Konservative scheuen rechten Rand nicht",
      "text": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
@@ -208,66 +220,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Was die Wahl in Spanien entscheiden könnte",
-     "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
      "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"Gab Kontrollverlust im Land\", Sebastian Kisters, ARD Madrid, zum Rechtsruck bei Wahl in Spanien",
-     "text": "\"Gab Kontrollverlust im Land\", Sebastian Kisters, ARD Madrid, zum Rechtsruck bei Wahl in Spanien",
-     "url": "https://www.tagesschau.de/video/video-1692348.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 11,
-   "heiss": 5,
-   "meldungen": [
-    {
-     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
-     "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-saengerin-peitschenhiebe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Militär beschießt Frachter im Golf von Oman",
-     "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
-     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Xi, Trump und Putin: Drei Perspektiven, viele Differenzen",
-     "text": "Es gilt schon vorab als historisch - das erste Dreier-Treffen von Xi, Trump und Putin auf dem APEC-Gipfel in Shenzhen. Doch die Positionen der drei Präsidenten bei den Themen atomare Abrüstung, Iran oder Ukraine klaffen teils auseinander.",
-     "url": "https://www.tagesschau.de/ausland/asien/apec-treffen-xi-putin-trump-themen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -276,8 +231,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 11,
-   "heiss": 3,
+   "anzahl": 13,
+   "heiss": 5,
    "meldungen": [
     {
      "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
@@ -318,10 +273,55 @@
    ]
   },
   {
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 10,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "USA melden Zerstörung von iranischer Seedrohne",
+     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
+     "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-saengerin-peitschenhiebe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Militär beschießt Frachter im Golf von Oman",
+     "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
+     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
+     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
     {
@@ -343,21 +343,66 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kriegsfolgen im Gazastreifen: Verschmutztes Wasser, Asbest in den Trümmern",
-     "text": "Auf den Straßen sammelt sich der Müll, in den zerstörten Gebäuden steckt Asbest: Im Gazastreifen leidet die Bevölkerung. Die Folgen des Krieges könnten noch Jahrzehnte spürbar sein, so die Hilfsorganisation Oxfam. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-gazastreifen-162.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel billigt erstmals Einsatz internationaler Truppe im Gazastreifen",
-     "text": "Israel billigt erstmals Einsatz internationaler Truppe im Gazastreifen",
-     "url": "https://www.tagesschau.de/video/video-1692294.html",
-     "quelle": "tagesschau"
+     "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
+     "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
+     "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
      "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
      "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 7,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
+     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
+     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "11KM-Podcast: Kräftemessen um neue Weltordnung",
+     "text": "Noch gelten die USA als Weltmacht Nummer eins. Aber China holt auf - wirtschaftlich, technologisch und militärisch. Und was macht Russland? Der Podcast 11KM über das Ringen um die neue Weltordnung und die möglichen Auswirkungen auf Europa.",
+     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-neue-weltordnung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "China: Der Fall Chen Jining und der Machtkampf in der KP",
+     "text": "2027 wird die Führung der Kommunistischen Partei (KP) neu gewählt. Da wirft der überraschende Sturz des Hoffnungsträgers Chen Jining viele Fragen auf. Bleibt jetzt alles beim Alten?",
+     "url": "https://www.dw.com/de/china-der-fall-chen-jining-und-der-machtkampf-in-der-kp/a-80066009?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -366,15 +411,9 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 8,
-   "heiss": 2,
+   "anzahl": 7,
+   "heiss": 1,
    "meldungen": [
-    {
-     "titel": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-     "text": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
-     "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
      "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
@@ -404,20 +443,26 @@
      "text": "Europas Kulturlandschaft bekommt Zuwachs: Auf dem Areal der einstigen Citroën-Fabrik in Brüssel öffnet das \"Kanal-Centre Pompidou\" seine Tore. Ein Museum, das auch Begegnungsstätte und Ideenschmiede sein will.",
      "url": "https://www.dw.com/de/citroën-fabrik-wird-zum-kunstmuseum-in-brüssel-eröffnet-das-mit-spannung-erwartete-kanal-centre-pompidou/a-80075866?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    },
+    {
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 5,
-   "heiss": 1,
+   "land": "Taiwan",
+   "lat": 23.7,
+   "lon": 121.0,
+   "anzahl": 3,
+   "heiss": 2,
    "meldungen": [
     {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
+     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
+     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -427,66 +472,42 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "11KM-Podcast: Kräftemessen um neue Weltordnung",
-     "text": "Noch gelten die USA als Weltmacht Nummer eins. Aber China holt auf - wirtschaftlich, technologisch und militärisch. Und was macht Russland? Der Podcast 11KM über das Ringen um die neue Weltordnung und die möglichen Auswirkungen auf Europa.",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-neue-weltordnung-100.html",
+     "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
+     "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
+     "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "China: Der Fall Chen Jining und der Machtkampf in der KP",
-     "text": "2027 wird die Führung der Kommunistischen Partei (KP) neu gewählt. Da wirft der überraschende Sturz des Hoffnungsträgers Chen Jining viele Fragen auf. Bleibt jetzt alles beim Alten?",
-     "url": "https://www.dw.com/de/china-der-fall-chen-jining-und-der-machtkampf-in-der-kp/a-80066009?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Malaysia: \"Malakka-Datenstraße\" für KI in China",
-     "text": "Leistungsstarke KI-Chips sind in China aufgrund von US-Restriktionen schwer erhältlich. Daher nutzen chinesische Firmen Rechenkapazitäten vorwiegend in Südostasien für ihre KI-Agents. Dies soll nun beendet werden.",
-     "url": "https://www.dw.com/de/malaysia-malakka-datenstraße-für-ki-in-china/a-80029459?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 6,
-   "heiss": 0,
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
-     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-     "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
+     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "titel": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
+     "text": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
-     "text": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
-     "text": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692210.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
-     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
+     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
+     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
+     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -532,22 +553,55 @@
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Kanzler Merz in Rom: Nach Papstaudienz folgt Treffen mit Meloni",
-     "text": "Nach Helmut Kohl vor fast 30 Jahren wird heute mit Friedrich Merz wieder ein katholischer Bundeskanzler zu einer Privataudienz im Vatikan empfangen. Später trifft Merz dann Italiens Regierungschefin Meloni.",
-     "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
      "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
      "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Tennis: Italien triumphiert gegen Spanien erneut im Davis Cup",
-     "text": "Auch ohne Jannik Sinner und trotz Carlos Alcaraz hat sich Italien im Finale gegen Spanien erneut den Titel im Davis Cup gesichert. Die italienischen Tennisprofis triumphierten wie 2023, 2024 und 2025.",
-     "url": "https://www.sportschau.de/tennis/davis-cup/italien-holt-vierten-davis-cup-titel-in-folge,italien-verteidigt-davis-cup-titel-100.html",
+     "titel": "Kanzler Merz in Rom: Audienz beim Papst und Treffen mit Meloni",
+     "text": "Kanzler Merz in Rom: Audienz beim Papst und Treffen mit Meloni",
+     "url": "https://www.tagesschau.de/video/video-1692382.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kanzler Merz zu Papstaudienz und politischen Gesprächen in Rom",
+     "text": "Friedrich Merz hat Leo XIV. im Rahmen einer Privataudienz in Rom getroffen. Es ist der erste Besuch eines katholischen Kanzlers beim Papst seit fast 30 Jahren. In dem Gespräch verteidigte Merz die deutsche Unterstützung für die Ukraine.",
+     "url": "https://www.tagesschau.de/ausland/europa/merz-papst-leo-audienz-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
+     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+     "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
+     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -581,27 +635,6 @@
      "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
      "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Taiwan",
-   "lat": 23.7,
-   "lon": 121.0,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
-     "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
-     "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -648,29 +681,17 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 3,
-   "heiss": 0,
+   "land": "Niederlande",
+   "lat": 52.1,
+   "lon": 5.3,
+   "anzahl": 1,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Durchsuchung bei Le Pens früherem Bürochef",
-     "text": "Er soll vertrauliche Informationen aus dem Innenministerium erhalten haben: In Frankreich sind die Parteizentrale des Rassemblement National und die Wohnung des früheren Bürochefs von Präsidentschaftskandidatin Le Pen durchsucht worden.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-durchsuchung-ex-mitarbeiter-le-pen-100.html",
+     "titel": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+     "text": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
+     "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
-     "text": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
-     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
-     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -793,32 +814,17 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Südkorea",
-   "lat": 36.5,
-   "lon": 127.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
-     "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
-     "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Prozess am Internationalen Strafgerichtshof gegen Duterte startet",
-   "url": "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html",
+   "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
+   "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
-   "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
+   "titel": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
+   "url": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -827,13 +833,8 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Internationaler Gerichtshof: Vorgehen Myanmars gegen Rohingya war Völkermord",
-   "url": "https://www.tagesschau.de/ausland/asien/urteil-voelkermord-rohingya-myanmar-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "\"Keine Klimagerechtigkeit ohne Entmilitarisierung\"",
-   "url": "https://www.tagesschau.de/ausland/asien/cop31-krieg-emissionen-100.html",
+   "titel": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
+   "url": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -850,14 +851,19 @@
    "titel": "Parlamentswahl in Neuseeland: Regierungspartei und Labour nahezu gleichauf",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-102.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
+   "url": "https://www.tagesschau.de/korrespondenten",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 54620,
+   "wert": 53775,
    "einheit": "€",
-   "pct": 0.81,
+   "pct": -1.74,
    "verlauf": [
     56132,
     54515,
@@ -866,44 +872,44 @@
     54705,
     54202,
     54847,
-    54562
+    53572
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1523.47,
+   "wert": 1492.79,
    "einheit": "€",
-   "pct": 1.27
+   "pct": -1.49
   },
   {
    "name": "Solana",
-   "wert": 65.66,
+   "wert": 64.58,
    "einheit": "€",
-   "pct": 1.72
+   "pct": -1.86
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9157,
+   "wert": 0.9153,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.04
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83504,
+   "wert": 0.8349,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.02
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0957,
+   "wert": 1.0894,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.57
   }
  ],
  "fx": {
-  "CHF": 0.9157,
-  "GBP": 0.83504,
-  "USD": 1.0957
+  "CHF": 0.9153,
+  "GBP": 0.8349,
+  "USD": 1.0894
  },
  "fehler": []
 }
