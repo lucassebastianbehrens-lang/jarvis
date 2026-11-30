@@ -1,0 +1,57 @@
+{
+ "id": "zt-13-du-sitzt-im-bus-und-der",
+ "series": "Stell dir vor",
+ "episode": 13,
+ "title": "Im Bus",
+ "caption": "Stell dir vor, du hörst im Bus deinen Headbanger und der Fahrer dreht sich um. 🚌 Was ist DER Song, der dich immer erreicht? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#busmoment",
+  "#music",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du sitzt im Bus und der Fahrer ruft deinen Namen, weil du gerade die gleiche Musik hörst wie er.",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Track",
+   "text": "Stell dir vor, du sitzt im Bus, Kopfhörer auf, und der Fahrer ruft plötzlich deinen Namen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du siehst ihn verwirrt an. Er lächelt und nickt auf sein Radio.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 2,
+   "zahl_label": "Tracks",
+   "pause": 1.0,
+   "text": "Er hört denselben Song. Der zweite Track, der euch verbindet, läuft gerade an."
+  },
+  {
+   "bg": "strasse",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Wie sieht dein Leben aus, wenn sogar Fremde deine Musik kennen?",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Was ist der eine Song, der dich immer erreicht, egal wo du bist?",
+   "pause": 0.0
+  }
+ ]
+}

@@ -14,7 +14,7 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du stehst im Aufzug und plötzlich zeigt das Display an, dass du 5 Minuten früher angekommen bist als geplant. (zt-10-du-stehst-im-aufzug-und)
 - [x] Du bekommst eine SMS, dass dein Lieblingscafé dir einen kostenlosen Kaffee für die nächsten 7 Tage schenkt. (zt-11-du-bekommst-eine-sms-das)
 - [x] Du gehst spazieren und bemerkst, dass jedes Blatt, das du berührst, eine kleine, positive Erinnerung auslöst. (zt-12-du-gehst-spazieren-und-b)
-- [ ] Du sitzt im Bus und der Fahrer ruft deinen Namen, weil du gerade die gleiche Musik hörst wie er.
+- [x] Du sitzt im Bus und der Fahrer ruft deinen Namen, weil du gerade die gleiche Musik hörst wie er. (zt-13-du-sitzt-im-bus-und-der)
 - [ ] Du schaust auf deine To‑Do‑Liste und plötzlich ist jede Aufgabe bereits erledigt.
 - [ ] Du gehst in die Bibliothek und jedes Buch, das du ausleihst, hat genau das Kapitel, das du gerade im Kopf hast.
 - [ ] Du wachst auf und dein Smartphone zeigt an, dass du 3 Stunden extra Schlaf gewonnen hast.
