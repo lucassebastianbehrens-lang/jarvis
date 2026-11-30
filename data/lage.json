@@ -1,24 +1,24 @@
 {
- "updated": 1795988889,
- "lagebild": "Weltweit stehen die von den USA angekündigten neuen Zölle gegen die EU und China sowie die anhaltenden Spannungen im Ukraine‑Krieg im Fokus. In Deutschland führen diese Zölle und die anhaltende EU‑Gelddebatte zu höheren Energie‑ und Spritpreisen, die Lucas direkt betreffen. Gleichzeitig belasten die geopolitischen Unsicherheiten die deutschen Börsenkurse und damit Lucas’ Geldanlage.",
+ "updated": 1796009393,
+ "lagebild": "Weltweit dominiert die Ankündigung neuer US‑Zölle gegen die EU und China, die in der Liste als „USA kündigen neue Zölle an – auch gegen EU und China“ verzeichnet ist. Für Lucas in Deutschland kann das zu steigenden Preisen für importierte Waren, höheren Spritkosten und Unsicherheit an der Börse führen. Daher sollten Verbraucher und Anleger die Entwicklungen genau beobachten.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 17,
+   "anzahl": 20,
+   "heiss": 16,
    "meldungen": [
-    {
-     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
      "text": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
      "quelle": "tagesschau"
     },
     {
@@ -51,8 +51,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 20,
-   "heiss": 15,
+   "anzahl": 19,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
@@ -61,15 +61,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
      "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
      "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 16,
+   "anzahl": 17,
    "heiss": 6,
    "meldungen": [
     {
@@ -141,9 +141,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 17,
+   "anzahl": 18,
    "heiss": 5,
    "meldungen": [
+    {
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
      "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
@@ -172,12 +178,6 @@
      "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
      "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
-     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -228,57 +228,18 @@
    ]
   },
   {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 8,
-   "heiss": 6,
-   "meldungen": [
-    {
-     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Was die Wahl in Spanien entscheiden könnte",
-     "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
-     "text": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
-     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "tagesschau 20:00 Uhr",
-     "text": "Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform, Hohe Wahlbeteilung bei Parlamentswahl in Spanien, Gegenseitige Angriffe in russischen Krieg gegen die Ukraine, Referenden in der Schweiz: Abstimmung für e",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692222.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Spanien wählt: Rechtsruck könnte Sánchez stürzen",
-     "text": "Spanien wählt: Rechtsruck könnte Sánchez stürzen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692204.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 11,
+   "anzahl": 12,
    "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
      "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
@@ -308,11 +269,50 @@
      "text": "Im Korruptionsprozess gegen Israels Premier Netanjahu haben die Richter empfohlen, den Vorwurf wegen Bestechlichkeit fallen zu lassen. Netanjahus Lager feiert das als Triumph - und die Staatsanwaltschaft steht massiv unter Zugzwang. Von J. ",
      "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-prozess-bestechungsvorwurf-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 8,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+     "text": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+     "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Bestechungsvorwurf gegen Netanjahu könnte fallen gelassen werden",
-     "text": "Seit Jahren muss sich Israels Premier wegen Betrugs, Untreue und Bestechlichkeit vor Gericht verantworten. Jetzt haben Richter empfohlen, den letzten Anklagepunkt fallen zu lassen. Netanjahu sieht den ganzen Prozess als gescheitert.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-korruptionsvorwuerfe-100.html",
+     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Was die Wahl in Spanien entscheiden könnte",
+     "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
+     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform, Hohe Wahlbeteilung bei Parlamentswahl in Spanien, Gegenseitige Angriffe in russischen Krieg gegen die Ukraine, Referenden in der Schweiz: Abstimmung für e",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692222.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
+     "text": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1692248.html",
      "quelle": "tagesschau"
     }
    ]
@@ -366,9 +366,15 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 5,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
      "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
@@ -588,6 +594,27 @@
    ]
   },
   {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
+     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
+     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Tennis: Italien triumphiert gegen Spanien erneut im Davis Cup",
+     "text": "Auch ohne Jannik Sinner und trotz Carlos Alcaraz hat sich Italien im Finale gegen Spanien erneut den Titel im Davis Cup gesichert. Die italienischen Tennisprofis triumphierten wie 2023, 2024 und 2025.",
+     "url": "https://www.sportschau.de/tennis/davis-cup/italien-holt-vierten-davis-cup-titel-in-folge,italien-verteidigt-davis-cup-titel-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -632,21 +659,6 @@
      "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
      "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
-     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -825,31 +837,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 54252,
+   "wert": 55310,
    "einheit": "€",
-   "pct": 0.3,
+   "pct": 2.08,
    "verlauf": [
-    55754,
     56132,
     54515,
     55034,
     55161,
     54705,
     54202,
-    54214
+    54847,
+    55185
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1498.55,
+   "wert": 1530.76,
    "einheit": "€",
-   "pct": 0.0
+   "pct": 1.91
   },
   {
    "name": "Solana",
-   "wert": 64.55,
+   "wert": 65.86,
    "einheit": "€",
-   "pct": 0.65
+   "pct": 2.28
   },
   {
    "name": "EUR/CHF",
