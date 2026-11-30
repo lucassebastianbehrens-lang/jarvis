@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "eigen-20261130",
+   "t": 1796058056,
+   "datum": "30.11.2026",
+   "quelle": "Eigenes Tagesangebot",
+   "plattform": false,
+   "url": "",
+   "titel": "Dein Haushaltsbuch in Excel oder Google Sheets",
+   "original": "Excel-/Google-Sheets-Haushaltsbuch nach Wunsch",
+   "auftrag": "Kein passender fremder Auftrag gefunden – eigenes Angebot zum Posten (Kleinanzeigen, Facebook-Gruppen, Instagram, WhatsApp-Status).",
+   "punkte": 0,
+   "warum": "",
+   "preis_eur": 25,
+   "lieferzeit": "Innerhalb von 3 Werktagen",
+   "angebot": "Behalte Einnahmen und Ausgaben einfach im Blick: Wir erstellen dir ein digitales Haushaltsbuch nach deinen Wünschen – passend zu deinen Kategorien und deinem Alltag. Inklusive übersichtlicher Monatsbilanz und automatischer Summen. Lieferung innerhalb von 3 Werktagen. Festpreis: 25 €. Schreib Lucas, welche Funktionen oder Kategorien du brauchst.\n\nBezahlen per PayPal: https://paypal.me/LucasBehrenski/25EUR",
+   "ergebnis": "Beispiel: Kategorien für Miete, Lebensmittel und Mobilität; automatische Monatssummen; Einnahmen-Ausgaben-Bilanz.",
+   "schritte": [
+    "Du nennst deine Wünsche und bevorzugtes Format: Excel oder Google Sheets.",
+    "Wir erstellen das Haushaltsbuch nach deinen Angaben.",
+    "Du erhältst die Datei und kannst sie direkt nutzen."
+   ],
+   "paypal": "https://paypal.me/LucasBehrenski/25EUR",
+   "zahlung": "Direkt per PayPal-Link.",
+   "status": "neu"
+  },
+  {
    "id": "fl-40841654",
    "t": 1795990648,
    "datum": "29.11.2026",
@@ -506,11 +531,11 @@
    "status": "neu"
   }
  ],
- "stand": "29.11.2026 23:17",
+ "stand": "30.11.2026 18:00",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 212,
-  "gefiltert": 12,
+  "gefunden": 205,
+  "gefiltert": 11,
   "neu": 1
  }
 }
