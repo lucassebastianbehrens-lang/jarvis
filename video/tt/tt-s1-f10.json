@@ -1,0 +1,138 @@
+{
+ "id": "tt-s1-f10",
+ "series": "Früchte-Drama",
+ "episode": 10,
+ "title": "Zwiebeltränen 🧅💧",
+ "caption": "Folge 10: Rosas Tränen setzen die ganze Stadt unter Wasser! 😭 Folge mir für Teil 11!",
+ "hashtags": [
+  "#früchtedrama",
+  "#kiserie",
+  "#obstdrama",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "WIR MÜSSEN REDEN! FOLGE MIR FÜR TEIL 11!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Gino": "de-DE-ConradNeural",
+  "Rosa": "de-DE-SeraphinaMultilingualNeural",
+  "Jessy": "de-DE-AmalaNeural",
+  "Avo": "de-DE-KillianNeural"
+ },
+ "figuren": {
+  "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
+  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
+  "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
+ },
+ "scenes": [
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes filled with huge tears, shiny red-violet onion skin, tiny stubby green stick arms, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot, crying bitterly on a dark street",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Rosas Herz war gebrochen, und wenn eine Zwiebel weint, weint die ganze Welt."
+    },
+    {
+     "s": "Rosa",
+     "t": "Er hat mich angelogen... nach all den Jahren im Gemüsebeet."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Tränenströme ergossen sich über das Kopfsteinpflaster der Einkaufsstraße."
+    }
+   ],
+   "seed": 2401
+  },
+  {
+   "p": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie, the character is literally a walking avocado, no realistic face, no skin, no hair, no neck, toy-like mascot, standing in a kitchen looking completely stressed out with water rising around his feet",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Sogar Avo spürte die feuchte Welle des Schmerzes in seiner Küche."
+    },
+    {
+     "s": "Avo",
+     "t": "Ja klar. Und ich bin ein Regenschirm! Hier schwimmt ja alles weg!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Niemand konnte Rosas legendären Zwiebelschmerz aufhalten."
+    }
+   ],
+   "seed": 2402
+  },
+  {
+   "p": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top, the character is literally a walking garlic bulb, no realistic face, no skin, no hair, no neck, toy-like mascot, looking devastated and holding his head in despair",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Gino stand derweil allein im leeren Gym und starrte auf den Boden."
+    },
+    {
+     "s": "Gino",
+     "t": "Das wollte ich doch alles überhaupt nicht. Was für ein Chaos."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Seine Muskeln halfen ihm in dieser emotionalen Krise absolut gar nicht."
+    }
+   ],
+   "seed": 2403
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, holding a smartphone with a determined expression",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Jessy beobachtete das Trauerspiel aus sicherer Entfernung."
+    },
+    {
+     "s": "Jessy",
+     "t": "So geht das nicht weiter. Jetzt muss ich das Ruder selbst in die Hand nehmen."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Sie tippte blitzschnell eine Nachricht in ihr kleines Smartphone."
+    }
+   ],
+   "seed": 2404
+  },
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes blinking in surprise, shiny red-violet onion skin, tiny stubby green stick arms holding a glowing phone, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Plötzlich vibrierte Rosas Handy in ihrer Hand. Eine Nachricht von Jessy."
+    },
+    {
+     "s": "Rosa",
+     "t": "Was will die denn jetzt noch von mir? Eine SMS?"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Sie las die Zeilen und hielt fassungslos den Atem an."
+    }
+   ],
+   "seed": 2405
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, pointing forward seriously in a park",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "In der Nachricht stand ein unmissverständlicher Satz für das große Finale."
+    },
+    {
+     "s": "Jessy",
+     "t": "Wir müssen reden. Allein. Heute noch im Stadtpark."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Wird Jessy jetzt endlich das bittersüße Geheimnis lüften?"
+    }
+   ],
+   "seed": 2406
+  }
+ ]
+}
