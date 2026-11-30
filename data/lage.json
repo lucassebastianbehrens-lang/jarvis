@@ -1,18 +1,18 @@
 {
- "updated": 1796052952,
- "lagebild": "Weltweit dominieren der Ukraine-Krieg und die neuen US‑Zölle auf EU‑Waren.  \nDiese Spannungen treiben die Energiepreise an und erhöhen die Benzinpreise in Deutschland.  \nGleichzeitig belastet die US‑Zollpolitik die deutsche Börse, was die Kurse der exportorientierten Unternehmen schwächt.",
+ "updated": 1796073496,
+ "lagebild": "Der Krieg in der Ukraine bleibt das drängendste globale Ereignis, mit anhaltenden Kämpfen und hohen Verlusten auf beiden Seiten. Die von den USA angekündigten neuen Zölle gegen die EU und China erhöhen den wirtschaftlichen Druck und treiben die Preise in Deutschland nach oben. Zudem sorgen Differenzen beim EU‑Haushalt, die Kanzler Merz in Rom ansprach, für Unsicherheit an den Finanzmärkten, was die Börse in Deutschland belastet.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
+   "anzahl": 20,
    "heiss": 15,
    "meldungen": [
     {
-     "titel": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-     "text": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -51,9 +51,21 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 12,
+   "anzahl": 18,
+   "heiss": 13,
    "meldungen": [
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
      "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
@@ -77,63 +89,6 @@
      "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-     "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
-     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 23,
-   "heiss": 8,
-   "meldungen": [
-    {
-     "titel": "USA melden Zerstörung von iranischer Seedrohne",
-     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
-     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "New York feiert 100. Thanksgiving-Parade nach",
-     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
-     "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
-     "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wetterchaos an Thanksgiving in USA befürchtet",
-     "text": "Extreme Springflut und Überschwemmungen in Kalifornien - Sturmwarnung und viel Regen an der Ostküste. Pünktlich zu Thanksgiving könnte das Wetter die Reise- und Feiertagspläne vieler US-Amerikaner durcheinander bringen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/sturm-usa-152.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -142,8 +97,14 @@
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 25,
-   "heiss": 7,
+   "heiss": 8,
    "meldungen": [
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
      "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
@@ -173,11 +134,50 @@
      "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
      "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 22,
+   "heiss": 8,
+   "meldungen": [
+    {
+     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
-     "text": "Die Inflationsrate in Deutschland ist auch im zweiten Monat des Tankrabatts gesunken. Im November lagen die Verbraucherpreise um 2,6 Prozent über dem Niveau des Vorjahresmonats - nach 2,8 Prozent im Oktober.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
+     "titel": "New York feiert 100. Thanksgiving-Parade nach",
+     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+     "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
+     "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wetterchaos an Thanksgiving in USA befürchtet",
+     "text": "Extreme Springflut und Überschwemmungen in Kalifornien - Sturmwarnung und viel Regen an der Ostküste. Pünktlich zu Thanksgiving könnte das Wetter die Reise- und Feiertagspläne vieler US-Amerikaner durcheinander bringen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/sturm-usa-152.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
+     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
+     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,9 +186,15 @@
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 14,
-   "heiss": 11,
+   "anzahl": 12,
+   "heiss": 9,
    "meldungen": [
+    {
+     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
      "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
@@ -218,11 +224,50 @@
      "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 10,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
-     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
+     "titel": "USA melden Zerstörung von iranischer Seedrohne",
+     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
+     "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-saengerin-peitschenhiebe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Militär beschießt Frachter im Golf von Oman",
+     "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
+     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
+     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -232,7 +277,7 @@
    "lat": 31.0,
    "lon": 34.9,
    "anzahl": 13,
-   "heiss": 5,
+   "heiss": 4,
    "meldungen": [
     {
      "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
@@ -273,47 +318,47 @@
    ]
   },
   {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 10,
-   "heiss": 6,
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 9,
+   "heiss": 2,
    "meldungen": [
     {
-     "titel": "USA melden Zerstörung von iranischer Seedrohne",
-     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
-     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
-     "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-saengerin-peitschenhiebe-100.html",
+     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
+     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
+     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Militär beschießt Frachter im Golf von Oman",
-     "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
+     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
+     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
+     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
-     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-     "quelle": "tagesschau"
+     "titel": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
+     "text": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
+     "url": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -321,7 +366,7 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 6,
+   "anzahl": 7,
    "heiss": 3,
    "meldungen": [
     {
@@ -343,6 +388,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Israel billigt erstmals Stationierung einer internationalen Friedenstruppe im Gazastreifen",
+     "text": "Israel billigt erstmals Stationierung einer internationalen Friedenstruppe im Gazastreifen",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692854.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
      "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
      "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
@@ -352,12 +403,6 @@
      "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
      "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
      "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -403,51 +448,6 @@
      "titel": "China: Der Fall Chen Jining und der Machtkampf in der KP",
      "text": "2027 wird die Führung der Kommunistischen Partei (KP) neu gewählt. Da wirft der überraschende Sturz des Hoffnungsträgers Chen Jining viele Fragen auf. Bleibt jetzt alles beim Alten?",
      "url": "https://www.dw.com/de/china-der-fall-chen-jining-und-der-machtkampf-in-der-kp/a-80066009?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 7,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
-     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
-     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
-     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-     "text": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
-     "url": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Citroën-Fabrik wird zum Kunstmuseum: In Brüssel eröffnet das mit Spannung erwartete \"Kanal-Centre Pompidou\".",
-     "text": "Europas Kulturlandschaft bekommt Zuwachs: Auf dem Areal der einstigen Citroën-Fabrik in Brüssel öffnet das \"Kanal-Centre Pompidou\" seine Tore. Ein Museum, das auch Begegnungsstätte und Ideenschmiede sein will.",
-     "url": "https://www.dw.com/de/citroën-fabrik-wird-zum-kunstmuseum-in-brüssel-eröffnet-das-mit-spannung-erwartete-kanal-centre-pompidou/a-80075866?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
-     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
-     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -549,25 +549,19 @@
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
-   "anzahl": 3,
+   "anzahl": 2,
    "heiss": 1,
    "meldungen": [
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
      "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
      "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kanzler Merz in Rom: Audienz beim Papst und Treffen mit Meloni",
-     "text": "Kanzler Merz in Rom: Audienz beim Papst und Treffen mit Meloni",
-     "url": "https://www.tagesschau.de/video/video-1692382.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kanzler Merz zu Papstaudienz und politischen Gesprächen in Rom",
-     "text": "Friedrich Merz hat Leo XIV. im Rahmen einer Privataudienz in Rom getroffen. Es ist der erste Besuch eines katholischen Kanzlers beim Papst seit fast 30 Jahren. In dem Gespräch verteidigte Merz die deutsche Unterstützung für die Ukraine.",
-     "url": "https://www.tagesschau.de/ausland/europa/merz-papst-leo-audienz-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -601,39 +595,6 @@
      "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
      "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
      "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 4,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schlauchboote im Ärmelkanal: Deutscher Firmenchef soll Schleuser beliefert haben",
-     "text": "Schleuser bringen jährlich Zehntausende Migranten über den Ärmelkanal nach Großbritannien. Bei fast einem Drittel der Überfahrten sollen laut Recherchen von WDR, NDR und SZ zuletzt Boote oder Motoren einer deutschen Firma genutzt worden sei",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/schleuser-aermelkanal-deutschland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
-     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
-     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
-     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
-     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -681,24 +642,9 @@
    ]
   },
   {
-   "land": "Niederlande",
-   "lat": 52.1,
-   "lon": 5.3,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
-     "text": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
-     "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
    "anzahl": 3,
    "heiss": 0,
    "meldungen": [
@@ -709,10 +655,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "DFB-Frauen verlieren überraschend in Argentinien",
-     "text": "Die Südamerika-Reise beginnt mit einem Dämpfer: Gegen kämpferische und disziplinierte Gastgeberinnen fand die Elf von Bundestrainer Wück im Testspiel kaum ein Mittel und verlor mit 1:2.",
-     "url": "https://www.ndr.de/sport/fussball/12-dfb-frauen-verlieren-ueberraschend-in-argentinien,dfb-frauen-362.html",
-     "quelle": "tagesschau"
+     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
+     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
+     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
@@ -738,6 +684,42 @@
    ]
   },
   {
+   "land": "Niederlande",
+   "lat": 52.1,
+   "lon": 5.3,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+     "text": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
+     "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+     "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Griechenland",
    "lat": 39.1,
    "lon": 21.8,
@@ -754,6 +736,27 @@
      "titel": "Parthenon-Puzzle gelöst? So sah der Ostgiebel des antiken Meisterwerks wohl aus",
      "text": "Die Geburt der Göttin Athena über dem Parthenon-Eingang gilt als Meisterwerk der Antike. Ein deutsches Forschungsteam konnte sämtliche Fragmente nun zusammensetzen. Das spektakuläre Ergebnis zeigt eine Frankfurter Schau.",
      "url": "https://www.dw.com/de/parthenon-puzzle-gelöst-so-sah-der-ostgiebel-des-antiken-meisterwerks-wohl-aus/a-79966471?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Argentinien",
+   "lat": -38.4,
+   "lon": -63.6,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
+     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
+     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
+     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
+     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -799,32 +802,12 @@
      "quelle": "DW"
     }
    ]
-  },
-  {
-   "land": "Brasilien",
-   "lat": -14.2,
-   "lon": -51.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Gewalt gegen Frauen in Brasilien: Auf Streife gegen Femizide",
-     "text": "In Brasilien hat die Zahl der Frauenmorde vergangenes Jahr einen Höchststand erreicht. Eine Spezialeinheit der Polizei soll gefährdete Frauen schützen - unterwegs mit einer Patrouille in Rio de Janeiro. Von Xenia Böttcher.",
-     "url": "https://www.tagesschau.de/ausland/amerika/brasilien-gewalt-gegen-frauen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
   {
    "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
    "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
-   "url": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -856,14 +839,19 @@
    "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
    "url": "https://www.tagesschau.de/korrespondenten",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "tagesschau 20:00 Uhr",
+   "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692860.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 53775,
+   "wert": 53940,
    "einheit": "€",
-   "pct": -1.74,
+   "pct": -1.45,
    "verlauf": [
     56132,
     54515,
@@ -872,38 +860,38 @@
     54705,
     54202,
     54847,
-    53572
+    53677
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1492.79,
+   "wert": 1504.87,
    "einheit": "€",
-   "pct": -1.49
+   "pct": -0.46
   },
   {
    "name": "Solana",
-   "wert": 64.58,
+   "wert": 65.23,
    "einheit": "€",
-   "pct": -1.86
+   "pct": 0.09
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9153,
    "einheit": "",
-   "pct": -0.04
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.8349,
    "einheit": "",
-   "pct": -0.02
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0894,
    "einheit": "",
-   "pct": -0.57
+   "pct": 0.0
   }
  ],
  "fx": {
