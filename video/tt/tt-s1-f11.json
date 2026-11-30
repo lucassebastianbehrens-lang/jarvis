@@ -1,0 +1,138 @@
+{
+ "id": "tt-s1-f11",
+ "series": "Früchte-Drama",
+ "episode": 11,
+ "title": "Das Geheimnis der Kette ⛓️🍓",
+ "caption": "Folge 11: Ein vergessenes Schmuckstück bringt alles ans Licht! 😱 Folge mir für Teil 12!",
+ "hashtags": [
+  "#früchtedrama",
+  "#kiserie",
+  "#obstdrama",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "WER IST DIESE FRAU? FOLGE MIR FÜR TEIL 12!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Gino": "de-DE-ConradNeural",
+  "Rosa": "de-DE-SeraphinaMultilingualNeural",
+  "Jessy": "de-DE-AmalaNeural",
+  "Avo": "de-DE-KillianNeural"
+ },
+ "figuren": {
+  "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
+  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
+  "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
+ },
+ "scenes": [
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes, shiny red-violet onion skin, tiny stubby green stick arms, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot, waiting nervously on a wooden bench in a quiet park",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Der windige Stadtpark. Rosa wartete im Schatten einer alten Eiche auf die Begegnung."
+    },
+    {
+     "s": "Rosa",
+     "t": "Wenn Jessy jetzt nicht die Wahrheit sagt, drehe ich komplett durch."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Ihre Zwiebelschalen zitterten vor purer Anspannung im kalten Herbstwind."
+    }
+   ],
+   "seed": 2501
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, walking slowly towards the park bench with a serious face",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Schritte knirschten auf dem Kies. Jessy trat aus dem Nebel hervor."
+    },
+    {
+     "s": "Jessy",
+     "t": "Danke, dass du gekommen bist, Rosa. Es ist Zeit für reinen Wein."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Beide standen sich gegenüber. Die Luft knisterte vor ungesagten Worten."
+    }
+   ],
+   "seed": 2502
+  },
+  {
+   "p": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie, the character is literally a walking avocado, no realistic face, no skin, no hair, no neck, toy-like mascot, hiding behind a nearby bush and looking through binoculars",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Natürlich konnte Avo das unmöglich verpassen und versteckte sich im Gebüsch."
+    },
+    {
+     "s": "Avo",
+     "t": "Ja klar. Und ich bin ein Rasenmäher! Jetzt bloß nicht niesen."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Er hielt den Atem an, während das Drama seinen Lauf nahm."
+    }
+   ],
+   "seed": 2503
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, searching anxiously inside her jacket pocket",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Jessy holte tief Luft und wollte gerade zu einer Erklärung ansetzen."
+    },
+    {
+     "s": "Jessy",
+     "t": "Es geht um Gino, um das Training und um meinen wahren Grund..."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Doch bei dieser hektischen Bewegung passierte das Unerwartete."
+    }
+   ],
+   "seed": 2504
+  },
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes staring down in absolute shock, shiny red-violet onion skin, tiny stubby green stick arms pointing at the ground, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Plötzlich fiel ein funkelndes Objekt aus Jessys Tasche direkt in den Dreck."
+    },
+    {
+     "s": "Rosa",
+     "t": "Moment mal... Was ist das denn für eine alte Kette am Boden?"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Ein metallisches Amulett mit einer kleinen eingravierten Radieschen-Form."
+    }
+   ],
+   "seed": 2505
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, looking terrified and freezing in place",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Jessys Gesichtsausdruck fror sofort ein. Sie hatte alles verraten."
+    },
+    {
+     "s": "Jessy",
+     "t": "Nein! Warte, das ist nicht das, wonach es jetzt aussieht..."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Denn Rosa besaß genau dieselbe Kette aus alten Tagen."
+    }
+   ],
+   "seed": 2506
+  }
+ ]
+}
