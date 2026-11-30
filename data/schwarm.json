@@ -12,7 +12,7 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "bauen",
+   "phase": "idee",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
@@ -20,17 +20,7 @@
    "einnahmen": 0.0,
    "verbrauch": 0.24,
    "abgegeben": 0.0,
-   "idee": {
-    "titel": "Haushaltsbuch PDF Vorlage",
-    "zielgruppe": "Personen, die ihre Finanzen verwalten und Budgetpläne erstellen wollen",
-    "warum": "Das Produkt verzeichnet 1,2 Tsd. Verkäufe auf Etsy, was eine hohe Nachfrage bestätigt",
-    "wunsch": "Verkaufe das PDF-Haushaltsbuch über deinen Shop-Baukasten – Kunden erhalten nach dem Kauf sofortigen Zugriff auf den Download und eine kurze Anleitung zur Nutzung",
-    "quellen": [
-     "https://www.etsy.com/market/digital_planner_best_sellers",
-     "https://www.etsy.com/market/best_selling_digital_planners",
-     "https://www.etsy.com/de/market/personal_planner"
-    ]
-   },
+   "idee": null,
    "shop": null,
    "ledger": [
     {
@@ -82,6 +72,11 @@
   }
  ],
  "feed": [
+  {
+   "t": 1796045062,
+   "a": "A-0001",
+   "text": "🔄 Haushaltsbuch wäre Konkurrenz zu Lucas' Finanz-Vorlagen – sucht neu"
+  },
   {
    "t": 1796044795,
    "a": "A-0001",

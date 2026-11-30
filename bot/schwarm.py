@@ -31,6 +31,8 @@ STANDARD = {
     "pivot_tage": 14, "panel_alle_tage": 3, "pausiert": False, "naechste_nr": 1,
     "agenten": [], "feed": [], "statistik": {},
 }
+EIGENE = ["Finanz-, Budget-, Haushaltsbuch- und Excel-Vorlagen (Lucas' eigenes Geschäft – nie Konkurrenz machen)",
+          "Social-Media-Betreuung für Handwerker (Lucas' eigenes Geschäft)"]
 REGELN = ("Regeln: nur legal und ehrlich, digitale Produkte zum Herunterladen (z. B. Vorlagen, Planer, Checklisten, Rechner), "
           "die Lucas nicht selbst herstellen oder verschicken muss; keine Haftungsrisiken (keine Rechts-, Steuer-, Gesundheits- "
           "oder Finanzberatung), keine Markennamen anderer (auch nicht im Produktnamen, z. B. keine App-Namen), keine erfundenen Bewertungen, kein Spam, keine Nachrichten an Fremde.")
@@ -97,14 +99,17 @@ def einnahmen_zuordnen(s, pp):
 def idee_finden(s, a):
     if not buchen(s, a, "suche", "Nische suchen"):
         return
-    belegt = ", ".join(x["idee"]["titel"] for x in s["agenten"] if x.get("idee") and x["id"] != a["id"]) or "keine"
+    belegt = [x["idee"]["titel"] for x in s["agenten"] if x.get("idee") and x["id"] != a["id"]]
+    shops = os.path.join(SB.ROOT, "shops")
+    belegt += [f"Shop „{n}“" for n in sorted(os.listdir(shops)) if os.path.isdir(os.path.join(shops, n))] if os.path.isdir(shops) else []
+    belegt = ", ".join(belegt + EIGENE) 
     alt = (a.get("idee") or {}).get("titel")
     try:
         v = jlib.parse_json(jlib.ki(
             f"Du bist {a['name']}, ein autonomer KI-Agent mit eigener Wallet ({wallet(a):.2f} €). Jede Aktion kostet dich Geld; "
             f"ist die Wallet leer, stirbst du. Heute ist der {time.strftime('%d.%m.%Y')} – Jahresprodukte ab Oktober nur fürs nächste Jahr, sonst für dieses oder kommende Jahre. Finde EIN digitales Produkt, das sich in Deutschland online verkaufen lässt. {REGELN} "
             "Suche im Web nach echter Nachfrage (Suchtrends, Etsy-Bestseller, Foren). Antworte nur als JSON.",
-            f"Schon belegt von anderen Agenten: {belegt}." + (f" Deine alte Idee „{alt}“ hat nichts verkauft – nimm etwas anderes." if alt else "")
+            f"Schon belegt (nicht nehmen): {belegt}." + (f" Deine alte Idee „{alt}“ hat nichts verkauft – nimm etwas anderes." if alt else "")
             + '\nFormat: {"titel": "Produkt in 3–6 Wörtern", "zielgruppe": "wer kauft", "warum": "1 Satz Nachfrage-Beleg", '
               '"wunsch": "Shop-Auftrag in 1–2 Sätzen für den Shop-Baukasten"}', search=True))
         if not v.get("titel") or not v.get("wunsch"):
