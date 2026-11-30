@@ -5,7 +5,7 @@ Claude Code liest diese Datei bei jedem Start in diesem Repo. Hier steht, wer Lu
 ## Zuerst lesen
 - @brain/JARVIS.md – wer Lucas ist, seine Projekte, feste Regeln, was Jarvis kann
 - @docs/ARCHITEKTUR.md – Aufbau (App, Bots, Daten, Dienste), Regeln für neuen Code
-- Bei Geld-Themen: docs/ECHTGELD.md (Trading) und docs/AUTOMATON.md (PayPal-Topf, Klone)
+- Bei Geld-Themen: docs/ECHTGELD.md (Trading) und docs/AUTOMATON.md (PayPal-Topf, Klone), docs/SCHWARM.md (Agenten mit eigener Wallet)
 
 ## Wie Lucas arbeiten will
 - Immer Deutsch, kurz. Beträge in Euro.

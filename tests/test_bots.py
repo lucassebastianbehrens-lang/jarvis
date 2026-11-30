@@ -289,6 +289,42 @@ with tempfile.TemporaryDirectory() as d:
     jlib.ROOT = _root
 
 
+# Automaton-Schwarm: eigene Wallets, Kosten pro Aktion, Shop bauen, Tod bei 0 €, Klonen bei Gewinn, Notaus (ohne Internet)
+import schwarm as SW
+with tempfile.TemporaryDirectory() as d:
+    os.makedirs(d + "/data"); os.makedirs(d + "/shops"); _root, _sbroot = jlib.ROOT, SW.SB.ROOT; jlib.ROOT = SW.SB.ROOT = d
+    pp = {"kontostand": 0, "eingaenge": []}
+    SW.automaton.paypal_lesen = lambda seit: pp
+    _ki, _tok, _tg = jlib.ki, jlib.GH_TOKEN, jlib.tg
+    SW.jlib.GH_TOKEN = ""; SW.jlib.tg = lambda t: None
+    PLAN2 = dict(PLAN, name="Haushaltsplaner Pro")
+    def fake_ki(sysm, user, **k):
+        if "autonomer KI-Agent" in sysm:
+            return json.dumps({"titel": "Haushaltsbuch-Vorlage", "zielgruppe": "Familien", "warum": "hohe Suche", "wunsch": "Shop für Excel-Haushaltsbücher"})
+        return json.dumps(PLAN2)
+    SW.jlib.ki = fake_ki; SW.SB.jlib.ki = fake_ki
+    s = SW.main()
+    a = s["agenten"][0]
+    check("Schwarm: Genesis-Agent mit Startkapital", a["id"] == "A-0001" and a["start"] == 10.0)
+    check("Schwarm: jede Aktion kostet (Herzschlag + Websuche)", abs(a["verbrauch"] - 0.08) < 1e-6 and a["phase"] == "bauen", str(a))
+    s = SW.main(); a = s["agenten"][0]
+    check("Schwarm: Shop gebaut + Vorschau-Schutz", a["shop"] and os.path.exists(d + "/shops/" + a["shop"]["slug"] + "/index.html") and "noindex" in open(d + "/shops/" + a["shop"]["slug"] + "/index.html").read(), str(a.get("shop")))
+    pp["eingaenge"].append({"eur": 49.0, "text": "Bestellung [A-0001]", "t": "2026-11-30T10:00:00"})
+    s = SW.main(); a = s["agenten"][0]
+    check("Schwarm: PayPal-Einnahme mit Kennung zählt", a["einnahmen"] == 49.0)
+    check("Schwarm: Gewinn reinvestiert → Kind mit eigener Wallet", len(s["agenten"]) == 2 and s["agenten"][1]["eltern"] == "A-0001" and s["agenten"][1]["wallet"] > 0, str([x["id"] for x in s["agenten"]]))
+    s = SW.main()
+    check("Schwarm: Einnahme wird nie doppelt gezählt", s["agenten"][0]["einnahmen"] == 49.0)
+    s = SW.main("stopp"); v = s["agenten"][1]["verbrauch"]
+    s = SW.main()
+    check("Schwarm: Notaus pausiert alle (keine Kosten)", s["pausiert"] and s["agenten"][1]["verbrauch"] == v)
+    s = SW.main("weiter")
+    s["agenten"][1].update(start=0, erhalten=0.04); jlib.store("schwarm.json", s)
+    s = SW.main()
+    check("Schwarm: Wallet leer → Agent stirbt", s["agenten"][1]["status"] == "tot" and "💀" in s["feed"][0]["text"] + "".join(f["text"] for f in s["feed"][:5]))
+    jlib.ROOT, SW.SB.ROOT = _root, _sbroot
+    jlib.ki, jlib.GH_TOKEN, jlib.tg = _ki, _tok, _tg
+
 # Royale: 6 Bots × 50 €, Rauswurf 10–14 Uhr, Geld an den Führenden, 18:30 Ende (ohne Internet)
 import royale as R
 from datetime import datetime as _dt

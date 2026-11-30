@@ -170,3 +170,7 @@ dialog.wide{width:min(980px,96vw)}
 .zlead{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
 .zlead .r{text-align:right;white-space:nowrap}
 #zentrale a.btn{text-decoration:none;color:var(--text)}
+
+/* Automaton-Schwarm */
+.ekg{display:inline-block;vertical-align:middle}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}

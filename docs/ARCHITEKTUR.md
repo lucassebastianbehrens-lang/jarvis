@@ -36,6 +36,7 @@ Die Bausteine laden in Nummern-Reihenfolge; ein Baustein darf beim Laden nur Din
 | `10-ki-stadt.js` | Tab „Stadt“: 3D-Stadt, jedes Haus ein Bot |
 | `20-briefing.js` · `21-trading.js` · `22-neu-entdeckt.js` · `23-lage.js` | Tabs Briefing, Trading, Neu, Lage (Globus) |
 | `24-automaton.js` | Jarvis-Topf (PayPal), Überlebens-Stufe, Kind-Bots, „Klonen? Ja/Nein“ |
+| `26-schwarm.js` | Automaton-Schwarm: Agenten-Wallets mit EKG, Live-Feed, Neuer Agent, Notaus |
 | `25-zentrale.js` | Tab „Zentrale“ (Startseite): Leistungs-Tacho, 12 Kacheln zu allen Bereichen/Apps, Heute-Liste zum Abhaken, Content-Studio, Lead-System |
 | `30-feier-kalender.js` | „KUNDE AN BORD“-Feier, Kalender-Dateien (.ics) |
 | `31-kunden.js` · `32-call.js` · `33-werkstatt.js` | Neuer Kunde, Call vorbereiten, Jarvis baut |
@@ -49,6 +50,7 @@ Die Bausteine laden in Nummern-Reihenfolge; ein Baustein darf beim Laden nur Din
 |---|---|---|---|
 | Leibgarde (Ben/Lea/Kai) | `hintergrund.py` | auf Abruf, eigene Warteschlange | `data/hintergrund/<id>.json` |
 | Automaton Ava (PayPal-Topf, Spar-Stufen, Klone) | `automaton.py` | alle 2 h + auf Ja/Nein | `data/automaton.json` – siehe [AUTOMATON.md](AUTOMATON.md) |
+| Automaton-Schwarm (Agenten mit eigener Wallet, Shops, Tod, Klone) | `schwarm.py` | alle 2 h + auf Abruf | `data/schwarm.json`, `shops/` – siehe [SCHWARM.md](SCHWARM.md) |
 | Agentin Ada (Lage) | `lage.py` | alle 2 h | `data/lage.json` |
 | Butler Bruno (Briefing) | `briefing.py` | täglich 6:09 | `data/briefing.json` |
 | Forscherin Frieda | `recherche.py` | nachts | `data/recherche.json` |

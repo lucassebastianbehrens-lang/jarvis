@@ -1,6 +1,7 @@
 [
  {"wf": "hintergrund.yml", "name": "Leibgarde", "haus": "Leibgarde-Quartier", "icon": "🛡️", "farbe": "#ff2e3a", "job": "Ben, Lea und Kai arbeiten nur für deine Aufträge – sofort, parallel zu allen anderen Bots (auf Abruf)"},
  {"wf": "automaton.yml", "name": "Automaton Ava", "haus": "Tresor", "icon": "🧬", "farbe": "#c86bff", "job": "Rechnet Jarvis' PayPal-Topf, schaltet in Spar-Stufen und klont sich (nur mit deinem Ja)", "max_h": 5},
+ {"wf": "schwarm.yml", "name": "Automaton-Schwarm", "haus": "Brutkasten", "icon": "🧬", "farbe": "#ff2e3a", "job": "Agenten mit eigener Wallet bauen Shops, sterben bei 0 € und klonen sich bei Gewinn (kein echtes Geld)", "max_h": 5},
  {"wf": "spielgeld-bot.yml", "name": "Trader Toni", "haus": "Börse", "icon": "📈", "farbe": "#2ecc71", "job": "Handelt alle 15 Min mit 1.000 € Spielgeld (echte Kraken-Kurse)", "max_h": 2},
  {"wf": "royale.yml", "name": "Royale", "haus": "Arena", "icon": "🎰", "farbe": "#ff9f1c", "job": "6 Memecoin-Bots × 50 € Spielgeld – jede Stunde 10–14 Uhr fliegt der schwächste raus, 18:30 ist Schluss", "max_h": 14},
  {"wf": "agenten-test.yml", "name": "Meme-Makler Max", "haus": "Zockerbude", "icon": "🎰", "farbe": "#f1c40f", "job": "4 Agenten handeln Solana-Memecoins mit Spielgeld", "max_h": 3},

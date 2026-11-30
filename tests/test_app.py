@@ -44,6 +44,13 @@ async def route(r):
                 "vorschlag": {"name": "Bea", "rolle": "bauer", "auftrag": "Shop für Haushaltsbücher", "warum": "digital", "budget": 9},
                 "kinder": [{"id": "K-AB12", "name": "Kai", "rolle": "vermarkter", "status": "lebt", "einnahmen": 5, "ausgegeben": 1, "budget": 8, "schritte": [{"text": "Video geplant"}]}],
                 "log": [{"t": int(time.time()), "text": "Stufe normal → sparsam"}]}), content_type="application/json")
+        if n == "schwarm.json":
+            return await r.fulfill(body=json.dumps({"pausiert": False, "paypal": True, "updated": int(time.time()),
+                "statistik": {"lebend": 1, "tot": 1, "wallets": 7.3, "einnahmen": 49, "verbrauch": 2.7, "gewinn": 46.3, "shops": 1},
+                "agenten": [{"id": "A-0001", "name": "Agent #0001", "status": "lebt", "phase": "verkaufen", "wallet": 7.3, "einnahmen": 49, "verbrauch": 2.7, "puls": [10, 9.5, 9, 7.3],
+                             "idee": {"titel": "Haushaltsbuch-Vorlage"}, "shop": {"name": "Haushaltsplaner Pro", "url": "https://x.de", "frei": False}, "ledger": [{"ep": "POST /deploy", "eur": -0.1}]},
+                            {"id": "A-0002", "name": "Agent #0002", "status": "tot", "phase": "idee", "wallet": 0, "einnahmen": 0, "verbrauch": 5, "puls": [5, 0], "eltern": "A-0001"}],
+                "feed": [{"t": int(time.time()), "a": "A-0001", "text": "+49.00 € erhalten 💶"}]}), content_type="application/json")
         if n == "royale.json":
             t0 = int(time.time())
             bots = {nm: {"info": "Test", "cash": 50, "open": {}, "alive": True, "value": 50, "trades": 0, "wins": 0, "out": None}
@@ -132,6 +139,11 @@ async def main():
         check("Royale: Führender, Rauswurf und nächster Cut sichtbar", all(x in ro for x in ["Runner", "127,29", "raus um 10:00", "nächster Rauswurf 11:00"]), ro[:200])
         a = await pg.inner_text("#automaton")
         check("Automaton: Topf + Stufe + Kind sichtbar", all(x in a for x in ["31,50", "Sparsam", "Kai"]), a[:200])
+        s = await pg.inner_text("#schwarm")
+        check("Schwarm: Wallets, Agenten, Feed sichtbar", all(x in s for x in ["Automaton-Schwarm", "7,30", "Haushaltsplaner Pro", "A-0002", "erhalten"]), s[:200])
+        await pg.click("[data-schwarm=stopp]"); await pg.wait_for_timeout(400)
+        check("Schwarm: Notaus startet Workflow", dispatched and dispatched[-1].get("inputs", {}).get("aktion") == "stopp", str(dispatched[-1:]))
+        dispatched.clear()
         await pg.click("[data-klon=ja]"); await pg.wait_for_timeout(400)
         check("Automaton: Ja startet Klonen", dispatched and dispatched[-1].get("inputs", {}).get("aktion") == "ja", str(dispatched[-1:]))
         dispatched.clear()
