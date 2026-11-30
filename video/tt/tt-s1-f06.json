@@ -1,0 +1,120 @@
+{
+ "id": "tt-s1-f06",
+ "series": "Früchte-Drama",
+ "episode": 6,
+ "title": "Oma Rhabarber 👵🌿",
+ "caption": "Folge 6: Rosa erzählt Oma vom großen Verdacht… und Oma Rhabarber kennt Jessys Geheimnis! 😳 Folge mir für Teil 7!",
+ "hashtags": [
+  "#früchtedrama",
+  "#kiserie",
+  "#obstdrama",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "WAS WEISS OMA RHABARBER? FOLGE MIR FÜR TEIL 7!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Gino": "de-DE-ConradNeural",
+  "Rosa": "de-DE-SeraphinaMultilingualNeural",
+  "Jessy": "de-DE-AmalaNeural",
+  "Avo": "de-DE-KillianNeural"
+ },
+ "figuren": {
+  "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
+  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
+  "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
+ },
+ "scenes": [
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no realistic face, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot, standing in a vintage kitchen, holding an old-fashioned telephone receiver, looking worried",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Ein Name. Ein Foto. Und Rosa witterte das große Chaos."
+    },
+    {
+     "s": "Rosa",
+     "t": "Oma? Du musst sofort kommen. Hier passiert etwas Verrücktes."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Kind, ich backe gerade Rhabarberkuchen. Komm direkt zum Punkt!"
+    }
+   ],
+   "seed": 2011
+  },
+  {
+   "p": "a long tall stalk of green and pink rhubarb standing upright like a little character, two big googly eyes and a small painted smile, small green leaves at the top like hair, tiny stubby stick arms and legs, the rhubarb stalk itself is the whole character, no hair, vegetable toy photo, the character is literally a walking rhubarb stalk, no realistic face, no skin, no hair, no neck, toy-like mascot, sitting in a cozy living room next to a real whole red onion standing upright like a little character, looking at a smartphone screen, dramatic lighting",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Kurz darauf saßen Enkelin und Großmutter zusammen im Wohnzimmer."
+    },
+    {
+     "s": "Rosa",
+     "t": "Schau dir dieses Bild von Jessy an, Oma. Sie hat Opa Radieschen erkannt!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Lass mal hersehen… Oh. Oh, heiliger Kompost."
+    }
+   ],
+   "seed": 2022
+  },
+  {
+   "p": "a long tall stalk of green and pink rhubarb standing upright like a little character, two big googly eyes wide open in surprise, small green leaves at the top like hair, tiny stubby stick arms trembling, the rhubarb stalk itself is the whole character, no hair, vegetable toy photo, the character is literally a walking rhubarb stalk, no realistic face, no skin, no hair, no neck, toy-like mascot, staring intensely at a smartphone display showing a small red strawberry picture",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Oma Rhabarbers Blätter zitterten. Sie wusste mehr, als sie zugeben wollte."
+    },
+    {
+     "s": "Rosa",
+     "t": "Oma? Du kennst sie doch! Sag mir nicht, dass sie…?"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Diese Augen… diese rote Schale… Kind, das ist lange her."
+    }
+   ],
+   "seed": 2033
+  },
+  {
+   "p": "an avocado character (head is an halved avocado, the pit is the nose, cartoon eyes), green hoodie, the character is literally a walking avocado, no realistic face, no skin, no hair, no neck, toy-like mascot, standing behind a door frame, peeking in with a shocked expression, holding a clipboard",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Und im Flur lauschte natürlich die Person, die am wenigsten dicht halten konnte."
+    },
+    {
+     "s": "Avo",
+     "t": "Ja klar. Und ich bin eine frisch gepresste Limonade. Jetzt wird es wild!"
+    },
+    {
+     "s": "Rosa",
+     "t": "Avo, verschwinde aus dem Flur! Oder sprich endlich Klartext!"
+    }
+   ],
+   "seed": 2044
+  },
+  {
+   "p": "a long tall stalk of green and pink rhubarb standing upright like a little character, two big googly eyes and a small painted smile, small green leaves at the top like hair, tiny stubby stick arms and legs, the rhubarb stalk itself is the whole character, no hair, vegetable toy photo, the character is literally a walking rhubarb stalk, no realistic face, no skin, no hair, no neck, toy-like mascot, pointing a wooden cane mysteriously toward the window, dramatic close-up",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Doch Oma Rhabarber hob nur langsam den hölzernen Stock."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Hör mir gut zu, Rosa. Jessy ist nicht einfach irgendwer auf dem Markt."
+    },
+    {
+     "s": "Rosa",
+     "t": "Wer ist sie dann?! Sag es mir endlich!"
+    }
+   ],
+   "seed": 2055
+  }
+ ]
+}
