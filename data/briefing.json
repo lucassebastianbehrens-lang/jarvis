@@ -1,22 +1,22 @@
 {
- "t": 1795961250,
- "datum": "Sonntag, 29.11.2026",
- "fazit": "12 Bots haben 46 Aufträge geschafft (2 mit Fehlern), die Krypto‑Bots liegen stabil bei 1 000 €, ein neuer Auftrag („Abenteuerbuch für Kleinkinder“) wurde gefunden und fünf System‑Probleme wurden teilweise selbst behoben. Die wichtigste Sache heute ist, den neuen Auftrag sofort zu prüfen und zu starten.",
+ "t": 1796057314,
+ "datum": "Montag, 30.11.2026",
+ "fazit": "Hey Lucas, nachts lief alles stabil und Max spinnt etwas, läuft aber wieder. Die wichtigste Sache heute: Schau dir das neue Toddler-Adventure-Bilderbuch an!",
  "zeilen": [
-  "🤖 12 Bots haben 46 Aufträge erledigt, 2 mit Fehler.",
+  "🤖 14 Bots haben 49 Aufträge erledigt, 2 mit Fehler.",
   "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 838,92 € (-7,67 € in 24 h), 2 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Abenteuerbuch für Kleinkinder“.",
-  "📚 3 neue Tools/Trends entdeckt – Top: lumreels.",
-  "🛡️ Wächter: 5 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada."
+  "📈 Memecoin-Bot: 842,23 € (+3,31 € in 24 h), 2 Trades – Spielgeld",
+  "🔭 1 neue Aufträge gefunden, z. B. „Toddler-Adventure-Bilderbuch: Freundlichkeit und neue Freunde“.",
+  "📚 2 neue Tools/Trends entdeckt – Top: Captae – Local Media Downloader.",
+  "🛡️ Wächter: 3 Problem(e) – Meme-Makler Max: letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet",
+  "🔧 Selbst repariert: Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
-   "name": "Regisseurin Rita",
-   "icon": "🎬",
-   "ok": 6,
-   "fehler": 2
+   "name": "Prüferin Paula",
+   "icon": "✅",
+   "ok": 5,
+   "fehler": 1
   },
   {
    "name": "Meme-Makler Max",
@@ -25,14 +25,8 @@
    "fehler": 0
   },
   {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
+   "name": "Postbote Paul",
+   "icon": "📮",
    "ok": 5,
    "fehler": 0
   },
@@ -43,14 +37,32 @@
    "fehler": 0
   },
   {
-   "name": "Postbote Paul",
-   "icon": "📮",
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
    "ok": 5,
    "fehler": 0
   },
   {
-   "name": "YouTuber Yannik",
-   "icon": "📺",
+   "name": "Baumeister Bob",
+   "icon": "🏗️",
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "Regisseurin Rita",
+   "icon": "🎬",
+   "ok": 3,
+   "fehler": 1
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
    "ok": 3,
    "fehler": 0
   },
@@ -61,20 +73,20 @@
    "fehler": 0
   },
   {
-   "name": "Funker Fritz",
-   "icon": "📡",
-   "ok": 2,
+   "name": "Forscherin Frieda",
+   "icon": "📚",
+   "ok": 1,
    "fehler": 0
   },
   {
    "name": "Scout Sam",
    "icon": "🔭",
-   "ok": 2,
+   "ok": 1,
    "fehler": 0
   },
   {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
+   "name": "Royale",
+   "icon": "🎰",
    "ok": 1,
    "fehler": 0
   },
@@ -94,31 +106,40 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 838.92,
-   "diff": -7.67,
+   "wert": 842.23,
+   "diff": 3.31,
    "trades": 2,
-   "gewinner": 1,
-   "pnl": -7.67
+   "gewinner": 2,
+   "pnl": 3.31
   }
  },
  "neu": [
   {
-   "titel": "lumreels",
-   "nutzen": "Ermöglicht Lucas, ohne teure Render-Farmen oder APIs kostenlose, individuelle TikTok/KI-Videos für seine Agenten-App zu generieren.",
-   "url": "https://github.com/lumtekvn/lumreels"
+   "titel": "Captae – Local Media Downloader",
+   "nutzen": "Lucas kann Inhalte schnell von Plattformen herunterladen und in Jarvis zur Verarbeitung oder als Inspiration für neue TikTok‑Videos nutzen",
+   "url": "https://github.com/sol1560/Captae"
   },
   {
-   "titel": "Sandscale MCP",
-   "nutzen": "Stellt 100 kostenlose vCPU-Stunden monatlich bereit, um skalierte KI-Coding-Aufgaben sicher und kostengünstig auszuführen.",
-   "url": "https://mcp.sandscale.dev/mcp"
-  },
-  {
-   "titel": "PopAgent",
-   "nutzen": "Bietet Lucas volle Überwachung und Eingriffsmöglichkeit in die laufenden Hintergrund-Prozesse seiner Automatisierungen.",
-   "url": "https://github.com/duzhenxun/pop-agent"
+   "titel": "Agent‑Desktop‑Fleet",
+   "nutzen": "Ermöglicht Lucas, lokale AI‑Agenten auszuführen, ohne Cloud‑Kosten zu tragen – ideal für den Betrieb von Luma, Gemini oder anderen Modellen",
+   "url": "https://github.com/CodeGeek04/agent-desktop-fleet"
   }
  ],
  "verlauf": [
+  {
+   "t": 1795961250,
+   "datum": "Sonntag, 29.11.2026",
+   "fazit": "12 Bots haben 46 Aufträge geschafft (2 mit Fehlern), die Krypto‑Bots liegen stabil bei 1 000 €, ein neuer Auftrag („Abenteuerbuch für Kleinkinder“) wurde gefunden und fünf System‑Probleme wurden teilweise selbst behoben. Die wichtigste Sache heute ist, den neuen Auftrag sofort zu prüfen und zu starten.",
+   "zeilen": [
+    "🤖 12 Bots haben 46 Aufträge erledigt, 2 mit Fehler.",
+    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 838,92 € (-7,67 € in 24 h), 2 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Abenteuerbuch für Kleinkinder“.",
+    "📚 3 neue Tools/Trends entdeckt – Top: lumreels.",
+    "🛡️ Wächter: 5 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada."
+   ]
+  },
   {
    "t": 1795874757,
    "datum": "Samstag, 28.11.2026",
