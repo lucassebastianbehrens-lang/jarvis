@@ -12,13 +12,13 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "bauen",
+   "phase": "verkaufen",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 0.32,
+   "verbrauch": 0.79,
    "abgegeben": 0.0,
    "idee": {
     "titel": "Familien-Event-Planungs-Toolkit",
@@ -31,8 +31,37 @@
      "https://www.etsy.com/shop/HappyMondayPlannerCo"
     ]
    },
-   "shop": null,
+   "shop": {
+    "slug": "familienplan",
+    "name": "FamilienPlan",
+    "url": "https://lucassebastianbehrens-lang.github.io/jarvis/shops/familienplan/",
+    "frei": false
+   },
    "ledger": [
+    {
+     "t": 1796045286,
+     "ep": "POST /panel",
+     "eur": -0.3,
+     "info": "familienplan"
+    },
+    {
+     "t": 1796045285,
+     "ep": "POST /deploy",
+     "eur": -0.1,
+     "info": "familienplan"
+    },
+    {
+     "t": 1796045253,
+     "ep": "POST /v1/chat",
+     "eur": -0.02,
+     "info": "Shop planen"
+    },
+    {
+     "t": 1796045253,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1796045079,
      "ep": "GET  /web/suche",
@@ -86,15 +115,26 @@
     9.92,
     9.84,
     9.76,
-    9.68
+    9.68,
+    9.21
    ],
    "kinder": [],
-   "letztes_panel": 0,
-   "geschaeft_seit": null,
-   "wallet": 9.68
+   "letztes_panel": 1796045287,
+   "geschaeft_seit": 1796045285,
+   "wallet": 9.21
   }
  ],
  "feed": [
+  {
+   "t": 1796045287,
+   "a": "A-0001",
+   "text": "🧪 Kundenpanel prüft und verbessert den Shop"
+  },
+  {
+   "t": 1796045285,
+   "a": "A-0001",
+   "text": "🌐 Shop „FamilienPlan“ gebaut (Vorschau)"
+  },
   {
    "t": 1796045095,
    "a": "A-0001",
@@ -139,12 +179,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 9.68,
+  "wallets": 9.21,
   "einnahmen": 0.0,
-  "verbrauch": 0.32,
-  "shops": 0,
-  "gewinn": -0.32
+  "verbrauch": 0.79,
+  "shops": 1,
+  "gewinn": -0.79
  },
  "paypal": false,
- "updated": 1796045079
+ "updated": 1796045253
 }

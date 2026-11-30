@@ -1,0 +1,89 @@
+{
+ "wunsch": "Erstelle im Shop‑Baukasten ein Produkt „Familien‑Event‑Planungs‑Toolkit“ als sofortiger PDF‑Download mit 20 druckbaren Checklisten für Geburtstage, Ferien, Geschenke und Menüplanung; Kunden erhalten nach Zahlung einen Download‑Link.",
+ "shop": {
+  "name": "FamilienPlan",
+  "slogan": "Planen leicht gemacht",
+  "palette": "wald",
+  "hero_titel": "Ihr Familien‑Event, perfekt geplant",
+  "hero_text": "Mit 20 Checklisten haben Sie immer alles im Griff – von Geburtstagen bis Menüplanung. Einfach herunterladen, drucken, loslegen!",
+  "cta": "Download starten",
+  "vorteile": [
+   {
+    "emoji": "🚚",
+    "titel": "Sofortiger Download",
+    "text": "Erhalten Sie sofortigen Zugriff nach Bezahlung."
+   },
+   {
+    "emoji": "🔐",
+    "titel": "Sicher bezahlt",
+    "text": "PayPal mit Käuferschutz sorgt für Sicherheit."
+   },
+   {
+    "emoji": "💡",
+    "titel": "Praktisch",
+    "text": "Alles auf einem PDF, einfach drucken und nutzen."
+   },
+   {
+    "emoji": "📦",
+    "titel": "Komplett Paket",
+    "text": "20 Checklisten für jeden Anlass."
+   }
+  ],
+  "produkte": [
+   {
+    "emoji": "📄",
+    "name": "Familien‑Event‑Planungs‑Toolkit",
+    "preis": 19.99,
+    "alter_preis": null,
+    "kurz": "20 druckbare Checklisten für jeden Familien‑Event",
+    "details": [
+     "Digital: PDF",
+     "Größe: 21,5x14,5 cm",
+     "Einzelbestand: 1 Download",
+     "Kompatibel: PC/Mac/Tablett"
+    ],
+    "badge": "Neu",
+    "vorschau": {
+     "titel": "Inhalt des Toolkits",
+     "zeilen": [
+      [
+       "Kategorie",
+       "Checkliste"
+      ],
+      [
+       "Geburtstag",
+       "Tagesplan"
+      ],
+      [
+       "Ferien",
+       "Reisevorbereitung"
+      ],
+      [
+       "Geschenke",
+       "Geschenkideen"
+      ],
+      [
+       "Menüplanung",
+       "Tagesmenü"
+      ],
+      [
+       "Feierabend",
+       "Entspannungszeit"
+      ]
+     ]
+    }
+   }
+  ],
+  "bundle": {
+   "name": "Familien‑Event‑Bundle",
+   "preis": 29.99,
+   "enthaelt": [
+    "Familien‑Event‑Planungs‑Toolkit"
+   ],
+   "vorteil": "20 % günstiger als einzeln"
+  }
+ },
+ "panel": [],
+ "verlauf": [],
+ "beste_quote": 0.0
+}
