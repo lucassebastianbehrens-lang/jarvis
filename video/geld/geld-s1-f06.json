@@ -1,0 +1,117 @@
+{
+ "id": "geld-s1-f06",
+ "series": "Kontostand",
+ "episode": 6,
+ "title": "Mellis Geheimnis 🍉💔",
+ "caption": "Folge 6: Mellis Welt bricht zusammen! Warum hat ihr Kontostand gerade auf 300 Euro gekippt? Und was macht Kalle jetzt? 🥪❤️ Kommentiere für Teil 7!",
+ "hashtags": [
+  "#kontostand",
+  "#kiserie",
+  "#armvsreich",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "KOMMENTIERE FÜR TEIL 7!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Kalle": "de-DE-KillianNeural",
+  "Anton": "de-DE-ConradNeural",
+  "Melli": "de-DE-SeraphinaMultilingualNeural",
+  "Frau Birne": "de-DE-KatjaNeural"
+ },
+ "figuren": {
+  "Kalle": "a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, no human face, fruit toy photo",
+  "Anton": "a real whole golden pineapple standing upright like a little character, two calm googly eyes and a small painted smile on the pineapple skin, green crown leaves on top, a thin black band around it with a small blank glowing green panel, a tiny gold watch, tiny stubby stick arms and legs, the pineapple itself is the whole character, no hair, no human face, fruit toy photo",
+  "Melli": "a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, no human face, fruit toy photo",
+  "Frau Birne": "a real whole yellow-green pear standing upright like a little character, two kind googly eyes behind tiny round glasses and a small painted smile on the pear skin, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the pear itself is the whole character, no hair, no human face, fruit toy photo"
+ },
+ "konten": {
+  "Kalle": 27,
+  "Anton": 4800000,
+  "Melli": 300,
+  "Frau Birne": 3185
+ },
+ "scenes": [
+  {
+   "p": "a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo, sitting alone on a bench looking devastated next to a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo",
+   "konto": {
+    "Melli": 300,
+    "Kalle": 27
+   },
+   "lines": [
+    {
+     "s": "Melli",
+     "t": "Es ist vorbei. Alles ist weg. Meine Familie hat alles verloren."
+    },
+    {
+     "s": "Kalle",
+     "t": "Wie bitte? Aber du hast doch gestern noch mit Fünfzigtausend geprahlt."
+    }
+   ]
+  },
+  {
+   "p": "a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo, crying with tears rolling down its rind in front of a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo",
+   "konto": {
+    "Melli": 300,
+    "Kalle": 27
+   },
+   "lines": [
+    {
+     "s": "Melli",
+     "t": "Sie hat gelogen! Ich... ich bin eigentlich pleite. Es tut mir so leid."
+    },
+    {
+     "s": "Kalle",
+     "t": "Du bist nicht pleite, du bist nur... anders. Aber warum hast du es nicht gesagt?"
+    }
+   ]
+  },
+  {
+   "p": "a real whole yellow-green pear standing upright like a little character, two kind googly eyes behind tiny round glasses and a small painted smile on the pear skin, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the pear itself is the whole character, no hair, fruit toy photo, gently placing a hand on the shoulder of a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo",
+   "konto": {
+    "Frau Birne": 3185,
+    "Melli": 300
+   },
+   "lines": [
+    {
+     "s": "Frau Birne",
+     "t": "Melli, es ist okay. Geld geht weg, aber Charakter bleibt. Atme durch."
+    },
+    {
+     "s": "Melli",
+     "t": "Ich fühle mich so... so klein und wertlos ohne diese Zahl."
+    }
+   ]
+  },
+  {
+   "p": "a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo, breaking its pause bread in half and offering a piece to a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo",
+   "konto": {
+    "Kalle": 27,
+    "Melli": 300
+   },
+   "lines": [
+    {
+     "s": "Kalle",
+     "t": "Ich habe ein Pausenbrot. Es ist nicht viel, aber es schmeckt gut. Willst du es mit mir teilen?"
+    },
+    {
+     "s": "Melli",
+     "t": "Du teilst mit mir? Aber ich bin doch die Angeberin. Ich habe dich so verletzt."
+    }
+   ]
+  },
+  {
+   "p": "a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo, shyly taking the bread from a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo, both standing close together looking at the horizon",
+   "konto": {
+    "Melli": 300,
+    "Kalle": 27
+   },
+   "lines": [
+    {
+     "s": "Melli",
+     "t": "Danke, Kalle. Du bist der Einzige, der mich nicht verlässt, wenn die Lichter ausgehen."
+    }
+   ]
+  }
+ ]
+}
