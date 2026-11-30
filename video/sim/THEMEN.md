@@ -33,7 +33,7 @@
 - [x] Kaffee vs Energydrink – Koffein pro Getränk (sim-12-kaffee-vs-energydrink)
 - [x] Bus vs Carpool – 10 km zur Arbeit, Kosten & CO₂ (sim-13-bus-vs-carpool)
 - [x] Duschkopf mit Durchflussbegrenzer vs normaler Duschkopf – 5 Minuten, Wasserverbrauch (sim-14-duschkopf-mit-durchflussbegren)
-- [ ] LED-Lampe vs Glühbirne – 8 Stunden Nutzung, Strom & Kosten
+- [x] LED-Lampe vs Glühbirne – 8 Stunden Nutzung, Strom & Kosten (sim-15-led-lampe-vs-gluehbirne)
 - [ ] Kochbuch folgen vs Meal-Prep App – 1 Woche, Zeitaufwand
 - [ ] Kondensmilch vs Vollmilch im Kaffee – 200 ml, Kalorien
 - [ ] Elektrogrill vs Gasgrill – 1 kg Steak, Energieverbrauch

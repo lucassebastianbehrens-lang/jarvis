@@ -1,0 +1,118 @@
+{
+  "id": "sim-15-led-lampe-vs-gluehbirne",
+  "titel": [
+    "LED",
+    "LAMPE"
+  ],
+  "frage": [
+    "Acht Stunden Licht –",
+    "WER BRAUCHT MEHR STROM?"
+  ],
+  "a": {
+    "name": "LED-LAMPE",
+    "figur": "laeufer",
+    "dauer_s": 8.0,
+    "menge": 0.064,
+    "info": "acht Watt"
+  },
+  "b": {
+    "name": "GLUEHBIRNE",
+    "figur": "laeufer",
+    "dauer_s": 8.0,
+    "menge": 0.48,
+    "info": "sechzig Watt"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Stromverbrauch",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Start",
+    "Vier Stunden",
+    "Acht Stunden"
+  ],
+  "ergebnis": "etwa 86 % weniger Strom",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "LED schlägt Glühbirne: Nur knapp zwei Cent Kosten im Betrieb."
+    },
+    {
+      "phase": "intro",
+      "t": "Beide Lampen liefern achthundert Lumen Lichtstrom im direkten Vergleich."
+    },
+    {
+      "phase": "race",
+      "t": "Die moderne LED-Lampe hat eine Leistungsaufnahme von acht Watt und verbraucht nach acht Stunden null komma null sechs vier Kilowattstunden."
+    },
+    {
+      "phase": "race",
+      "t": "Die herkömmliche Glühbirne benötigt hingegen sechzig Watt und kommt nach acht Stunden auf null komma vier acht Kilowattstunden."
+    },
+    {
+      "phase": "race",
+      "t": "Das kostet bei einem Strompreis von null komma drei null Euro pro Kilowattstunde bei der LED etwa ein komma neun zwei Cent."
+    },
+    {
+      "phase": "race",
+      "t": "Die Glühbirne schlägt im selben Zeitraum mit etwa vierzehn komma vier null Cent zu Buche."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die LED-Lampe spart enorm viel Energie und Kosten ein."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welche Lampe verbraucht nach acht Stunden viel weniger Strom?",
+    "Wusstest du, dass eine Glühbirne fast zehnmal mehr Strom frisst?",
+    "LED schlägt Glühbirne: Nur knapp zwei Cent Kosten im Betrieb."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "LED-Lampe oder Glühbirne – wer verbraucht nach 8 Stunden mehr Strom bei gleicher Helligkeit? 💡 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wusstestdu",
+    "#stromsparen",
+    "#haushalt",
+    "#lernenmittiktok"
+  ],
+  "quelle": "Typische Herstellerangaben für 800 lm LED (8 W) und Glühlampe (60 W). Physik: P * t = 0,008 kW * 8 h = 0,064 kWh bzw. 0,060 kW * 8 h = 0,48 kWh. Strompreis 0,30 EUR/kWh.",
+  "fakten": [
+    {
+      "satz": "Eine typische LED-Lampe mit 800 Lumen Lichtstrom hat einen Leistungsaufnahme von ca. 8 Watt.",
+      "wert": "8 W",
+      "quelle": "Typische Herstellerangaben für 800 lm LED"
+    },
+    {
+      "satz": "Eine herkömmliche Glühbirne mit 800 Lumen Lichtstrom hat einen Leistungsaufnahme von ca. 60 Watt.",
+      "wert": "60 W",
+      "quelle": "Typische Herstellerangaben für 800 lm Glühlampe"
+    },
+    {
+      "satz": "Der Stromverbrauch einer 8-Watt-LED-Lampe bei 8 Stunden Nutzung beträgt 0,064 kWh.",
+      "wert": "0,064 kWh",
+      "quelle": "Physik: P * t = 0,008 kW * 8 h"
+    },
+    {
+      "satz": "Der Stromverbrauch einer 60-Watt-Glühbirne bei 8 Stunden Nutzung beträgt 0,48 kWh.",
+      "wert": "0,48 kWh",
+      "quelle": "Physik: P * t = 0,060 kW * 8 h"
+    },
+    {
+      "satz": "Bei einem Strompreis von 0,30 Euro pro kWh kostet der Betrieb der LED-Lampe 8 Stunden lang ca. 1,92 Cent.",
+      "wert": "0,0192 EUR",
+      "quelle": "Berechnung: 0,064 kWh * 0,30 EUR/kWh"
+    },
+    {
+      "satz": "Bei einem Strompreis von 0,30 Euro pro kWh kostet der Betrieb der Glühbirne 8 Stunden lang ca. 14,40 Cent.",
+      "wert": "0,1440 EUR",
+      "quelle": "Berechnung: 0,48 kWh * 0,30 EUR/kWh"
+    }
+  ]
+}
