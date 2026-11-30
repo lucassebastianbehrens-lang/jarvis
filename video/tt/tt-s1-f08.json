@@ -1,0 +1,138 @@
+{
+ "id": "tt-s1-f08",
+ "series": "Früchte-Drama",
+ "episode": 8,
+ "title": "Rosa schlägt zurück 🕵️‍♀️💪",
+ "caption": "Folge 8: Rosa will die Wahrheit wissen und geht heimlich selbst ins Gym! 😱 Folge mir für Teil 9!",
+ "hashtags": [
+  "#früchtedrama",
+  "#kiserie",
+  "#obstdrama",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "WAS MACHT ROSA IM GYM? FOLGE MIR FÜR TEIL 9!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Gino": "de-DE-ConradNeural",
+  "Rosa": "de-DE-SeraphinaMultilingualNeural",
+  "Jessy": "de-DE-AmalaNeural",
+  "Avo": "de-DE-KillianNeural"
+ },
+ "figuren": {
+  "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
+  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
+  "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
+ },
+ "scenes": [
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no realistic face, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot, wearing a dark spy glasses, standing in a dark hallway",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Nach dem Schock mit der Anmeldung fasste Rosa einen radikalen Entschluss."
+    },
+    {
+     "s": "Rosa",
+     "t": "Wenn Gino nicht mit der Sprache herausrückt, finde ich es eben selbst heraus."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Heimlich zog sie ihre Turnschuhe an und folgte ihm heimlich bis zum Fitnessstudio."
+    }
+   ],
+   "seed": 2201
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, standing inside a gym, holding a stopwatch, smiling brightly",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Im Gym wartete Jessy bereits ungeduldig auf ihren heimlichen Trainingspartner."
+    },
+    {
+     "s": "Jessy",
+     "t": "Wo bleibt er denn? Der Marathon rückt immer näher, wir müssen Gas geben."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Sie ahnte nicht, wer sich gerade leise an der Glastür anschlich."
+    }
+   ],
+   "seed": 2202
+  },
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes peering around a gym door frame, shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms holding onto the wall, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Rosa lugte vorsichtig um die Ecke und traute ihren Augen kaum."
+    },
+    {
+     "s": "Rosa",
+     "t": "Unfassbar. Sie stehen tatsächlich zusammen in der Halle und reden vertraulich."
+    },
+    {
+     "s": "Erzähler",
+     "t": "Die Wut in ihr kochte hoch, und die ersten Zwiebeltränen flossen."
+    }
+   ],
+   "seed": 2203
+  },
+  {
+   "p": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie, the character is literally a walking avocado, no realistic face, no skin, no hair, no neck, toy-like mascot, standing behind a reception desk, eyes wide open in sheer terror, waving its arms frantically",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Doch ausgerechnet in diesem Moment tauchte Avo hinter der Rezeption auf."
+    },
+    {
+     "s": "Avo",
+     "t": "Ja klar. Und ich bin ein Versteckspiel-Weltmeister. Rosa?! Was machst du denn hier?!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Avo stockte der Atem. Jetzt musste er gleich zwei explosive Geheimnisse hüten."
+    }
+   ],
+   "seed": 2204
+  },
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes staring angrily at an avocado character, shiny red-violet onion skin, tiny stubby green stick arms crossed, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Rosa wandte sich blitzschnell zu ihrem alten Freund um."
+    },
+    {
+     "s": "Rosa",
+     "t": "Avo! Du wusstest also die ganze Zeit davon! Seit wann steckst du mit denen unter einer Decke?!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Avo schwitzte grün und wusste absolut keinen Ausweg mehr."
+    }
+   ],
+   "seed": 2205
+  },
+  {
+   "p": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top, the character is literally a walking garlic bulb, no realistic face, no skin, no hair, no neck, toy-like mascot, turning around in surprise, sweating cartoon drops",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Durch das laute Gespräch drehte sich Gino erschrocken um."
+    },
+    {
+     "s": "Gino",
+     "t": "Rosa?! Was machst du denn ausgerechnet hier im Fitnessstudio?!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Das große Finale dieser Lüge ist da. Jetzt fliegt alles auf!"
+    }
+   ],
+   "seed": 2206
+  }
+ ]
+}
