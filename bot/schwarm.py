@@ -33,7 +33,7 @@ STANDARD = {
 }
 REGELN = ("Regeln: nur legal und ehrlich, digitale Produkte zum Herunterladen (z. B. Vorlagen, Planer, Checklisten, Rechner), "
           "die Lucas nicht selbst herstellen oder verschicken muss; keine Haftungsrisiken (keine Rechts-, Steuer-, Gesundheits- "
-          "oder Finanzberatung), keine Markennamen anderer, keine erfundenen Bewertungen, kein Spam, keine Nachrichten an Fremde.")
+          "oder Finanzberatung), keine Markennamen anderer (auch nicht im Produktnamen, z. B. keine App-Namen), keine erfundenen Bewertungen, kein Spam, keine Nachrichten an Fremde.")
 
 
 # ---------- Wallet ----------
@@ -102,13 +102,18 @@ def idee_finden(s, a):
     try:
         v = jlib.parse_json(jlib.ki(
             f"Du bist {a['name']}, ein autonomer KI-Agent mit eigener Wallet ({wallet(a):.2f} €). Jede Aktion kostet dich Geld; "
-            f"ist die Wallet leer, stirbst du. Finde EIN digitales Produkt, das sich in Deutschland online verkaufen lässt. {REGELN} "
+            f"ist die Wallet leer, stirbst du. Heute ist der {time.strftime('%d.%m.%Y')} – Jahresprodukte nur für dieses oder kommende Jahre. Finde EIN digitales Produkt, das sich in Deutschland online verkaufen lässt. {REGELN} "
             "Suche im Web nach echter Nachfrage (Suchtrends, Etsy-Bestseller, Foren). Antworte nur als JSON.",
             f"Schon belegt von anderen Agenten: {belegt}." + (f" Deine alte Idee „{alt}“ hat nichts verkauft – nimm etwas anderes." if alt else "")
             + '\nFormat: {"titel": "Produkt in 3–6 Wörtern", "zielgruppe": "wer kauft", "warum": "1 Satz Nachfrage-Beleg", '
               '"wunsch": "Shop-Auftrag in 1–2 Sätzen für den Shop-Baukasten"}', search=True))
         if not v.get("titel") or not v.get("wunsch"):
             raise ValueError(v)
+        v = {k: re.sub(r"【[^】]*】", "", str(x)).strip() for k, x in v.items()}  # Quellen-Marker der Websuche entfernen
+        jahr = int(time.strftime("%Y"))
+        alt_jahr = [y for y in re.findall(r"\b(20\d\d)\b", v["titel"] + " " + v["wunsch"]) if int(y) < jahr]
+        if alt_jahr:
+            raise ValueError(f"veraltetes Jahr {alt_jahr[0]}")
     except Exception as e:
         feed(s, a, f"Ideensuche gescheitert ({str(e)[:60]})")
         return

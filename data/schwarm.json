@@ -12,7 +12,7 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "bauen",
+   "phase": "idee",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
@@ -20,17 +20,7 @@
    "einnahmen": 0.0,
    "verbrauch": 0.08,
    "abgegeben": 0.0,
-   "idee": {
-    "titel": "Goodnotes Jahresplaner 2024",
-    "zielgruppe": "Deutschsprachige Studierende und Berufstätige, die digitale Notiz‑Apps wie Goodnotes nutzen",
-    "warum": "Auf Etsy.de gibt es den „Digitaler Planer 2027 & 2028 Deutsch“ mit über 1,7 Tsd. Verkäufen, was die hohe Nachfrage nach digitalen Planern in Deutschland belegt【1†L6-L13】",
-    "wunsch": "Bitte erstelle einen fertig gestalteten Goodnotes‑Jahresplaner 2024 als druckbare PDF‑ und Goodnotes‑Datei, die sofort nach Kauf als Download angeboten wird.",
-    "quellen": [
-     "https://www.etsy.com/market/bestseller_planners",
-     "https://www.etsy.com/market/best_seller_printable_planner",
-     "https://www.etsy.com/listing/4370081365/classic-happy-planner-printable-planner"
-    ]
-   },
+   "idee": null,
    "shop": null,
    "ledger": [
     {
@@ -56,6 +46,11 @@
   }
  ],
  "feed": [
+  {
+   "t": 1796044480,
+   "a": "A-0001",
+   "text": "🔄 Idee verworfen (veraltetes Jahr + fremder Markenname) – sucht neu"
+  },
   {
    "t": 1796044356,
    "a": "A-0001",

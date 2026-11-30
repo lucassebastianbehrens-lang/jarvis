@@ -303,6 +303,12 @@ with tempfile.TemporaryDirectory() as d:
             return json.dumps({"titel": "Haushaltsbuch-Vorlage", "zielgruppe": "Familien", "warum": "hohe Suche", "wunsch": "Shop für Excel-Haushaltsbücher"})
         return json.dumps(PLAN2)
     SW.jlib.ki = fake_ki; SW.SB.jlib.ki = fake_ki
+    _gut = fake_ki
+    SW.jlib.ki = lambda s_, u, **k: json.dumps({"titel": "Jahresplaner 2024", "zielgruppe": "x", "warum": "y", "wunsch": "Planer 2024"}) if "autonomer" in s_ else _gut(s_, u, **k)
+    s = SW.main()
+    check("Schwarm: veraltete Jahres-Idee wird verworfen", s["agenten"][0]["phase"] == "idee" and not s["agenten"][0]["idee"])
+    SW.jlib.ki = fake_ki
+    jlib.store("schwarm.json", {})
     s = SW.main()
     a = s["agenten"][0]
     check("Schwarm: Genesis-Agent mit Startkapital", a["id"] == "A-0001" and a["start"] == 10.0)
