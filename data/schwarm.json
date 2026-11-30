@@ -12,7 +12,7 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "bauen",
+   "phase": "idee",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
@@ -20,17 +20,7 @@
    "einnahmen": 0.0,
    "verbrauch": 0.16,
    "abgegeben": 0.0,
-   "idee": {
-    "titel": "Digitaler Jahresplaner 2026",
-    "zielgruppe": "Deutschsprachige Studierende, Berufstätige und Tablet‑Nutzer, die ihre Termine und Ziele digital organisieren wollen",
-    "warum": "Auf Etsy.de werden digitale Planer‑Listings mit über 1,7 Tausend Verkäufen angezeigt, was die starke Nachfrage nach sofort herunterladbaren Jahresplanern belegt",
-    "wunsch": "Bitte erstelle einen Shop‑Eintrag, der den undatierten PDF‑Jahresplaner 2026 mit klickbaren Hyperlinks zum einfachen Navigieren auf Tablets anbietet.",
-    "quellen": [
-     "https://www.etsy.com/market/bestseller_planners",
-     "https://www.etsy.com/market/digital_planner_best_sellers",
-     "https://www.etsy.com/shop/HappyMondayPlannerCo"
-    ]
-   },
+   "idee": null,
    "shop": null,
    "ledger": [
     {
@@ -69,6 +59,11 @@
   }
  ],
  "feed": [
+  {
+   "t": 1796044733,
+   "a": "A-0001",
+   "text": "🔄 Planer 2026 lohnt im Dezember nicht mehr – sucht neu"
+  },
   {
    "t": 1796044509,
    "a": "A-0001",
