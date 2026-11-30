@@ -1,82 +1,81 @@
 {
- "updated": 1795996846,
+ "updated": 1796025596,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 1 Min"
+   "info": "ok · vor 2 Min"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 13 h"
   },
   {
    "name": "Meme-Makler Max",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 15 h"
+   "info": "ok · vor 23 h"
   },
   {
    "name": "Agentin Ada",
-   "ok": true,
-   "info": "ok · vor 2 h"
+   "ok": false,
+   "info": "letzter Lauf vor 5 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 10 h"
+   "info": "ok · vor 18 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 10 h"
   },
   {
    "name": "Postbote Paul",
-   "ok": true,
-   "info": "ok · vor 57 Min"
+   "ok": false,
+   "info": "letzter Lauf vor 4 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
-   "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/46322983397"
+   "ok": true,
+   "info": "ok · vor 8 h"
   },
   {
    "name": "YouTuber Yannik",
    "ok": true,
-   "info": "ok · vor 12 h"
+   "info": "ok · vor 20 h"
   },
   {
    "name": "Baumeister Bob",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 13 h"
   },
   {
    "name": "Funker Fritz",
    "ok": true,
-   "info": "ok · vor 12 h"
+   "info": "ok · vor 20 h"
   },
   {
    "name": "Prüferin Paula",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 13 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 1 Min aktualisiert"
+   "info": "zuletzt vor 2 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -86,12 +85,13 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.3 s"
+   "info": "antwortet in 0.5 s"
   }
  ],
  "repariert": [
   "Meme-Makler Max",
-  "Regisseurin Rita"
+  "Agentin Ada",
+  "Postbote Paul"
  ],
  "verlauf": [
   {
@@ -182,6 +182,11 @@
   {
    "t": 1795996846,
    "ok": 15,
+   "n": 17
+  },
+  {
+   "t": 1796025596,
+   "ok": 14,
    "n": 17
   }
  ]
