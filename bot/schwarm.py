@@ -213,7 +213,7 @@ def leben(s, a, jetzt):
 
 # ---------- Ablauf ----------
 def laden():
-    s = {**STANDARD, **jlib.load(DATEI, {})}
+    s = {**json.loads(json.dumps(STANDARD)), **jlib.load(DATEI, {})}  # echte Kopie: Listen nie zwischen Läufen teilen
     return s
 
 
