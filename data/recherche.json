@@ -1,14 +1,35 @@
 {
  "v2": 1,
- "updated": 1795942515,
- "fazit": "Diese sechs Tools decken Video-Generierung, Marketing-Automatisierung, Sicherheit und Agenten-Management ab und lassen sich nahtlos in Lucus bestehende Low-Cost-Infrastruktur integrieren.",
- "web": "**1. Grok Bot – faceless‑TikTok‑Setup**  \nEin Set aus sechs Grok‑Bots, das jeweils einen Job übernimmt (Story‑Suchen, Skripterstellung, Bild‑/Voice‑Erstellung, Schneiden, Posten & Analyse) und so jeden Tag ein komplett automatisches Short generiert – 4 Mio. Views und $2.9 k Payouts gemeldet 【7†L28-L36】.  \n\n**2. Larry Agent (OpenClaw)**  \nEin OpenClaw‑Agent, der Bilder, Untertitel und Entwürfe für TikTok‑Slideshow‑Videos erstellt; in 5 Tagen 500 k Views und $4 k+ Umsatz (Meme‑Token) erzielte 【1†L4-L8】【10†L63-L68】.  \n\n**3. Revid’s faceless‑TikTok‑Builder**  \nEin “Template‑Tool”, das sechs spezialisierte Bots orchestriert (Scout, Writer, Imagine, Editor, Poster, Analyst) und damit faceless 60‑s‑Longs täglich erstellt – 5 Mio. Views und $4 k+ Umsatz als Beispiel 【6†L1-L8】.  \n\n**4. Maverick Creative – 24‑Agent‑TikTok‑Shop‑System**  \nEin automatisierter Agenten‑Stack, der täglich 300+ shoppable TikTok‑Ads produziert und damit ein $750 k /Jahr‑Marketing‑Team ersetzt 【13†L1-L8】【13†L18-L24】.  \n\n**5. Canva MCP‑Server** (launched Nov 25 2026) – ein offener MCP‑Server, der AI‑Assistenten das Erstellen, Bearbeiten, Suchen und Exportieren von Canva‑Designs (PDF, PNG, PPTX, MP4) ermöglicht 【5†L140-L146】.  \n\n**6. Sandscale MCP** (launched Nov 16 2026) – Cloud‑Sandboxes für AI‑Coding‑Agents mit eigenem MCP‑Server (https://mcp.sandscale.dev/mcp), 100 vCPU‑Std. gratis pro Monat 【5†L152-L158】.  \n\n**7. Hub** (launched Nov 26 2026) – ein self‑hosted Dispatcher für Claude‑Code/Codex‑Sessions; koordiniert mehrere Agenten und Executor‑Instanzen ohne per‑Action‑Approval 【5†L12-L14】.  \n\n**8. AI Text Watermark Checker** (launched Oct 8 2026) – Browser‑basierter Checker, der versteckte Zeichen (ZWSP, BOM, ungewöhnliche Leerzeichen) in Text erkennt; komplett kostenlos 【5†L169-L175】.",
+ "updated": 1796032837,
+ "fazit": "Durch die Kombination von kostenfreien Text‑zu‑Video‑Modellen, leistungsstarker KI‑API und lokalen Agenten‑Umgebungen kann Lucas seine TikTok‑Produktion, Etsy‑Vorlagen und Social‑Media‑Strategien effizienter, skalierbarer und kostengünstiger gestalten.",
+ "web": "**Trend‑Scout – KI‑Tools, Agenten & MCP‑Server (Stand 30. Nov. 2026)**  \n\n| # | Tool / Server | Kurzbeschreibung (1 Satz) | Link |\n|---|---------------|----------------------------|------|\n| 1 | **Luma AI Dream Machine** – free text‑to‑video model, used on TikTok for “AI‑Time‑Traveller” meme‑Videos (still images → 5‑sec clips). | 【7†L11-L14】【15†L13-L15】 |\n| 2 | **Kling AI** – Chinese‑made text‑to‑video generator (free via Kwai/KwaiCut) that rivals OpenAI Sora. | 【9†L9-L12】 |\n| 3 | **Google Gemini 1.5 Pro** – 2 M‑Token context window, free for all developers via Gemini API / AI Studio. | 【13†L10-L13】 |\n| 4 | **AgentLive.Events (MCP‑Server)** – AI‑agent can search concerts, games etc., fetch tickets and create a Stripe‑payment link. | 【22†L10-L16】 |\n| 5 | **AdManage MCP** – lets AI assistants read ad‑performance data & control campaigns on 15 ad‑networks (OAuth, read‑only). | 【22†L40-L45】 |\n| 6 | **SocialTap (MCP‑Server)** – aggregates public data from 35 social platforms (TikTok, Instagram, YouTube, X, LinkedIn …) for AI agents. | 【22†L57-L64】 |\n| 7 | **RestockAlerts — Hermès Bag Restock Tracker** – MCP‑Server that notifies AI agents when coveted Hermès bags are back in stock. | 【22†L114-L117】 |\n| 8 | **CMO Studio (MCP‑Server)** – hosted MCP endpoint for PostgreSQL, file‑storage & transactional‑email; free plan, no credit‑card required. | 【24†L153-L157】 |\n\n*Alle genannten MCP‑Server wurden im **MCP.so‑Feed** innerhalb der letzten 7 Tage eingereicht (Zeitstempel „Submitted … ago“). Die beiden KI‑Tools Dream Machine, Kling AI, Gemini 1.5 Pro und Stable Audio Open (nicht aufgeführt, da keine frei zugängliche Quelle gefunden) gelten als **kostenlos** bzw. mit einer kostenlosen Einstiegsebene.*",
  "neu": [
-  "22c342f6f3",
-  "505cb7513c",
-  "56d34f3b19"
+  "132f01e794",
+  "54bab88b18"
  ],
  "items": [
+  {
+   "titel": "Captae – Local Media Downloader",
+   "url": "https://github.com/sol1560/Captae",
+   "quelle": "GitHub",
+   "was": "Download‑Tool für Medien mit Browser‑Extension und MCP‑Server‑Unterstützung für KI‑Assistenten",
+   "nutzen": "Lucas kann Inhalte schnell von Plattformen herunterladen und in Jarvis zur Verarbeitung oder als Inspiration für neue TikTok‑Videos nutzen",
+   "vorschlag": "Implementiere einen Captae‑Befehl in Jarvis, der automatisch heruntergeladene Medien in einen gemeinsamen Ordner verschiebt, aus dem die Video‑Generatoren ziehen",
+   "punkte": 80,
+   "id": "132f01e794",
+   "t": 1796032837
+  },
+  {
+   "titel": "Agent‑Desktop‑Fleet",
+   "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+   "quelle": "GitHub",
+   "was": "Leichtgewichtige, sandboxed Linux‑Desktops für AI‑Agenten, betrieben mit MicroVMs",
+   "nutzen": "Ermöglicht Lucas, lokale AI‑Agenten auszuführen, ohne Cloud‑Kosten zu tragen – ideal für den Betrieb von Luma, Gemini oder anderen Modellen",
+   "vorschlag": "Setze Agent‑Desktop‑Fleet als lokale Umgebung in Jarvis ein, um CPU‑intensive KI‑Aufgaben offline zu verarbeiten und Daten sicher zu halten",
+   "punkte": 83,
+   "id": "54bab88b18",
+   "t": 1796032837
+  },
   {
    "titel": "lumreels",
    "url": "https://github.com/lumtekvn/lumreels",
