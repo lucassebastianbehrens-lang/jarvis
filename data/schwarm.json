@@ -12,17 +12,39 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "idee",
+   "phase": "bauen",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 0.16,
+   "verbrauch": 0.24,
    "abgegeben": 0.0,
-   "idee": null,
+   "idee": {
+    "titel": "Haushaltsbuch PDF Vorlage",
+    "zielgruppe": "Personen, die ihre Finanzen verwalten und Budgetpläne erstellen wollen",
+    "warum": "Das Produkt verzeichnet 1,2 Tsd. Verkäufe auf Etsy, was eine hohe Nachfrage bestätigt",
+    "wunsch": "Verkaufe das PDF-Haushaltsbuch über deinen Shop-Baukasten – Kunden erhalten nach dem Kauf sofortigen Zugriff auf den Download und eine kurze Anleitung zur Nutzung",
+    "quellen": [
+     "https://www.etsy.com/market/digital_planner_best_sellers",
+     "https://www.etsy.com/market/best_selling_digital_planners",
+     "https://www.etsy.com/de/market/personal_planner"
+    ]
+   },
    "shop": null,
    "ledger": [
+    {
+     "t": 1796044749,
+     "ep": "GET  /web/suche",
+     "eur": -0.03,
+     "info": "Nische suchen"
+    },
+    {
+     "t": 1796044749,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1796044500,
      "ep": "GET  /web/suche",
@@ -50,15 +72,21 @@
    ],
    "puls": [
     9.92,
-    9.84
+    9.84,
+    9.76
    ],
    "kinder": [],
    "letztes_panel": 0,
    "geschaeft_seit": null,
-   "wallet": 9.84
+   "wallet": 9.76
   }
  ],
  "feed": [
+  {
+   "t": 1796044795,
+   "a": "A-0001",
+   "text": "💡 Idee: Haushaltsbuch PDF Vorlage – Das Produkt verzeichnet 1,2 Tsd. Verkäufe auf Etsy, was eine hohe Nachfrage bestätigt"
+  },
   {
    "t": 1796044733,
    "a": "A-0001",
@@ -88,12 +116,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 9.84,
+  "wallets": 9.76,
   "einnahmen": 0.0,
-  "verbrauch": 0.16,
+  "verbrauch": 0.24,
   "shops": 0,
-  "gewinn": -0.16
+  "gewinn": -0.24
  },
  "paypal": false,
- "updated": 1796044500
+ "updated": 1796044749
 }
