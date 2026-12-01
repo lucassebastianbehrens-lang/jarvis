@@ -1,75 +1,45 @@
 {
- "t": 1796057314,
- "datum": "Montag, 30.11.2026",
- "fazit": "Hey Lucas, nachts lief alles stabil und Max spinnt etwas, läuft aber wieder. Die wichtigste Sache heute: Schau dir das neue Toddler-Adventure-Bilderbuch an!",
+ "t": 1796168648,
+ "datum": "Mittwoch, 02.12.2026",
+ "fazit": "Heute haben deine 12 Bots 15 Aufträge fehlerfrei erledigt und ein neuer Auftrag („Toddler Kindness Story“) steht bereit. Wichtig ist, den selbst gestarteten Automaton‑Schwarm im Auge zu behalten.",
  "zeilen": [
-  "🤖 14 Bots haben 49 Aufträge erledigt, 2 mit Fehler.",
+  "🤖 12 Bots haben 15 Aufträge erledigt, alle fehlerfrei.",
   "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 842,23 € (+3,31 € in 24 h), 2 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Toddler-Adventure-Bilderbuch: Freundlichkeit und neue Freunde“.",
-  "📚 2 neue Tools/Trends entdeckt – Top: Captae – Local Media Downloader.",
-  "🛡️ Wächter: 3 Problem(e) – Meme-Makler Max: letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet",
-  "🔧 Selbst repariert: Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 836,56 € (-5,67 € in 24 h), 3 Trades – Spielgeld",
+  "🔭 1 neue Aufträge gefunden, z. B. „Toddler Kindness Story“.",
+  "📚 4 neue Tools/Trends entdeckt – Top: Superserve.",
+  "🛡️ Wächter: 5 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton-Schwarm, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
-   "name": "Prüferin Paula",
-   "icon": "✅",
-   "ok": 5,
-   "fehler": 1
-  },
-  {
    "name": "Meme-Makler Max",
    "icon": "🎰",
-   "ok": 6,
+   "ok": 2,
    "fehler": 0
   },
   {
    "name": "Postbote Paul",
    "icon": "📮",
-   "ok": 5,
+   "ok": 2,
    "fehler": 0
   },
   {
    "name": "Agentin Ada",
    "icon": "🛰️",
-   "ok": 5,
+   "ok": 2,
    "fehler": 0
   },
   {
    "name": "Automaton-Schwarm",
    "icon": "🧬",
-   "ok": 5,
-   "fehler": 0
-  },
-  {
-   "name": "Baumeister Bob",
-   "icon": "🏗️",
-   "ok": 5,
+   "ok": 2,
    "fehler": 0
   },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
-   "ok": 3,
-   "fehler": 1
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 3,
-   "fehler": 0
-  },
-  {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
-   "ok": 3,
+   "ok": 1,
    "fehler": 0
   },
   {
@@ -79,14 +49,32 @@
    "fehler": 0
   },
   {
-   "name": "Scout Sam",
-   "icon": "🔭",
+   "name": "Royale",
+   "icon": "🎰",
    "ok": 1,
    "fehler": 0
   },
   {
-   "name": "Royale",
-   "icon": "🎰",
+   "name": "Wächter Willi",
+   "icon": "🛡️",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 1,
    "fehler": 0
   },
@@ -106,26 +94,50 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 842.23,
-   "diff": 3.31,
-   "trades": 2,
-   "gewinner": 2,
-   "pnl": 3.31
+   "wert": 836.56,
+   "diff": -5.67,
+   "trades": 3,
+   "gewinner": 1,
+   "pnl": -5.67
   }
  },
  "neu": [
   {
-   "titel": "Captae – Local Media Downloader",
-   "nutzen": "Lucas kann Inhalte schnell von Plattformen herunterladen und in Jarvis zur Verarbeitung oder als Inspiration für neue TikTok‑Videos nutzen",
-   "url": "https://github.com/sol1560/Captae"
+   "titel": "Superserve",
+   "nutzen": "Lucas kann eigene Agenten für Etsy‑Vorlagen, Social‑Media‑Posts und Krypto‑Bot in einer isolierten Umgebung ausführen",
+   "url": "https://superserve.ai"
   },
   {
-   "titel": "Agent‑Desktop‑Fleet",
-   "nutzen": "Ermöglicht Lucas, lokale AI‑Agenten auszuführen, ohne Cloud‑Kosten zu tragen – ideal für den Betrieb von Luma, Gemini oder anderen Modellen",
-   "url": "https://github.com/CodeGeek04/agent-desktop-fleet"
+   "titel": "Clara",
+   "nutzen": "Lucas kann Projekte für TikTok‑Videos, Etsy‑Templates und Handwerker‑Social‑Media planen und den Fortschritt verfolgen",
+   "url": "https://github.com/sherwinvishesh/clara"
+  },
+  {
+   "titel": "garimpo",
+   "nutzen": "Automatisiert die Akquise und Zahlung für Handwerker‑Social‑Media‑Dienstleistungen und spart manuelle Arbeit",
+   "url": "https://github.com/matheusmongarde/garimpo"
+  },
+  {
+   "titel": "Virlo",
+   "nutzen": "Lucas erhält datenbasierte Insights für virale TikTok‑Videos und kann Inhalte schneller und erfolgreicher erstellen",
+   "url": "https://virlo.ai/chatgpt"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796057314,
+   "datum": "Montag, 30.11.2026",
+   "fazit": "Hey Lucas, nachts lief alles stabil und Max spinnt etwas, läuft aber wieder. Die wichtigste Sache heute: Schau dir das neue Toddler-Adventure-Bilderbuch an!",
+   "zeilen": [
+    "🤖 14 Bots haben 49 Aufträge erledigt, 2 mit Fehler.",
+    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 842,23 € (+3,31 € in 24 h), 2 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Toddler-Adventure-Bilderbuch: Freundlichkeit und neue Freunde“.",
+    "📚 2 neue Tools/Trends entdeckt – Top: Captae – Local Media Downloader.",
+    "🛡️ Wächter: 3 Problem(e) – Meme-Makler Max: letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet",
+    "🔧 Selbst repariert: Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1795961250,
    "datum": "Sonntag, 29.11.2026",
