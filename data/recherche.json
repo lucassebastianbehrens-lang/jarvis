@@ -1,13 +1,59 @@
 {
  "v2": 1,
- "updated": 1796032837,
- "fazit": "Durch die Kombination von kostenfreien Text‑zu‑Video‑Modellen, leistungsstarker KI‑API und lokalen Agenten‑Umgebungen kann Lucas seine TikTok‑Produktion, Etsy‑Vorlagen und Social‑Media‑Strategien effizienter, skalierbarer und kostengünstiger gestalten.",
- "web": "**Trend‑Scout – KI‑Tools, Agenten & MCP‑Server (Stand 30. Nov. 2026)**  \n\n| # | Tool / Server | Kurzbeschreibung (1 Satz) | Link |\n|---|---------------|----------------------------|------|\n| 1 | **Luma AI Dream Machine** – free text‑to‑video model, used on TikTok for “AI‑Time‑Traveller” meme‑Videos (still images → 5‑sec clips). | 【7†L11-L14】【15†L13-L15】 |\n| 2 | **Kling AI** – Chinese‑made text‑to‑video generator (free via Kwai/KwaiCut) that rivals OpenAI Sora. | 【9†L9-L12】 |\n| 3 | **Google Gemini 1.5 Pro** – 2 M‑Token context window, free for all developers via Gemini API / AI Studio. | 【13†L10-L13】 |\n| 4 | **AgentLive.Events (MCP‑Server)** – AI‑agent can search concerts, games etc., fetch tickets and create a Stripe‑payment link. | 【22†L10-L16】 |\n| 5 | **AdManage MCP** – lets AI assistants read ad‑performance data & control campaigns on 15 ad‑networks (OAuth, read‑only). | 【22†L40-L45】 |\n| 6 | **SocialTap (MCP‑Server)** – aggregates public data from 35 social platforms (TikTok, Instagram, YouTube, X, LinkedIn …) for AI agents. | 【22†L57-L64】 |\n| 7 | **RestockAlerts — Hermès Bag Restock Tracker** – MCP‑Server that notifies AI agents when coveted Hermès bags are back in stock. | 【22†L114-L117】 |\n| 8 | **CMO Studio (MCP‑Server)** – hosted MCP endpoint for PostgreSQL, file‑storage & transactional‑email; free plan, no credit‑card required. | 【24†L153-L157】 |\n\n*Alle genannten MCP‑Server wurden im **MCP.so‑Feed** innerhalb der letzten 7 Tage eingereicht (Zeitstempel „Submitted … ago“). Die beiden KI‑Tools Dream Machine, Kling AI, Gemini 1.5 Pro und Stable Audio Open (nicht aufgeführt, da keine frei zugängliche Quelle gefunden) gelten als **kostenlos** bzw. mit einer kostenlosen Einstiegsebene.*",
+ "updated": 1796146494,
+ "fazit": "Mit diesen sechs Tools kann Lucas seine Jarvis‑Apps, TikTok‑Videos und Geschäftsprozesse effizienter, automatisiert und datengetrieben gestalten.",
+ "web": "**TikTok‑Viral & neue kostenlose KI‑Tools (letzte 7 Tage)**  \n\n| # | Tool / Agent | Was es kann (1 Satz) | Link |\n|---|--------------|----------------------|------|\n| 1 | **Virlo – ChatGPT‑Plugin** | Holt in Echtzeit TikTok‑Trends, analysiert virale Videos & erstellt sofort umsetzbare Hook‑ und Sound‑Vorschläge. | https://virlo.ai/chatgpt【3†L4-L11】【3†L18-L22】 |\n| 2 | **AI Emma (TikTok‑Avatar)** | Hyperrealistischer KI‑Avatar, den Nutzer per Selfie erstellen und in Chats/Stories einsetzen können – derzeit ein viraler Trend auf TikTok. | https://www.buzzfeed.com/beccamonaghan/tiktok-ai-emma-explained【11†L15-L22】 |\n| 3 | **TikTok Symphony Creative Studio** | KI‑gestützter Video‑Generator, der aus wenigen Eingaben sofort TikTok‑fertige Werbe‑ und Story‑Clips erstellt. | https://getstarted.tiktok.com/tiktok-symphony【14†L11-L15】 |\n| 4 | **Episode** | Wandelt URLs, Figma‑Dateien oder Prompt‑Beschreibungen in on‑brand Landing‑Pages & Ads um (2 500 Gratis‑Credits). | https://useepisode.com【6†L12-L14】 |\n| 5 | **Superserve** | Agent‑Sandbox mit Pause/Resume‑Funktion und eigenem MCP‑Server; Grundplan ist kostenlos, kein Kreditkarten‑Login nötig. | https://superserve.ai【6†L61-L66】 |\n| 6 | **CadYam** | Desktop‑App, die Häuser, Kleidung, 3D‑Prints u. Ä. allein per Text‑Prompt gestaltet; momentan kostenlos. | https://cadyam.com【6†L100-L107】 |\n| 7 | **pic2svg** | Bild‑zu‑SVG‑Tracer (PNG, JPG, GIF → SVG‑Pfade) mit 50 Kostenlos‑Traces pro Tag über öffentlichen MCP‑Endpoint. | https://pic2svg.com【6†L130-L138】 |\n| 8 | **Skillland** | Offenes Verzeichnis & Validator für Agent‑Skills (SKILL.md); prüft kostenlos, ob Skills korrekt definiert sind. | https://skillland.io【6†L190-L197】 |\n\n*Alle genannten Tools sind entweder komplett kostenlos oder bieten einen kostenlosen Einstieg/Plan, und sie wurden in den letzten 7 Tagen (25 Nov – 1 Dez 2026) neu veröffentlicht bzw. viral auf TikTok genutzt.*",
  "neu": [
-  "132f01e794",
-  "54bab88b18"
+  "3b984c9488",
+  "7d0ccdbde4",
+  "328a48a4a9",
+  "8b105190f9"
  ],
  "items": [
+  {
+   "titel": "Superserve",
+   "url": "https://superserve.ai",
+   "quelle": "Web",
+   "was": "Agent‑Sandbox mit Pause/Resume‑Funktion und eigenem MCP‑Server, kostenlos",
+   "nutzen": "Lucas kann eigene Agenten für Etsy‑Vorlagen, Social‑Media‑Posts und Krypto‑Bot in einer isolierten Umgebung ausführen",
+   "vorschlag": "Nutze Superserve als MCP‑Server für Jarvis, um Agenten zu hosten und Workflows zu steuern",
+   "punkte": 85,
+   "id": "3b984c9488",
+   "t": 1796146494
+  },
+  {
+   "titel": "Clara",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "quelle": "GitHub",
+   "was": "Projektmanagement‑Tool für Teams, die mit Coding‑Agents arbeiten, Markdown‑Board + CLI",
+   "nutzen": "Lucas kann Projekte für TikTok‑Videos, Etsy‑Templates und Handwerker‑Social‑Media planen und den Fortschritt verfolgen",
+   "vorschlag": "Setze Clara als Projektboard im Jarvis‑Dashboard ein und verknüpfe Agenten mit Board‑Tasks",
+   "punkte": 88,
+   "id": "7d0ccdbde4",
+   "t": 1796146494
+  },
+  {
+   "titel": "garimpo",
+   "url": "https://github.com/matheusmongarde/garimpo",
+   "quelle": "GitHub",
+   "was": "Open‑Source‑Prospektions‑Tool: findet Geschäfte in Google Maps, generiert Website‑Preview, WhatsApp‑Chat und akzeptiert Zahlung per Pix/Mercado Pago/Stripe",
+   "nutzen": "Automatisiert die Akquise und Zahlung für Handwerker‑Social‑Media‑Dienstleistungen und spart manuelle Arbeit",
+   "vorschlag": "Integriere garimpo als Jarvis‑Agent, der automatisch potenzielle Kunden identifiziert, kontaktiert und bezahlt",
+   "punkte": 92,
+   "id": "328a48a4a9",
+   "t": 1796146494
+  },
+  {
+   "titel": "Virlo",
+   "url": "https://virlo.ai/chatgpt",
+   "quelle": "Web",
+   "was": "ChatGPT‑Plugin, das TikTok‑Trends in Echtzeit analysiert und Hook‑ und Sound‑Vorschläge liefert",
+   "nutzen": "Lucas erhält datenbasierte Insights für virale TikTok‑Videos und kann Inhalte schneller und erfolgreicher erstellen",
+   "vorschlag": "Integriere Virlo als Jarvis‑Agent, um Trendanalysen in Content‑Plan‑Workflows zu verschieben",
+   "punkte": 87,
+   "id": "8b105190f9",
+   "t": 1796146494
+  },
   {
    "titel": "Captae – Local Media Downloader",
    "url": "https://github.com/sol1560/Captae",
