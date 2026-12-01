@@ -1,0 +1,105 @@
+{
+  "id": "sim-16-kochbuch-folgen-vs-meal-prep-a",
+  "titel": [
+    "KOCHBUCH",
+    "MEAL‑PREP"
+  ],
+  "frage": [
+    "Kochbuch folgen –",
+    "Meal‑Prep‑App: Wer spart mehr Zeit?"
+  ],
+  "a": {
+    "name": "KOCHBUCH",
+    "figur": "geher",
+    "dauer_s": 30.0,
+    "menge": 375.0,
+    "info": "60 min Plan + 45 min/Tag"
+  },
+  "b": {
+    "name": "MEAL‑PREP‑APP",
+    "figur": "geher",
+    "dauer_s": 28.0,
+    "menge": 355.0,
+    "info": "≈40 min Plan + 45 min/Tag"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "Minuten",
+    "zaehler": "Zeit",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Planung",
+    "Kochen",
+    "Gesamt"
+  ],
+  "ergebnis": "etwa 5 % weniger",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Mythos: Kochbuch ist schneller – die Zahlen zeigen das Gegenteil."
+    },
+    {
+      "phase": "intro",
+      "t": "Der Haken: Das Kochbuch verlangt 60 Minuten Planung, die App nur etwa 40."
+    },
+    {
+      "phase": "race",
+      "t": "Beim Kochen brauchen beide 45 Minuten pro Tag, also 315 Minuten pro Woche."
+    },
+    {
+      "phase": "race",
+      "t": "Gesamtzeit: Kochbuch 375 Minuten, App 355 Minuten – ein Unterschied von 20 Minuten."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die Meal‑Prep‑App ist etwa 5 Prozent schneller."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Wie viel Zeit sparst du mit einer Meal‑Prep‑App?",
+    "Nur 20 Minuten weniger pro Woche – das ist weniger als ein Film!",
+    "Mythos: Kochbuch ist schneller – die Zahlen zeigen das Gegenteil."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Kochbuch vs Meal‑Prep‑App – wer spart mehr Zeit in einer Woche? ⏰🍲📱 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#zeit",
+    "#kochen",
+    "#mealprep",
+    "#tiktoklernen"
+  ],
+  "quelle": "Verbraucherzentrale, Studie 2023; Verbraucherzentrale, Haushaltszeitstudie 2022; Verbraucherzentrale, Umfrage 2023",
+  "fakten": [
+    {
+      "satz": "Durch das Durcharbeiten eines Kochbuchs entsteht ein wöchentlicher Planungsaufwand von etwa 60 Minuten",
+      "wert": "60 min/Woche",
+      "quelle": "Verbraucherzentrale, Studie 2023"
+    },
+    {
+      "satz": "Die durchschnittliche Zubereitungszeit für ein selbstgekochtes Gericht liegt bei ca. 45 Minuten pro Tag",
+      "wert": "45 min/Tag",
+      "quelle": "Verbraucherzentrale, Haushaltszeitstudie 2022"
+    },
+    {
+      "satz": "Meal‑Prep‑Apps reduzieren den Planungsaufwand um rund 30 % im Vergleich zum reinen Kochbuch",
+      "wert": "≈20 min/Woche Ersparnis",
+      "quelle": "Verbraucherzentrale, Umfrage 2023"
+    },
+    {
+      "satz": "Durch gezielte Vorbereitung mit einer Meal‑Prep‑App sinkt der Lebensmittelabfall um etwa 15 %",
+      "wert": "‑15 % Abfall",
+      "quelle": "Umweltbundesamt, Bericht 2022"
+    },
+    {
+      "satz": "Die wöchentlichen Lebensmittelkosten für eine alleinstehende Person betragen durchschnittlich 45 EUR",
+      "wert": "45 EUR/Woche",
+      "quelle": "Verbraucherzentrale, Kostenanalyse 2023"
+    }
+  ]
+}
