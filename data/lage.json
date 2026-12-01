@@ -1,12 +1,12 @@
 {
- "updated": 1796108232,
- "lagebild": "Der anhaltende Krieg zwischen Russland und der Ukraine mit fortlaufenden Angriffen und vielen Toten bleibt das wichtigste globale Ereignis.  \nDie von den USA und China angekündigten neuen Zölle, die auch die EU treffen, lassen die Preise für Verbraucher in Deutschland steigen.  \nDie Vernehmung von Nvidia‑Chef Huang vor dem US‑Kongress sorgt für Turbulenzen an den Technologie‑Aktien und belastet die deutsche Börse, was Lucas direkt betrifft.",
+ "updated": 1796122006,
+ "lagebild": "Der fünfte Kriegswinter in der Ukraine und die anhaltenden russischen Angriffe prägen weiterhin die weltpolitische Lage.  \nIn Rom diskutierten Kanzler Merz und seine Partner nur über den EU‑Haushalt, während die EU zusätzliche Mittel für die Ukraine bereitstellt.  \nDie Entscheidung des Seegerichtshofs, die Ölförderung vor den Falklandinseln zuzulassen, dürfte die internationalen Ölpreise und damit die Spritpreise sowie die Börsenkurse in Deutschland, die Lucas betreffen, beeinflussen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
+   "anzahl": 20,
    "heiss": 15,
    "meldungen": [
     {
@@ -48,57 +48,18 @@
    ]
   },
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 18,
-   "heiss": 14,
-   "meldungen": [
-    {
-     "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
-     "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
-     "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
-     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
-     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-     "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 25,
-   "heiss": 9,
+   "anzahl": 26,
+   "heiss": 10,
    "meldungen": [
+    {
+     "titel": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion",
+     "text": "Eine US-Richterin in Hawaii hat die Versteigerung von Regierungslizenzen für den Tiefseebergbau untersagt. Die USA wollten Abbaurechte für Manganknollen im Pazifik verkaufen. Zuletzt setzte US-Präsident Trump sich jedoch über ein Verbot hin",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
      "text": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
@@ -106,13 +67,7 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
-     "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
-     "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+     "titel": "US-Gericht stoppt Militärhinrichtung von Attentäter Hasan vorerst",
      "text": "US-Verteidigungsminister Hegseth wollte die Hinrichtung des Attentäters Hasan live übertragen - er hatte 2009 auf einem Militärstützpunkt 13 Menschen getötet. Jetzt hat ein Gericht den Vollzug der Todesstrafe vorerst gestoppt.",
      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
      "quelle": "tagesschau"
@@ -138,12 +93,63 @@
    ]
   },
   {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 16,
+   "heiss": 14,
+   "meldungen": [
+    {
+     "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
+     "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
+     "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+     "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
+     "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 26,
-   "heiss": 8,
+   "heiss": 6,
    "meldungen": [
+    {
+     "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
+     "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute kommt Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett",
+     "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
@@ -173,12 +179,6 @@
      "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
      "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "In Deutschland haben sich wieder mehr Menschen mit HIV angesteckt",
-     "text": "In Deutschland haben sich wieder mehr Menschen mit HIV angesteckt",
-     "url": "https://www.tagesschau.de/video/video-1693056.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,8 +186,8 @@
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 10,
-   "heiss": 9,
+   "anzahl": 8,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
@@ -220,9 +220,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
-     "text": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
-     "url": "https://www.tagesschau.de/video/video-1692296.html",
+     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
      "quelle": "tagesschau"
     }
    ]
@@ -276,8 +276,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 12,
-   "heiss": 4,
+   "anzahl": 10,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
@@ -313,96 +313,6 @@
      "titel": "Israel: Staatsanwältin im Netanjahu-Prozess vor Dilemma",
      "text": "Im Korruptionsprozess gegen Israels Premier Netanjahu haben die Richter empfohlen, den Vorwurf wegen Bestechlichkeit fallen zu lassen. Netanjahus Lager feiert das als Triumph - und die Staatsanwaltschaft steht massiv unter Zugzwang. Von J. ",
      "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-prozess-bestechungsvorwurf-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 9,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
-     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
-     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
-     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
-     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-     "text": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
-     "url": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 8,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
-     "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
-     "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
-     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
-     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "11KM-Podcast: Kräftemessen um neue Weltordnung",
-     "text": "Noch gelten die USA als Weltmacht Nummer eins. Aber China holt auf - wirtschaftlich, technologisch und militärisch. Und was macht Russland? Der Podcast 11KM über das Ringen um die neue Weltordnung und die möglichen Auswirkungen auf Europa.",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-neue-weltordnung-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -453,6 +363,135 @@
    ]
   },
   {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 7,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
+     "text": "Kim Jong Un ist nicht das erste Mal in China - erstmals ist der nordkoreanische Machthaber aber zu einem Staatsbesuch im Nachbarland. Dabei wird es wohl nicht nur um die Beziehung beider Länder gehen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
+     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+     "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "China: Der Fall Chen Jining und der Machtkampf in der KP",
+     "text": "2027 wird die Führung der Kommunistischen Partei (KP) neu gewählt. Da wirft der überraschende Sturz des Hoffnungsträgers Chen Jining viele Fragen auf. Bleibt jetzt alles beim Alten?",
+     "url": "https://www.dw.com/de/china-der-fall-chen-jining-und-der-machtkampf-in-der-kp/a-80066009?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 7,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
+     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mögliche Abkommen: Eignet sich Ruanda für Abschiebezentren?",
+     "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
+     "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
+     "text": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
+     "url": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Citroën-Fabrik wird zum Kunstmuseum: In Brüssel eröffnet das mit Spannung erwartete \"Kanal-Centre Pompidou\".",
+     "text": "Europas Kulturlandschaft bekommt Zuwachs: Auf dem Areal der einstigen Citroën-Fabrik in Brüssel öffnet das \"Kanal-Centre Pompidou\" seine Tore. Ein Museum, das auch Begegnungsstätte und Ideenschmiede sein will.",
+     "url": "https://www.dw.com/de/citroën-fabrik-wird-zum-kunstmuseum-in-brüssel-eröffnet-das-mit-spannung-erwartete-kanal-centre-pompidou/a-80075866?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 5,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "News kompakt: Macron warnt USA vor Eingriff in den Wahlkampf",
+     "text": "Frankreichs Präsident Macron fordert US-Präsident Trump auf, die Selbstbestimmung seines Landes zu respektieren. Kanadas Regierung ist mutmaßlich Ziel KI-gestützter Cyberangriffe geworden. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-macron-warnt-usa-vor-eingriff-in-den-wahlkampf/a-80102782?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
+     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
+     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Selbstreplizierende KI: Der Kühlschrank als Cyber-Risiko",
+     "text": "Anthropic-Forscher warnen: KI-Würmer könnten demnächst vernetzte Haushaltsgeräte angreifen und sich von dort aus selbst verbreiten. Wie verwundbar solche Systeme sind, zeigen Cyberangriffe auf französische Supermärkte.",
+     "url": "https://www.dw.com/de/selbstreplizierende-ki-der-kühlschrank-als-cyber-risiko/a-79658420?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Taiwan",
    "lat": 23.7,
    "lon": 121.0,
@@ -476,39 +515,6 @@
      "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
      "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
-     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
-     "text": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
-     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
-     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -542,6 +548,27 @@
      "text": "Die Internationale Walfangkommission hat in Australien über die weltweiten Bestände beraten. Auf ein großes Schutzgebiet konnten sich die Mitglieder nicht verständigen - dafür aber auf andere Maßnahmen. Von Jennifer Johnston.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/australien-walschutz-konferenz-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Kanada",
+   "lat": 56.1,
+   "lon": -106.3,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
+     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "News kompakt: Macron warnt USA vor Eingriff in den Wahlkampf",
+     "text": "Frankreichs Präsident Macron fordert US-Präsident Trump auf, die Selbstbestimmung seines Landes zu respektieren. Kanadas Regierung ist mutmaßlich Ziel KI-gestützter Cyberangriffe geworden. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-macron-warnt-usa-vor-eingriff-in-den-wahlkampf/a-80102782?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -651,6 +678,27 @@
    ]
   },
   {
+   "land": "Nordkorea",
+   "lat": 40.3,
+   "lon": 127.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
+     "text": "Kim Jong Un ist nicht das erste Mal in China - erstmals ist der nordkoreanische Machthaber aber zu einem Staatsbesuch im Nachbarland. Dabei wird es wohl nicht nur um die Beziehung beider Länder gehen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Polen",
    "lat": 52.1,
    "lon": 19.4,
@@ -667,27 +715,6 @@
      "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
      "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
      "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
-     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
-     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -735,6 +762,27 @@
    ]
   },
   {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
+     "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
+     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
@@ -754,47 +802,22 @@
      "quelle": "DW"
     }
    ]
-  },
-  {
-   "land": "Brasilien",
-   "lat": -14.2,
-   "lon": -51.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Gewalt gegen Frauen in Brasilien: Auf Streife gegen Femizide",
-     "text": "In Brasilien hat die Zahl der Frauenmorde vergangenes Jahr einen Höchststand erreicht. Eine Spezialeinheit der Polizei soll gefährdete Frauen schützen - unterwegs mit einer Patrouille in Rio de Janeiro. Von Xenia Böttcher.",
-     "url": "https://www.tagesschau.de/ausland/amerika/brasilien-gewalt-gegen-frauen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Nordkorea",
-   "lat": 40.3,
-   "lon": 127.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
-     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
-   "url": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+   "titel": "Sturm in Los Angeles - Behörden warnen vor schweren Überschwemmungen",
+   "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html",
    "quelle": "tagesschau"
   },
   {
    "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
    "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
+   "url": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -821,19 +844,14 @@
    "titel": "Parlamentswahl in Neuseeland: Regierungspartei und Labour nahezu gleichauf",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-102.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
-   "url": "https://www.tagesschau.de/korrespondenten",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 55519,
+   "wert": 56039,
    "einheit": "€",
-   "pct": 0.99,
+   "pct": 2.52,
    "verlauf": [
     54515,
     55034,
@@ -842,20 +860,20 @@
     54202,
     54847,
     54720,
-    55599
+    56255
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1556.57,
+   "wert": 1565.42,
    "einheit": "€",
-   "pct": 1.68
+   "pct": 2.65
   },
   {
    "name": "Solana",
-   "wert": 67.07,
+   "wert": 67.28,
    "einheit": "€",
-   "pct": 1.73
+   "pct": 2.5
   },
   {
    "name": "EUR/CHF",
