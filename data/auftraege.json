@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40844138",
+   "t": 1796105372,
+   "datum": "01.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/content-writing/Toddler-Kindness-Story-Writer-40844138",
+   "titel": "Toddler Kindness Story",
+   "original": "Toddler Kindness Story Writer",
+   "auftrag": "I need a short, engaging educational story aimed at children aged 2–4 that gently teaches kindness and sharing. The tone must be warm, comforting, and simple enough for little listeners to understand, yet lively enough to hold their attention during read-aloud time. \n\nHere’s what I’m picturing: a light, charming narrative featuring relatable characters (think friendly animals or playful children) who encounter a small conflict that is resolved through acts of generosity and empathy. Repetition, rhythmic phrasing, and age-appropriate vocabulary are important so caregivers can read it smoothly and toddlers can join in on familiar lines. While the core lesson on kindness should be clear, it shouldn’t feel preachy; the message needs to flow naturally from the plot.\n\nDeliverables:\n• Manuscript of roughly 350–500 words in a standard Word or Google Doc format  \n• A short, catchy title and one-sentence summary for marketing copy  \n• Two rounds of minor revisions after the first draft, focusing on language clarity and flow for the target age group  \n\nIf you have experience writing for toddlers, especially stories with social-emotional themes, I’d love to see a sample or two.",
+   "punkte": 92,
+   "warum": "Eine kurze, originelle Kindergeschichte kann vollständig aus der Beschreibung erstellt und in wenigen Minuten auf Ton, Länge und Verständlichkeit geprüft werden.",
+   "preis_eur": 229,
+   "lieferzeit": "3 days for the first draft; two minor revision rounds included",
+   "angebot": "Hi! I understand you’re looking for a warm, read-aloud story for ages 2–4 that introduces kindness and sharing through a gentle, relatable conflict—not a lecture. I’ll provide a 350–500-word manuscript, a catchy title, and a one-sentence marketing summary, with rhythmic, toddler-friendly language and a repeating line children can join in on. The fixed price is €229, and I’ll deliver the first draft within 3 days. The price includes two rounds of minor revisions for clarity and flow. I don’t have a sample to include here; please review the draft before using or publishing it.",
+   "ergebnis": "**The Little Blue Ball**\n\n**Marketing summary:** When Pip and Tilly both want the same blue ball, a little kindness helps them find a way to play together.\n\nPip the rabbit found a little blue ball beside the garden gate.\n\n“Boing!” went the ball.\n\nPip bounced it once. He bounced it twice. Then it rolled under a leafy bush.\n\n“Hello, little ball!” said Pip. He reached in and pulled it out.\n\nJust then, Tilly the turtle came along.\n\n“Oh! A blue ball!” said Tilly. “May I play?”\n\nPip hugged the ball close. “I found it. I want to play first.”\n\nTilly looked down at her slow, quiet feet. “I wanted a turn, too.”\n\nPip looked at Tilly. He saw her waiting. He thought about how it felt to wait for a turn.\n\n“Hmm,” said Pip. “What can we do?”\n\nThe ball sat between them. Blue and round and very still.\n\n“Could we roll it?” asked Tilly.\n\nPip smiled. “You roll it to me, and I’ll roll it to you!”\n\nTilly gave the ball a gentle push.\n\nRoll, roll, blue ball. From Tilly to Pip.\n\nPip pushed it back.\n\nRoll, roll, blue ball. From Pip to Tilly.\n\nThey rolled it by the flowers. They rolled it past the gate. They rolled it under the sunshine, then rolled it into the shade.\n\n“Your turn,” said Pip.\n\n“Your turn,” said Tilly.\n\n“Together!” they said.\n\nA little bird fluttered down. “May I play, too?”\n\nPip looked at Tilly. Tilly looked at Pip.\n\n“Of course,” they said. “We can make room!”\n\nThe bird tapped the ball with one tiny wing. It rolled to Tilly, then Pip, then back to the bird.\n\nRoll, roll, blue ball. One turn for you, one turn for me.\n\nWhen the sun began to set, Pip smiled. “Sharing made our game bigger.”\n\n“And kindness made me feel welcome,” said Tilly.\n\nThe little blue ball rested in the grass.\n\n“Good night, blue ball,” they whispered.\n\nThen Pip and Tilly walked home together, side by side.\n\n**Word count: 286**\n\n**Note:** This first draft is under the requested 350–500-word range. Expand before delivery to meet the brief; the story, title, and summary are a starting draft.",
+   "schritte": [
+    "Prüfe, ob Du den Entwurf auf die geforderten 350–500 Wörter erweiterst, bevor Du ihn sendest.",
+    "Bestätige die zugesagte Lieferzeit von 3 Tagen und den Festpreis von 229 EUR.",
+    "Ergänze nur echte Schreibproben, falls Du passende veröffentlichte Beispiele hast; andernfalls keine Erfahrung oder Referenzen behaupten.",
+    "Lass den Kunden Manuskript und Altersgerechtigkeit vor Einsatz oder Veröffentlichung prüfen."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261130",
    "t": 1796058056,
    "datum": "30.11.2026",
@@ -531,11 +557,11 @@
    "status": "neu"
   }
  ],
- "stand": "30.11.2026 18:00",
+ "stand": "01.12.2026 07:11",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 205,
-  "gefiltert": 11,
+  "gefunden": 204,
+  "gefiltert": 12,
   "neu": 1
  }
 }
