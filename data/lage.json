@@ -1,14 +1,26 @@
 {
- "updated": 1796073496,
- "lagebild": "Der Krieg in der Ukraine bleibt das drängendste globale Ereignis, mit anhaltenden Kämpfen und hohen Verlusten auf beiden Seiten. Die von den USA angekündigten neuen Zölle gegen die EU und China erhöhen den wirtschaftlichen Druck und treiben die Preise in Deutschland nach oben. Zudem sorgen Differenzen beim EU‑Haushalt, die Kanzler Merz in Rom ansprach, für Unsicherheit an den Finanzmärkten, was die Börse in Deutschland belastet.",
+ "updated": 1796108232,
+ "lagebild": "Der anhaltende Krieg zwischen Russland und der Ukraine mit fortlaufenden Angriffen und vielen Toten bleibt das wichtigste globale Ereignis.  \nDie von den USA und China angekündigten neuen Zölle, die auch die EU treffen, lassen die Preise für Verbraucher in Deutschland steigen.  \nDie Vernehmung von Nvidia‑Chef Huang vor dem US‑Kongress sorgt für Turbulenzen an den Technologie‑Aktien und belastet die deutsche Börse, was Lucas direkt betrifft.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 20,
+   "anzahl": 21,
    "heiss": 15,
    "meldungen": [
+    {
+     "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
+     "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
+     "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
      "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
@@ -32,18 +44,6 @@
      "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
      "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
-     "text": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Brücken-Krieg: Gefahr für Kiew, Probleme für Russlands Logistik",
-     "text": "Kiew, Saporischschja, Odessa - immer wieder greift Russland ukrainische Brücken an. Im Gegenzug schießt die Ukraine vermehrt zurück - auch auf die Krim-Brücke. Dabei geht es beiden Seiten nicht immer nur um militärische Ziele. Von R. Barth.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-bruecken-krieg-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -52,18 +52,18 @@
    "lat": 49.0,
    "lon": 31.3,
    "anzahl": 18,
-   "heiss": 13,
+   "heiss": 14,
    "meldungen": [
+    {
+     "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
+     "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
+     "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
      "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
-     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -73,9 +73,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -93,10 +93,55 @@
    ]
   },
   {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 25,
+   "heiss": 9,
+   "meldungen": [
+    {
+     "titel": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+     "text": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
+     "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+     "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+     "text": "US-Verteidigungsminister Hegseth wollte die Hinrichtung des Attentäters Hasan live übertragen - er hatte 2009 auf einem Militärstützpunkt 13 Menschen getötet. Jetzt hat ein Gericht den Vollzug der Todesstrafe vorerst gestoppt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "New York feiert 100. Thanksgiving-Parade nach",
+     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
+     "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
+     "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 25,
+   "anzahl": 26,
    "heiss": 8,
    "meldungen": [
     {
@@ -109,12 +154,6 @@
      "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
      "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -134,50 +173,11 @@
      "text": "Wohin mit abgelehnten Asylbewerbern, die nicht in ihre Herkunftsländer abgeschoben werden können? Nach Plänen Deutschlands und anderer EU-Länder könnten sie bald nach Ruanda gebracht werden. Menschenrechtler warnen. Von Karin Bensch.",
      "url": "https://www.tagesschau.de/ausland/afrika/ruanda-abschiebezentrum-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 22,
-   "heiss": 8,
-   "meldungen": [
-    {
-     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-     "quelle": "tagesschau"
     },
     {
-     "titel": "New York feiert 100. Thanksgiving-Parade nach",
-     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
-     "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
-     "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wetterchaos an Thanksgiving in USA befürchtet",
-     "text": "Extreme Springflut und Überschwemmungen in Kalifornien - Sturmwarnung und viel Regen an der Ostküste. Pünktlich zu Thanksgiving könnte das Wetter die Reise- und Feiertagspläne vieler US-Amerikaner durcheinander bringen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/sturm-usa-152.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
-     "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Umstrittener Abschiebefall: Salvadorianer Abrego García hat USA verlassen",
-     "text": "2025 war der Salvadorianer Abrego Garcia aus den USA abgeschoben worden - rechtswidrig. Er landete in einem berüchtigten Gefängnis und wurde so zum Symbol für Trumps umstrittene Politik. Nun eine neue Wendung: Abrego Garcia ist in Spanien.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-abschiebepolitik-trump-garcia-100.html",
+     "titel": "In Deutschland haben sich wieder mehr Menschen mit HIV angesteckt",
+     "text": "In Deutschland haben sich wieder mehr Menschen mit HIV angesteckt",
+     "url": "https://www.tagesschau.de/video/video-1693056.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,15 +186,9 @@
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 12,
+   "anzahl": 10,
    "heiss": 9,
    "meldungen": [
-    {
-     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
-     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
      "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
@@ -223,6 +217,12 @@
      "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
      "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
+     "text": "Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet",
+     "url": "https://www.tagesschau.de/video/video-1692296.html",
      "quelle": "tagesschau"
     }
    ]
@@ -276,7 +276,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 13,
+   "anzahl": 12,
    "heiss": 4,
    "meldungen": [
     {
@@ -325,12 +325,6 @@
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
-     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
      "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
@@ -355,6 +349,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
      "text": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
      "url": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf",
@@ -363,57 +363,18 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 7,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-     "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Westjordanland: Israelische Politiker sprechen von \"jüdischem Terror\"",
-     "text": "Die Gewalt radikaler Siedler gegen Palästinenser im Westjordanland hat massiv zugenommen. In Israel ist der Begriff \"jüdischer Terror\" kein Tabu mehr. Doch in der Regierung tobt ein Richtungsstreit. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-gewalt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel billigt erstmals Stationierung einer internationalen Friedenstruppe im Gazastreifen",
-     "text": "Israel billigt erstmals Stationierung einer internationalen Friedenstruppe im Gazastreifen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692854.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
-     "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
-     "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
-     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
-     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 7,
+   "anzahl": 8,
    "heiss": 2,
    "meldungen": [
+    {
+     "titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+     "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "USA kündigen neue Zölle an - auch gegen EU und China",
      "text": "Die USA haben neue Sonderzölle gegen die EU und weitere Handelspartner angekündigt. Für betroffene EU-Produkte ist ein Zollsatz von 15 Prozent vorgesehen, auf chinesische Waren soll eine Abgabe von 20 Prozent fällig werden.",
@@ -443,11 +404,50 @@
      "text": "Noch gelten die USA als Weltmacht Nummer eins. Aber China holt auf - wirtschaftlich, technologisch und militärisch. Und was macht Russland? Der Podcast 11KM über das Ringen um die neue Weltordnung und die möglichen Auswirkungen auf Europa.",
      "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-neue-weltordnung-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 6,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "China: Der Fall Chen Jining und der Machtkampf in der KP",
-     "text": "2027 wird die Führung der Kommunistischen Partei (KP) neu gewählt. Da wirft der überraschende Sturz des Hoffnungsträgers Chen Jining viele Fragen auf. Bleibt jetzt alles beim Alten?",
-     "url": "https://www.dw.com/de/china-der-fall-chen-jining-und-der-machtkampf-in-der-kp/a-80066009?maca=de-rss-de-all-1119-rdf",
+     "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
+     "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Westjordanland: Israelische Politiker sprechen von \"jüdischem Terror\"",
+     "text": "Die Gewalt radikaler Siedler gegen Palästinenser im Westjordanland hat massiv zugenommen. In Israel ist der Begriff \"jüdischer Terror\" kein Tabu mehr. Doch in der Regierung tobt ein Richtungsstreit. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-gewalt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
+     "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
+     "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
+     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
+     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -567,39 +567,6 @@
    ]
   },
   {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 4,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
-     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-     "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-     "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
-     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
-     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
@@ -684,21 +651,6 @@
    ]
   },
   {
-   "land": "Niederlande",
-   "lat": 52.1,
-   "lon": 5.3,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
-     "text": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
-     "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Polen",
    "lat": 52.1,
    "lon": 19.4,
@@ -720,22 +672,22 @@
    ]
   },
   {
-   "land": "Griechenland",
-   "lat": 39.1,
-   "lon": 21.8,
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
    "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-     "text": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
-     "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+     "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
+     "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Vo",
+     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Parthenon-Puzzle gelöst? So sah der Ostgiebel des antiken Meisterwerks wohl aus",
-     "text": "Die Geburt der Göttin Athena über dem Parthenon-Eingang gilt als Meisterwerk der Antike. Ein deutsches Forschungsteam konnte sämtliche Fragmente nun zusammensetzen. Das spektakuläre Ergebnis zeigt eine Frankfurter Schau.",
-     "url": "https://www.dw.com/de/parthenon-puzzle-gelöst-so-sah-der-ostgiebel-des-antiken-meisterwerks-wohl-aus/a-79966471?maca=de-rss-de-all-1119-rdf",
+     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
+     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -802,9 +754,44 @@
      "quelle": "DW"
     }
    ]
+  },
+  {
+   "land": "Brasilien",
+   "lat": -14.2,
+   "lon": -51.9,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Gewalt gegen Frauen in Brasilien: Auf Streife gegen Femizide",
+     "text": "In Brasilien hat die Zahl der Frauenmorde vergangenes Jahr einen Höchststand erreicht. Eine Spezialeinheit der Polizei soll gefährdete Frauen schützen - unterwegs mit einer Patrouille in Rio de Janeiro. Von Xenia Böttcher.",
+     "url": "https://www.tagesschau.de/ausland/amerika/brasilien-gewalt-gegen-frauen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Nordkorea",
+   "lat": 40.3,
+   "lon": 127.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
+   "url": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
    "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
@@ -839,41 +826,36 @@
    "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
    "url": "https://www.tagesschau.de/korrespondenten",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "tagesschau 20:00 Uhr",
-   "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692860.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 53940,
+   "wert": 55519,
    "einheit": "€",
-   "pct": -1.45,
+   "pct": 0.99,
    "verlauf": [
-    56132,
     54515,
     55034,
     55161,
     54705,
     54202,
     54847,
-    53677
+    54720,
+    55599
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1504.87,
+   "wert": 1556.57,
    "einheit": "€",
-   "pct": -0.46
+   "pct": 1.68
   },
   {
    "name": "Solana",
-   "wert": 65.23,
+   "wert": 67.07,
    "einheit": "€",
-   "pct": 0.09
+   "pct": 1.73
   },
   {
    "name": "EUR/CHF",
