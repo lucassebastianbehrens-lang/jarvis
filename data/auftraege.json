@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40845694",
+   "t": 1796169468,
+   "datum": "02.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/content-writing/Soothing-Toddler-Bedtime-Story",
+   "titel": "Sanfte Gute-Nacht-Geschichte",
+   "original": "Soothing Toddler Bedtime Story",
+   "auftrag": "I’m looking for a children’s author to craft a gentle bedtime story for little ones aged 0–3. The manuscript should use very simple language, soft repetition, and a peaceful rhythm that guides listeners toward a calm, sleepy mood by the final page.  \n\nPlease deliver:  \n• A stand-alone story of roughly 250–350 words (short enough for a single nightly read).  \n• Clear page-break cues so an illustrator can match the pacing.  \n• A Word or Google Docs file, free of spelling or grammar issues.  \n\nSoft animal or nature imagery is welcome, but keep the plot, vocabulary, and sentence structure age-appropriate for toddlers who are just beginning to recognise words and sounds. Rhyming or gentle alliteration is fine as long as it supports the soothing tone.  \n\nOnce I receive the draft, I’ll review for voice and flow; one revision round is included in the scope. If you have previous samples of toddler bedtime stories, feel free to share a link so I can gauge fit.",
+   "punkte": 68,
+   "warum": "Eine kurze, eigenständig erstellbare Gute-Nacht-Geschichte ist digital lieferbar und in 15 Minuten prüfbar, allerdings ist ein englisches Manuskript verlangt.",
+   "preis_eur": 229,
+   "lieferzeit": "2 Tage",
+   "angebot": "Hello! I understand you’re looking for a short, gentle bedtime story for children aged 0–3, with simple language, soothing repetition, and clear pacing cues for an illustrator. I’ll prepare an original, stand-alone manuscript of roughly 250–350 words, formatted so you can copy it into Word or Google Docs. I’ll deliver it within 2 days for the fixed price of 229 EUR, including one revision round after your review. Please review the draft for voice and flow before using it. I don’t have a sample link to share.",
+   "ergebnis": "**The Little Moon’s Goodnight**\n\n[PAGE 1]\n\nThe little moon rose over the hill.\nUp, up, up it went.\n\nBelow, a small rabbit sat in the soft grass.\n“Goodnight, hill,” said Rabbit.\n“Goodnight, grass.”\n\nThe grass swayed gently.\nSway, sway, sway.\n\n[PAGE 2]\n\nRabbit saw a tiny bird in a nest.\n“Goodnight, little bird.”\n\nThe bird tucked its head beneath one wing.\n“Goodnight, Rabbit,” it chirped.\n\nThe leaves whispered in the trees.\nHush, hush, hush.\n\n[PAGE 3]\n\nA sleepy fox curled up by a log.\n“Goodnight, Fox,” said Rabbit.\n\nFox closed one eye.\nThen the other.\n“Goodnight, Rabbit.”\n\nThe cool night breeze drifted by.\nSoft, soft, soft.\n\n[PAGE 4]\n\nRabbit found a warm, quiet burrow.\nIn went one paw.\nIn went two paws.\nThen Rabbit snuggled down.\n\n“Goodnight, moon,” whispered Rabbit.\n\nThe moon shone softly through the leaves.\n“Goodnight, little Rabbit.”\n\n[PAGE 5]\n\nThe hill was quiet.\nThe grass was still.\nThe bird was sleeping.\nThe fox was sleeping.\n\nAnd Rabbit was sleepy too.\n\nThe moon watched over the hill.\nThe stars blinked slow and bright.\n\nHush, hush, hush.\nGoodnight, little ones.\n\nSleep tight.",
+   "schritte": [
+    "Prüfe, ob du die Geschichte als Word- oder Google-Docs-Datei formatieren und bereitstellen kannst.",
+    "Zähle die Wörter und passe den Umfang bei Bedarf auf 250–350 Wörter an.",
+    "Lies den Text auf altersgerechte Sprache, ruhigen Rhythmus und korrekte Zeichensetzung gegen.",
+    "Sende den Entwurf zur Prüfung; berücksichtige danach die eine enthaltene Überarbeitungsrunde."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40844138",
    "t": 1796105372,
    "datum": "01.12.2026",
@@ -557,10 +583,10 @@
    "status": "neu"
   }
  ],
- "stand": "01.12.2026 07:11",
+ "stand": "02.12.2026 00:57",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 204,
+  "gefunden": 214,
   "gefiltert": 12,
   "neu": 1
  }
