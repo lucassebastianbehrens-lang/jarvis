@@ -1,59 +1,38 @@
 {
- "updated": 1796122006,
- "lagebild": "Der fünfte Kriegswinter in der Ukraine und die anhaltenden russischen Angriffe prägen weiterhin die weltpolitische Lage.  \nIn Rom diskutierten Kanzler Merz und seine Partner nur über den EU‑Haushalt, während die EU zusätzliche Mittel für die Ukraine bereitstellt.  \nDie Entscheidung des Seegerichtshofs, die Ölförderung vor den Falklandinseln zuzulassen, dürfte die internationalen Ölpreise und damit die Spritpreise sowie die Börsenkurse in Deutschland, die Lucas betreffen, beeinflussen.",
+ "updated": 1796190705,
+ "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste globale Thema, mit massiven Angriffen und bereits dem fünften Kriegswinter. In den USA hat der Tod der Börsenlegende Warren Buffett weltweit die Finanzmärkte erschüttert. Für Lucas in Deutschland betrifft das unmittelbar die Börse.",
  "orte": [
-  {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 20,
-   "heiss": 15,
-   "meldungen": [
-    {
-     "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
-     "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
-     "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
-     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
-     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-     "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-     "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 26,
-   "heiss": 10,
+   "anzahl": 25,
+   "heiss": 11,
    "meldungen": [
+    {
+     "titel": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
+     "text": "Der US-Investor und frühere Firmenchef Warren Buffett ist nach Angaben seiner Beteiligungsgesellschaft Berkshire Hathaway tot. Einer entsprechenden Mitteilung vom Dienstag zufolge starb Buffett im Alter von 96 Jahren.",
+     "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA: Heftiges Unwetter zieht über Süden Kaliforniens",
+     "text": "Ein gewaltiger Sturm hat den Süden Kaliforniens mit sintflutartigen Regenfällen überzogen. Laut örtlichem Wetterdienst sind in mehreren Teilen des US-Bundesstaates bereits bis zu 200 Liter Regen pro Quadratmeter gefallen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Demokraten wählen Schumer zum Mehrheitsführer im Senat",
+     "text": "Der Minderheitsführer im US-Senat soll nach dem Sieg der Demokraten bei den Zwischenwahlen Mehrheitsführer werden: Die Partei wählte Senator Schumer für den Posten. Es ist auch ein Sieg der moderaten gegen die linken Kräfte.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kampfabstimmung um Demokraten-Führung im US-Senat",
+     "text": "Wer führt künftig die Demokraten im US-Senat? Jahrzehntelang wurde diese Frage parteiintern meist geräuschlos entschieden. Dieses Mal gibt es eine Kampfabstimmung. Dabei geht es auch um den künftigen Kurs der Partei. Von Nina Barth.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-demokraten-senat-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion",
      "text": "Eine US-Richterin in Hawaii hat die Versteigerung von Regierungslizenzen für den Tiefseebergbau untersagt. Die USA wollten Abbaurechte für Manganknollen im Pazifik verkaufen. Zuletzt setzte US-Präsident Trump sich jedoch über ein Verbot hin",
@@ -65,50 +44,32 @@
      "text": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
      "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Gericht stoppt Militärhinrichtung von Attentäter Hasan vorerst",
-     "text": "US-Verteidigungsminister Hegseth wollte die Hinrichtung des Attentäters Hasan live übertragen - er hatte 2009 auf einem Militärstützpunkt 13 Menschen getötet. Jetzt hat ein Gericht den Vollzug der Todesstrafe vorerst gestoppt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "New York feiert 100. Thanksgiving-Parade nach",
-     "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
-     "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
-     "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 16,
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 19,
    "heiss": 14,
    "meldungen": [
     {
-     "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
-     "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
-     "url": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
+     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "titel": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität",
+     "text": "Mit dem Einmarsch auf der Krim 2014 begann die Verschleppung Tausender ukrainischer Kinder nach Russland. Nun entschied das Europäische Menschenrechtsgericht im Fall von zehn Kindern: Russland hat Menschenrechtsverletzungen begangen. Von M.",
+     "url": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
+     "text": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
      "quelle": "tagesschau"
     },
     {
@@ -128,11 +89,50 @@
      "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 18,
+   "heiss": 14,
+   "meldungen": [
+    {
+     "titel": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
+     "text": "Immer mehr ukrainische Soldaten lassen ihre Spermien einfrieren - für den Fall, dass sie an der Front sterben sollten. Doch die Entscheidung für eine Schwangerschaft kommt mit Risiken, vor allem für das Kind. Von Florian Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-     "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität",
+     "text": "Mit dem Einmarsch auf der Krim 2014 begann die Verschleppung Tausender ukrainischer Kinder nach Russland. Nun entschied das Europäische Menschenrechtsgericht im Fall von zehn Kindern: Russland hat Menschenrechtsverletzungen begangen. Von M.",
+     "url": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
+     "text": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+     "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+     "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,12 +141,12 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 26,
+   "anzahl": 25,
    "heiss": 6,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
-     "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute kommt Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett",
+     "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht ko",
      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
      "quelle": "tagesschau"
     },
@@ -157,15 +157,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Deutschland baut künftig ukrainische Drohnen",
      "text": "Bereits im April hatten Deutschland und die Ukraine vereinbart, militärisch enger zusammenzuarbeiten - etwa beim Drohnenbau. Verteidigungsminister Pistorius wurde nun konkreter. Mit Blick auf mögliche russische Angriffspläne im All mahnte e",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
+     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
+     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -183,12 +183,108 @@
    ]
   },
   {
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 10,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA melden Zerstörung von iranischer Seedrohne",
+     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Militär beschießt Frachter im Golf von Oman",
+     "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
+     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
+     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
+     "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-saengerin-peitschenhiebe-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 10,
+   "heiss": 5,
+   "meldungen": [
+    {
+     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
+     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
+     "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
+     "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
+     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
+     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
+     "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 8,
-   "heiss": 7,
+   "anzahl": 7,
+   "heiss": 6,
    "meldungen": [
+    {
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
      "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
@@ -214,106 +310,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-     "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
-     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 10,
-   "heiss": 6,
-   "meldungen": [
-    {
-     "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-     "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA melden Zerstörung von iranischer Seedrohne",
-     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
-     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
-     "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-saengerin-peitschenhiebe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Militär beschießt Frachter im Golf von Oman",
-     "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
-     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 10,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
-     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-     "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Westjordanland: Israelische Politiker sprechen von \"jüdischem Terror\"",
-     "text": "Die Gewalt radikaler Siedler gegen Palästinenser im Westjordanland hat massiv zugenommen. In Israel ist der Begriff \"jüdischer Terror\" kein Tabu mehr. Doch in der Regierung tobt ein Richtungsstreit. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-gewalt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Staatsanwältin im Netanjahu-Prozess vor Dilemma",
-     "text": "Im Korruptionsprozess gegen Israels Premier Netanjahu haben die Richter empfohlen, den Vorwurf wegen Bestechlichkeit fallen zu lassen. Netanjahus Lager feiert das als Triumph - und die Staatsanwaltschaft steht massiv unter Zugzwang. Von J. ",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-prozess-bestechungsvorwurf-100.html",
-     "quelle": "tagesschau"
+     "titel": "Konservative und Ultrarechte gewinnen Wahl in Spanien",
+     "text": "In Spanien hat das rechte Lager aus der konservativen PP und der ultrarechten Vox-Partei die vorgezogene Parlamentswahl klar gewonnen. Die Ära des sozialistischen Regierungschefs Pedro Sánchez ist zu Ende.",
+     "url": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -321,9 +321,15 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 6,
-   "heiss": 3,
+   "anzahl": 8,
+   "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
+     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
+     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
      "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
@@ -343,21 +349,15 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
+     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
+     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
      "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
      "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
      "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
-     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
-     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -366,12 +366,18 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 7,
+   "anzahl": 9,
    "heiss": 2,
    "meldungen": [
     {
+     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
-     "text": "Kim Jong Un ist nicht das erste Mal in China - erstmals ist der nordkoreanische Machthaber aber zu einem Staatsbesuch im Nachbarland. Dabei wird es wohl nicht nur um die Beziehung beider Länder gehen.",
+     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
      "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
      "quelle": "tagesschau"
     },
@@ -394,16 +400,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
-     "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
-     "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
+     "titel": "Anhörung im US-Kongress: Nvidia-Chef Huang bestreitet Weitergabe von Firmendaten nach China",
+     "text": "Anhörung im US-Kongress: Nvidia-Chef Huang bestreitet Weitergabe von Firmendaten nach China",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1693602.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "China: Der Fall Chen Jining und der Machtkampf in der KP",
-     "text": "2027 wird die Führung der Kommunistischen Partei (KP) neu gewählt. Da wirft der überraschende Sturz des Hoffnungsträgers Chen Jining viele Fragen auf. Bleibt jetzt alles beim Alten?",
-     "url": "https://www.dw.com/de/china-der-fall-chen-jining-und-der-machtkampf-in-der-kp/a-80066009?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -412,7 +412,7 @@
    "lat": 50.8,
    "lon": 4.4,
    "anzahl": 7,
-   "heiss": 2,
+   "heiss": 1,
    "meldungen": [
     {
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
@@ -433,21 +433,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
-     "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+     "titel": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
+     "text": "Brüssel hat ein unbeliebtes Gesetz rückgängig gemacht: Händler, die Waren in der EU versenden, brauchen nicht mehr in jedem Land einen Bevollmächtigten, der die Entsorgung der Verpackungen überwacht. Das gilt nur noch für Großhändler. Von S",
+     "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-     "text": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
-     "url": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     },
     {
      "titel": "Citroën-Fabrik wird zum Kunstmuseum: In Brüssel eröffnet das mit Spannung erwartete \"Kanal-Centre Pompidou\".",
      "text": "Europas Kulturlandschaft bekommt Zuwachs: Auf dem Areal der einstigen Citroën-Fabrik in Brüssel öffnet das \"Kanal-Centre Pompidou\" seine Tore. Ein Museum, das auch Begegnungsstätte und Ideenschmiede sein will.",
      "url": "https://www.dw.com/de/citroën-fabrik-wird-zum-kunstmuseum-in-brüssel-eröffnet-das-mit-spannung-erwartete-kanal-centre-pompidou/a-80075866?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -456,8 +456,8 @@
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 5,
-   "heiss": 3,
+   "anzahl": 4,
+   "heiss": 2,
    "meldungen": [
     {
      "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
@@ -482,12 +482,6 @@
      "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
      "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Selbstreplizierende KI: Der Kühlschrank als Cyber-Risiko",
-     "text": "Anthropic-Forscher warnen: KI-Würmer könnten demnächst vernetzte Haushaltsgeräte angreifen und sich von dort aus selbst verbreiten. Wie verwundbar solche Systeme sind, zeigen Cyberangriffe auf französische Supermärkte.",
-     "url": "https://www.dw.com/de/selbstreplizierende-ki-der-kühlschrank-als-cyber-risiko/a-79658420?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -495,7 +489,7 @@
    "land": "Taiwan",
    "lat": 23.7,
    "lon": 121.0,
-   "anzahl": 3,
+   "anzahl": 2,
    "heiss": 2,
    "meldungen": [
     {
@@ -508,12 +502,6 @@
      "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
      "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
      "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
-     "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
-     "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -573,6 +561,39 @@
    ]
   },
   {
+   "land": "Nordkorea",
+   "lat": 40.3,
+   "lon": 127.5,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
+     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in China",
+     "text": "Es war nicht das erste Mal, dass der nordkoreanische Machthaber Kim Jong Un in Peking empfangen wurde. Mit der Einstufung als Staatsbesuch will China die Verbundenheit beider Staaten diesmal aber besonders herausstellen.",
+     "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -615,38 +636,23 @@
    ]
   },
   {
-   "land": "Ägypten",
-   "lat": 26.8,
-   "lon": 30.8,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Ägypten: Mindestens 30 Tote bei Großbrand auf Autobahn in Gizeh",
-     "text": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
-     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Journalisten in Ägypten: Verbote, Drohungen und Gefängnisstrafen",
-     "text": "Journalisten in Ägypten sind enormem Druck ausgesetzt - teilweise werden ganze Redaktionen verhaftet. Mutige Journalisten versuchen dennoch weiterzumachen. Sie hoffen auf Solidarität aus dem Ausland. Von M. Behrendt.",
-     "url": "https://www.tagesschau.de/ausland/afrika/pressefreiheit-aegypten-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
-   "anzahl": 3,
+   "anzahl": 4,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
+     "titel": "Britischer Schauspieler und Oscar-Preisträger Michael Caine gestorben",
+     "text": "Er spielte in \"Hannah und ihre Schwestern\", \"Gottes Werk & Teufels Beitrag\" und in der \"Dark Knight\"-Trilogie - zweimal gewann er den Oscar. Nun ist der britische Schauspieler Michael Caine im Alter von 93 Jahren gestorben.",
+     "url": "https://www.tagesschau.de/kultur/michael-caine-oscarpreistraeger-tot-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
@@ -663,6 +669,36 @@
    ]
   },
   {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
+     "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
+     "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ägypten",
+   "lat": 26.8,
+   "lon": 30.8,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Ägypten: Mindestens 30 Tote bei Großbrand auf Autobahn in Gizeh",
+     "text": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
+     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Südafrika",
    "lat": -30.6,
    "lon": 22.9,
@@ -673,27 +709,6 @@
      "titel": "Südafrikas vermeidbare Wasserkrise",
      "text": "Marode Leitungen, zu hoher Verbrauch, geringe Investitionen: Die Wasserkrise in Südafrika gilt als weitgehend hausgemacht. Weil sich die Lage verschlimmert hat, reagieren die Behörden mit strengeren Regeln. Von Stephan Ueberbach.",
      "url": "https://www.tagesschau.de/ausland/afrika/wassermangel-suedafrika-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Nordkorea",
-   "lat": 40.3,
-   "lon": 127.5,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
-     "text": "Kim Jong Un ist nicht das erste Mal in China - erstmals ist der nordkoreanische Machthaber aber zu einem Staatsbesuch im Nachbarland. Dabei wird es wohl nicht nur um die Beziehung beider Länder gehen.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
-     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -720,69 +735,6 @@
    ]
   },
   {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-     "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
-     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
-     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Japan",
-   "lat": 36.2,
-   "lon": 138.3,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Südkorea meldet russische Militärflugzeuge vor seiner Küste",
-     "text": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
-     "url": "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
-     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
-     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-     "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
-     "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
@@ -802,17 +754,53 @@
      "quelle": "DW"
     }
    ]
+  },
+  {
+   "land": "Griechenland",
+   "lat": 39.1,
+   "lon": 21.8,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Parthenon-Puzzle gelöst? So sah der Ostgiebel des antiken Meisterwerks wohl aus",
+     "text": "Die Geburt der Göttin Athena über dem Parthenon-Eingang gilt als Meisterwerk der Antike. Ein deutsches Forschungsteam konnte sämtliche Fragmente nun zusammensetzen. Das spektakuläre Ergebnis zeigt eine Frankfurter Schau.",
+     "url": "https://www.dw.com/de/parthenon-puzzle-gelöst-so-sah-der-ostgiebel-des-antiken-meisterwerks-wohl-aus/a-79966471?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Fünf EU-Staaten planen erstes Abschiebezentrum in Afrika für 2027",
+     "text": "Griechenland treibt mit vier weiteren EU-Ländern Pläne voran, Rückführungszentren außerhalb der EU einzurichten. Mit dabei ist auch Deutschland. Es soll bereits eine Zusage eines afrikanischen Partnerlandes geben.",
+     "url": "https://www.dw.com/de/fünf-eu-staaten-planen-erstes-abschiebezentrum-in-afrika-für-2027/a-79483094?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
+     "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Sturm in Los Angeles - Behörden warnen vor schweren Überschwemmungen",
-   "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html",
+   "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
+   "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
-   "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
+   "titel": "Sturm in Los Angeles - Behörden warnen vor schweren Überschwemmungen",
+   "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -849,55 +837,55 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 56039,
+   "wert": 55128,
    "einheit": "€",
-   "pct": 2.52,
+   "pct": -0.78,
    "verlauf": [
-    54515,
     55034,
     55161,
     54705,
     54202,
     54847,
     54720,
-    56255
+    54922,
+    55120
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1565.42,
+   "wert": 1536.27,
    "einheit": "€",
-   "pct": 2.65
+   "pct": -1.51
   },
   {
    "name": "Solana",
-   "wert": 67.28,
+   "wert": 66.67,
    "einheit": "€",
-   "pct": 2.5
+   "pct": -1.1
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9153,
+   "wert": 0.9193,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.44
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.8349,
+   "wert": 0.83543,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.06
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0894,
+   "wert": 1.0907,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.12
   }
  ],
  "fx": {
-  "CHF": 0.9153,
-  "GBP": 0.8349,
-  "USD": 1.0894
+  "CHF": 0.9193,
+  "GBP": 0.83543,
+  "USD": 1.0907
  },
  "fehler": []
 }
