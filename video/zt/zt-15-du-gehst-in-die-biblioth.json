@@ -1,0 +1,66 @@
+{
+ "id": "zt-15-du-gehst-in-die-biblioth",
+ "series": "Stell dir vor",
+ "episode": 15,
+ "title": "Das passende Kapitel",
+ "caption": "Stell dir vor, jedes ausgeliehene Buch enthält das Kapitel, das du gerade denkst. Was würdest du ausleihen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#bibliothek",
+  "#alltag",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du gehst in die Bibliothek und jedes Buch, das du ausleihst, hat genau das Kapitel, das du gerade im Kopf hast.",
+ "scenes": [
+  {
+   "bg": "schule",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 27,
+   "zahl_label": "Kapitel",
+   "text": "Stell dir vor, du greifst nach einem Buch und die Überschrift lautet genau das Kapitel, das du gerade im Kopf hast – Kapitel 27.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schule",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Du blätterst weiter, jedes Buch scheint deine Gedanken zu lesen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schule",
+   "pose": "denken",
+   "prop": "keins",
+   "zahl": 53,
+   "zahl_label": "Kapitel",
+   "text": "Im zweiten Regal findest du Kapitel 53, das du erst heute überlegt hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schule",
+   "pose": "schock",
+   "prop": "handy",
+   "text": "Plötzlich vibriert dein Handy: ein neuer Hinweis, das nächste Buch wartet.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schule",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 112,
+   "zahl_label": "Kapitel",
+   "pause": 1.0,
+   "text": "Dann erscheint Kapitel 112 – das ist das Ende deiner Geschichte, das du dir gerade ausgedacht hast."
+  },
+  {
+   "bg": "schule",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und du? Kann dir das auch passieren? Wie würde dein Leben dann aussehen?",
+   "pause": 0.0
+  }
+ ]
+}
