@@ -1,15 +1,35 @@
 {
  "v2": 1,
- "updated": 1796146494,
- "fazit": "Mit diesen sechs Tools kann Lucas seine Jarvis‑Apps, TikTok‑Videos und Geschäftsprozesse effizienter, automatisiert und datengetrieben gestalten.",
- "web": "**TikTok‑Viral & neue kostenlose KI‑Tools (letzte 7 Tage)**  \n\n| # | Tool / Agent | Was es kann (1 Satz) | Link |\n|---|--------------|----------------------|------|\n| 1 | **Virlo – ChatGPT‑Plugin** | Holt in Echtzeit TikTok‑Trends, analysiert virale Videos & erstellt sofort umsetzbare Hook‑ und Sound‑Vorschläge. | https://virlo.ai/chatgpt【3†L4-L11】【3†L18-L22】 |\n| 2 | **AI Emma (TikTok‑Avatar)** | Hyperrealistischer KI‑Avatar, den Nutzer per Selfie erstellen und in Chats/Stories einsetzen können – derzeit ein viraler Trend auf TikTok. | https://www.buzzfeed.com/beccamonaghan/tiktok-ai-emma-explained【11†L15-L22】 |\n| 3 | **TikTok Symphony Creative Studio** | KI‑gestützter Video‑Generator, der aus wenigen Eingaben sofort TikTok‑fertige Werbe‑ und Story‑Clips erstellt. | https://getstarted.tiktok.com/tiktok-symphony【14†L11-L15】 |\n| 4 | **Episode** | Wandelt URLs, Figma‑Dateien oder Prompt‑Beschreibungen in on‑brand Landing‑Pages & Ads um (2 500 Gratis‑Credits). | https://useepisode.com【6†L12-L14】 |\n| 5 | **Superserve** | Agent‑Sandbox mit Pause/Resume‑Funktion und eigenem MCP‑Server; Grundplan ist kostenlos, kein Kreditkarten‑Login nötig. | https://superserve.ai【6†L61-L66】 |\n| 6 | **CadYam** | Desktop‑App, die Häuser, Kleidung, 3D‑Prints u. Ä. allein per Text‑Prompt gestaltet; momentan kostenlos. | https://cadyam.com【6†L100-L107】 |\n| 7 | **pic2svg** | Bild‑zu‑SVG‑Tracer (PNG, JPG, GIF → SVG‑Pfade) mit 50 Kostenlos‑Traces pro Tag über öffentlichen MCP‑Endpoint. | https://pic2svg.com【6†L130-L138】 |\n| 8 | **Skillland** | Offenes Verzeichnis & Validator für Agent‑Skills (SKILL.md); prüft kostenlos, ob Skills korrekt definiert sind. | https://skillland.io【6†L190-L197】 |\n\n*Alle genannten Tools sind entweder komplett kostenlos oder bieten einen kostenlosen Einstieg/Plan, und sie wurden in den letzten 7 Tagen (25 Nov – 1 Dez 2026) neu veröffentlicht bzw. viral auf TikTok genutzt.*",
+ "updated": 1796252025,
+ "fazit": "Die ausgewählten Tools bieten Lucas kostengünstige Automatisierung für Video‑Erstellung, SEO, Medienbeschaffung und Sprach‑Synthese, die sich nahtlos in seine Jarvis‑Plattform einbinden lassen.",
+ "web": "**1. TikTok Symphony – Creative AI‑Suite**  \nTikTok‑Creator‑Center bietet jetzt die Symphony‑Suite (Assistant, Creative Studio, Avatars, Ad Manager) für KI‑gestützte Content‑Ideen, Video‑Erstellung und automatisierte Werbung【7†L20-L34】.  \n\n**2. Jimeng AI (ByteDance)**  \nText‑to‑Video‑App von ByteDance, entwickelt von CapCut‑Tochter Faceu, erzeugt KI‑Videos aus Eingabetext und ist bereits in China für iOS/Android verfügbar【1†L11-L13】.  \n\n**3. Viggle AI – Free TikTok Video Generator**  \nErzeugt vertikale 9:16‑Videos aus einem Foto, nutzt 10 000+ Motion‑Templates (Tanz, Meme, Challenge) und bietet täglich kostenlose Credits【10†L4-L10】.  \n\n**4. CapCut Commerce Pro**  \nSeit 3. Dezember 2024: All‑in‑One‑Plattform für KI‑gestützte Video‑ und Bild‑Agenten, digitale Avatare, Auto‑Publishing – mit kostenlosem Tages‑Kredit‑Plan【12†L4-L13】.  \n\n**5. ElevenLabs Flash v2.5**  \nUltra‑low‑latency (≈75 ms) Text‑to‑Speech‑Modell für Echtzeit‑Sprach‑Agents in 32 Sprachen, kostenlos im Freemium‑Plan【3†L19-L27】.  \n\n**6. Llama‑3.1‑Nemotron Ultra**  \nKostenloses 253 B‑Parameter‑LLM, von NVIDIA help‑steered, für hoch‑präzise Anweisungs‑ und Hilfs‑Aufgaben【3†L36-L44】.  \n\n**7. TRELLIS Mini**  \nOpen‑Source‑Modell von Microsoft Research, erzeugt schnell 3‑D‑Objekte aus Einzelbildern und läuft auf leistungsschwacher Hardware – komplett kostenlos【3†L86-L93】.  \n\n**8. SimplyUtils MCP‑Server**  \nKostenloser, schlüsselfertiger MCP‑Server (Model‑Context‑Protocol) mit 10 Werkzeugen (JSON‑Formatierung, QR‑Code, Einheit‑Umrechnung, Passwort‑Generator, …) für ChatGPT, Claude, VS Code usw.【5†L4-L12】.",
  "neu": [
-  "3b984c9488",
-  "7d0ccdbde4",
-  "328a48a4a9",
-  "8b105190f9"
+  "80fab5dc48",
+  "8505846f87"
  ],
  "items": [
+  {
+   "titel": "Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform",
+   "url": "https://github.com/ankurmans/caldrin-search-oss",
+   "quelle": "GitHub",
+   "was": "Selbst‑hostbare SEO‑Engine mit MCP‑Server für bessere Auffindbarkeit",
+   "nutzen": "Verbessert die Sichtbarkeit von Lucas’ Etsy‑Vorlagen und Social‑Media‑Posts",
+   "vorschlag": "Jarvis nutzt Caldrin, um Keywords zu generieren und Metadaten für Listings zu optimieren",
+   "punkte": 88,
+   "id": "80fab5dc48",
+   "t": 1796252025
+  },
+  {
+   "titel": "Oobabooga WebUI – Open‑Source LLM‑Interface",
+   "url": "https://github.com/mays69426/oobabooga-webui",
+   "quelle": "GitHub",
+   "was": "Lokale Web‑UI für verschiedene LLM‑Modelle, inkl. GPU‑Unterstützung",
+   "nutzen": "Ermöglicht Lucas, eigene KI‑Modelle kostengünstig zu hosten für Content‑Generierung",
+   "vorschlag": "Jarvis startet Oobabooga im Hintergrund und verwendet lokale Modelle für Text‑ und Prompt‑Erstellung",
+   "punkte": 80,
+   "id": "8505846f87",
+   "t": 1796252025
+  },
   {
    "titel": "Superserve",
    "url": "https://superserve.ai",
