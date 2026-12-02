@@ -1,0 +1,66 @@
+{
+ "id": "zt-14-du-schaust-auf-deine-to",
+ "series": "Stell dir vor",
+ "episode": 14,
+ "title": "Erledigte To‑Do‑Liste",
+ "caption": "Stell dir vor, deine To‑Do‑Liste ist plötzlich komplett erledigt … Was würdest du jetzt tun? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#alltag",
+  "#toDo",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du schaust auf deine To‑Do‑Liste und plötzlich ist jede Aufgabe bereits erledigt.",
+ "scenes": [
+  {
+   "bg": "schreibtisch",
+   "pose": "neutral",
+   "prop": "handy",
+   "zahl": 12,
+   "zahl_label": "Aufgaben",
+   "text": "Stell dir vor, du öffnest deine To‑Do‑Liste am Morgen und siehst plötzlich zwölf erledigte Aufgaben, die du noch nicht angefasst hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "staunen",
+   "prop": "handy",
+   "text": "Du bist dir sicher, dass das ein Fehler ist, doch jedes Kästchen ist wirklich durchgestrichen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "denken",
+   "prop": "handy",
+   "zahl": 24,
+   "zahl_label": "Aufgaben",
+   "text": "Dann springt die Zahl auf vierundzwanzig, und du merkst, dass jede noch so kleine Aufgabe bereits erledigt ist.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 36,
+   "zahl_label": "Aufgaben",
+   "pause": 1.0,
+   "text": "Kurz darauf erscheint sechsunddreißig – die Liste ist völlig leer, und du fühlst dich plötzlich unglaublich leicht."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Ein warmes, befreiendes Gefühl breitet sich aus, weil du jetzt viel mehr Zeit für deine Hobbys und Freunde hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Was würdest du mit all dieser plötzlich gewonnenen Freizeit anfangen? Erzähle es uns in den Kommentaren!",
+   "pause": 0.0
+  }
+ ]
+}
