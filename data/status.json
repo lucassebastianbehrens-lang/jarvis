@@ -1,5 +1,5 @@
 {
- "updated": 1796121980,
+ "updated": 1796201580,
  "ok": false,
  "checks": [
   {
@@ -15,62 +15,52 @@
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 46 Min"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Royale",
-   "ok": false,
-   "info": "letzter Lauf vor 15 h (erwartet alle 14 h) → selbst gestartet"
-  },
-  {
-   "name": "Meme-Makler Max",
-   "ok": false,
-   "info": "letzter Lauf vor 11 h (erwartet alle 3 h) → selbst gestartet"
-  },
-  {
-   "name": "Forscherin Frieda",
-   "ok": true,
-   "info": "ok · vor 25 h"
-  },
-  {
-   "name": "Agentin Ada",
-   "ok": false,
-   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
-  },
-  {
-   "name": "Butler Bruno",
-   "ok": true,
-   "info": "ok · vor 18 h"
-  },
-  {
-   "name": "Scout Sam",
    "ok": true,
    "info": "ok · vor 5 h"
   },
   {
+   "name": "Meme-Makler Max",
+   "ok": false,
+   "info": "letzter Lauf vor 21 h (erwartet alle 3 h) → selbst gestartet"
+  },
+  {
+   "name": "Forscherin Frieda",
+   "ok": true,
+   "info": "ok · vor 15 h"
+  },
+  {
+   "name": "Agentin Ada",
+   "ok": false,
+   "info": "letzter Lauf vor 3 h (erwartet alle 3 h) → selbst gestartet"
+  },
+  {
+   "name": "Butler Bruno",
+   "ok": true,
+   "info": "ok · vor 9 h"
+  },
+  {
+   "name": "Scout Sam",
+   "ok": true,
+   "info": "ok · vor 9 h"
+  },
+  {
    "name": "Postbote Paul",
    "ok": false,
-   "info": "letzter Lauf vor 4 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": true,
-   "info": "ok · vor 14 h"
-  },
-  {
-   "name": "Baumeister Bob",
-   "ok": true,
-   "info": "ok · vor 21 h"
-  },
-  {
-   "name": "Prüferin Paula",
-   "ok": true,
-   "info": "ok · vor 21 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 46 Min aktualisiert"
+   "info": "zuletzt vor 60 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -85,7 +75,6 @@
  ],
  "repariert": [
   "Automaton-Schwarm",
-  "Royale",
   "Meme-Makler Max",
   "Agentin Ada",
   "Postbote Paul"
@@ -195,6 +184,11 @@
    "t": 1796121980,
    "ok": 11,
    "n": 16
+  },
+  {
+   "t": 1796201580,
+   "ok": 10,
+   "n": 14
   }
  ]
 }
