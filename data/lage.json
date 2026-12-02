@@ -1,18 +1,24 @@
 {
- "updated": 1796190705,
- "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste globale Thema, mit massiven Angriffen und bereits dem fünften Kriegswinter. In den USA hat der Tod der Börsenlegende Warren Buffett weltweit die Finanzmärkte erschüttert. Für Lucas in Deutschland betrifft das unmittelbar die Börse.",
+ "updated": 1796201595,
+ "lagebild": "Weltweit dominiert der anhaltende Krieg in der Ukraine, der bereits im fünften Kriegswinter massive Angriffe und zahlreiche Todesopfer fordert. In Deutschland steht Kanzler Merz in Rom im Gespräch über Differenzen beim EU‑Haushalt, die die Finanzpolitik des Landes berühren. Für Lucas könnten diese geopolitischen Spannungen indirekt die Preise, Spritkosten und Börsenkurse in Deutschland beeinflussen.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 25,
-   "heiss": 11,
+   "anzahl": 28,
+   "heiss": 10,
    "meldungen": [
     {
-     "titel": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
-     "text": "Der US-Investor und frühere Firmenchef Warren Buffett ist nach Angaben seiner Beteiligungsgesellschaft Berkshire Hathaway tot. Einer entsprechenden Mitteilung vom Dienstag zufolge starb Buffett im Alter von 96 Jahren.",
-     "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+     "titel": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt",
+     "text": "Der Flughafen im kalifornischen Orange County trug jahrzehntelang den Namen der verstorbenen Filmlegende John Wayne. Das wird sich nun ändern - als Reaktion auf rassistische Aussagen des Schauspielers. Von Gabi Biesinger.",
+     "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
+     "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -38,12 +44,6 @@
      "text": "Eine US-Richterin in Hawaii hat die Versteigerung von Regierungslizenzen für den Tiefseebergbau untersagt. Die USA wollten Abbaurechte für Manganknollen im Pazifik verkaufen. Zuletzt setzte US-Präsident Trump sich jedoch über ein Verbot hin",
      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
-     "text": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
-     "url": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
+   "anzahl": 18,
    "heiss": 14,
    "meldungen": [
     {
@@ -96,7 +96,7 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 18,
+   "anzahl": 17,
    "heiss": 14,
    "meldungen": [
     {
@@ -141,8 +141,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 25,
-   "heiss": 6,
+   "anzahl": 27,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -186,7 +186,7 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 10,
+   "anzahl": 9,
    "heiss": 6,
    "meldungen": [
     {
@@ -220,9 +220,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "74 Peitschenhiebe für iranische Sängerin lösen Empörung aus",
-     "text": "Ein Onlinekonzert ohne Kopftuch - dafür erhielt die iranische Sängerin Parastu Ahmadi 74 Peitschenhiebe. Das löste international große Empörung aus. Die Strafe sei \"grausam und unmenschlich\" und eine Form der Folter.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-saengerin-peitschenhiebe-100.html",
+     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
+     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
+     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -366,8 +366,8 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
-   "heiss": 2,
+   "anzahl": 10,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
@@ -411,7 +411,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 1,
    "meldungen": [
     {
@@ -448,39 +448,6 @@
      "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
      "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
      "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
-     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "News kompakt: Macron warnt USA vor Eingriff in den Wahlkampf",
-     "text": "Frankreichs Präsident Macron fordert US-Präsident Trump auf, die Selbstbestimmung seines Landes zu respektieren. Kanadas Regierung ist mutmaßlich Ziel KI-gestützter Cyberangriffe geworden. Der DW-Nachrichtenüberblick.",
-     "url": "https://www.dw.com/de/news-kompakt-macron-warnt-usa-vor-eingriff-in-den-wahlkampf/a-80102782?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
-     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
-     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -540,23 +507,50 @@
    ]
   },
   {
-   "land": "Kanada",
-   "lat": 56.1,
-   "lon": -106.3,
-   "anzahl": 2,
-   "heiss": 2,
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 3,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
-     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
-     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "News kompakt: Macron warnt USA vor Eingriff in den Wahlkampf",
-     "text": "Frankreichs Präsident Macron fordert US-Präsident Trump auf, die Selbstbestimmung seines Landes zu respektieren. Kanadas Regierung ist mutmaßlich Ziel KI-gestützter Cyberangriffe geworden. Der DW-Nachrichtenüberblick.",
-     "url": "https://www.dw.com/de/news-kompakt-macron-warnt-usa-vor-eingriff-in-den-wahlkampf/a-80102782?maca=de-rss-de-all-1119-rdf",
+     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
+     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
+     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
+     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
+     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -590,27 +584,6 @@
      "text": "Es war nicht das erste Mal, dass der nordkoreanische Machthaber Kim Jong Un in Peking empfangen wurde. Mit der Einstufung als Staatsbesuch will China die Verbundenheit beider Staaten diesmal aber besonders herausstellen.",
      "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Rheinmetall-Arbeiter bei Angriff in Kuwait getötet",
-     "text": "In Kuwait sind bei einem Drohnenangriff zwei Italiener getötet worden, die bei dem deutschen Rüstungskonzern Rheinmetall beschäftigt waren. Italien weist Iran die Verantwortung zu, doch Teheran dementiert den Angriff.",
-     "url": "https://www.tagesschau.de/ausland/asien/kuwait-tote-angriff-kuwait-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -714,6 +687,21 @@
    ]
   },
   {
+   "land": "Kanada",
+   "lat": 56.1,
+   "lon": -106.3,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
+     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Polen",
    "lat": 52.1,
    "lon": 19.4,
@@ -756,27 +744,6 @@
    ]
   },
   {
-   "land": "Griechenland",
-   "lat": 39.1,
-   "lon": 21.8,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Parthenon-Puzzle gelöst? So sah der Ostgiebel des antiken Meisterwerks wohl aus",
-     "text": "Die Geburt der Göttin Athena über dem Parthenon-Eingang gilt als Meisterwerk der Antike. Ein deutsches Forschungsteam konnte sämtliche Fragmente nun zusammensetzen. Das spektakuläre Ergebnis zeigt eine Frankfurter Schau.",
-     "url": "https://www.dw.com/de/parthenon-puzzle-gelöst-so-sah-der-ostgiebel-des-antiken-meisterwerks-wohl-aus/a-79966471?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Fünf EU-Staaten planen erstes Abschiebezentrum in Afrika für 2027",
-     "text": "Griechenland treibt mit vier weiteren EU-Ländern Pläne voran, Rückführungszentren außerhalb der EU einzurichten. Mit dabei ist auch Deutschland. Es soll bereits eine Zusage eines afrikanischen Partnerlandes geben.",
-     "url": "https://www.dw.com/de/fünf-eu-staaten-planen-erstes-abschiebezentrum-in-afrika-für-2027/a-79483094?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Schweiz",
    "lat": 46.8,
    "lon": 8.2,
@@ -788,6 +755,21 @@
      "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Argentinien",
+   "lat": -38.4,
+   "lon": -63.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
+     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
+     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   }
@@ -837,9 +819,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 55128,
+   "wert": 55361,
    "einheit": "€",
-   "pct": -0.78,
+   "pct": -0.58,
    "verlauf": [
     55034,
     55161,
@@ -848,38 +830,38 @@
     54847,
     54720,
     54922,
-    55120
+    55305
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1536.27,
+   "wert": 1549.2,
    "einheit": "€",
-   "pct": -1.51
+   "pct": -0.55
   },
   {
    "name": "Solana",
-   "wert": 66.67,
+   "wert": 67.2,
    "einheit": "€",
-   "pct": -1.1
+   "pct": 0.19
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9193,
    "einheit": "",
-   "pct": 0.44
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83543,
    "einheit": "",
-   "pct": 0.06
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0907,
    "einheit": "",
-   "pct": 0.12
+   "pct": 0.0
   }
  ],
  "fx": {
