@@ -1,23 +1,16 @@
 {
- "t": 1796168648,
- "datum": "Mittwoch, 02.12.2026",
- "fazit": "Heute haben deine 12 Bots 15 Aufträge fehlerfrei erledigt und ein neuer Auftrag („Toddler Kindness Story“) steht bereit. Wichtig ist, den selbst gestarteten Automaton‑Schwarm im Auge zu behalten.",
+ "t": 1796273470,
+ "datum": "Donnerstag, 03.12.2026",
+ "fazit": "Alle 11 Bots haben 14 Aufträge fehlerfrei erledigt, die Krypto‑Bots laufen weiter mit Spielgeld und das neue SEO‑Tool Caldrin‑Search wurde entdeckt. Heute ist es am wichtigsten, den selbst gestarteten Automaton‑Schwarm im Blick zu behalten.",
  "zeilen": [
-  "🤖 12 Bots haben 15 Aufträge erledigt, alle fehlerfrei.",
+  "🤖 11 Bots haben 14 Aufträge erledigt, alle fehlerfrei.",
   "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 836,56 € (-5,67 € in 24 h), 3 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Toddler Kindness Story“.",
-  "📚 4 neue Tools/Trends entdeckt – Top: Superserve.",
-  "🛡️ Wächter: 5 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton-Schwarm, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 821,99 € (-14,57 € in 24 h), 2 Trades – Spielgeld",
+  "📚 2 neue Tools/Trends entdeckt – Top: Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform.",
+  "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
-  {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 2,
-   "fehler": 0
-  },
   {
    "name": "Postbote Paul",
    "icon": "📮",
@@ -25,14 +18,20 @@
    "fehler": 0
   },
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
    "ok": 2,
    "fehler": 0
   },
   {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Agentin Ada",
+   "icon": "🛰️",
    "ok": 2,
    "fehler": 0
   },
@@ -49,8 +48,8 @@
    "fehler": 0
   },
   {
-   "name": "Royale",
-   "icon": "🎰",
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 1,
    "fehler": 0
   },
@@ -73,12 +72,6 @@
    "fehler": 0
   },
   {
-   "name": "Scout Sam",
-   "icon": "🔭",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
    "name": "Butler Bruno",
    "icon": "🎩",
    "ok": 0,
@@ -94,36 +87,40 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 836.56,
-   "diff": -5.67,
-   "trades": 3,
-   "gewinner": 1,
-   "pnl": -5.67
+   "wert": 821.99,
+   "diff": -14.57,
+   "trades": 2,
+   "gewinner": 0,
+   "pnl": -14.57
   }
  },
  "neu": [
   {
-   "titel": "Superserve",
-   "nutzen": "Lucas kann eigene Agenten für Etsy‑Vorlagen, Social‑Media‑Posts und Krypto‑Bot in einer isolierten Umgebung ausführen",
-   "url": "https://superserve.ai"
+   "titel": "Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform",
+   "nutzen": "Verbessert die Sichtbarkeit von Lucas’ Etsy‑Vorlagen und Social‑Media‑Posts",
+   "url": "https://github.com/ankurmans/caldrin-search-oss"
   },
   {
-   "titel": "Clara",
-   "nutzen": "Lucas kann Projekte für TikTok‑Videos, Etsy‑Templates und Handwerker‑Social‑Media planen und den Fortschritt verfolgen",
-   "url": "https://github.com/sherwinvishesh/clara"
-  },
-  {
-   "titel": "garimpo",
-   "nutzen": "Automatisiert die Akquise und Zahlung für Handwerker‑Social‑Media‑Dienstleistungen und spart manuelle Arbeit",
-   "url": "https://github.com/matheusmongarde/garimpo"
-  },
-  {
-   "titel": "Virlo",
-   "nutzen": "Lucas erhält datenbasierte Insights für virale TikTok‑Videos und kann Inhalte schneller und erfolgreicher erstellen",
-   "url": "https://virlo.ai/chatgpt"
+   "titel": "Oobabooga WebUI – Open‑Source LLM‑Interface",
+   "nutzen": "Ermöglicht Lucas, eigene KI‑Modelle kostengünstig zu hosten für Content‑Generierung",
+   "url": "https://github.com/mays69426/oobabooga-webui"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796168648,
+   "datum": "Mittwoch, 02.12.2026",
+   "fazit": "Heute haben deine 12 Bots 15 Aufträge fehlerfrei erledigt und ein neuer Auftrag („Toddler Kindness Story“) steht bereit. Wichtig ist, den selbst gestarteten Automaton‑Schwarm im Auge zu behalten.",
+   "zeilen": [
+    "🤖 12 Bots haben 15 Aufträge erledigt, alle fehlerfrei.",
+    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 836,56 € (-5,67 € in 24 h), 3 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Toddler Kindness Story“.",
+    "📚 4 neue Tools/Trends entdeckt – Top: Superserve.",
+    "🛡️ Wächter: 5 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton-Schwarm, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1796057314,
    "datum": "Montag, 30.11.2026",
