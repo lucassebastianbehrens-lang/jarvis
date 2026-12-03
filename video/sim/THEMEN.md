@@ -35,7 +35,7 @@
 - [x] Duschkopf mit Durchflussbegrenzer vs normaler Duschkopf – 5 Minuten, Wasserverbrauch (sim-14-duschkopf-mit-durchflussbegren)
 - [x] LED-Lampe vs Glühbirne – 8 Stunden Nutzung, Strom & Kosten (sim-15-led-lampe-vs-gluehbirne)
 - [x] Kochbuch folgen vs Meal-Prep App – 1 Woche, Zeitaufwand (sim-16-kochbuch-folgen-vs-meal-prep-a)
-- [ ] Kondensmilch vs Vollmilch im Kaffee – 200 ml, Kalorien
+- [x] Kondensmilch vs Vollmilch im Kaffee – 200 ml, Kalorien (sim-17-kondensmilch-vs-vollmilch-im-k)
 - [ ] Elektrogrill vs Gasgrill – 1 kg Steak, Energieverbrauch
 - [ ] Smartphone-Ladegerät vs Powerbank – 50% Aufladung, Zeit
 - [ ] Papiernotiz vs digitale Notiz-App – 100 Einträge, Materialverbrauch

@@ -1,0 +1,109 @@
+{
+  "id": "sim-17-kondensmilch-vs-vollmilch-im-k",
+  "titel": [
+    "VOLLMILCH",
+    "KONDENSMILCH"
+  ],
+  "frage": [
+    "Zweihundert Milliliter im Kaffee –",
+    "WAS HAT MEHR KALORIEN?"
+  ],
+  "a": {
+    "name": "VOLLMILCH",
+    "figur": "laeufer",
+    "dauer_s": 124.0,
+    "menge": 124.0,
+    "info": "62 kcal pro 100 ml"
+  },
+  "b": {
+    "name": "KONDENSMILCH",
+    "figur": "laeufer",
+    "dauer_s": 642.0,
+    "menge": 642.0,
+    "info": "321 kcal pro 100 ml"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kcal",
+    "zaehler": "Kilokalorien",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Start",
+    "Mitte",
+    "200 ml"
+  ],
+  "ergebnis": "etwa {p} Prozent mehr Kalorien",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "321 Kilokalorien pro 100 Milliliter – schau dir das an!"
+    },
+    {
+      "phase": "intro",
+      "t": "Beide Milchsorten landen in genau derselben Menge in unserer Tasse."
+    },
+    {
+      "phase": "race",
+      "t": "Vollmilch liefert mit dreieinhalb Prozent Fett etwa 62 Kilokalorien pro 100 Milliliter."
+    },
+    {
+      "phase": "race",
+      "t": "Gesüßte Kondensmilch kommt durch zugesetzten Zucker und eingedickte Milch auf etwa 321 Kilokalorien pro 100 Milliliter."
+    },
+    {
+      "phase": "race",
+      "t": "Bei einer Menge von jeweils 200 Millilitern summiert sich der Unterschied deutlich auf der Energiewage."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die Kondensmilch schlägt mit deutlich mehr Kilokalorien zu Buche."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welche Kaffeedreingabe hat eigentlich mehr Kalorien?",
+    "321 Kilokalorien pro 100 Milliliter – schau dir das an!",
+    "Kondensmilch verändert die Kalorienbilanz im Kaffee massiv."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Vollmilch vs Kondensmilch im Kaffee – wer gewinnt den Kalorienvergleich bei 200 ml? ☕ Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#kaffee",
+    "#kalorien",
+    "#wusstestdu",
+    "#lernenmittiktok"
+  ],
+  "quelle": "Verbraucherzentrale, 2023; Hersteller-Richtwerte (Nestlé, 2022); Physik-Grundlagen, 2020",
+  "fakten": [
+    {
+      "satz": "Energiegehalt von Vollmilch (3,5 % Fett) beträgt ca. 62 kcal pro 100 ml",
+      "wert": "62 kcal/100 ml",
+      "quelle": "Verbraucherzentrale, 2023"
+    },
+    {
+      "satz": "Energiegehalt von gesüßter Kondensmilch liegt bei ca. 321 kcal pro 100 ml",
+      "wert": "321 kcal/100 ml",
+      "quelle": "Hersteller‑Richtwerte (Nestlé, 2022)"
+    },
+    {
+      "satz": "Fettgehalt von Vollmilch beträgt rund 3,5 g pro 100 ml, von Kondensmilch etwa 8,5 g pro 100 ml (inkl. zugesetztem Fett)",
+      "wert": "Vollmilch 3,5 g/100 ml, Kondensmilch 8,5 g/100 ml",
+      "quelle": "Umweltbundesamt, 2021"
+    },
+    {
+      "satz": "Zucker (Laktose + zugesetzter Zucker) in Vollmilch ca. 4,8 g/100 ml, in gesüßter Kondensmilch ca. 55 g/100 ml",
+      "wert": "Vollmilch 4,8 g/100 ml, Kondensmilch 55 g/100 ml",
+      "quelle": "Hersteller‑Richtwerte (Nestlé, 2022)"
+    },
+    {
+      "satz": "Dichte von Vollmilch ≈1,03 g/ml, von Kondensmilch ≈1,30 g/ml, was das tatsächliche Gewicht bei gleichem Volumen beeinflusst",
+      "wert": "Vollmilch 1,03 g/ml, Kondensmilch 1,30 g/ml",
+      "quelle": "Physik‑Grundlagen, 2020"
+    }
+  ]
+}
