@@ -1,48 +1,48 @@
 {
- "updated": 1796283358,
- "lagebild": "Das wichtigste globale Ereignis ist das US‑Gerichtsurteil, das die Tiefseebergbau‑Auktion verbietet. Dieses Urteil erschüttert die weltweiten Rohstoff‑ und Energiemärkte. Für Lucas in Deutschland bedeutet das steigende Sprit‑ und Energiepreise sowie erhöhte Schwankungen an der Börse.",
+ "updated": 1796297070,
+ "lagebild": "Die Zahl der Todesopfer nach den jüngsten Angriffen auf die Ukraine ist weiter gestiegen, was die humanitäre Lage weltweit verschärft. In den USA kritisieren Abgeordnete die Antworten des Nvidia‑Chefs Huang, ein Ereignis, das die Technologie‑Börsen stark bewegt. Für Lucas in Deutschland bedeutet das, dass die Börsenkurse wegen dieser Entwicklungen stark schwanken und seine Geldanlagen direkt betreffen.",
  "orte": [
   {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 31,
-   "heiss": 9,
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 21,
+   "heiss": 17,
    "meldungen": [
     {
-     "titel": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
-     "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+     "titel": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck",
+     "text": "Die \"Ukrainska Prawda\", eines der wichtigsten Online-Medien der Ukraine, berichtet vom Druck staatlicher Organe auf ihre Mitarbeitenden. In einem offenen Brief wenden sich zahlreiche NGOs an die Regierung. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-druck-medien-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
-     "text": "Eine Sammelkage gegen zwei Mitarbeiter des verurteilten Sexualstraftäters Epstein endet mit einem 35 Millionen Dollar schweren Vergleich: Sein früherer Anwalt und sein Buchmacher sollen den jahrelangen Missbrauch verschleiert haben.",
-     "url": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html",
+     "titel": "Die OSZE führt nur noch ein Schattendasein",
+     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
-     "text": "Ein neues Gesetz soll die Aufarbeitung der Epstein-Akten beschleunigen. Nachdem nun auch der Kongress zugestimmt hat, fehlt nur noch die Unterschrift von US-Präsident Trump. Doch ob er unterzeichnet, bleibt unklar.",
-     "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
+     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
+     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
-     "text": "China hat nach Angaben des US-Pentagons eine neue Waffe im Weltraum erprobt. Ein Vertreter sagte, Peking entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Präsident Trump sieht die USA dennoch \"führend\" im All.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
+     "titel": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
+     "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt",
-     "text": "Der Flughafen im kalifornischen Orange County trug jahrzehntelang den Namen der verstorbenen Filmlegende John Wayne. Das wird sich nun ändern - als Reaktion auf rassistische Aussagen des Schauspielers. Von Gabi Biesinger.",
-     "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html",
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
-     "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
-     "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
+     "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+     "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,9 +51,21 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 11,
+   "anzahl": 24,
+   "heiss": 15,
    "meldungen": [
+    {
+     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
+     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
+     "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
      "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
@@ -77,63 +89,6 @@
      "text": "Russland hat einen Busbahnhof in der ukrainischen Großstadt Charkiw angegriffen und dabei mindestens sechs Menschen getötet sowie zahlreiche weitere verletzt. Auch in Kiew starben bei russischen Angriffen vier Menschen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität",
-     "text": "Mit dem Einmarsch auf der Krim 2014 begann die Verschleppung Tausender ukrainischer Kinder nach Russland. Nun entschied das Europäische Menschenrechtsgericht im Fall von zehn Kindern: Russland hat Menschenrechtsverletzungen begangen. Von M.",
-     "url": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
-     "text": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 12,
-   "meldungen": [
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-     "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw",
-     "text": "Russland hat einen Busbahnhof in der ukrainischen Großstadt Charkiw angegriffen und dabei mindestens sechs Menschen getötet sowie zahlreiche weitere verletzt. Auch in Kiew starben bei russischen Angriffen vier Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
-     "text": "Immer mehr ukrainische Soldaten lassen ihre Spermien einfrieren - für den Fall, dass sie an der Front sterben sollten. Doch die Entscheidung für eine Schwangerschaft kommt mit Risiken, vor allem für das Kind. Von Florian Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität",
-     "text": "Mit dem Einmarsch auf der Krim 2014 begann die Verschleppung Tausender ukrainischer Kinder nach Russland. Nun entschied das Europäische Menschenrechtsgericht im Fall von zehn Kindern: Russland hat Menschenrechtsverletzungen begangen. Von M.",
-     "url": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
-     "text": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,9 +96,15 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
-   "heiss": 4,
+   "anzahl": 34,
+   "heiss": 8,
    "meldungen": [
+    {
+     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
+     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
      "text": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
@@ -173,67 +134,34 @@
      "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
      "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 9,
-   "heiss": 4,
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 30,
+   "heiss": 9,
    "meldungen": [
     {
-     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
-     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
-     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+     "titel": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
+     "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
+     "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
-     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
+     "titel": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
+     "text": "Eine Sammelklage gegen zwei Mitarbeiter des verurteilten Sexualstraftäters Epstein endet mit einem 35 Millionen Dollar schweren Vergleich: Sein früherer Anwalt und sein Buchhalter sollen den jahrelangen Missbrauch verschleiert haben.",
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
-     "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
-     "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
+     "titel": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+     "text": "Ein neues Gesetz soll die Aufarbeitung der Epstein-Akten beschleunigen. Nachdem nun auch der Kongress zugestimmt hat, fehlt nur noch die Unterschrift von US-Präsident Trump. Doch ob er unterzeichnet, bleibt unklar.",
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
      "quelle": "tagesschau"
     },
-    {
-     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
-     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 10,
-   "heiss": 3,
-   "meldungen": [
     {
      "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
      "text": "China hat nach Angaben des US-Pentagons eine neue Waffe im Weltraum erprobt. Ein Vertreter sagte, Peking entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Präsident Trump sieht die USA dennoch \"führend\" im All.",
@@ -241,33 +169,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
-     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "titel": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt",
+     "text": "Der Flughafen im kalifornischen Orange County trug jahrzehntelang den Namen der verstorbenen Filmlegende John Wayne. Das wird sich nun ändern - als Reaktion auf rassistische Aussagen des Schauspielers. Von Gabi Biesinger.",
+     "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
-     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
-     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
-     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+     "titel": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
+     "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -318,41 +228,92 @@
    ]
   },
   {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 5,
-   "heiss": 4,
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 8,
+   "heiss": 3,
    "meldungen": [
     {
-     "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
-     "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
+     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
+     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
-     "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
+     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Spaniens Konservative scheuen rechten Rand nicht",
-     "text": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
+     "titel": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
+     "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
+     "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
-     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
-     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
+     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
+     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 9,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
+     "text": "China hat nach Angaben des US-Pentagons eine neue Waffe im Weltraum erprobt. Ein Vertreter sagte, Peking entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Präsident Trump sieht die USA dennoch \"führend\" im All.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
+     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
+     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -434,7 +395,7 @@
     },
     {
      "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
-     "text": "Die Sorge vor einer Ausweitung von Russlands Krieg nimmt zu - darüber sind sich die NATO-Außenminister in Brüssel einig. Nicht aber in der Frage, ob russische Objekte schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollten",
+     "text": "Die Sorge über eine Ausweitung von Russlands Krieg nimmt zu - darüber sind sich die NATO-Außenminister in Brüssel einig. Nicht aber in der Frage, ob russische Objekte schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollten",
      "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
      "quelle": "tagesschau"
     },
@@ -442,6 +403,93 @@
      "titel": "Innenminister wollen leichtere Abschiebung Obdachloser",
      "text": "Seit Jahren kämen Obdachlose aus Osteuropa: Die Innenminister der Länder wollen schärfere Abschieberegeln für EU-Bürger ohne festen Wohnsitz in Deutschland. Sozialverbände warnen vor Benachteiligung Betroffener.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 4,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
+     "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+     "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
+     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
+     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Deutschland sucht Europas Kampfjet der Zukunft",
+     "text": "Die Bundeswehr braucht ein neues Kampfflugzeug. Nachdem die gemeinsame Entwicklung eines Jets mit Frankreich gescheitert ist, sucht Berlin nun nach Alternativen. Die Zeit drängt - und es geht um viel Geld.",
+     "url": "https://www.dw.com/de/deutschland-sucht-europas-kampfjet-der-zukunft/a-80119932?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
+     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
+     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Taiwan",
+   "lat": 23.7,
+   "lon": 121.0,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
+     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
      "quelle": "tagesschau"
     }
    ]
@@ -463,27 +511,6 @@
      "titel": "Ägypten: Mindestens 30 Tote bei Großbrand auf Autobahn in Gizeh",
      "text": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
      "url": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Taiwan",
-   "lat": 23.7,
-   "lon": 121.0,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
-     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
      "quelle": "tagesschau"
     }
    ]
@@ -518,33 +545,6 @@
      "text": "Die Internationale Walfangkommission hat in Australien über die weltweiten Bestände beraten. Auf ein großes Schutzgebiet konnten sich die Mitglieder nicht verständigen - dafür aber auf andere Maßnahmen. Von Jennifer Johnston.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/australien-walschutz-konferenz-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
-     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
-     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
-     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -609,6 +609,48 @@
    ]
   },
   {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Die OSZE führt nur noch ein Schattendasein",
+     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+     "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Alles Wichtige zur Handball-EM der Frauen 2026",
+     "text": "Heute startet die Handball-EM der Frauen - mit Polen, Rumänien, Tschechien, der Slowakei und der Türkei gibt es gleich fünf Gastgeberländer. Nach WM-Silber im vergangenen Jahr geht das DHB-Team als Mitfavorit ins Turnier.",
+     "url": "https://www.sportschau.de/handball/frauen-em/alles-wichtige-zur-handball-em-der-frauen,handball-em-frauen-140.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
@@ -624,17 +666,29 @@
    ]
   },
   {
-   "land": "Südafrika",
-   "lat": -30.6,
-   "lon": 22.9,
-   "anzahl": 1,
-   "heiss": 1,
+   "land": "Indien",
+   "lat": 21.0,
+   "lon": 78.0,
+   "anzahl": 3,
+   "heiss": 0,
    "meldungen": [
     {
-     "titel": "Südafrikas vermeidbare Wasserkrise",
-     "text": "Marode Leitungen, zu hoher Verbrauch, geringe Investitionen: Die Wasserkrise in Südafrika gilt als weitgehend hausgemacht. Weil sich die Lage verschlimmert hat, reagieren die Behörden mit strengeren Regeln. Von Stephan Ueberbach.",
-     "url": "https://www.tagesschau.de/ausland/afrika/wassermangel-suedafrika-100.html",
-     "quelle": "tagesschau"
+     "titel": "\"Streaming-Kampf\" zwischen Indien und Pakistan",
+     "text": "Indien und Pakistan verbieten sich gegenseitig, Filme und Serien des jeweils anderen Landes über Streaming-Dienste auszustrahlen.",
+     "url": "https://www.dw.com/de/streaming-kampf-zwischen-indien-und-pakistan/a-80125952?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
+     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
+     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Indien: Der Mut der Frauen hinter den \"Kakerlaken\"-Protesten",
+     "text": "Trotz Polizeigewalt, Festnahmen und Online-Hetze gehen Frauen in Indien weiter auf die Straße. Sie lassen sich nicht einschüchtern und weigern sich, in die Opferrolle gedrängt zu werden.",
+     "url": "https://www.dw.com/de/indien-der-mut-der-frauen-hinter-den-kakerlaken-protesten/a-79723993?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -681,27 +735,6 @@
    ]
   },
   {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
-     "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
@@ -715,31 +748,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Türkei und Griechenland: Neuer Seerechtsstreit im Mittelmeer",
-     "text": "Die Türkei will zusammen mit Libyen die Seegrenzen im Mittelmeer verändern und einen gemeinsamen Wirtschaftskorridor schaffen. Das sorgt für scharfen Protest aus Griechenland – und ruft auch die EU auf den Plan.",
-     "url": "https://www.dw.com/de/türkei-und-griechenland-neuer-seerechtsstreit-im-mittelmeer/a-79741004?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Indien",
-   "lat": 21.0,
-   "lon": 78.0,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
-     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
-     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Indien: Der Mut der Frauen hinter den \"Kakerlaken\"-Protesten",
-     "text": "Trotz Polizeigewalt, Festnahmen und Online-Hetze gehen Frauen in Indien weiter auf die Straße. Sie lassen sich nicht einschüchtern und weigern sich, in die Opferrolle gedrängt zu werden.",
-     "url": "https://www.dw.com/de/indien-der-mut-der-frauen-hinter-den-kakerlaken-protesten/a-79723993?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Alles Wichtige zur Handball-EM der Frauen 2026",
+     "text": "Heute startet die Handball-EM der Frauen - mit Polen, Rumänien, Tschechien, der Slowakei und der Türkei gibt es gleich fünf Gastgeberländer. Nach WM-Silber im vergangenen Jahr geht das DHB-Team als Mitfavorit ins Turnier.",
+     "url": "https://www.sportschau.de/handball/frauen-em/alles-wichtige-zur-handball-em-der-frauen,handball-em-frauen-140.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -786,11 +798,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Sturm in Los Angeles - Behörden warnen vor schweren Überschwemmungen",
-   "url": "https://www.tagesschau.de/ausland/amerika/sturmwarnung-los-angeles-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
    "url": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
    "quelle": "tagesschau"
@@ -814,14 +821,19 @@
    "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
    "url": "https://www.tagesschau.de/korrespondenten",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?",
+   "url": "https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 51955,
+   "wert": 48835,
    "einheit": "€",
-   "pct": -5.51,
+   "pct": -11.22,
    "verlauf": [
     55161,
     54705,
@@ -830,38 +842,38 @@
     54720,
     54922,
     54309,
-    51868
+    48784
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1454.03,
+   "wert": 1407.49,
    "einheit": "€",
-   "pct": -5.03
+   "pct": -8.59
   },
   {
    "name": "Solana",
-   "wert": 61.32,
+   "wert": 59.36,
    "einheit": "€",
-   "pct": -7.9
+   "pct": -10.85
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9223,
    "einheit": "",
-   "pct": 0.33
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83385,
    "einheit": "",
-   "pct": -0.19
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0856,
    "einheit": "",
-   "pct": -0.47
+   "pct": 0.0
   }
  ],
  "fx": {
