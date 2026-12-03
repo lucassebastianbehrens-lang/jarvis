@@ -1,0 +1,68 @@
+{
+ "id": "zt-16-du-wachst-auf-und-dein-s",
+ "series": "Stell dir vor",
+ "episode": 16,
+ "title": "Drei Stunden",
+ "caption": "Stell dir vor, du wachst auf und hast plötzlich drei Stunden Extra-Schlaf auf dem Handy. ⏰ Wärst du sofort wach oder würdest du weiterpennen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#schlaf",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du wachst auf und dein Smartphone zeigt an, dass du 3 Stunden extra Schlaf gewonnen hast.",
+ "scenes": [
+  {
+   "bg": "bett",
+   "pose": "schock",
+   "prop": "handy",
+   "zahl": 0,
+   "zahl_label": "Minuten",
+   "text": "Stell dir vor, du wachst auf, schaust aufs Handy und siehst da plötzlich ein Guthaben.",
+   "pause": 0.0
+  },
+  {
+   "bg": "bett",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 60,
+   "zahl_label": "Minuten",
+   "text": "Eine ganze Stunde extra Schlaf, die du theoretisch jetzt noch haben könntest.",
+   "pause": 0.0
+  },
+  {
+   "bg": "bett",
+   "pose": "denken",
+   "prop": "handy",
+   "zahl": 120,
+   "zahl_label": "Minuten",
+   "text": "Du tippst drauf. Die Zahl zählt weiter nach oben.",
+   "pause": 0.0
+  },
+  {
+   "bg": "bett",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 180,
+   "zahl_label": "Minuten",
+   "pause": 1.0,
+   "text": "Exakt drei Stunden. Einfach so geschenkt von der Nacht."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Du legst dich zurück ins Kissen und überlegst, was du mit der Zeit machst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt ehrlich: Würdest du sofort aufstehen oder die drei Stunden komplett verschlafen?",
+   "pause": 0.0
+  }
+ ]
+}

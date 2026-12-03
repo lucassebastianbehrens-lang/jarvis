@@ -17,4 +17,4 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du sitzt im Bus und der Fahrer ruft deinen Namen, weil du gerade die gleiche Musik hörst wie er. (zt-13-du-sitzt-im-bus-und-der)
 - [x] Du schaust auf deine To‑Do‑Liste und plötzlich ist jede Aufgabe bereits erledigt. (zt-14-du-schaust-auf-deine-to)
 - [x] Du gehst in die Bibliothek und jedes Buch, das du ausleihst, hat genau das Kapitel, das du gerade im Kopf hast. (zt-15-du-gehst-in-die-biblioth)
-- [ ] Du wachst auf und dein Smartphone zeigt an, dass du 3 Stunden extra Schlaf gewonnen hast.
+- [x] Du wachst auf und dein Smartphone zeigt an, dass du 3 Stunden extra Schlaf gewonnen hast. (zt-16-du-wachst-auf-und-dein-s)
