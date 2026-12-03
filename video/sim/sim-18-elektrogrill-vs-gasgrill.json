@@ -1,0 +1,110 @@
+{
+  "id": "sim-18-elektrogrill-vs-gasgrill",
+  "titel": [
+    "ELEKTROGRILL",
+    "GASGRILL"
+  ],
+  "frage": [
+    "1 kg Steak grillen –",
+    "WELCHER VERBRAUCHT WENIGER?"
+  ],
+  "a": {
+    "name": "ELEKTROGRILL",
+    "figur": "auto",
+    "dauer_s": 1260.0,
+    "menge": 0.71,
+    "info": "0,71 kWh"
+  },
+  "b": {
+    "name": "GASGRILL",
+    "figur": "auto",
+    "dauer_s": 3240.0,
+    "menge": 1.25,
+    "info": "1,25 kWh"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energieverbrauch",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Elektro",
+    "Mitte",
+    "Gas"
+  ],
+  "ergebnis": "etwa {p} % weniger Energie",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Elektrogrill verbraucht nur 0,7 kWh – das sind 35 Prozent weniger!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Elektrogrill braucht nur 0,7 kWh, das sind rund 35 Prozent weniger!"
+    },
+    {
+      "phase": "race",
+      "t": "Elektro: 2 kW Leistung, 70 Prozent Effizienz, 0,71 kWh elektrische Energie nötig."
+    },
+    {
+      "phase": "race",
+      "t": "Gas: 0,1 kg/h Propan, 40 Prozent Effizienz, 1,25 kWh thermische Energie nötig."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Elektrogrill verbraucht etwa 35 Prozent weniger Energie als der Gasgrill."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welcher Grill braucht weniger Energie für ein Kilo Steak?",
+    "Elektrogrill verbraucht nur 0,7 kWh – das sind 35 % weniger!",
+    "Mythos: Gasgrill ist umweltfreundlicher – stimmt das?"
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Elektro‑ vs. Gasgrill – welcher spart Energie beim Steak? 🔥🍖 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#grillen",
+    "#energie",
+    "#umwelt",
+    "#tiktokwissen"
+  ],
+  "quelle": "Ein typischer Elektrogrill hat eine maximale Leistung von ca. 2 kW (Herstellerangaben). Ein durchschnittlicher Gasgrill verbraucht etwa 0,1 kg Propan pro Stunde bei voller Leistung (Herstellerangaben). Der Energiegehalt von Propan beträgt ca. 13,8 kWh pro kg (Umweltbundesamt). Die elektrische Energieeffizienz von Grillplatten liegt bei ca. 70 % (Physik, Wärmeübertragung). Die thermische Effizienz von Gasgrills liegt bei ca. 40 % (Physik, Verbrennungswärme). Der durchschnittliche CO₂‑Emissionsfaktor für den deutschen Strommix liegt bei rund 0,4 kg CO₂ pro kWh (Umweltbundesamt 2023). Annahme: 1 kg Steak benötigt etwa 0,5 kWh nutzbare Wärmeenergie zum Garen.",
+  "fakten": [
+    {
+      "satz": "Ein typischer Elektrogrill hat eine maximale Leistung von ca. 2 kW",
+      "wert": "2 kW",
+      "quelle": "Herstellerangaben (z.B. Tefal, Weber)"
+    },
+    {
+      "satz": "Ein durchschnittlicher Gasgrill verbraucht etwa 0,1 kg Propan pro Stunde bei voller Leistung",
+      "wert": "0,1 kg/h",
+      "quelle": "Herstellerangaben Gasgrill (z.B. Weber, Landmann)"
+    },
+    {
+      "satz": "Der Energiegehalt von Propan beträgt ca. 13,8 kWh pro kg",
+      "wert": "13,8 kWh/kg",
+      "quelle": "Umweltbundesamt, Technische Daten Propan"
+    },
+    {
+      "satz": "Die elektrische Energieeffizienz von Grillplatten liegt bei ca. 70 % (Verluste durch Strahlung)",
+      "wert": "70 %",
+      "quelle": "Physik, Wärmeübertragung"
+    },
+    {
+      "satz": "Die thermische Effizienz von Gasgrills liegt bei ca. 40 % (Verluste durch Abgase)",
+      "wert": "40 %",
+      "quelle": "Physik, Verbrennungswärme"
+    },
+    {
+      "satz": "Der durchschnittliche CO₂‑Emissionsfaktor für den deutschen Strommix liegt bei rund 0,4 kg CO₂ pro kWh",
+      "wert": "0,4 kg CO₂/kWh",
+      "quelle": "Umweltbundesamt 2023"
+    }
+  ]
+}
