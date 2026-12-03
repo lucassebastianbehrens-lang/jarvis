@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40847857",
+   "t": 1796274551,
+   "datum": "03.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/copy-typing/Transcribe-Meeting-Notes-Word",
+   "titel": "Transkription handschriftlicher Besprechungsnotizen",
+   "original": "Transcribe Meeting Notes to Word",
+   "auftrag": "I have several pages of handwritten meeting notes that I need typed into a clean, professional-looking Word document. Please structure the content with clear headings and well-spaced bullet points so the information is easy to scan.  \n\nAbsolute accuracy is critical—every name, date, figure, or reference must match the original handwriting exactly, without additions or omissions. If anything is unclear, flag it for me rather than guessing.  \n\nDeliverable: one Microsoft Word file, fully proof-read and formatted, ready for immediate distribution to my colleagues.",
+   "punkte": 68,
+   "warum": "Einmalige digitale Transkription mit klar prüfbarem Ergebnis, aber mehrere Seiten Handschrift und geforderte absolute Genauigkeit können die 15-Minuten-Prüfung erschweren.",
+   "preis_eur": 230,
+   "lieferzeit": "Within 2 business days after receiving and reviewing the notes; subject to page count and legibility.",
+   "angebot": "I can transcribe your handwritten meeting notes into a clean, professionally formatted Word document with clear headings and easy-to-scan bullet points. I’ll preserve names, dates, figures, and references as written, and flag anything unclear instead of guessing. The fixed price is EUR 230. I can deliver within 2 business days after receiving the notes, subject to reviewing the page count and legibility. Please review the finished document before distributing it to your colleagues.",
+   "ergebnis": "TRANSCRIPTION OF MEETING NOTES\n\n[Meeting title — transcribe from the original notes]\n[Date — transcribe exactly as written]\n[Attendees — transcribe names exactly as written]\n\n[Heading from the notes]\n• [Transcribe the corresponding point exactly; retain names, dates, figures, and references.]\n• [If handwriting is unclear, insert: [UNCLEAR: please confirm]]\n\n[Additional headings and bullet points, following the order and wording of the original notes]\n\nNote: The handwritten source pages have not been provided, so this is a formatting framework, not a completed transcription. Provide the pages to complete and proofread the Word document. Any uncertain handwriting will be flagged for your review rather than guessed.",
+   "schritte": [
+    "Prüfe vor dem Absenden, ob Du die handschriftlichen Seiten erhalten hast und der Umfang zum Zeitrahmen passt.",
+    "Kläre, ob Du eine echte Word-Datei (.docx) erstellen und über Freelancer.com liefern kannst.",
+    "Übernimm 230 EUR Festpreis exakt und passe die Lieferzeit an, falls Seitenzahl oder Lesbarkeit dagegen sprechen.",
+    "Markiere unleserliche Stellen zur Rückfrage und erfinde keine Namen, Zahlen oder Inhalte."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40845694",
    "t": 1796169468,
    "datum": "02.12.2026",
@@ -583,11 +609,11 @@
    "status": "neu"
   }
  ],
- "stand": "02.12.2026 14:18",
+ "stand": "03.12.2026 06:09",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 210,
+  "gefunden": 217,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
