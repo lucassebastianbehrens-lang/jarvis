@@ -1,6 +1,6 @@
 {
- "updated": 1796297070,
- "lagebild": "Die Zahl der Todesopfer nach den jüngsten Angriffen auf die Ukraine ist weiter gestiegen, was die humanitäre Lage weltweit verschärft. In den USA kritisieren Abgeordnete die Antworten des Nvidia‑Chefs Huang, ein Ereignis, das die Technologie‑Börsen stark bewegt. Für Lucas in Deutschland bedeutet das, dass die Börsenkurse wegen dieser Entwicklungen stark schwanken und seine Geldanlagen direkt betreffen.",
+ "updated": 1796367095,
+ "lagebild": "Die Angriffe auf Kiew haben das Ziel, Panik auszulösen, und stehen derzeit im Mittelpunkt der weltpolitischen Lage. Gleichzeitig steht die internationale Truppe kurz vor ihrem ersten Einsatz in Gaza, was die humanitäre Krise weiter verschärft. In Deutschland führt die Eskalation – insbesondere die Einbestellung des russischen Botschafters nach dem Kiew‑Angriff – zu steigenden Spritpreisen und belastet die Börse, was Lucas direkt betrifft.",
  "orte": [
   {
    "land": "Ukraine",
@@ -9,6 +9,24 @@
    "anzahl": 21,
    "heiss": 17,
    "meldungen": [
+    {
+     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
+     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
+     "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+     "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck",
      "text": "Die \"Ukrainska Prawda\", eines der wichtigsten Online-Medien der Ukraine, berichtet vom Druck staatlicher Organe auf ihre Mitarbeitenden. In einem offenen Brief wenden sich zahlreiche NGOs an die Regierung. Von F. Kellermann.",
@@ -26,69 +44,6 @@
      "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
      "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
-     "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-     "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 24,
-   "heiss": 15,
-   "meldungen": [
-    {
-     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
-     "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
-     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-     "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit",
-     "text": "Wie soll die NATO mit wachsender russischer Provokation umgehen? Darüber beraten ab heute die NATO-Außenminister in Brüssel. Für Generalsekretär Rutte ist schon zu Beginn klar: Die NATO ist stärker als Russland. Von Sabrina Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw",
-     "text": "Russland hat einen Busbahnhof in der ukrainischen Großstadt Charkiw angegriffen und dabei mindestens sechs Menschen getötet sowie zahlreiche weitere verletzt. Auch in Kiew starben bei russischen Angriffen vier Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,21 +51,9 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 34,
-   "heiss": 8,
+   "anzahl": 33,
+   "heiss": 9,
    "meldungen": [
-    {
-     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
-     "text": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
      "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht ko",
@@ -121,6 +64,18 @@
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
      "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
+     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
+     "text": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -144,6 +99,12 @@
    "anzahl": 30,
    "heiss": 9,
    "meldungen": [
+    {
+     "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
+     "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
      "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
@@ -173,101 +134,50 @@
      "text": "Der Flughafen im kalifornischen Orange County trug jahrzehntelang den Namen der verstorbenen Filmlegende John Wayne. Das wird sich nun ändern - als Reaktion auf rassistische Aussagen des Schauspielers. Von Gabi Biesinger.",
      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
-     "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
-     "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 7,
-   "heiss": 4,
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 21,
+   "heiss": 13,
    "meldungen": [
     {
-     "titel": "USA melden Zerstörung von iranischer Seedrohne",
-     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
-     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
+     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Militär beschießt Frachter im Golf von Oman",
-     "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
+     "titel": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
+     "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+     "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
+     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Im Iran werden Medikamente immer knapper",
-     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
-     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Grand Prix von Katar: Warum ignoriert die Formel 1 die Reisewarnung?",
-     "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
-     "url": "https://www.dw.com/de/grand-prix-von-katar-warum-ignoriert-die-formel-1-die-reisewarnung/a-80061664?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 8,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
-     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
-     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+     "titel": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
+     "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
-     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
-     "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
-     "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-     "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
-     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+     "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+     "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
      "quelle": "tagesschau"
     }
    ]
@@ -276,7 +186,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
+   "anzahl": 10,
    "heiss": 2,
    "meldungen": [
     {
@@ -318,12 +228,63 @@
    ]
   },
   {
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 6,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "USA melden Zerstörung von iranischer Seedrohne",
+     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
+     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
+     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Im Iran werden Medikamente immer knapper",
+     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
+     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Grand Prix von Katar: Warum ignoriert die Formel 1 die Reisewarnung?",
+     "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
+     "url": "https://www.dw.com/de/grand-prix-von-katar-warum-ignoriert-die-formel-1-die-reisewarnung/a-80061664?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Folge des Krieges: Neue Auswanderungswelle im Iran",
+     "text": "Der Iran-Krieg beschleunigt den Brain Drain aus dem Iran. Immer mehr gut ausgebildete junge Menschen kehren ihrer Heimat den Rücken. Akademiker und Fachkräfte sehen im eigenen Land kaum noch eine Zukunftsperspektive.",
+     "url": "https://www.dw.com/de/folge-des-krieges-neue-auswanderungswelle-im-iran/a-79955831?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 6,
+   "anzahl": 7,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
+     "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
      "text": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
@@ -353,57 +314,51 @@
      "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
      "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 8,
-   "heiss": 1,
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 7,
+   "heiss": 3,
    "meldungen": [
     {
-     "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-     "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
+     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
+     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
+     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
+     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit",
-     "text": "Wie soll die NATO mit wachsender russischer Provokation umgehen? Darüber beraten ab heute die NATO-Außenminister in Brüssel. Für Generalsekretär Rutte ist schon zu Beginn klar: Die NATO ist stärker als Russland. Von Sabrina Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html",
+     "titel": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
+     "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
+     "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Digitaler Fahrzeugschein soll EU-weit gelten",
-     "text": "Digitaler Fahrzeugschein soll EU-weit gelten",
-     "url": "https://www.tagesschau.de/video/video-1694236.html",
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
-     "text": "Die Sorge über eine Ausweitung von Russlands Krieg nimmt zu - darüber sind sich die NATO-Außenminister in Brüssel einig. Nicht aber in der Frage, ob russische Objekte schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollten",
-     "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
+     "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
+     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Innenminister wollen leichtere Abschiebung Obdachloser",
-     "text": "Seit Jahren kämen Obdachlose aus Osteuropa: Die Innenminister der Länder wollen schärfere Abschieberegeln für EU-Bürger ohne festen Wohnsitz in Deutschland. Sozialverbände warnen vor Benachteiligung Betroffener.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html",
-     "quelle": "tagesschau"
+     "titel": "Israelische Siedler attackieren Kirchen im Westjordanland",
+     "text": "Extremistische israelische Siedler haben im Westjordanland zwei Kirchen angegriffen. Ministerpräsident Netanjahu spricht von beschämenden Taten. Kritiker bemängeln, dass die Siedlergewalt häufig straffrei bleibt.",
+     "url": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -436,6 +391,51 @@
      "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
      "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
      "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 6,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Europas Konservative blockieren das Ethikgremium",
+     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
+     "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit",
+     "text": "Wie soll die NATO mit wachsender russischer Provokation umgehen? Darüber beraten ab heute die NATO-Außenminister in Brüssel. Für Generalsekretär Rutte ist schon zu Beginn klar: Die NATO ist stärker als Russland. Von Sabrina Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Citroën-Fabrik wird zum Kunstmuseum: In Brüssel eröffnet das mit Spannung erwartete \"Kanal-Centre Pompidou\".",
+     "text": "Europas Kulturlandschaft bekommt Zuwachs: Auf dem Areal der einstigen Citroën-Fabrik in Brüssel öffnet das \"Kanal-Centre Pompidou\" seine Tore. Ein Museum, das auch Begegnungsstätte und Ideenschmiede sein will.",
+     "url": "https://www.dw.com/de/citroën-fabrik-wird-zum-kunstmuseum-in-brüssel-eröffnet-das-mit-spannung-erwartete-kanal-centre-pompidou/a-80075866?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -576,6 +576,27 @@
    ]
   },
   {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Die OSZE führt nur noch ein Schattendasein",
+     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
+     "text": "Die Superreichen werden immer reicher - und es gibt immer mehr von ihnen. Das hat die Schweizer Großbank UBS in einer Studie errechnet. Demnach leben weltweit mehr als 3.000 Milliardäre, knapp 200 von ihnen in Deutschland.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Nordkorea",
    "lat": 40.3,
    "lon": 127.5,
@@ -601,25 +622,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in China",
-     "text": "Es war nicht das erste Mal, dass der nordkoreanische Machthaber Kim Jong Un in Peking empfangen wurde. Mit der Einstufung als Staatsbesuch will China die Verbundenheit beider Staaten diesmal aber besonders herausstellen.",
-     "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf",
+     "titel": "Nordkorea und China: Ziemlich beste Freunde",
+     "text": "Der Staatsbesuch von Kim Jong Un in Peking zielt darauf ab, die Beziehungen zu China zu festigen. Gleichzeitig pflegt Nordkorea gute Kontakte zu Moskau und strebt möglicherweise direkte Gespräche mit Donald Trump an.",
+     "url": "https://www.dw.com/de/nordkorea-und-china-ziemlich-beste-freunde/a-80129110?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Die OSZE führt nur noch ein Schattendasein",
-     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -662,6 +668,33 @@
      "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
      "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
+     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Alles Wichtige zur Handball-EM der Frauen 2026",
+     "text": "Heute startet die Handball-EM der Frauen - mit Polen, Rumänien, Tschechien, der Slowakei und der Türkei gibt es gleich fünf Gastgeberländer. Nach WM-Silber im vergangenen Jahr geht das DHB-Team als Mitfavorit ins Turnier.",
+     "url": "https://www.sportschau.de/handball/frauen-em/alles-wichtige-zur-handball-em-der-frauen,handball-em-frauen-140.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "BKA warnt vor Ausbreitung türkischer Mafia in Deutschland",
+     "text": "Schießereien, Erpressungen und mutmaßliche Bestechung von Ermittlern: Ein vertraulicher Bericht des Bundeskriminalamts zeichnet ein alarmierendes Bild. Besonders junge kriminelle Banden bereiten den Behörden Sorgen.",
+     "url": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-türkischer-mafia-in-deutschland/a-80129675?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -735,22 +768,22 @@
    ]
   },
   {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
    "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
-     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Alles Wichtige zur Handball-EM der Frauen 2026",
-     "text": "Heute startet die Handball-EM der Frauen - mit Polen, Rumänien, Tschechien, der Slowakei und der Türkei gibt es gleich fünf Gastgeberländer. Nach WM-Silber im vergangenen Jahr geht das DHB-Team als Mitfavorit ins Turnier.",
-     "url": "https://www.sportschau.de/handball/frauen-em/alles-wichtige-zur-handball-em-der-frauen,handball-em-frauen-140.html",
+     "titel": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
+     "text": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -769,24 +802,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
+   "url": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
    "url": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
@@ -795,6 +818,11 @@
   {
    "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
    "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot",
+   "url": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -816,70 +844,60 @@
    "titel": "Parlamentswahl in Neuseeland: Regierungspartei und Labour nahezu gleichauf",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-102.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
-   "url": "https://www.tagesschau.de/korrespondenten",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?",
-   "url": "https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 48835,
+   "wert": 48022,
    "einheit": "€",
-   "pct": -11.22,
+   "pct": -8.63,
    "verlauf": [
-    55161,
     54705,
     54202,
     54847,
     54720,
     54922,
     54309,
-    48784
+    48911,
+    47791
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1407.49,
+   "wert": 1445.5,
    "einheit": "€",
-   "pct": -8.59
+   "pct": -1.96
   },
   {
    "name": "Solana",
-   "wert": 59.36,
+   "wert": 62.7,
    "einheit": "€",
-   "pct": -10.85
+   "pct": 0.18
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9223,
+   "wert": 0.9187,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.39
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83385,
+   "wert": 0.834,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.02
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0856,
+   "wert": 1.0827,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.27
   }
  ],
  "fx": {
-  "CHF": 0.9223,
-  "GBP": 0.83385,
-  "USD": 1.0856
+  "CHF": 0.9187,
+  "GBP": 0.834,
+  "USD": 1.0827
  },
  "fehler": []
 }
