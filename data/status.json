@@ -1,66 +1,66 @@
 {
- "updated": 1796403306,
+ "updated": 1796428283,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": false,
-   "info": "letzter Lauf vor 10 h (erwartet alle 5 h) → selbst gestartet"
+   "info": "letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet"
   },
   {
    "name": "Automaton-Schwarm",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 37 Min"
   },
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 50 Min"
+   "info": "ok · vor 40 Min"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "läuft gerade"
   },
   {
    "name": "Meme-Makler Max",
    "ok": false,
-   "info": "letzter Lauf vor 8 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 15 h"
+   "info": "ok · vor 22 h"
   },
   {
    "name": "Agentin Ada",
    "ok": false,
-   "info": "letzter Lauf vor 10 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 11 h"
+   "info": "ok · vor 18 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 11 h"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Postbote Paul",
-   "ok": false,
-   "info": "letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Regisseurin Rita",
    "ok": true,
-   "info": "ok · vor 49 Min"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 49 Min aktualisiert"
+   "info": "zuletzt vor 40 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -70,14 +70,13 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.3 s"
+   "info": "antwortet in 0.4 s"
   }
  ],
  "repariert": [
   "Automaton Ava",
   "Meme-Makler Max",
-  "Agentin Ada",
-  "Postbote Paul"
+  "Agentin Ada"
  ],
  "verlauf": [
   {
@@ -203,6 +202,11 @@
   {
    "t": 1796403306,
    "ok": 10,
+   "n": 14
+  },
+  {
+   "t": 1796428283,
+   "ok": 11,
    "n": 14
   }
  ]
