@@ -1,13 +1,47 @@
 {
  "v2": 1,
- "updated": 1796252025,
- "fazit": "Die ausgewählten Tools bieten Lucas kostengünstige Automatisierung für Video‑Erstellung, SEO, Medienbeschaffung und Sprach‑Synthese, die sich nahtlos in seine Jarvis‑Plattform einbinden lassen.",
- "web": "**1. TikTok Symphony – Creative AI‑Suite**  \nTikTok‑Creator‑Center bietet jetzt die Symphony‑Suite (Assistant, Creative Studio, Avatars, Ad Manager) für KI‑gestützte Content‑Ideen, Video‑Erstellung und automatisierte Werbung【7†L20-L34】.  \n\n**2. Jimeng AI (ByteDance)**  \nText‑to‑Video‑App von ByteDance, entwickelt von CapCut‑Tochter Faceu, erzeugt KI‑Videos aus Eingabetext und ist bereits in China für iOS/Android verfügbar【1†L11-L13】.  \n\n**3. Viggle AI – Free TikTok Video Generator**  \nErzeugt vertikale 9:16‑Videos aus einem Foto, nutzt 10 000+ Motion‑Templates (Tanz, Meme, Challenge) und bietet täglich kostenlose Credits【10†L4-L10】.  \n\n**4. CapCut Commerce Pro**  \nSeit 3. Dezember 2024: All‑in‑One‑Plattform für KI‑gestützte Video‑ und Bild‑Agenten, digitale Avatare, Auto‑Publishing – mit kostenlosem Tages‑Kredit‑Plan【12†L4-L13】.  \n\n**5. ElevenLabs Flash v2.5**  \nUltra‑low‑latency (≈75 ms) Text‑to‑Speech‑Modell für Echtzeit‑Sprach‑Agents in 32 Sprachen, kostenlos im Freemium‑Plan【3†L19-L27】.  \n\n**6. Llama‑3.1‑Nemotron Ultra**  \nKostenloses 253 B‑Parameter‑LLM, von NVIDIA help‑steered, für hoch‑präzise Anweisungs‑ und Hilfs‑Aufgaben【3†L36-L44】.  \n\n**7. TRELLIS Mini**  \nOpen‑Source‑Modell von Microsoft Research, erzeugt schnell 3‑D‑Objekte aus Einzelbildern und läuft auf leistungsschwacher Hardware – komplett kostenlos【3†L86-L93】.  \n\n**8. SimplyUtils MCP‑Server**  \nKostenloser, schlüsselfertiger MCP‑Server (Model‑Context‑Protocol) mit 10 Werkzeugen (JSON‑Formatierung, QR‑Code, Einheit‑Umrechnung, Passwort‑Generator, …) für ChatGPT, Claude, VS Code usw.【5†L4-L12】.",
+ "updated": 1796350026,
+ "fazit": "Die Kombination aus kostenlosen TTS-Quellen, automatisierten Video-Renderern und aggregierten LLM-Tokens ermöglicht Lucas, seine Content-Produktion und Jarvis-Infrastruktur nahezu kostenneutral zu skalieren.",
+ "web": "**1. Viggle** – AI‑gestalt‑tool that lets TikTok‑users upload a photo and instantly “animate” it into viral dance‑videos; it’s driving #viggle trends with millions of views【3†L33-L38】【3†L58-L60】.  \n**2. Luma Dream Machine** – Dream‑Machine by Luma AI offers a free tier (≈30 video clips/month) for turning text‑prompts & images into high‑quality videos, a favourite in the TikTok “time‑traveler” meme wave【4†L31-L34】【4†L60-L63】.  \n**3. Kling AI** – Photo‑to‑video generator that creates TikTok‑style dancing clips from a single image; the platform markets “Turn a spark of inspiration into images and videos” and is widely used in short‑form trends【10†L4-L6】.  \n**4. Google Pillowfort** – Google Labs’ experimental canvas for building 2D/3D games with Gemini 4, launched 3 Dec 2026 and free for early users【5†L8-L10】【5†L16-L20】.  \n**5. Vercel Flint v1.1** – A 39.8 B‑parameter reasoning model now available **free** on Vercel AI Gateway (1 M‑token context, image + PDF input)【6†L626-L630】.  \n**6. Vercel Fish Audio S3 Pro** – High‑quality text‑to‑speech & speech‑to‑text model offered **free through 31 Dec 2026** via Vercel AI Gateway【6†L620-L623】.  \n**7. Google Cloud API Gateway Agent Skills** – Four new “agent skills”, including **MCP‑server exposure (preview)**, released 2 Dec 2026 for developers to integrate AI agents with Cloud services【6†L488-L491】.  \n**8. Vercel MCP AI Gateway Tools** – Four MCP‑tools (text, image, decision, extraction) that let agents run AI‑Gateway models directly from Vercel’s MCP platform, launched 2 Dec 2026【6†L790-L794】.",
  "neu": [
-  "80fab5dc48",
-  "8505846f87"
+  "878657c801",
+  "452af9e9ab",
+  "c78eb95d0d"
  ],
  "items": [
+  {
+   "titel": "freellmapi-hub",
+   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+   "quelle": "GitHub",
+   "was": "Ein OpenAI-kompatibler Endpunkt, der 87 kostenlose LLM-Anbieter hinter einer API vereint (10 Mrd. Tokens/Monat).",
+   "nutzen": "Deutliche Kostensenkung bei der KI-Nutzung in Jarvis durch Aggregation kostenloser Token-Quoten.",
+   "vorschlag": "Als Fallback-Router für Groq-Anfragen implementieren, um Premium-Quoten zu schonen.",
+   "punkte": 88,
+   "id": "878657c801",
+   "t": 1796350026
+  },
+  {
+   "titel": "zapflow",
+   "url": "https://github.com/matheusmongarde/zapflow",
+   "quelle": "GitHub",
+   "was": "Open-Source-WhatsApp-CRM mit Kanban-Funnel, AI-Agenten (Claude, GPT, Gemini) und Agenda.",
+   "nutzen": "Automatisierte Kundenkommunikation für den Social Media-Service für Handwerker über persönliche WhatsApp-Kanäle.",
+   "vorschlag": "In Jarvis als Modul lüfe, um Anfragen von Handwerkern zu triagieren und Angebote generativ zu erstellen.",
+   "punkte": 85,
+   "id": "452af9e9ab",
+   "t": 1796350026
+  },
+  {
+   "titel": "make-the-film",
+   "url": "https://github.com/JamesDimachkie/make-the-film",
+   "quelle": "GitHub",
+   "was": "Agent-Skill für Coding-Agenten, der kurze Filme und Motion-Pieces mit synchronem Bild und Ton erstellt.",
+   "nutzen": "Erhöht die Produktionsqualität der TikTok-KI-Videos durch professionelle Synchronisation von Audio und Video.",
+   "vorschlag": "Als Skill in Jarvis laden, um komplexe Storytelling-Videos mit präziser Timing-Kontrolle zu erzeugen.",
+   "punkte": 70,
+   "id": "c78eb95d0d",
+   "t": 1796350026
+  },
   {
    "titel": "Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform",
    "url": "https://github.com/ankurmans/caldrin-search-oss",
