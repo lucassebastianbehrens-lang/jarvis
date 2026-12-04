@@ -1,0 +1,64 @@
+{
+ "id": "zt-17-du-tippst-eine-ausrede-i",
+ "series": "Stell dir vor",
+ "episode": 17,
+ "title": "Die ehrliche Nachricht",
+ "caption": "Stell dir vor, du sendest versehentlich die ungeschminkte Wahrheit an deine Freunde … 📱 Was war deine faulste Ausrede aller Zeiten? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#fail",
+  "#alltag",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du tippst eine Ausrede in dein Handy, aber es sendet stattdessen die ehrliche Wahrheit an deine Freunde.",
+ "scenes": [
+  {
+   "bg": "schreibtisch",
+   "pose": "denken",
+   "prop": "handy",
+   "text": "Stell dir vor, deine Freunde fragen, ob du heute mitkommst. Du willst eigentlich nur deine Ruhe haben.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "neutral",
+   "prop": "handy",
+   "text": "Du willst schreiben: Bin krank. Doch aus Versehen tippst du die Wahrheit: Keine Lust, ich bleibe im Bett.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "handy",
+   "text": "Auf Senden gedrückt. Zwei Haken. Das Zurückholen klappt nicht mehr.",
+   "pause": 0.0
+  },
+  {
+   "bg": "bett",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 3,
+   "zahl_label": "Antworten",
+   "text": "Dein Handy vibriert. Die ersten Nachrichten ploppen auf.",
+   "pause": 0.0
+  },
+  {
+   "bg": "bett",
+   "pose": "freude",
+   "prop": "handy",
+   "zahl": 8,
+   "zahl_label": "Antworten",
+   "pause": 1.0,
+   "text": "Keiner ist sauer. Sie schreiben: Danke für die Ehrlichkeit, wir bringen dir Pizza vorbei."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Welche absurde Ausrede hast du schon mal benutzt, um einfach daheim zu bleiben?",
+   "pause": 0.0
+  }
+ ]
+}

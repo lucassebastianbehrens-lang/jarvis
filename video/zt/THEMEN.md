@@ -18,3 +18,11 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du schaust auf deine To‑Do‑Liste und plötzlich ist jede Aufgabe bereits erledigt. (zt-14-du-schaust-auf-deine-to)
 - [x] Du gehst in die Bibliothek und jedes Buch, das du ausleihst, hat genau das Kapitel, das du gerade im Kopf hast. (zt-15-du-gehst-in-die-biblioth)
 - [x] Du wachst auf und dein Smartphone zeigt an, dass du 3 Stunden extra Schlaf gewonnen hast. (zt-16-du-wachst-auf-und-dein-s)
+- [x] Du tippst eine Ausrede in dein Handy, aber es sendet stattdessen die ehrliche Wahrheit an deine Freunde. (zt-17-du-tippst-eine-ausrede-i)
+- [ ] Du öffnest deine Musik-App und sie zeigt dir an, dass du denselben Song diesen Monat exakt 412 Mal gehört hast.
+- [ ] Du ziehst eine alte Winterjacke an und findest in der Tasche einen vergessen gewesenen Fünf-Euro-Schein.
+- [ ] Du sitzt im Supermarkt an der Kasse und bemerkst, dass genau du der hundertste Kunde bist und deinen Einkauf geschenkt bekommst.
+- [ ] Du willst gerade dein Zimmer aufräumen, als plötzlich jedes Chaos von alleine an seinen Platz fliegt.
+- [ ] Du schaust auf den Regen draußen und merkst, dass jeder Tropfen genau im Takt deiner Lieblingsmusik auf die Fensterscheibe fällt.
+- [ ] Du willst im Dunkeln nach deinem Lichtschalter greifen, aber deine Hand leuchtet im schummrigen Raum von alleine grün.
+- [ ] Du setzt deine Kopfhörer auf dem Heimweg ab und hörst, wie alle um dich herum summen, was du gerade gedacht hast.
