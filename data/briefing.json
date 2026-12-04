@@ -1,16 +1,22 @@
 {
- "t": 1796273470,
- "datum": "Donnerstag, 03.12.2026",
- "fazit": "Alle 11 Bots haben 14 Aufträge fehlerfrei erledigt, die Krypto‑Bots laufen weiter mit Spielgeld und das neue SEO‑Tool Caldrin‑Search wurde entdeckt. Heute ist es am wichtigsten, den selbst gestarteten Automaton‑Schwarm im Blick zu behalten.",
+ "t": 1796363486,
+ "datum": "Freitag, 04.12.2026",
+ "fazit": "Nacht-Briefing: 12 Bots haben 17 Aufträge erledigt, 1 Fehler; Krypto‑ und Memecoin‑Bots bleiben im Spielgeld, 3 neue Tools entdeckt, 4 Probleme im Wächter. Wichtigstes Thema heute: Der Automaton‑Schwarm läuft nicht wie geplant – prüfe den Laufzeitplan und starte ihn bei Bedarf neu.",
  "zeilen": [
-  "🤖 11 Bots haben 14 Aufträge erledigt, alle fehlerfrei.",
+  "🤖 12 Bots haben 17 Aufträge erledigt, 1 mit Fehler.",
   "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 821,99 € (-14,57 € in 24 h), 2 Trades – Spielgeld",
-  "📚 2 neue Tools/Trends entdeckt – Top: Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform.",
-  "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+  "📈 Memecoin-Bot: 821,99 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+  "📚 3 neue Tools/Trends entdeckt – Top: freellmapi-hub.",
+  "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
   "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
+  {
+   "name": "Regisseurin Rita",
+   "icon": "🎬",
+   "ok": 2,
+   "fehler": 1
+  },
   {
    "name": "Postbote Paul",
    "icon": "📮",
@@ -33,12 +39,6 @@
    "name": "Agentin Ada",
    "icon": "🛰️",
    "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Regisseurin Rita",
-   "icon": "🎬",
-   "ok": 1,
    "fehler": 0
   },
   {
@@ -66,6 +66,12 @@
    "fehler": 0
   },
   {
+   "name": "Royale",
+   "icon": "🎰",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
    "name": "Automaton Ava",
    "icon": "🧬",
    "ok": 1,
@@ -88,25 +94,43 @@
   },
   "Memecoin-Bot": {
    "wert": 821.99,
-   "diff": -14.57,
-   "trades": 2,
+   "diff": 0.0,
+   "trades": 0,
    "gewinner": 0,
-   "pnl": -14.57
+   "pnl": 0
   }
  },
  "neu": [
   {
-   "titel": "Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform",
-   "nutzen": "Verbessert die Sichtbarkeit von Lucas’ Etsy‑Vorlagen und Social‑Media‑Posts",
-   "url": "https://github.com/ankurmans/caldrin-search-oss"
+   "titel": "freellmapi-hub",
+   "nutzen": "Deutliche Kostensenkung bei der KI-Nutzung in Jarvis durch Aggregation kostenloser Token-Quoten.",
+   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
   },
   {
-   "titel": "Oobabooga WebUI – Open‑Source LLM‑Interface",
-   "nutzen": "Ermöglicht Lucas, eigene KI‑Modelle kostengünstig zu hosten für Content‑Generierung",
-   "url": "https://github.com/mays69426/oobabooga-webui"
+   "titel": "zapflow",
+   "nutzen": "Automatisierte Kundenkommunikation für den Social Media-Service für Handwerker über persönliche WhatsApp-Kanäle.",
+   "url": "https://github.com/matheusmongarde/zapflow"
+  },
+  {
+   "titel": "make-the-film",
+   "nutzen": "Erhöht die Produktionsqualität der TikTok-KI-Videos durch professionelle Synchronisation von Audio und Video.",
+   "url": "https://github.com/JamesDimachkie/make-the-film"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796273470,
+   "datum": "Donnerstag, 03.12.2026",
+   "fazit": "Alle 11 Bots haben 14 Aufträge fehlerfrei erledigt, die Krypto‑Bots laufen weiter mit Spielgeld und das neue SEO‑Tool Caldrin‑Search wurde entdeckt. Heute ist es am wichtigsten, den selbst gestarteten Automaton‑Schwarm im Blick zu behalten.",
+   "zeilen": [
+    "🤖 11 Bots haben 14 Aufträge erledigt, alle fehlerfrei.",
+    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 821,99 € (-14,57 € in 24 h), 2 Trades – Spielgeld",
+    "📚 2 neue Tools/Trends entdeckt – Top: Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform.",
+    "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1796168648,
    "datum": "Mittwoch, 02.12.2026",
