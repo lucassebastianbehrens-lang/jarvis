@@ -37,5 +37,5 @@
 - [x] Kochbuch folgen vs Meal-Prep App – 1 Woche, Zeitaufwand (sim-16-kochbuch-folgen-vs-meal-prep-a)
 - [x] Kondensmilch vs Vollmilch im Kaffee – 200 ml, Kalorien (sim-17-kondensmilch-vs-vollmilch-im-k)
 - [x] Elektrogrill vs Gasgrill – 1 kg Steak, Energieverbrauch (sim-18-elektrogrill-vs-gasgrill)
-- [ ] Smartphone-Ladegerät vs Powerbank – 50% Aufladung, Zeit
+- [x] Smartphone-Ladegerät vs Powerbank – 50% Aufladung, Zeit (sim-19-smartphone-ladegeraet-vs-power)
 - [ ] Papiernotiz vs digitale Notiz-App – 100 Einträge, Materialverbrauch

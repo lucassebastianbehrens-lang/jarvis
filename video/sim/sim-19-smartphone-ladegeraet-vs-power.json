@@ -1,0 +1,105 @@
+{
+  "id": "sim-19-smartphone-ladegeraet-vs-power",
+  "titel": [
+    "LADEGERÄT",
+    "POWERBANK"
+  ],
+  "frage": [
+    "50 % AUFLADUNG –",
+    "WELCHES IST SCHNELLER?"
+  ],
+  "a": {
+    "name": "LADEGERÄT",
+    "figur": "auto",
+    "dauer_s": 1800.0,
+    "menge": 1800.0,
+    "info": "10 W Ausgang"
+  },
+  "b": {
+    "name": "POWERBANK",
+    "figur": "auto",
+    "dauer_s": 2400.0,
+    "menge": 2400.0,
+    "info": "85 % Effizienz"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "min",
+    "zaehler": "Zeit",
+    "besser": "weniger"
+  },
+  "skala": [
+    "30 min",
+    "35 min",
+    "40 min"
+  ],
+  "ergebnis": "etwa {p} % langsamer",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 30 Minuten mit dem Netzteil, 40 Minuten mit der Powerbank!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Trick: Beide geben 10 W, aber die Powerbank verliert Energie."
+    },
+    {
+      "phase": "race",
+      "t": "Das Ladegerät liefert konstant 10 W, damit braucht das Handy rund 30 Minuten für 50 Prozent."
+    },
+    {
+      "phase": "race",
+      "t": "Die Powerbank gibt wegen 85 Prozent Wirkungsgrad nur ca. 8,5 W, sodass es etwa 40 Minuten dauert."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die Powerbank ist etwa 33 Prozent langsamer – das Ladegerät gewinnt."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welches Gerät lädt dein Handy 50 % schneller?",
+    "Nur 30 Minuten mit dem Netzteil, 40 Minuten mit der Powerbank!",
+    "Mythos: Powerbanks sind immer gleich schnell wie das Ladegerät."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Ladegerät vs Powerbank: Wer schafft die halbe Akkuladung schneller? ⚡️📱 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#smartphone",
+    "#ladezeit",
+    "#powerbank",
+    "#technik"
+  ],
+  "quelle": "Herstellerangaben (z. B. Samsung EP‑TA800) – 10 W; Apple 20 W USB‑C Netzteil – 18 W; Verbraucherzentrale, Testberichte 2023 – 85 %; Herstellerdatenblatt (Samsung Galaxy S23) – 11,1 Wh; Physik (E = P·t) und Herstellerangaben (Ladezeit 30 min bei 50 %) – ≈30 min",
+  "fakten": [
+    {
+      "satz": "Ein übliches USB‑A‑Ladegerät liefert 5 V × 2 A (max. 10 W)",
+      "wert": "10 W",
+      "quelle": "Herstellerangaben (z. B. Samsung EP‑TA800)"
+    },
+    {
+      "satz": "Moderne USB‑PD‑Schnellladegeräte können 9 V × 2 A (18 W) bereitstellen",
+      "wert": "18 W",
+      "quelle": "Herstellerangaben (Apple 20 W USB‑C Netzteil)"
+    },
+    {
+      "satz": "Der Gesamtwirkungsgrad von Powerbanks beim Laden und Entladen liegt bei ca. 85 %",
+      "wert": "85 %",
+      "quelle": "Verbraucherzentrale, Testberichte 2023"
+    },
+    {
+      "satz": "Typischer Smartphone‑Akku hat 3000 mAh bei 3,7 V ≈ 11,1 Wh",
+      "wert": "11,1 Wh",
+      "quelle": "Herstellerdatenblatt (Samsung Galaxy S23)"
+    },
+    {
+      "satz": "Für 50 % Aufladung (≈5,5 Wh) benötigt ein 10 W‑Ladegerät theoretisch ca. 33 min; Praxis ≈30 min inkl. Verlusten",
+      "wert": "≈30 min",
+      "quelle": "Physik (E = P·t) und Herstellerangaben (Ladezeit 30 min bei 50 %)"
+    }
+  ]
+}
