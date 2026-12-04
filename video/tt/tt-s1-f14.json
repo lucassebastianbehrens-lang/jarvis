@@ -1,0 +1,120 @@
+{
+ "id": "tt-s1-f14",
+ "series": "Früchte-Drama",
+ "episode": 14,
+ "title": "Ziellinie & Ein neuer Nachbar 🏁📦",
+ "caption": "Folge 14: Das große Staffelfinale! Schaffen sie den Marathon – und wer zieht plötzlich nebenan ein? 😱 Folge mir für Teil 15!",
+ "hashtags": [
+  "#früchtedrama",
+  "#kiserie",
+  "#obstdrama",
+  "#staffelfinale",
+  "#fyp"
+ ],
+ "end": "WER ZIEHT NEBENAN EIN? FOLGE MIR FÜR TEIL 15!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Gino": "de-DE-ConradNeural",
+  "Rosa": "de-DE-SeraphinaMultilingualNeural",
+  "Jessy": "de-DE-AmalaNeural",
+  "Avo": "de-DE-KillianNeural"
+ },
+ "figuren": {
+  "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
+  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
+  "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
+ },
+ "scenes": [
+  {
+   "p": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top, the character is literally a walking garlic bulb, no realistic face, no skin, no hair, no neck, toy-like mascot, sitting on a bench holding an injured ankle, next to a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, vegetable toy photo, looking worried",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Der Startschuss fällt gleich, doch Ginos verletzter Knöchel schmerzt noch höllisch."
+    },
+    {
+     "s": "Gino",
+     "t": "Ich schaffe das heute niemals, mein Bein streikt völlig!"
+    },
+    {
+     "s": "Rosa",
+     "t": "Aufgeben kommt für unsere Familie überhaupt nicht infrage, Gino!"
+    }
+   ],
+   "seed": 2801
+  },
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, vegetable toy photo, and a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, toy-like mascot, both supporting a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top, between them, ready to race",
+   "lines": [
+    {
+     "s": "Jessy",
+     "t": "Wir stützen dich links und rechts, gemeinsam schaffen wir jeden Kilometer!"
+    },
+    {
+     "s": "Gino",
+     "t": "Wollt ihr euch diese Qual mit mir wirklich antun?"
+    },
+    {
+     "s": "Rosa",
+     "t": "Zusammen sind wir unschlagbar, wir lassen niemanden alleine zurück!"
+    }
+   ],
+   "seed": 2802
+  },
+  {
+   "p": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie, the character is literally a walking avocado, no realistic face, toy-like mascot, standing by the running track holding a banner, cheering loudly in excitement",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Unter tosendem Jubel hinkt das ungewöhnlichste Trio tapfer über den heißen Asphalt."
+    },
+    {
+     "s": "Avo",
+     "t": "Ja klar. Und ich bin eine saftige Wassermelone im Hochsommer!"
+    },
+    {
+     "s": "Jessy",
+     "t": "Haltet durch, nur noch hundert Meter bis zum roten Banner!"
+    }
+   ],
+   "seed": 2803
+  },
+  {
+   "p": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top, between a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, and a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, vegetable toy photo, all three crossing the marathon finish line tape together, confetti falling",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Mit allerletzter Kraft stolpern sie Arm in Arm gemeinsam durch das Zielband."
+    },
+    {
+     "s": "Rosa",
+     "t": "Wir haben den Marathon bezwungen, als echte Schwestern und glückliche Familie!"
+    },
+    {
+     "s": "Gino",
+     "t": "Ich bin so unfassbar stolz auf euch beide!"
+    }
+   ],
+   "seed": 2804
+  },
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, vegetable toy photo, next to an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie, staring surprised at a moving truck parked in front of the house next door with a mysterious spiky shadow visible",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Die Freude währt kurz, denn vor dem Nachbarhaus quietscht plötzlich ein Lieferwagen."
+    },
+    {
+     "s": "Avo",
+     "t": "Moment mal, wer zieht denn da drüben mit riesigen Kisten ein?"
+    },
+    {
+     "s": "Rosa",
+     "t": "Diese geheimnisvolle neue Gestalt hat ja lauter Stacheln... wer ist das?"
+    }
+   ],
+   "seed": 2805
+  }
+ ]
+}
