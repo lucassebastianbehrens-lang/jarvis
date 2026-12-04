@@ -1,6 +1,6 @@
 {
- "updated": 1796403324,
- "lagebild": "Weltweit stehen die Ausweitung der Sanktionen gegen die russische Schattenflotte und die anhaltenden Angriffe auf Kiew im Fokus der internationalen Aufmerksamkeit.  \n\nFür Lucas in Deutschland bedeutet das spürbare Veränderungen bei den Kraftstoffpreisen.  \n\nGleichzeitig sorgt die US‑China‑Spionageaffäre um den Nvidia‑Chef für Unsicherheit an den Börsen, was Lucas ebenfalls betrifft.",
+ "updated": 1796403830,
+ "lagebild": "Der Krieg in der Ukraine bleibt das zentrale globale Thema, weil die EU die Hilfsgelder für die Ukraine weiter aufstockt und die Sanktionen gegen die russische Schattenflotte ausgeweitet werden. Durch die eingeschränkten russischen Öl‑ und Gaslieferungen treiben diese Entwicklungen die Energie‑ und Spritpreise in Deutschland nach oben, was Lucas unmittelbar betrifft. Zudem sorgt die US‑China‑Spionageaffäre um den Nvidia‑Chef für Unsicherheit an den Technologiebörsen, was ebenfalls Einfluss auf Lucas' Geldanlagen hat.",
  "orte": [
   {
    "land": "Russland",
@@ -867,9 +867,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46736,
+   "wert": 46715,
    "einheit": "€",
-   "pct": -6.66,
+   "pct": -6.61,
    "verlauf": [
     54705,
     54202,
@@ -878,38 +878,38 @@
     54922,
     54309,
     48911,
-    46848
+    46807
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1432.96,
+   "wert": 1433.75,
    "einheit": "€",
-   "pct": -4.02
+   "pct": -3.91
   },
   {
    "name": "Solana",
-   "wert": 59.24,
+   "wert": 59.33,
    "einheit": "€",
-   "pct": -6.45
+   "pct": -6.3
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9223,
    "einheit": "",
-   "pct": 0.39
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83413,
    "einheit": "",
-   "pct": 0.02
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0801,
    "einheit": "",
-   "pct": -0.24
+   "pct": 0.0
   }
  ],
  "fx": {
