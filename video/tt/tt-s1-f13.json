@@ -1,0 +1,120 @@
+{
+ "id": "tt-s1-f13",
+ "series": "Früchte-Drama",
+ "episode": 13,
+ "title": "Schwestern & Ein Notfall 🏃‍♂️💥",
+ "caption": "Folge 13: Die große Wahrheit ist raus! Doch am Vorabend des Marathons passiert das Undenkbare! 😱 Folge mir für Teil 14!",
+ "hashtags": [
+  "#früchtedrama",
+  "#kiserie",
+  "#obstdrama",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "WIRD GINO LAUFEN? FOLGE MIR FÜR TEIL 14!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Gino": "de-DE-ConradNeural",
+  "Rosa": "de-DE-SeraphinaMultilingualNeural",
+  "Jessy": "de-DE-AmalaNeural",
+  "Avo": "de-DE-KillianNeural"
+ },
+ "figuren": {
+  "Gino": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top",
+  "Jessy": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket",
+  "Rosa": "a real whole red onion standing upright like a little character, two big googly eyes and a small painted smile on the shiny red-violet onion skin, a dried brown sprout on top, tiny stubby green stick arms and legs, the onion itself is the whole character, no hair, no human face, vegetable toy photo",
+  "Avo": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie"
+ },
+ "scenes": [
+  {
+   "p": "a real whole red onion standing upright like a little character, two big googly eyes, shiny red-violet onion skin, tiny stubby green stick arms, vegetable toy photo, the character is literally a walking red onion, no realistic face, no skin, no hair, no neck, toy-like mascot, hugging a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, toy-like mascot, in a tearful embrace",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Der Schock saß tief, wich aber sofort einer riesigen Welle aus purer Erleichterung."
+    },
+    {
+     "s": "Rosa",
+     "t": "Wir sind... Halbschwestern? Nach all den Jahren des Rätselns und Weinens?"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Tränen rollten über Rosas Zwiebelschalen, diesmal jedoch vor purem Glück."
+    }
+   ],
+   "seed": 2701
+  },
+  {
+   "p": "a strawberry character (head is a big shiny red strawberry with green leaves on top and cartoon eyes), pink tracksuit jacket, the character is literally a walking strawberry, no realistic face, no skin, no hair, no neck, toy-like mascot, smiling warmly and holding up a training schedule",
+   "lines": [
+    {
+     "s": "Jessy",
+     "t": "Ja, Rosa! Gino wusste es von Anfang an und hat mir beim Training geholfen."
+    },
+    {
+     "s": "Erzähler",
+     "t": "In diesem Moment trat der Fitness-Knoblauch stolz aus dem Schatten der großen Eiche."
+    },
+    {
+     "s": "Rosa",
+     "t": "Du hast das alles nur für uns organisiert, Schatz? Das ist das Beste überhaupt!"
+    }
+   ],
+   "seed": 2702
+  },
+  {
+   "p": "an avocado character (head is a halved avocado, the pit is the nose, cartoon eyes), green hoodie, the character is literally a walking avocado, no realistic face, toy-like mascot, wiping a fake tear with a tiny green leaf hand",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Avo wischte sich gerührt eine einzelne Träne aus dem Avocadokern."
+    },
+    {
+     "s": "Avo",
+     "t": "Ja klar. Und ich bin eine emotionale Kokosnuss. Endlich ein Happy End!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Die Familie war wieder vereint, bereit für das große sportliche Event am nächsten Tag."
+    }
+   ],
+   "seed": 2703
+  },
+  {
+   "p": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top, the character is literally a walking garlic bulb, no realistic face, no skin, no hair, no neck, toy-like mascot, stretching his legs enthusiastically in the living room",
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Doch der Schein trog, denn das Schicksal hatte einen dramatischen Plan parat."
+    },
+    {
+     "s": "Gino",
+     "t": "Schau mal, ich mache noch schnell ein paar Dehnübungen für morgen fr... AUA!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Ein lautes Knacken hallte durch den Raum und ließ alle sofort erstarren."
+    }
+   ],
+   "seed": 2704
+  },
+  {
+   "p": "a garlic bulb character (head is a big white garlic bulb with cartoon eyes and thick eyebrows), muscular cartoon body, grey tank top, the character is literally a walking garlic bulb, no realistic face, no skin, no hair, no neck, toy-like mascot, holding his right garlic leg with a painful expression",
+   "lines": [
+    {
+     "s": "Rosa",
+     "t": "Gino! Um Himmels willen, was war das für ein schreckliches Geräusch?!"
+    },
+    {
+     "s": "Gino",
+     "t": "Mein Muskel... ich glaube, ich habe mich beim Training schwer verletzt!"
+    },
+    {
+     "s": "Erzähler",
+     "t": "Der Gemüse-Marathon stand direkt vor der Tür – und jetzt das!"
+    }
+   ],
+   "seed": 2705
+  }
+ ]
+}
