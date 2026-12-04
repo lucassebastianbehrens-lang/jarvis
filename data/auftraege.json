@@ -634,11 +634,11 @@
    "status": "neu"
   }
  ],
- "stand": "04.12.2026 07:01",
+ "stand": "04.12.2026 23:45",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 227,
+  "gefunden": 220,
   "gefiltert": 12,
-  "neu": 1
+  "neu": 0
  }
 }
