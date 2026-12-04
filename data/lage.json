@@ -1,48 +1,48 @@
 {
- "updated": 1796367095,
- "lagebild": "Die Angriffe auf Kiew haben das Ziel, Panik auszulösen, und stehen derzeit im Mittelpunkt der weltpolitischen Lage. Gleichzeitig steht die internationale Truppe kurz vor ihrem ersten Einsatz in Gaza, was die humanitäre Krise weiter verschärft. In Deutschland führt die Eskalation – insbesondere die Einbestellung des russischen Botschafters nach dem Kiew‑Angriff – zu steigenden Spritpreisen und belastet die Börse, was Lucas direkt betrifft.",
+ "updated": 1796403324,
+ "lagebild": "Weltweit stehen die Ausweitung der Sanktionen gegen die russische Schattenflotte und die anhaltenden Angriffe auf Kiew im Fokus der internationalen Aufmerksamkeit.  \n\nFür Lucas in Deutschland bedeutet das spürbare Veränderungen bei den Kraftstoffpreisen.  \n\nGleichzeitig sorgt die US‑China‑Spionageaffäre um den Nvidia‑Chef für Unsicherheit an den Börsen, was Lucas ebenfalls betrifft.",
  "orte": [
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 21,
-   "heiss": 17,
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 28,
+   "heiss": 18,
    "meldungen": [
     {
+     "titel": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+     "text": "Die aktuellen massiven Angriffe Russlands auf die Ukraine seien hochgefährlich, sagt der künftige oberste europäische NATO-Militär, General Breuer. Die NATO müsse schneller werden - damit sie von den aktuellen Ereignissen nicht überholt wir",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
+     "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+     "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
+     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
      "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
-     "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
-     "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck",
-     "text": "Die \"Ukrainska Prawda\", eines der wichtigsten Online-Medien der Ukraine, berichtet vom Druck staatlicher Organe auf ihre Mitarbeitenden. In einem offenen Brief wenden sich zahlreiche NGOs an die Regierung. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-druck-medien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die OSZE führt nur noch ein Schattendasein",
-     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,8 +51,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 33,
-   "heiss": 9,
+   "anzahl": 35,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -64,6 +64,12 @@
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
      "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -83,11 +89,50 @@
      "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
      "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 20,
+   "heiss": 17,
+   "meldungen": [
+    {
+     "titel": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+     "text": "Die aktuellen massiven Angriffe Russlands auf die Ukraine seien hochgefährlich, sagt der künftige oberste europäische NATO-Militär, General Breuer. Die NATO müsse schneller werden - damit sie von den aktuellen Ereignissen nicht überholt wir",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
-     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
-     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
+     "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
+     "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+     "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
      "quelle": "tagesschau"
     }
    ]
@@ -97,12 +142,18 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 30,
-   "heiss": 9,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
      "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+     "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -128,57 +179,6 @@
      "text": "China hat nach Angaben des US-Pentagons eine neue Waffe im Weltraum erprobt. Ein Vertreter sagte, Peking entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Präsident Trump sieht die USA dennoch \"führend\" im All.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt",
-     "text": "Der Flughafen im kalifornischen Orange County trug jahrzehntelang den Namen der verstorbenen Filmlegende John Wayne. Das wird sich nun ändern - als Reaktion auf rassistische Aussagen des Schauspielers. Von Gabi Biesinger.",
-     "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 13,
-   "meldungen": [
-    {
-     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
-     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
-     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
-     "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
-     "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
-     "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-     "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,9 +186,21 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 10,
-   "heiss": 2,
+   "anzahl": 16,
+   "heiss": 3,
    "meldungen": [
+    {
+     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
+     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+     "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
      "text": "China hat nach Angaben des US-Pentagons eine neue Waffe im Weltraum erprobt. Ein Vertreter sagte, Peking entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Präsident Trump sieht die USA dennoch \"führend\" im All.",
@@ -212,18 +224,51 @@
      "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
      "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
      "quelle": "tagesschau"
-    },
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 8,
+   "heiss": 3,
+   "meldungen": [
     {
-     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
-     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
+     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-     "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+     "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
+     "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
+     "text": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
+     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
+     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
+     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
+     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -273,57 +318,18 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 7,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
-     "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
-     "text": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
-     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
-     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-     "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
-     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
-     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
    "anzahl": 7,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
+     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
      "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
@@ -349,12 +355,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Israelische Siedler attackieren Kirchen im Westjordanland",
      "text": "Extremistische israelische Siedler haben im Westjordanland zwei Kirchen angegriffen. Ministerpräsident Netanjahu spricht von beschämenden Taten. Kritiker bemängeln, dass die Siedlergewalt häufig straffrei bleibt.",
      "url": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-rdf",
@@ -370,15 +370,9 @@
    "heiss": 3,
    "meldungen": [
     {
-     "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
-     "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
-     "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
+     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -388,9 +382,87 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
+     "text": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. Flade, R. Pinkert und J",
+     "url": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
      "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
      "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 5,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
+     "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Michael Strempel, ARD Paris, zu den Beratungen in Paris über schärfere Maßnahmen gegen russische Schattenflotte",
+     "text": "Michael Strempel, ARD Paris, zu den Beratungen in Paris über schärfere Maßnahmen gegen russische Schattenflotte",
+     "url": "https://www.tagesschau.de/video/video-1695134.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Deutschland sucht Europas Kampfjet der Zukunft",
+     "text": "Die Bundeswehr braucht ein neues Kampfflugzeug. Nachdem die gemeinsame Entwicklung eines Jets mit Frankreich gescheitert ist, sucht Berlin nun nach Alternativen. Die Zeit drängt - und es geht um viel Geld.",
+     "url": "https://www.dw.com/de/deutschland-sucht-europas-kampfjet-der-zukunft/a-80119932?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 4,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
+     "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+     "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
+     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
+     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -436,39 +508,6 @@
      "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
      "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
      "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
-     "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Deutschland sucht Europas Kampfjet der Zukunft",
-     "text": "Die Bundeswehr braucht ein neues Kampfflugzeug. Nachdem die gemeinsame Entwicklung eines Jets mit Frankreich gescheitert ist, sucht Berlin nun nach Alternativen. Die Zeit drängt - und es geht um viel Geld.",
-     "url": "https://www.dw.com/de/deutschland-sucht-europas-kampfjet-der-zukunft/a-80119932?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Infantino, Diallo, Tashima: Wer führt die FIFA ab 2027?",
-     "text": "Gianni Infantino gilt als Favorit für die FIFA-Präsidentschaft 2027 - doch Frankreichs Verbandschef Philippe Diallo und der Japaner Kozo Tashima fordern ihn heraus. Wofür stehen die Kandidaten und wie sind ihre Chancen?",
-     "url": "https://www.dw.com/de/infantino-diallo-tashima-wer-führt-die-fifa-ab-2027/a-79991151?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -571,6 +610,27 @@
      "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
      "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
      "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Venezuela",
+   "lat": 6.4,
+   "lon": -66.6,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
+     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Venezuelas Oppositioneller González kehrt aus Exil zurück",
+     "text": "Gut einen Monat nach Oppositionsführerin María Corina Machado ist auch der frühere Präsidentschaftskandidat Edmundo González wieder in Venezuela. Beide wollen nach Maduros Sturz den demokratischen Wandel vorantreiben.",
+     "url": "https://www.dw.com/de/venezuelas-oppositioneller-gonzález-kehrt-aus-exil-zurück/a-80139133?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -679,15 +739,15 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
-     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Alles Wichtige zur Handball-EM der Frauen 2026",
      "text": "Heute startet die Handball-EM der Frauen - mit Polen, Rumänien, Tschechien, der Slowakei und der Türkei gibt es gleich fünf Gastgeberländer. Nach WM-Silber im vergangenen Jahr geht das DHB-Team als Mitfavorit ins Turnier.",
      "url": "https://www.sportschau.de/handball/frauen-em/alles-wichtige-zur-handball-em-der-frauen,handball-em-frauen-140.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
+     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -726,33 +786,6 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
-     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
-     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
-     "text": "Argentinien erhebt Anspruch auf die Falklandinseln und will die von London unterstützte Erschließung von Öl- und Gasvorkommen verhindern. Der Internationale Seegerichtshof wies nun jedoch einen Eilantrag des Landes ab.",
-     "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Kanada",
    "lat": 56.1,
    "lon": -106.3,
@@ -784,21 +817,6 @@
      "titel": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
      "text": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
-     "text": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
      "quelle": "tagesschau"
     }
    ]
@@ -849,9 +867,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 48022,
+   "wert": 46736,
    "einheit": "€",
-   "pct": -8.63,
+   "pct": -6.66,
    "verlauf": [
     54705,
     54202,
@@ -860,44 +878,44 @@
     54922,
     54309,
     48911,
-    47791
+    46848
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1445.5,
+   "wert": 1432.96,
    "einheit": "€",
-   "pct": -1.96
+   "pct": -4.02
   },
   {
    "name": "Solana",
-   "wert": 62.7,
+   "wert": 59.24,
    "einheit": "€",
-   "pct": 0.18
+   "pct": -6.45
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9187,
+   "wert": 0.9223,
    "einheit": "",
-   "pct": -0.39
+   "pct": 0.39
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.834,
+   "wert": 0.83413,
    "einheit": "",
    "pct": 0.02
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0827,
+   "wert": 1.0801,
    "einheit": "",
-   "pct": -0.27
+   "pct": -0.24
   }
  ],
  "fx": {
-  "CHF": 0.9187,
-  "GBP": 0.834,
-  "USD": 1.0827
+  "CHF": 0.9223,
+  "GBP": 0.83413,
+  "USD": 1.0801
  },
  "fehler": []
 }
