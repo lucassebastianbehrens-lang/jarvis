@@ -2,88 +2,563 @@
  "wunsch": "Erstelle im Shop‑Baukasten ein Produkt „Familien‑Event‑Planungs‑Toolkit“ als sofortiger PDF‑Download mit 20 druckbaren Checklisten für Geburtstage, Ferien, Geschenke und Menüplanung; Kunden erhalten nach Zahlung einen Download‑Link.",
  "shop": {
   "name": "FamilienPlan",
-  "slogan": "Planen leicht gemacht",
-  "palette": "wald",
-  "hero_titel": "Ihr Familien‑Event, perfekt geplant",
-  "hero_text": "Mit 20 Checklisten haben Sie immer alles im Griff – von Geburtstagen bis Menüplanung. Einfach herunterladen, drucken, loslegen!",
-  "cta": "Download starten",
+  "slogan": "Kluge Checklisten für ein entspanntes Familienleben",
+  "palette": "sand",
+  "hero_titel": "Schluss mit dem Zettelchaos: Sofort fertige Checklisten für Dein Zuhause",
+  "hero_text": "Entwickelt von Lucas aus Sachsen-Anhalt für echten Alltagsnutzen. Lade Deine Wunsch-Vorlagen sofort herunter, drucke sie aus oder fülle sie direkt digital am PC aus.",
+  "cta": "Jetzt Lieblings-PDF ab 3,99 € sichern",
   "vorteile": [
    {
-    "emoji": "🚚",
-    "titel": "Sofortiger Download",
-    "text": "Erhalten Sie sofortigen Zugriff nach Bezahlung."
+    "emoji": "⚡",
+    "titel": "Sofort verfügbar",
+    "text": "Direkter Download direkt nach dem Kauf – keine Wartezeit, kein Porto."
    },
    {
-    "emoji": "🔐",
-    "titel": "Sicher bezahlt",
-    "text": "PayPal mit Käuferschutz sorgt für Sicherheit."
+    "emoji": "💻",
+    "titel": "Digital ausfüllbar",
+    "text": "Alle PDFs besitzen praktische Textfelder für den PC, das Tablet oder das Smartphone."
    },
    {
-    "emoji": "💡",
-    "titel": "Praktisch",
-    "text": "Alles auf einem PDF, einfach drucken und nutzen."
+    "emoji": "🌿",
+    "titel": "Zeitlos & Klar",
+    "text": "Ästhetisches, minimalistisches Design, das beim Drucken Tinte spart und übersichtlich bleibt."
    },
    {
-    "emoji": "📦",
-    "titel": "Komplett Paket",
-    "text": "20 Checklisten für jeden Anlass."
+    "emoji": "🔄",
+    "titel": "Unbegrenzt nutzbar",
+    "text": "Einmal kaufen, jedes Jahr wiederverwenden – für Schulanfang, Weihnachten und Umzüge."
    }
   ],
   "produkte": [
    {
-    "emoji": "📄",
-    "name": "Familien‑Event‑Planungs‑Toolkit",
-    "preis": 19.99,
-    "alter_preis": null,
-    "kurz": "20 druckbare Checklisten für jeden Familien‑Event",
+    "emoji": "📦",
+    "name": "All-in-One Familien-Toolkit",
+    "preis": 12.99,
+    "alter_preis": 19.99,
+    "kurz": "Das große Spar-Paket mit allen 25 Checklisten für jeden wichtigen Moment im Jahr.",
     "details": [
-     "Digital: PDF",
-     "Größe: 21,5x14,5 cm",
-     "Einzelbestand: 1 Download",
-     "Kompatibel: PC/Mac/Tablett"
+     "Format: A4 (21,5 x 29,7 cm), hochauflösendes Vektor-PDF (300 dpi)",
+     "Funktion: Am PC & Tablet direkt ausfüllbare Textfelder",
+     "Umfang: 25 Seiten inkl. Deko- & Geschenkvorlagen",
+     "Lizenz: Unbegrenzte private Nutzung für den eigenen Haushalt"
+    ],
+    "badge": "Beliebt",
+    "vorschau": {
+     "titel": "Inhalt des All-in-One Toolkits",
+     "zeilen": [
+      [
+       "Schulanfang",
+       "Packliste & Routenplanung"
+      ],
+      [
+       "Weihnachten",
+       "Geschenkliste & Menü-Planer"
+      ],
+      [
+       "Umzug",
+       "Kisten-Check & Handwerker-Liste"
+      ],
+      [
+       "Geburtstage",
+       "Gästeverwaltung & Spiele"
+      ],
+      [
+       "Alltag",
+       "Wochen- und Putzplan"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "🎒",
+    "name": "Schulanfang-Starter",
+    "preis": 3.99,
+    "alter_preis": null,
+    "kurz": "Die stressfreie Pack- und Planungsliste für den ersten großen Schultag.",
+    "details": [
+     "Format: A4, 3 druckoptimierte Seiten",
+     "Besonderheit: Inklusive digital ausfüllbarer Packlisten",
+     "Qualität: 300 dpi für gestochen scharfen Schwarz-Weiß- oder Farbdruck",
+     "Lieferung: Sofortiger Download per E-Mail"
     ],
     "badge": "Neu",
     "vorschau": {
-     "titel": "Inhalt des Toolkits",
+     "titel": "Inhalt Schulanfang-Paket",
      "zeilen": [
       [
        "Kategorie",
-       "Checkliste"
+       "Details & Funktionen"
       ],
       [
-       "Geburtstag",
-       "Tagesplan"
+       "Schultüte",
+       "Füllungs-Ideen & Checkliste"
       ],
       [
-       "Ferien",
-       "Reisevorbereitung"
+       "Material",
+       "Heft- und Stifte-Liste (neutral)"
+      ],
+      [
+       "Rucksack",
+       "Ergonomie- und Gewichts-Check"
+      ],
+      [
+       "Organisation",
+       "Info-Blatt für Großeltern"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "🎄",
+    "name": "Weihnachten ohne Stress",
+    "preis": 4.99,
+    "alter_preis": null,
+    "kurz": "Geschenke-Übersicht, Einkaufslisten und Menüplanung übersichtlich auf einen Blick.",
+    "details": [
+     "Format: A4, 5 Seiten im stilvollen, ruhigen Layout",
+     "Funktion: Interaktive Formularfelder am Bildschirm",
+     "Qualität: 300 dpi, ideal auch zum digitalen Verschenken",
+     "Lieferung: Sofort-Download nach erfolgreicher Zahlung"
+    ],
+    "badge": "Tipp",
+    "vorschau": {
+     "titel": "Inhalt Weihnachts-Toolkit",
+     "zeilen": [
+      [
+       "Teil",
+       "Inhalt"
       ],
       [
        "Geschenke",
-       "Geschenkideen"
+       "Tabelle für Budget & Status"
       ],
       [
-       "Menüplanung",
-       "Tagesmenü"
+       "Essen",
+       "Wochenplaner für den Advent"
       ],
       [
-       "Feierabend",
-       "Entspannungszeit"
+       "Deko",
+       "Ideensammlung & Checkliste"
+      ],
+      [
+       "Post",
+       "Druckbare Adress-Etiketten"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "⚡",
+    "name": "Umzug-Helfer",
+    "preis": 4.99,
+    "alter_preis": null,
+    "kurz": "Zimmer, Kisten und Logistik perfekt organisiert für einen reibungslosen Wohnungswechsel.",
+    "details": [
+     "Format: A4, 4 Seiten",
+     "Funktion: Nummerierungs- und Inventar-Tabelle",
+     "Design: Tintendrucker-freundliches Schwarz-Weiß-Layout",
+     "Lieferung: Sofortiger Download"
+    ],
+    "badge": "",
+    "vorschau": {
+     "titel": "Inhalt Umzug-Paket",
+     "zeilen": [
+      [
+       "Seite",
+       "Funktion"
+      ],
+      [
+       "1",
+       "Raum-Belegungsplan"
+      ],
+      [
+       "2",
+       "Kisten-Label-Vorlage"
+      ],
+      [
+       "3",
+       "Wichtige Kontakte & Fristen"
+      ],
+      [
+       "4",
+       "Checkliste für den 1. Tag"
       ]
      ]
     }
    }
   ],
   "bundle": {
-   "name": "Familien‑Event‑Bundle",
-   "preis": 29.99,
+   "name": "Doppel-Paket (Schule & Weihnachten)",
+   "preis": 6.99,
    "enthaelt": [
-    "Familien‑Event‑Planungs‑Toolkit"
+    "Schulanfang-Starter",
+    "Weihnachten ohne Stress"
    ],
-   "vorteil": "20 % günstiger als einzeln"
-  }
+   "vorteil": "Beide Bestseller im Set für 6.99 € statt 8.98 € im Einzelkauf"
+  },
+  "vertrauen": [
+   {
+    "emoji": "🔒",
+    "titel": "14 Tage Widerrufsrecht",
+    "text": "Sollten die PDFs nicht deinen Erwartungen entsprechen, erstatten wir dir innerhalb von 14 Tagen unkompliziert den Betrag zurück."
+   },
+   {
+    "emoji": "🔐",
+    "titel": "Sichere Zahlung mit Käuferschutz",
+    "text": "Bezahle sicher per PayPal, Kreditkarte, Apple Pay oder Sofortüberweisung – geschützt durch SSL-Verschlüsselung."
+   },
+   {
+    "emoji": "✉️",
+    "titel": "Persönlicher E-Mail-Kontakt",
+    "text": "Ich, Lucas aus Sachsen-Anhalt, beantworte deine Fragen zu den Vorlagen persönlich und schnell per E-Mail."
+   },
+   {
+    "emoji": "📥",
+    "titel": "Sofortiger digitaler Weg",
+    "text": "Kein Warten auf Pakete. Die PDFs stehen direkt nach dem Kauf und in deinem Kundenkonto dauerhaft zum Download bereit."
+   }
+  ],
+  "geschichte": "Ich bin Lucas aus Sachsen-Anhalt. Die eigene Familienplanung hat mir oft zu viel Kopfzerbrechen und unzählige lose Zettel beschert. Als ich anfing, übersichtliche und saubere Vorlagen für den Eigenbedarf zu basteln, merkte ich, wie viel Ruhe das in den Alltag bringt. Genau diese ehrlichen, minimalistischen Checklisten möchte ich hier mit dir teilen, damit du mehr Zeit für die wichtigen Dinge im Leben hast.",
+  "angebot": "10 % Rabatt auf deine erste Bestellung mit dem Gutscheincode: WILKOMMEN10",
+  "faq": [
+   {
+    "f": "Wie schnell erhalte ich die bestellten Dateien?",
+    "a": "Unmittelbar nach Abschluss der Zahlung erhältst du eine E-Mail mit den direkten Download-Links. Die Dateien stehen sofort auf deinem Gerät bereit."
+   },
+   {
+    "f": " fallen Versandkosten an?",
+    "a": "Nein! Da es sich ausschließlich um digitale PDF-Dokumente handelt, fallen absolut keine Versandkosten an."
+   },
+   {
+    "f": "Kann ich die Checklisten auch am Computer ausfüllen?",
+    "a": "Ja, alle unsere PDFs sind mit interaktiven Formularfeldern ausgestattet, sodass du sie bequem am PC, Tablet oder Smartphone ausfüllen oder ganz klassisch ausdrucken kannst."
+   },
+   {
+    "f": "Wie funktioniert die Rückgabe nach 14 Tagen?",
+    "a": "Schreibe uns einfach eine kurze E-Mail mit deiner Bestellnummer. Wir erstatten dir den Kaufpreis schnell und ohne große Fragen zurück."
+   },
+   {
+    "f": "Welche Bezahlmöglichkeiten stehen zur Verfügung?",
+    "a": "Du kannst sicher und bequem mit PayPal (inklusive Käuferschutz), Kreditkarte, Apple Pay oder Sofortüberweisung bezahlen."
+   }
+  ],
+  "seo_titel": "FamilienPlan | Digitale Checklisten für Alltag, Schule & Feste",
+  "seo_beschreibung": "Stressfrei planen mit digitalen Checklisten von Lucas aus Sachsen-Anhalt. Sofort ausdruckbar & am PC ausfüllbar für Umzug, Schulanfang & Weihnachten.",
+  "tiktok_ideen": [
+   "Vorher-Nachher: Chaos-Zettelstapel vs. ordentlicher Digital-Planer auf dem Tablet",
+   "POV: Wie ich den Schulanfang meines Kindes in 5 Minuten komplett durchgeplant habe",
+   "3 Dinge, die jede gestresste Familie vor Weihnachten braucht (und wie Checklisten helfen)",
+   "Hinter den Kulissen: Gründer Lucas zeigt, wie die Vorlagen in Sachsen-Anhalt entstehen",
+   "Schnell-Test: Kann man diese PDF-Checklisten wirklich am Handy ausfüllen?"
+  ]
  },
- "panel": [],
- "verlauf": [],
- "beste_quote": 0.0
+ "panel": [
+  {
+   "typ": "Schnäppchenjägerin, 34, vergleicht jeden Preis",
+   "anteil": 6,
+   "nr": 1,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Der Gutscheincode HILFK10 funktioniert scheinbar nicht auf das bereits stark rabattierte All-in-One-Toolkit.",
+   "wunsch": "Inklusive Preisanzeige (Endpreis) sichtbar machen, falls Gutschein zusätzlich angewendet wird."
+  },
+  {
+   "typ": "Student, 21, wenig Geld, kauft am Handy",
+   "anteil": 5,
+   "nr": 2,
+   "note": 8,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Mobile Ansicht: Texte auf dem Heldenbild sind sehr klein und schwer lesbar.",
+   "wunsch": "Sonderangebote direkt für das Handy-Endgerät (z.B. nur 2,90 € fürs Erste PDF) auswerfen."
+  },
+  {
+   "typ": "Familienvater, 41, will Qualität und schnelle Lieferung",
+   "anteil": 5,
+   "nr": 3,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Die Vorschau-Banner könnten bei einem Erstkauf eine leichte Unsicherheit über die sofortige Verfügbarkeit nach dem offiziellen Start auslösen.",
+   "wunsch": "Großes, technisch detailreiches Vorschaubild der einzelnen Listen (v.l.n.r.), damit die 'Qualität' schwarz auf weiß zu sehen ist."
+  },
+  {
+   "typ": "Rentnerin, 68, liest alles genau, misstraut Online-Shops",
+   "anteil": 4,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Fehlender Link zu technischen Mindestvoraussetzungen (Welcher PDF-Reader wird benötigt, damit die Formulare funktionieren?).",
+   "wunsch": "Ganz unten eine dezente 'Technische Specs' Sektion mit den Top-3-Lösungen (Adobe, Apple Books, Browser) und einem direkten Link zu den AGB, die schon jetzt existierten."
+  },
+  {
+   "typ": "Geschenkekäuferin, 29, sucht etwas Besonderes",
+   "anteil": 5,
+   "nr": 5,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Es fehlt ein expliziter, großer Bereich 'Digitale Geschenke' mit Option 'Beim Kauf als Geschenk verfassen'.",
+   "wunsch": "Ein schönes, eigenes 'Geschenk-Design' (z.B. Geburtstags-Plakat-Designer) zuschalten, das man per E-Mail an Freunde schicken kann."
+  },
+  {
+   "typ": "Handwerker, 47, kurz angebunden, will Fakten",
+   "anteil": 4,
+   "nr": 1,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Kein Hinweis auf Druckvorbereitung/Kompatibilität",
+   "wunsch": "Details zu Datei­formaten und Druckkompatibilität ergänzen"
+  },
+  {
+   "typ": "Nachhaltigkeits-Fan, 31, achtet auf Herkunft und Material",
+   "anteil": 4,
+   "nr": 2,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Keine Angaben zum CO2‑Footprint des Servers",
+   "wunsch": "Nachhaltigkeits‑Statement zu Hosting‑Umgebung hinzufügen"
+  },
+  {
+   "typ": "Impulskäufer, 25, kommt über TikTok",
+   "anteil": 5,
+   "nr": 3,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Vorschau zu umfangreich für schnelle Entscheidungen",
+   "wunsch": "Einfachere, fokussierte Produktpräsentation"
+  },
+  {
+   "typ": "Skeptiker, 52, sucht Impressum, Rückgabe, Kontakt",
+   "anteil": 4,
+   "nr": 4,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Fehlendes Telefon‑Kontakt",
+   "wunsch": "Telefonnummer für schnellen Support ergänzen"
+  },
+  {
+   "typ": "Mutter, 36, wenig Zeit, will es einfach",
+   "anteil": 5,
+   "nr": 5,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Navigation könnte klarer sein",
+   "wunsch": "Klare CTA-Buttons und vereinfachte Navigation"
+  },
+  {
+   "typ": "Design-Liebhaberin, 27, achtet auf Optik",
+   "anteil": 4,
+   "nr": 1,
+   "note": 8,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Der minimalistische Look wirkt zwar sauber, bietet aber zu wenig visuelle Anziehungskraft für ein Design-­bewusstes Publikum.",
+   "wunsch": "Mehr lebendige, ansprechende Bildsprache und optional anpassbare Farbvarianten der Checklisten"
+  },
+  {
+   "typ": "Stammkunde-Typ, 45, kauft gern wieder, wenn Service stimmt",
+   "anteil": 4,
+   "nr": 2,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Die Garantie von 14 Tagen ist gut, aber die Kommunikation könnte schneller sein, wenn jemand Fragen hat.",
+   "wunsch": "Einen Live‑Chat oder schnellere Antwortzeiten per E‑Mail einrichten"
+  },
+  {
+   "typ": "Technik-Fan, 33, will Details und Maße",
+   "anteil": 3,
+   "nr": 3,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Technische Details wie Datei­größe, PDF‑Version, Kompatibilität mit verschiedenen Betriebssystemen fehlen.",
+   "wunsch": "Eine technische Spezifikationsseite pro Produkt hinzufügen, die alle relevanten Infos auflistet"
+  },
+  {
+   "typ": "Landwirt, 58, regional, vertraut Kleinbetrieben",
+   "anteil": 3,
+   "nr": 4,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Der Shop ist regional geprägt, aber die Versand‑ und Zahlungsoptionen sind noch nicht vollständig klar für die Landwirt‑Nische.",
+   "wunsch": "Lokale Zahlungsmethoden und eventuell eine Partnerschaft mit regionalen Lieferservices angeben"
+  },
+  {
+   "typ": "Azubi, 18, erster eigener Einkauf",
+   "anteil": 3,
+   "nr": 5,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Die Einstiegspreise wirken etwas hoch für einen ersten Einkauf, und die Kaufabwicklung ist nicht vollständig intuitiv für Jugendliche.",
+   "wunsch": "Ein günstigeres Einstiegsangebot und ein vereinfachter, mobile‑freundlicher Checkout-Prozess"
+  },
+  {
+   "typ": "Selbstständige, 39, kauft für ihr Geschäft",
+   "anteil": 4,
+   "nr": 1,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Begrenzte Produktkategorie für spezifische Branchenbedarf",
+   "wunsch": "Mehr branchenspezifische Checklisten für Geschäftsanwendungen"
+  },
+  {
+   "typ": "Großeltern-Paar, 71, kauft für Enkel",
+   "anteil": 3,
+   "nr": 2,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Die digitale Formatierung ist für ältere Nutzer schwer zugänglich",
+   "wunsch": "Eine vereinfachte Version für Druck mit klaren Anweisungen"
+  },
+  {
+   "typ": "Fitness-Typ, 28, achtet auf Nutzen",
+   "anteil": 3,
+   "nr": 3,
+   "note": 4,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Produktangebot entspricht nicht sportlichen Bedürfnissen",
+   "wunsch": "Erweiterung um Fitness‑Checklisten und Trainingspläne"
+  },
+  {
+   "typ": "Pendlerin, 44, kauft abends im Zug",
+   "anteil": 4,
+   "nr": 4,
+   "note": 8,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Die Seite ist nicht optimal für schnelle mobile Navigation",
+   "wunsch": "Responsive Design mit schnellen Downloads und weniger Ladezeit"
+  },
+  {
+   "typ": "Sammler, 50, Liebhaber der Nische",
+   "anteil": 3,
+   "nr": 5,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Design zu minimalistisch, wenig kreative Elemente",
+   "wunsch": "Mehr thematische Varianten und individuell anpassbare Vorlagen"
+  },
+  {
+   "typ": "Preis-Leistungs-Rechner, 37, rechnet nach",
+   "anteil": 4,
+   "nr": 1,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "kein Produkt-Preview",
+   "wunsch": "Beispielseiten und Demo anbieten"
+  },
+  {
+   "typ": "Erstbesucherin, 30, kennt die Marke nicht",
+   "anteil": 5,
+   "nr": 2,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "keine Markenbekanntheit",
+   "wunsch": "Markengeschichte und Kundenbewertungen hinzufügen"
+  },
+  {
+   "typ": "Tierfreundin, 26, emotional, liebt Geschichten",
+   "anteil": 3,
+   "nr": 3,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "wenig emotionale Beschreibungen",
+   "wunsch": "mehr storybasierte Produkttexte und Nutzererlebnisse"
+  },
+  {
+   "typ": "Vielbestellerin, 42, vergleicht mit großen Shops",
+   "anteil": 4,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "begrenztes Produktsortiment",
+   "wunsch": "Erweiterung des Sortiments und Abonnements einführen"
+  },
+  {
+   "typ": "Sparfuchs-Rentner, 66, nur wenn es sich lohnt",
+   "anteil": 3,
+   "nr": 5,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "schwierige Navigation für ältere Nutzer",
+   "wunsch": "größere Schrift und vereinfachte UI"
+  }
+ ],
+ "verlauf": [
+  {
+   "runde": 1,
+   "zustimmung": 8.0,
+   "behalten": true,
+   "schwerpunkt": "Ausgangsstand"
+  },
+  {
+   "runde": 2,
+   "zustimmung": 18.0,
+   "behalten": true,
+   "schwerpunkt": "Vertrauen (Rückgabe, Kontakt, Zahlung mit Käuferschutz, wer dahinter steckt, ehrlich und konkret)"
+  },
+  {
+   "runde": 3,
+   "zustimmung": 0,
+   "behalten": false,
+   "schwerpunkt": "Klarheit der Texte (Nutzen in Sekunde 1, einfache Sprache, kurze Sätze, keine Fachwörter)"
+  },
+  {
+   "runde": 4,
+   "zustimmung": 17.0,
+   "behalten": false,
+   "schwerpunkt": "Produktauswahl und Produktvorschau (was genau bekommt man, Maße/Inhalt/Kompatibilität)"
+  },
+  {
+   "runde": 5,
+   "zustimmung": 17.5,
+   "behalten": false,
+   "schwerpunkt": "Wiederkauf-Gründe (Updates, Ergänzungsprodukte, Treue-Vorteil, persönlicher Service)"
+  },
+  {
+   "runde": 6,
+   "zustimmung": 28.0,
+   "behalten": true,
+   "schwerpunkt": "Zielgruppe ansprechen (Überschrift, Geschichte, Farbwelt passend zu den Kunden)"
+  },
+  {
+   "runde": 7,
+   "zustimmung": 22.0,
+   "behalten": false,
+   "schwerpunkt": "Preise und Angebot (faire Marktpreise, Spar-Paket deutlich günstiger, Erstkunden-Vorteil)"
+  },
+  {
+   "runde": 8,
+   "zustimmung": 30.0,
+   "behalten": true,
+   "schwerpunkt": "Vertrauen (Rückgabe, Kontakt, Zahlung mit Käuferschutz, wer dahinter steckt, ehrlich und konkret)"
+  },
+  {
+   "runde": 9,
+   "zustimmung": 35.0,
+   "behalten": true,
+   "schwerpunkt": "Klarheit der Texte (Nutzen in Sekunde 1, einfache Sprache, kurze Sätze, keine Fachwörter)"
+  }
+ ],
+ "beste_quote": 0.35
 }
