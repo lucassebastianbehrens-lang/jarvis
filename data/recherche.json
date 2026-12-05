@@ -1,14 +1,83 @@
 {
  "v2": 1,
- "updated": 1796350026,
- "fazit": "Die Kombination aus kostenlosen TTS-Quellen, automatisierten Video-Renderern und aggregierten LLM-Tokens ermöglicht Lucas, seine Content-Produktion und Jarvis-Infrastruktur nahezu kostenneutral zu skalieren.",
- "web": "**1. Viggle** – AI‑gestalt‑tool that lets TikTok‑users upload a photo and instantly “animate” it into viral dance‑videos; it’s driving #viggle trends with millions of views【3†L33-L38】【3†L58-L60】.  \n**2. Luma Dream Machine** – Dream‑Machine by Luma AI offers a free tier (≈30 video clips/month) for turning text‑prompts & images into high‑quality videos, a favourite in the TikTok “time‑traveler” meme wave【4†L31-L34】【4†L60-L63】.  \n**3. Kling AI** – Photo‑to‑video generator that creates TikTok‑style dancing clips from a single image; the platform markets “Turn a spark of inspiration into images and videos” and is widely used in short‑form trends【10†L4-L6】.  \n**4. Google Pillowfort** – Google Labs’ experimental canvas for building 2D/3D games with Gemini 4, launched 3 Dec 2026 and free for early users【5†L8-L10】【5†L16-L20】.  \n**5. Vercel Flint v1.1** – A 39.8 B‑parameter reasoning model now available **free** on Vercel AI Gateway (1 M‑token context, image + PDF input)【6†L626-L630】.  \n**6. Vercel Fish Audio S3 Pro** – High‑quality text‑to‑speech & speech‑to‑text model offered **free through 31 Dec 2026** via Vercel AI Gateway【6†L620-L623】.  \n**7. Google Cloud API Gateway Agent Skills** – Four new “agent skills”, including **MCP‑server exposure (preview)**, released 2 Dec 2026 for developers to integrate AI agents with Cloud services【6†L488-L491】.  \n**8. Vercel MCP AI Gateway Tools** – Four MCP‑tools (text, image, decision, extraction) that let agents run AI‑Gateway models directly from Vercel’s MCP platform, launched 2 Dec 2026【6†L790-L794】.",
+ "updated": 1796455915,
+ "fazit": "Die Kombination aus kostenlosen API-Clustern, strikten Design-Gates und viralen Video-Templates senktskosten und erstellt qualitativ hochwertige, trendige Inhalte für Lucas Geschäfte.",
+ "web": "**1. Luma AI** – Erzeugt per KI animierte „AI‑Hug“-Videos, die gerade auf TikTok als Herz‑Trend viral gehen【2†L40-L45】. https://luma.ai  \n\n**2. Viggle AI** – Ermöglicht das Erstellen von tanzenden „Rock‑Your‑Hips“-Clips – ein aktueller TikTok‑Hit【3†L22-L30】. https://viggle.ai  \n\n**3. Claude Apple Watch‑App** – Kostenlose Chat‑KI (Claude) direkt am Handgelenk, verfügbar für alle (auch Free‑Plan)【10†L14-L18】. https://apps.apple.com/app/claude‑ai  \n\n**4. Poki MCP Server** – Open‑Source‑MCP‑Server, der erstmals am 5. Nov 2026 veröffentlicht wurde und iPhones von KI‑Agenten steuerbar macht【14†L695-L700】. https://github.com/JosssphZhou/poki  \n\n**5. ClipRemake** – Kostenloser AI‑Video‑Generator mit über 70 TikTok‑Trend‑Templates, zuletzt am 4. Dez 2026 aktualisiert【16†L4-L9】【16†L202-L205】. https://clipremake.com  \n\n**6. Google Pillowfort** – Neuer browserbasierter AI‑Canvas zum Erstellen von 2‑D‑ und 3‑D‑Spielen, veröffentlicht Anfang Dez 2024 (innerhalb der letzten Woche erschienen)【18†L0-L4】. https://techcrunch.com/2024/12/03/google-launches-pillowfort-ai-game-builder  \n\n**7. MausBot** – Open‑Source‑Team‑von‑KI‑Bots, das auf dem eigenen Rechner läuft und kostenlos genutzt werden kann【6†L15-L18】. https://mausbot.com  \n\n**8. Mika** – Open‑Source‑AI‑Assistent für Android‑Smartphones, kostenlos und ohne Cloud‑Kosten【6†L26-L30】. https://github.com/mika‑assistant  \n\n*Alle Angaben beziehen sich auf den Stand 5. Dez 2026.*",
  "neu": [
-  "878657c801",
-  "452af9e9ab",
-  "c78eb95d0d"
+  "d3897455e3",
+  "7a1a0d0889",
+  "e0a547067b",
+  "7411f27df3",
+  "f045f87909",
+  "737d5cd333"
  ],
  "items": [
+  {
+   "titel": "unprompted",
+   "url": "https://github.com/mocasus/unprompted",
+   "quelle": "GitHub",
+   "was": "Eine Engine für Web-Design, die KI-Ausgaben als 'Anti-Slop-Filter' überprüfst und in sauberte Tailwind/shadcn-Code exportiert.",
+   "nutzen": "Verbessert qualidade der von Jarvis generierten Landingpages für Handwerker oder Etsy-Shops, indem es visuell triviale KI-Generates verhindert.",
+   "vorschlag": "Als Pre-Commit-Hook oder MCP-Tool in Jarvis integrieren, um jede generierte UI-Komponente vor dem Deployment automatisch zu chocken und zu korrigieren.",
+   "punkte": 92,
+   "id": "d3897455e3",
+   "t": 1796455915
+  },
+  {
+   "titel": "mist-institute-free-ai-api",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+   "quelle": "GitHub",
+   "was": "Ein Proxy-Server, der kostenlose Top-Modelle (Claude, GPT, GLM) über einen einzigen OpenAI-kompatiblen Endpunkt bereitstellt.",
+   "nutzen": "Reduziert die Infrastrukturkosten für Lucas' KI-Botschaften und -Videos auf null, indem er als kostenloser Backend soll zum Groq-API funktioniert.",
+   "vorschlag": "In Jarvis' Backend als Fallback-Provider einbauen, um bei API-Limits oder Kostensteigen automatisch auf diesen kostenlosen Cluster umzuleiten.",
+   "punkte": 95,
+   "id": "7a1a0d0889",
+   "t": 1796455915
+  },
+  {
+   "titel": "ora-community",
+   "url": "https://github.com/CityChampionBoutique/orca-community",
+   "quelle": "GitHub",
+   "was": "Eine Community-Fork von Orca, die eine Flotte von Coding-Agenten (Claude, Codex, Grok) auf verschiedenen Runzeiten kontrolliert.",
+   "nutzen": "Ermöglicht Lucas, parallele, kostenintensive KI-Aufgaben sicher auf derselben Subscription zu verteilen, was den Reifungsprozess für TikTok-Skripte beschleunigt.",
+   "vorschlag": "Als Orchestrierungs-Ebene in Jarvis einbauen, um mehrere 'Worker'-Agenten hintereinander oder parallel für die Video-Generierung einzusetzen.",
+   "punkte": 90,
+   "id": "e0a547067b",
+   "t": 1796455915
+  },
+  {
+   "titel": "ClipRemake",
+   "url": "https://clipremake.com",
+   "quelle": "Web",
+   "was": "Ein kostenloser AI-Video-Generator mit über 70 vorinstallierten TikTok-Trend-Templates.",
+   "nutzen": "Beschleunigt Lucas' TikTok-KI-Video-Produktion drastisch, indem er aktuelle Trends als Basis für die KI-Generierung nutzt.",
+   "vorschlag": "API (falls vorhanden) oder Scraping von Trend-Templates in Jarvis einbinden, um neue Video-Ideen automatisch auf Basis der Top-70-Trends zu generieren.",
+   "punkte": 88,
+   "id": "7411f27df3",
+   "t": 1796455915
+  },
+  {
+   "titel": "Viggle AI",
+   "url": "https://viggle.ai",
+   "quelle": "Web",
+   "was": "Eine Plattform zur Erstellung animierter und tanzender KI-Videos, die gerade auf TikTok viral ist.",
+   "nutzen": "Stellt ein neues, virales Content-Format für Lucas' TikTok-Kanal zur Verfügung, das von Jarvis automatisch produzieren kann.",
+   "vorschlag": "Jarvis mit einem Adapter für die Viggle-API (falls verfügbar) oder einen Browser-Automatisierungs-Workflow ausstatten, um tägliche 'Rock-Your-Hips'-Variationen zu erzeugen.",
+   "punkte": 85,
+   "id": "f045f87909",
+   "t": 1796455915
+  },
+  {
+   "titel": "ruminate",
+   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "quelle": "GitHub",
+   "was": "Ein Tutorial, das Schritt für Schritt die Implementierung eines GPT-Modells von Grund auf erklärt.",
+   "nutzen": "Hilft Lucas, die Grundlagen der KI-Modelle zu verstehen, um Jarvis' Prompt-Engineering langfristig intelligenter und effizienter zu gestalten.",
+   "vorschlag": "Als Lern-Modul in Jarvis' Dokumentations-System einbauen, wo der Assistent Lucas bei der Optimierung der eigenen KI-Pipelines beratet.",
+   "punkte": 70,
+   "id": "737d5cd333",
+   "t": 1796455915
+  },
   {
    "titel": "freellmapi-hub",
    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
