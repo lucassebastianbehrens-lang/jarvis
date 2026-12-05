@@ -1,57 +1,12 @@
 {
- "updated": 1796490381,
- "lagebild": "Der Krieg gegen die Ukraine, mit über 600 000 getöteten russischen Soldaten, ist das derzeit wichtigste globale Ereignis. Die US‑Nvidia‑Spionage‑Affäre sorgt für Schwankungen an den internationalen Börsen, was den deutschen Anleger Lucas direkt beschäftigt. In der vorliegenden Liste gibt es keine konkreten Meldungen zu Preis‑ oder Sprit‑Entwicklungen, die Lucas unmittelbar betreffen.",
+ "updated": 1796502970,
+ "lagebild": "Der Krieg gegen die Ukraine dominiert derzeit die globale Lage, mit über 600 000 getöteten russischen Soldaten. Die EU leistet der Ukraine weiterhin Hilfsgelder, wie die aktuelle Finanzierung bestätigt. Die von den USA aufgelegten Exportbeschränkungen für die Chip‑Herstellung belasten die EU‑Wirtschaft und können die deutschen Börsenkurse sowie damit verbundene Preise für Lucas in Deutschland beeinflussen.",
  "orte": [
-  {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 23,
-   "heiss": 15,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
-     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
-     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
-     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 31,
+   "anzahl": 33,
    "heiss": 8,
    "meldungen": [
     {
@@ -93,11 +48,56 @@
    ]
   },
   {
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 21,
+   "heiss": 13,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
+     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 18,
-   "heiss": 14,
+   "anzahl": 16,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
@@ -141,9 +141,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 28,
+   "anzahl": 29,
    "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Trump benennt Berg und Wald nach Western-Star John Wayne",
+     "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
      "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
@@ -172,12 +178,6 @@
      "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
      "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "In Norwegen sorgt die Besetzung des Nobelpreiskomitees für Streit",
-     "text": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leite",
-     "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -224,6 +224,51 @@
      "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
      "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 7,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
+     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
+     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
+     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
+     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
+     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israelische Siedler attackieren Kirchen im Westjordanland",
+     "text": "Extremistische israelische Siedler haben im Westjordanland zwei Kirchen angegriffen. Ministerpräsident Netanjahu spricht von beschämenden Taten. Kritiker bemängeln, dass die Siedlergewalt häufig straffrei bleibt.",
+     "url": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
+     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
+     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -318,83 +363,11 @@
    ]
   },
   {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 6,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
-     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
-     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
-     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
-     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israelische Siedler attackieren Kirchen im Westjordanland",
-     "text": "Extremistische israelische Siedler haben im Westjordanland zwei Kirchen angegriffen. Ministerpräsident Netanjahu spricht von beschämenden Taten. Kritiker bemängeln, dass die Siedlergewalt häufig straffrei bleibt.",
-     "url": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
-     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
-     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 3,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
-     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
-     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
-     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
    "anzahl": 7,
-   "heiss": 0,
+   "heiss": 1,
    "meldungen": [
     {
      "titel": "Europas Konservative blockieren das Ethikgremium",
@@ -430,6 +403,33 @@
      "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
      "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
      "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 3,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
+     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
+     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
+     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -564,7 +564,7 @@
     {
      "titel": "Wirtschaftliche Lage in Venezuela",
      "text": "Wirtschaftliche Lage in Venezuela",
-     "url": "https://www.tagesschau.de/video/video-1695754.html",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695930.html",
      "quelle": "tagesschau"
     },
     {
@@ -670,15 +670,15 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
-     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
      "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
      "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
+     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -783,16 +783,16 @@
    ]
   },
   {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Deutschland gegen Peru: DFB-Frauen feiern Kantersieg im zweiten Südamerika-Test",
-     "text": "Die deutschen Fußballerinnen zeigen eine gute Reaktion auf die enttäuschende Leistung gegen Argentinien und gewinnen gegen allerdings auch völlig überforderte Peruanerinnen klar mit 10:0.",
-     "url": "https://www.ndr.de/sport/fussball/dfb-frauen-deutschland-peru-spielbericht,dfbfrauen-216.html",
+     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
+     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -843,9 +843,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 40033,
+   "wert": 39875,
    "einheit": "€",
-   "pct": -14.15,
+   "pct": -11.14,
    "verlauf": [
     54202,
     54847,
@@ -854,20 +854,20 @@
     54309,
     48911,
     41886,
-    39959
+    39866
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1214.18,
+   "wert": 1215.44,
    "einheit": "€",
-   "pct": -15.16
+   "pct": -14.46
   },
   {
    "name": "Solana",
-   "wert": 51.48,
+   "wert": 52.1,
    "einheit": "€",
-   "pct": -13.18
+   "pct": -8.48
   },
   {
    "name": "EUR/CHF",
