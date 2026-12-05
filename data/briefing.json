@@ -1,79 +1,79 @@
 {
- "t": 1796363486,
- "datum": "Freitag, 04.12.2026",
- "fazit": "Nacht-Briefing: 12 Bots haben 17 Aufträge erledigt, 1 Fehler; Krypto‑ und Memecoin‑Bots bleiben im Spielgeld, 3 neue Tools entdeckt, 4 Probleme im Wächter. Wichtigstes Thema heute: Der Automaton‑Schwarm läuft nicht wie geplant – prüfe den Laufzeitplan und starte ihn bei Bedarf neu.",
+ "t": 1796480005,
+ "datum": "Samstag, 05.12.2026",
+ "fazit": "Deine Bots haben 46 Aufträge erledigt, nur einer hatte einen Fehler, und Ava hat sich selbst neu gestartet. Wichtig: den fehlerhaften Bot sofort analysieren und beheben.",
  "zeilen": [
-  "🤖 12 Bots haben 17 Aufträge erledigt, 1 mit Fehler.",
-  "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 821,99 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📚 3 neue Tools/Trends entdeckt – Top: freellmapi-hub.",
-  "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "🤖 12 Bots haben 46 Aufträge erledigt, 1 mit Fehler.",
+  "📈 Krypto-Bot: 933,32 € (-66,68 € in 24 h), 5 Trades – Spielgeld",
+  "📈 Memecoin-Bot: 762,31 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+  "📚 8 neue Tools/Trends entdeckt – Top: CleverUtils MCP-Server.",
+  "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Meme-Makler Max, Forscherin Frieda, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
-   "ok": 2,
+   "ok": 5,
    "fehler": 1
   },
   {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
+   "name": "Automaton Ava",
    "icon": "🧬",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 2,
+   "ok": 6,
    "fehler": 0
   },
   {
    "name": "Agentin Ada",
    "icon": "🛰️",
-   "ok": 2,
+   "ok": 6,
    "fehler": 0
   },
   {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Scout Sam",
-   "icon": "🔭",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
-   "ok": 1,
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 6,
    "fehler": 0
   },
   {
    "name": "Trader Toni",
    "icon": "📈",
-   "ok": 1,
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Wächter Willi",
+   "icon": "🛡️",
+   "ok": 3,
+   "fehler": 0
+  },
+  {
+   "name": "Forscherin Frieda",
+   "icon": "📚",
+   "ok": 2,
    "fehler": 0
   },
   {
    "name": "Royale",
    "icon": "🎰",
-   "ok": 1,
+   "ok": 2,
    "fehler": 0
   },
   {
-   "name": "Automaton Ava",
-   "icon": "🧬",
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 1,
    "fehler": 0
   },
@@ -86,14 +86,14 @@
  ],
  "trading": {
   "Krypto-Bot": {
-   "wert": 1000.0,
-   "diff": 0.0,
-   "trades": 0,
-   "gewinner": 0,
-   "pnl": 0
+   "wert": 933.32,
+   "diff": -66.68,
+   "trades": 5,
+   "gewinner": 1,
+   "pnl": -66.69
   },
   "Memecoin-Bot": {
-   "wert": 821.99,
+   "wert": 762.31,
    "diff": 0.0,
    "trades": 0,
    "gewinner": 0,
@@ -102,22 +102,45 @@
  },
  "neu": [
   {
-   "titel": "freellmapi-hub",
-   "nutzen": "Deutliche Kostensenkung bei der KI-Nutzung in Jarvis durch Aggregation kostenloser Token-Quoten.",
-   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
+   "titel": "CleverUtils MCP-Server",
+   "nutzen": "Reduziert die Komplexität der Video- und Vorlagen-Pipeline, indem alle Dateiformat-Umwandlungen kostenlos und Keyless direkt im Agenten-Workstatt abgewickelt werden.",
+   "url": "https://mcpcollection.com/best/free-no-api-key"
   },
   {
-   "titel": "zapflow",
-   "nutzen": "Automatisierte Kundenkommunikation für den Social Media-Service für Handwerker über persönliche WhatsApp-Kanäle.",
-   "url": "https://github.com/matheusmongarde/zapflow"
+   "titel": "drawio-design",
+   "nutzen": "Bereitet hochwertige, editierbare technische Darstellungen und Prozess-Flows für seine Etsy-Vorlagen und die Dokumentation der Handwerker-Vorlagen-Bundles vor.",
+   "url": "https://github.com/MitchStares/drawio-design"
   },
   {
-   "titel": "make-the-film",
-   "nutzen": "Erhöht die Produktionsqualität der TikTok-KI-Videos durch professionelle Synchronisation von Audio und Video.",
-   "url": "https://github.com/JamesDimachkie/make-the-film"
+   "titel": "unprompted",
+   "nutzen": "Verbessert qualidade der von Jarvis generierten Landingpages für Handwerker oder Etsy-Shops, indem es visuell triviale KI-Generates verhindert.",
+   "url": "https://github.com/mocasus/unprompted"
+  },
+  {
+   "titel": "mist-institute-free-ai-api",
+   "nutzen": "Reduziert die Infrastrukturkosten für Lucas' KI-Botschaften und -Videos auf null, indem er als kostenloser Backend soll zum Groq-API funktioniert.",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+  },
+  {
+   "titel": "ora-community",
+   "nutzen": "Ermöglicht Lucas, parallele, kostenintensive KI-Aufgaben sicher auf derselben Subscription zu verteilen, was den Reifungsprozess für TikTok-Skripte beschleunigt.",
+   "url": "https://github.com/CityChampionBoutique/orca-community"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796363486,
+   "datum": "Freitag, 04.12.2026",
+   "fazit": "Nacht-Briefing: 12 Bots haben 17 Aufträge erledigt, 1 Fehler; Krypto‑ und Memecoin‑Bots bleiben im Spielgeld, 3 neue Tools entdeckt, 4 Probleme im Wächter. Wichtigstes Thema heute: Der Automaton‑Schwarm läuft nicht wie geplant – prüfe den Laufzeitplan und starte ihn bei Bedarf neu.",
+   "zeilen": [
+    "🤖 12 Bots haben 17 Aufträge erledigt, 1 mit Fehler.",
+    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 821,99 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📚 3 neue Tools/Trends entdeckt – Top: freellmapi-hub.",
+    "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1796273470,
    "datum": "Donnerstag, 03.12.2026",
