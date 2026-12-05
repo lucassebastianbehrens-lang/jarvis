@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40842359",
+   "t": 1796509767,
+   "datum": "05.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/data-processing/PDF-Proofreading-Grammar-Fixes",
+   "titel": "PDF-Korrekturlesen und Grammatikprüfung",
+   "original": "PDF Proofreading & Grammar Fixes",
+   "auftrag": "I need a careful proofread of a PDF document. Your job is to spot and correct every spelling and grammar error you find and, where a sentence feels clumsy, make light wording tweaks so the meaning is clearer—without changing the author’s original tone.  \n\nPlease export the corrected text into a Word file and leave Track Changes on; I want to review each edit side-by-side with the original wording. No other format is necessary. I’m not asking for layout or design adjustments, so you can ignore margins, images, and formatting unless they interfere with the text itself.\n\nDeliverables  \n• One Word document with all corrections visible through Track Changes.  \n\nThat’s it—accurate, tidy language and a transparent record of every change. Let me know your turnaround time and any questions you have before starting",
+   "punkte": 65,
+   "warum": "Korrekturlesen ist digital lieferbar und gut prüfbar, benötigt aber zunächst das Kundendokument und Track Changes.",
+   "preis_eur": 231,
+   "lieferzeit": "[PRÜFEN: nach Sichtung von Umfang und Lesbarkeit der PDF]",
+   "angebot": "I can proofread the PDF for spelling and grammar, make light wording edits where they improve clarity, and preserve the author’s tone. I’ll provide one Word document with Track Changes enabled so you can review each edit against the original wording. I’ll focus on the text, not layout or design. Turnaround: [PRÜFEN: Lieferzeit nach Sichtung von Umfang und Lesbarkeit der PDF]. Fixed price: EUR 231. Please review the document before using it; I won’t make changes to the source PDF itself.",
+   "ergebnis": "**Proofreading workflow and deliverable draft**\n\nOnce the PDF is provided, I will extract its text, proofread it for spelling and grammar, and make light wording adjustments only where they clarify the meaning while retaining the author’s tone. I will return one Word document with Track Changes enabled so each edit is visible for your review. No layout or design revisions are included.\n\n**Deliverable:** One corrected Word document with Track Changes enabled.\n\n**Items to confirm before starting:**\n- PDF file: [PRÜFEN: Datei bereitstellen]\n- Turnaround: [PRÜFEN: Umfang, Textqualität and any scanned pages]\n\nThe client should review and approve all edits before using the document.",
+   "schritte": [
+    "Prüfe vor dem Absenden die tatsächliche Lieferzeit anhand von Umfang und Lesbarkeit der PDF.",
+    "Bestätige, dass die PDF vorliegt und als Word-Datei mit nachverfolgten Änderungen bearbeitet werden kann.",
+    "Nenne den Festpreis exakt als 231 EUR.",
+    "Ergänze keine unbelegten Zusagen; erinnere den Kunden daran, das Ergebnis vor dem Einsatz zu prüfen."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40851779",
    "t": 1796480840,
    "datum": "05.12.2026",
@@ -660,10 +686,10 @@
    "status": "neu"
   }
  ],
- "stand": "05.12.2026 15:27",
+ "stand": "05.12.2026 23:29",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 203,
+  "gefunden": 217,
   "gefiltert": 12,
   "neu": 1
  }
