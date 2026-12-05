@@ -1,6 +1,6 @@
 {
- "updated": 1796432515,
- "lagebild": "Weltweit stehen die geopolitischen Spannungen im Fokus, insbesondere die anhaltenden Angriffe auf Kiew und die Entscheidung des US Supreme Court, militärische Einrichtungen für Attentäter zuzulassen. Zudem sorgt die EU‑Debatte über digitale Fahrzeugscheine und die neue US‑Exportbeschränkung für Chipherstellung für wirtschaftliche Unsicherheit in Europa. Aus den vorliegenden Meldungen ergeben sich für Lucas in Deutschland jedoch keine konkreten Informationen zu Preis‑, Sprit‑ oder Börsenentwicklungen.",
+ "updated": 1796455924,
+ "lagebild": "Das derzeit wichtigste globale Thema ist das wachsende Spannungsfeld zwischen den USA und China im Bereich der Chipherstellung, weil die EU vor US‑Exportbeschränkungen warnt. In Deutschland könnte diese Entwicklung die Börsenkurse bewegen, da die Chipindustrie ein bedeutender Bestandteil des deutschen Aktienmarktes ist. Für Lucas gibt es bislang keine konkreten Meldungen zu Preis‑ oder Spritentwicklungen, nur mögliche Auswirkungen auf die Börse.",
  "orte": [
   {
    "land": "Russland",
@@ -51,8 +51,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 34,
-   "heiss": 10,
+   "anzahl": 33,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -141,19 +141,25 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 28,
+   "anzahl": 29,
    "heiss": 5,
    "meldungen": [
     {
-     "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-     "text": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+     "titel": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+     "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
-     "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+     "titel": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
+     "text": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+     "text": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.",
+     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -163,21 +169,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
-     "text": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leite",
-     "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
+     "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+     "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-     "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
-     "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+     "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+     "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -363,39 +363,6 @@
    ]
   },
   {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 4,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
-     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
-     "text": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. Flade, R. Pinkert und J",
-     "url": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
-     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
-     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
@@ -430,6 +397,33 @@
      "titel": "Deutschland sucht Europas Kampfjet der Zukunft",
      "text": "Die Bundeswehr braucht ein neues Kampfflugzeug. Nachdem die gemeinsame Entwicklung eines Jets mit Frankreich gescheitert ist, sucht Berlin nun nach Alternativen. Die Zeit drängt - und es geht um viel Geld.",
      "url": "https://www.dw.com/de/deutschland-sucht-europas-kampfjet-der-zukunft/a-80119932?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 3,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
+     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
+     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
+     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -628,15 +622,15 @@
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-     "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
-     "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Die OSZE führt nur noch ein Schattendasein",
      "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
      "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
+     "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
+     "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -818,6 +812,11 @@
  ],
  "ohne_land": [
   {
+   "titel": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
+   "url": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
    "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
    "quelle": "tagesschau"
@@ -830,11 +829,6 @@
   {
    "titel": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
    "url": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Schweden: Kristersson wird wieder Ministerpräsident",
-   "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
    "quelle": "tagesschau"
   },
   {
@@ -861,9 +855,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 40650,
+   "wert": 41603,
    "einheit": "€",
-   "pct": -17.0,
+   "pct": -12.7,
    "verlauf": [
     54202,
     54847,
@@ -872,20 +866,38 @@
     54309,
     48911,
     41886,
-    40650
+    41603
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1288.31,
+   "wert": 1302.12,
    "einheit": "€",
-   "pct": -13.61
+   "pct": -9.81
   },
   {
    "name": "Solana",
-   "wert": 51.88,
+   "wert": 53.47,
    "einheit": "€",
-   "pct": -19.05
+   "pct": -14.88
+  },
+  {
+   "name": "EUR/CHF",
+   "wert": 0.9223,
+   "einheit": "",
+   "pct": 0.0
+  },
+  {
+   "name": "EUR/GBP",
+   "wert": 0.83413,
+   "einheit": "",
+   "pct": 0.0
+  },
+  {
+   "name": "EUR/USD",
+   "wert": 1.0801,
+   "einheit": "",
+   "pct": 0.0
   }
  ],
  "fx": {
