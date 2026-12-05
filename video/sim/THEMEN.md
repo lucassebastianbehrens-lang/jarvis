@@ -38,4 +38,4 @@
 - [x] Kondensmilch vs Vollmilch im Kaffee – 200 ml, Kalorien (sim-17-kondensmilch-vs-vollmilch-im-k)
 - [x] Elektrogrill vs Gasgrill – 1 kg Steak, Energieverbrauch (sim-18-elektrogrill-vs-gasgrill)
 - [x] Smartphone-Ladegerät vs Powerbank – 50% Aufladung, Zeit (sim-19-smartphone-ladegeraet-vs-power)
-- [ ] Papiernotiz vs digitale Notiz-App – 100 Einträge, Materialverbrauch
+- [x] Papiernotiz vs digitale Notiz-App – 100 Einträge, Materialverbrauch (sim-20-papiernotiz-vs-digitale-notiz-)
