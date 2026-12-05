@@ -1,18 +1,18 @@
 {
- "updated": 1796455924,
- "lagebild": "Das derzeit wichtigste globale Thema ist das wachsende Spannungsfeld zwischen den USA und China im Bereich der Chipherstellung, weil die EU vor US‑Exportbeschränkungen warnt. In Deutschland könnte diese Entwicklung die Börsenkurse bewegen, da die Chipindustrie ein bedeutender Bestandteil des deutschen Aktienmarktes ist. Für Lucas gibt es bislang keine konkreten Meldungen zu Preis‑ oder Spritentwicklungen, nur mögliche Auswirkungen auf die Börse.",
+ "updated": 1796467824,
+ "lagebild": "Der Krieg Russlands gegen die Ukraine dominiert derzeit die weltweiten Nachrichten. Die EU zahlt der Ukraine weitere Hilfsgelder, was die Diskussion um den EU‑Haushalt anheizt und die deutschen Börsen – und damit Lucas in Deutschland – stark beeinflusst. Gleichzeitig sorgt die US‑China‑Spionageaffäre um den Nvidia‑Chef für erhöhte Marktvolatilität, die Lucas ebenfalls direkt beschäftigt.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 30,
-   "heiss": 19,
+   "anzahl": 26,
+   "heiss": 18,
    "meldungen": [
     {
-     "titel": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
-     "text": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf Kiew. Mindestens zwei Menschen starben, zahlreiche wurden ver",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,9 +96,15 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 19,
-   "heiss": 16,
+   "anzahl": 18,
+   "heiss": 15,
    "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf Kiew. Mindestens zwei Menschen starben, zahlreiche wurden ver",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
@@ -128,12 +134,6 @@
      "text": "Die \"Ukrainska Prawda\", eines der wichtigsten Online-Medien der Ukraine, berichtet vom Druck staatlicher Organe auf ihre Mitarbeitenden. In einem offenen Brief wenden sich zahlreiche NGOs an die Regierung. Von F. Kellermann.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-druck-medien-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die OSZE führt nur noch ein Schattendasein",
-     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -158,7 +158,7 @@
     },
     {
      "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-     "text": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.",
+     "text": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Die Ursache ist noch nicht bestätigt. Doch Medienberichte deuten auf einen Abschuss durch Irans Streitkräfte hin.",
      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
      "quelle": "tagesschau"
     },
@@ -170,7 +170,7 @@
     },
     {
      "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-     "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+     "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
      "quelle": "tagesschau"
     },
@@ -196,12 +196,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
-     "text": "China hat nach Angaben des US-Pentagons eine neue Waffe im Weltraum erprobt. Ein Vertreter sagte, Peking entwickle Waffensysteme, die die Sicherheit der USA bedrohten. Präsident Trump sieht die USA dennoch \"führend\" im All.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
      "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
      "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
@@ -223,6 +217,12 @@
      "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
      "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
      "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -363,45 +363,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
-     "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
-     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
-     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
-     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
-     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Deutschland sucht Europas Kampfjet der Zukunft",
-     "text": "Die Bundeswehr braucht ein neues Kampfflugzeug. Nachdem die gemeinsame Entwicklung eines Jets mit Frankreich gescheitert ist, sucht Berlin nun nach Alternativen. Die Zeit drängt - und es geht um viel Geld.",
-     "url": "https://www.dw.com/de/deutschland-sucht-europas-kampfjet-der-zukunft/a-80119932?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
@@ -424,72 +385,6 @@
      "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
      "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
      "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
-     "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-     "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
-     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
-     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
-     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
-     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
-     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Venezuela",
-   "lat": 6.4,
-   "lon": -66.6,
-   "anzahl": 3,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
-     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Entführung von Maduro und verheerendem Erdbeben: Ungewisse Zukunft für Venezuela",
-     "text": "Nach Entführung von Maduro und verheerendem Erdbeben: Ungewisse Zukunft für Venezuela",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1695480.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Venezuelas Oppositioneller González kehrt aus Exil zurück",
-     "text": "Gut einen Monat nach Oppositionsführerin María Corina Machado ist auch der frühere Präsidentschaftskandidat Edmundo González wieder in Venezuela. Beide wollen nach Maduros Sturz den demokratischen Wandel vorantreiben.",
-     "url": "https://www.dw.com/de/venezuelas-oppositioneller-gonzález-kehrt-aus-exil-zurück/a-80139133?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -535,6 +430,39 @@
      "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
      "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
      "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
+     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
+     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Deutschland sucht Europas Kampfjet der Zukunft",
+     "text": "Die Bundeswehr braucht ein neues Kampfflugzeug. Nachdem die gemeinsame Entwicklung eines Jets mit Frankreich gescheitert ist, sucht Berlin nun nach Alternativen. Die Zeit drängt - und es geht um viel Geld.",
+     "url": "https://www.dw.com/de/deutschland-sucht-europas-kampfjet-der-zukunft/a-80119932?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -642,6 +570,27 @@
    ]
   },
   {
+   "land": "Venezuela",
+   "lat": 6.4,
+   "lon": -66.6,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
+     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Venezuelas Oppositioneller González kehrt aus Exil zurück",
+     "text": "Gut einen Monat nach Oppositionsführerin María Corina Machado ist auch der frühere Präsidentschaftskandidat Edmundo González wieder in Venezuela. Beide wollen nach Maduros Sturz den demokratischen Wandel vorantreiben.",
+     "url": "https://www.dw.com/de/venezuelas-oppositioneller-gonzález-kehrt-aus-exil-zurück/a-80139133?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Nordkorea",
    "lat": 40.3,
    "lon": 127.5,
@@ -675,6 +624,27 @@
    ]
   },
   {
+   "land": "Kanada",
+   "lat": 56.1,
+   "lon": -106.3,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Mark Carney erhält Internationalen Karlspreis 2027",
+     "text": "Der alljährlich in Aachen verliehene Karlspreis zählt zu Europas bedeutendsten Ehrungen. Im kommenden Jahr wird Kanadas Premier damit ausgezeichnet.",
+     "url": "https://www.dw.com/de/mark-carney-erhält-internationalen-karlspreis-2027/a-80148528?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
+     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
@@ -686,6 +656,33 @@
      "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
      "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
+     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
+     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
+     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
+     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -712,21 +709,6 @@
      "titel": "Indien: Der Mut der Frauen hinter den \"Kakerlaken\"-Protesten",
      "text": "Trotz Polizeigewalt, Festnahmen und Online-Hetze gehen Frauen in Indien weiter auf die Straße. Sie lassen sich nicht einschüchtern und weigern sich, in die Opferrolle gedrängt zu werden.",
      "url": "https://www.dw.com/de/indien-der-mut-der-frauen-hinter-den-kakerlaken-protesten/a-79723993?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Kanada",
-   "lat": 56.1,
-   "lon": -106.3,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
-     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
-     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -812,8 +794,8 @@
  ],
  "ohne_land": [
   {
-   "titel": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
-   "url": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+   "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
+   "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
    "quelle": "tagesschau"
   },
   {
@@ -832,6 +814,11 @@
    "quelle": "tagesschau"
   },
   {
+   "titel": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
+   "url": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot",
    "url": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
    "quelle": "tagesschau"
@@ -845,19 +832,14 @@
    "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Jugendlicher überlebt sechs Tage im australischen Outback",
-   "url": "https://www.tagesschau.de/ausland/australien-teenager-wildnis-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 41603,
+   "wert": 40805,
    "einheit": "€",
-   "pct": -12.7,
+   "pct": -14.27,
    "verlauf": [
     54202,
     54847,
@@ -866,20 +848,20 @@
     54309,
     48911,
     41886,
-    41603
+    40776
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1302.12,
+   "wert": 1291.37,
    "einheit": "€",
-   "pct": -9.81
+   "pct": -11.19
   },
   {
    "name": "Solana",
-   "wert": 53.47,
+   "wert": 52.4,
    "einheit": "€",
-   "pct": -14.88
+   "pct": -15.96
   },
   {
    "name": "EUR/CHF",
