@@ -1,0 +1,66 @@
+{
+ "id": "zt-18-du-oeffnest-deine-musik",
+ "series": "Stell dir vor",
+ "episode": 18,
+ "title": "Wiedergaben",
+ "caption": "Stell dir vor, du hast denselben Song diesen Monat 412‑mal gehört … Was ist dein Lieblingssong, den du immer wieder abspielst? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#musik",
+  "#alltag",
+  "#tiktokde",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du öffnest deine Musik-App und sie zeigt dir an, dass du denselben Song diesen Monat exakt 412 Mal gehört hast.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 412,
+   "zahl_label": "Wiedergaben",
+   "text": "Stell dir vor, deine Musik‑App zeigt, dass du denselben Song diesen Monat bereits 412‑mal gehört hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "handy",
+   "text": "Du fragst dich, warum du den Beat immer wieder laufen lässt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "handy",
+   "zahl": 521,
+   "zahl_label": "Wiedergaben",
+   "text": "Ein neuer Tag, und die Zahl ist jetzt 521.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "handy",
+   "text": "Vielleicht ist es die Melodie, die dich durch den Alltag trägt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 720,
+   "zahl_label": "Wiedergaben",
+   "pause": 1.0,
+   "text": "Am Abend springt die Anzeige plötzlich auf 720 – das ist fast ein neues Album."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt ehrlich: Wie oft hast du deinen Lieblingssong im letzten Monat wiederholt? 👇",
+   "pause": 0.0
+  }
+ ]
+}
