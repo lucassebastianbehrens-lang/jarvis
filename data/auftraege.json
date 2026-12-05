@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40851779",
+   "t": 1796480840,
+   "datum": "05.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/blog-writing/Creative-Writing-Piece-Needed",
+   "titel": "Angebot für kreatives Schreiben",
+   "original": "Creative Writing Piece Needed",
+   "auftrag": "I’m looking for a skilled word-smith to craft an original piece of creative writing for me. I’m open to format and style—this could be a short story, an engaging blog post, or even a vivid script or poem—so long as the final work is polished, imaginative, and fully tailored to the purpose we agree on together.\n\nScope and collaboration\n• We’ll discuss the desired tone, target audience, and overall goal before you begin, so you know exactly what direction to take.  \n• Once aligned, you’ll deliver an outline (or concept) for quick feedback, then expand it into the complete, edited manuscript.  \n• The final file should arrive proof-read, free of plagiarism, and ready for publication or sharing.\n\nWhat will make your proposal stand out\n• A brief sample or portfolio link that shows your storytelling voice.  \n• A note on the genres or themes you enjoy writing most.  \n• Your estimated word count range and delivery timeline.\n\nIf you thrive on creative freedom, can adapt to different audiences, and meet deadlines reliably, I’d love to hear your ideas.",
+   "punkte": 78,
+   "warum": "Einmaliger kreativer Text ist digital und anhand des Briefings schnell prüfbar, auch wenn Ziel und Umfang erst noch abgestimmt werden müssen.",
+   "preis_eur": 231,
+   "lieferzeit": "Nach Abstimmung von Format, Umfang und Briefing festzulegen",
+   "angebot": "I’d be glad to help shape an original, polished piece around your goals and audience. We can first align on the format, tone, intended readers, and purpose; I’ll then share a concise concept for your feedback before drafting and editing the manuscript. Since the genre and scope are still open, I’ll confirm a suitable word count and timeline with you before starting. I can’t provide an unverified portfolio or claim specific genre experience, but I can tailor the writing to the direction we agree on. I’ll deliver a carefully proofread draft for you to review before publication or sharing. Fixed price: €231.",
+   "ergebnis": "## Creative writing project — proposed workflow\n\n### 1. Creative brief\nBefore drafting, please confirm:\n- **Format:** short story, blog post, script, poem, or another form\n- **Purpose:** what the piece should achieve\n- **Audience:** who it is for\n- **Tone and style:** for example, warm, suspenseful, humorous, lyrical, or informative\n- **Subject, themes, and key details:** anything that must be included or avoided\n- **Approximate length** and any deadline\n- **Publication context:** where or how you plan to share it\n\n### 2. Concept for approval\nOnce the brief is agreed, I’ll provide a concise outline or concept for your feedback. I’ll proceed to the full draft after you approve the direction.\n\n### 3. Complete manuscript\nThe final piece will be original, tailored to the agreed brief, and proofread for clarity, flow, and language. You’ll receive it as text in the agreed format for your review before use or publication.\n\n**Word count:** To be agreed after the format and purpose are confirmed.  \n**Delivery timeline:** To be agreed once the brief and word count are confirmed.  \n**Price:** €231 fixed price.  \n\n**Sample:** No portfolio sample has been provided for this draft. A short sample can be prepared in the agreed direction if requested.",
+   "schritte": [
+    "Prüfe, ob du tatsächlich einen eigenen Schreibauszug oder Portfolio-Link beifügen kannst; erfinde keinen.",
+    "Kläre vor Zusage den Umfang und die Lieferfrist, da der Auftrag beides offenlässt.",
+    "Stimme Format, Zielgruppe, Ton und Zweck mit dem Kunden ab, bevor du den Text erstellst.",
+    "Prüfe den fertigen Text und lass den Kunden ihn vor Veröffentlichung oder Einsatz freigeben."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261204",
    "t": 1796364079,
    "datum": "04.12.2026",
@@ -634,11 +660,11 @@
    "status": "neu"
   }
  ],
- "stand": "04.12.2026 23:45",
+ "stand": "05.12.2026 15:27",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 220,
+  "gefunden": 203,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
