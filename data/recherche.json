@@ -1,17 +1,35 @@
 {
  "v2": 1,
- "updated": 1796455915,
- "fazit": "Die Kombination aus kostenlosen API-Clustern, strikten Design-Gates und viralen Video-Templates senktskosten und erstellt qualitativ hochwertige, trendige Inhalte für Lucas Geschäfte.",
- "web": "**1. Luma AI** – Erzeugt per KI animierte „AI‑Hug“-Videos, die gerade auf TikTok als Herz‑Trend viral gehen【2†L40-L45】. https://luma.ai  \n\n**2. Viggle AI** – Ermöglicht das Erstellen von tanzenden „Rock‑Your‑Hips“-Clips – ein aktueller TikTok‑Hit【3†L22-L30】. https://viggle.ai  \n\n**3. Claude Apple Watch‑App** – Kostenlose Chat‑KI (Claude) direkt am Handgelenk, verfügbar für alle (auch Free‑Plan)【10†L14-L18】. https://apps.apple.com/app/claude‑ai  \n\n**4. Poki MCP Server** – Open‑Source‑MCP‑Server, der erstmals am 5. Nov 2026 veröffentlicht wurde und iPhones von KI‑Agenten steuerbar macht【14†L695-L700】. https://github.com/JosssphZhou/poki  \n\n**5. ClipRemake** – Kostenloser AI‑Video‑Generator mit über 70 TikTok‑Trend‑Templates, zuletzt am 4. Dez 2026 aktualisiert【16†L4-L9】【16†L202-L205】. https://clipremake.com  \n\n**6. Google Pillowfort** – Neuer browserbasierter AI‑Canvas zum Erstellen von 2‑D‑ und 3‑D‑Spielen, veröffentlicht Anfang Dez 2024 (innerhalb der letzten Woche erschienen)【18†L0-L4】. https://techcrunch.com/2024/12/03/google-launches-pillowfort-ai-game-builder  \n\n**7. MausBot** – Open‑Source‑Team‑von‑KI‑Bots, das auf dem eigenen Rechner läuft und kostenlos genutzt werden kann【6†L15-L18】. https://mausbot.com  \n\n**8. Mika** – Open‑Source‑AI‑Assistent für Android‑Smartphones, kostenlos und ohne Cloud‑Kosten【6†L26-L30】. https://github.com/mika‑assistant  \n\n*Alle Angaben beziehen sich auf den Stand 5. Dez 2026.*",
+ "updated": 1796462324,
+ "fazit": "Die Kombination aus 'Pillowfort' für visuelle Assets, 'CleverUtils' für Medien-Handling und 'unprompted' für Design-Skalierung deckt Lucas' drei Kernproduktlinien (TikTok-Videos, Vorlagen, Social Media Services) vollständig mit cost-efficienten, KI-nativen und keyless Ressourcen ab.",
+ "web": "**Viral‑TikTok‑AI‑Tools & Agenten**\n\n| # | Tool / Agent | Was es kann (1 Satz) | Link |\n|---|--------------|----------------------|------|\n| 1 | **Luma Dream Machine** | Generiert realistische 5‑Sekunden‑Videos aus einfachen Text‑Prompts und ist gerade in TikTok‑Memes überall zu sehen. | https://venturebeat.com/business/luma-ai-debuts-dream-machine‑for‑realistic‑video‑generation‑heating‑up‑ai‑media‑race【2†L15-L22】 |\n| 2 | **Pika Labs AI (Pikaffects)** | Fügt Fotos und kurzen Clips virale „Crush“, „Squish“, „Inflate“, „Cake‑ify“‑Effekte hinzu, die TikTok‑Nutzer in Millionen‑Reichweite bringen. | https://www.allaboutai.com/ai‑how‑to/use‑pika‑labs‑ai‑to‑crush‑squish‑and‑cake‑photos【6†L65-L68】 |\n| 3 | **Studio Ghibli‑Filter (CapCut)** | Verwandelt das Gesicht in den typischen handgezeichneten Anime‑Stil der Ghibli‑Filme – ein aktueller TikTok‑Trend. | https://www.dexerto.com/tiktok/how‑to‑get‑the‑viral‑studio‑ghibli‑filter‑on‑tiktok‑2833374【21†L16-L22】 |\n| 4 | **Augie Studio** | All‑in‑One‑AI‑Video‑Studio, das jetzt über den TikTok App Center verfügbar ist und Werbeanzeigen in Sekunden erstellt. | https://www.reuters.com/press‑releases/augie‑studio‑joins‑tiktok‑app‑center‑to‑empower‑advertisers‑2024‑07‑30【4†L15-L20】 |\n\n**Neue kostenlose KI‑Tools / Skills / MCP‑Server (letzte 7 Tage)**  \n\n| # | Tool / Server | Was es kann (1 Satz) | Link |\n|---|---------------|----------------------|------|\n| 5 | **Pillowfort (Google Labs)** | Experimentelles Web‑Canvas zum Erstellen, Remix‑en und Exportieren von 2D‑/3D‑Spielen nur per Text‑Prompt – kostenlos seit 3. Dez 2024. | https://blog.google/innovation‑and‑ai/models‑and‑research/google‑labs/try‑pillowfort【7†L7-L10】 |\n| 6 | **FernTool (MCP‑Server)** | Bietet über 30 nützliche Netzwerk‑Utilities (IP‑Lookup, WHOIS, DNS, QR‑Code‑Erstellung usw.) ohne API‑Key für KI‑Agenten. | https://mcpcollection.com/best/free-no-api-key【15†L18-L22】 |\n| 7 | **FindUtils MCP** | Stellt 388 Entwickler‑Utilities (Rechnungs‑Generierung, UI‑Specs, Daten‑Diffs usw.) bereit – komplett keyless. | https://mcpcollection.com/best/free-no-api-key【15†L28-L33】 |\n| 8 | **CleverUtils MCP‑Server** | Kostenlose Datei‑Konvertierung (Audio, Video, Bild, PDF, 3D usw.) mit über 200 Formaten, nutzbar von KI‑Agenten ohne Schlüssel. | https://mcpcollection.com/best/free-no-api-key【15†L46-L50】 |\n\n*Alle Angaben gelten zum Stand 5. Dezember 2026.*",
  "neu": [
-  "d3897455e3",
-  "7a1a0d0889",
-  "e0a547067b",
-  "7411f27df3",
-  "f045f87909",
-  "737d5cd333"
+  "3df1c97237",
+  "4f7b42c4ba"
  ],
  "items": [
+  {
+   "titel": "CleverUtils MCP-Server",
+   "url": "https://mcpcollection.com/best/free-no-api-key",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Kostenlose Datei-Konvertierung (Audio, Video, Bild, PDF, 3D) mit über 200 Formaten, nutzbar von KI-Agenten ohne API-Key.",
+   "nutzen": "Reduziert die Komplexität der Video- und Vorlagen-Pipeline, indem alle Dateiformat-Umwandlungen kostenlos und Keyless direkt im Agenten-Workstatt abgewickelt werden.",
+   "vorschlag": "Direkt als MCP-Tool in der Jarvis-Web-App registrieren, um Audio-/Video/PDF-Assets für Social Media und Etsy automatisch zu formen.",
+   "punkte": 90,
+   "id": "3df1c97237",
+   "t": 1796462324
+  },
+  {
+   "titel": "drawio-design",
+   "url": "https://github.com/MitchStares/drawio-design",
+   "quelle": "GitHub",
+   "was": "Agent Skill, der redaktionelle Diagramme als native, editsierende draw.io-Dateien erstellt (52 Typen, Brand-Profile, Checker und CLI Export).",
+   "nutzen": "Bereitet hochwertige, editierbare technische Darstellungen und Prozess-Flows für seine Etsy-Vorlagen und die Dokumentation der Handwerker-Vorlagen-Bundles vor.",
+   "vorschlag": "Skill in den Jarvis-Workflow einbinden, der auf Dokumenten-Erstellung spezialisiert ist, um produkt-ähnliche architektonische Skizzen automatisch zu generieren.",
+   "punkte": 82,
+   "id": "4f7b42c4ba",
+   "t": 1796462324
+  },
   {
    "titel": "unprompted",
    "url": "https://github.com/mocasus/unprompted",
