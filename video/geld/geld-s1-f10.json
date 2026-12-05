@@ -1,0 +1,99 @@
+{
+ "id": "geld-s1-f10",
+ "series": "Kontostand",
+ "episode": 10,
+ "title": "1.000 Euro (Staffelfinale) 💰🚲",
+ "caption": "Kalle gewinnt! Aber auf dieser Anzeige steht... NULLEN? 😱 Wer ist der Neue? Kommentiere für Teil 11!",
+ "hashtags": [
+  "#kontostand",
+  "#kiserie",
+  "#staffelfinale",
+  "#drama",
+  "#fyp"
+ ],
+ "end": "KOMMENTIERE FÜR TEIL 11!",
+ "voices": {
+  "Erzähler": "de-DE-FlorianMultilingualNeural",
+  "Kalle": "de-DE-KillianNeural",
+  "Anton": "de-DE-ConradNeural",
+  "Melli": "de-DE-SeraphinaMultilingualNeural",
+  "Frau Birne": "de-DE-KatjaNeural"
+ },
+ "figuren": {
+  "Kalle": "a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, no human face, fruit toy photo",
+  "Anton": "a real whole golden pineapple standing upright like a little character, two calm googly eyes and a small painted smile on the pineapple skin, green crown leaves on top, a thin black band around it with a small blank glowing green panel, a tiny gold watch, tiny stubby stick arms and legs, the pineapple itself is the whole character, no hair, no human face, fruit toy photo",
+  "Melli": "a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, no human face, fruit toy photo",
+  "Frau Birne": "a real whole yellow-green pear standing upright like a little character, two kind googly eyes behind tiny round glasses and a small painted smile on the pear skin, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the pear itself is the whole character, no hair, no human face, fruit toy photo"
+ },
+ "konten": {
+  "Kalle": 27,
+  "Anton": 4800000,
+  "Melli": 300,
+  "Frau Birne": 3200
+ },
+ "scenes": [
+  {
+   "p": "a real whole yellow-green pear standing upright like a little character, two kind googly eyes behind tiny round glasses and a small painted smile on the pear skin, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the pear itself is the whole character, no hair, fruit toy photo, holding a golden trophy high while facing a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo, and a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo, in a bright school hall",
+   "konto": {
+    "Frau Birne": 3200,
+    "Kalle": 27,
+    "Melli": 300
+   },
+   "lines": [
+    {
+     "s": "Frau Birne",
+     "t": "Die Jury hat entschieden! Kalle und Melli, ihr seid mit eurer Geschäftsidee die Gewinner!"
+    },
+    {
+     "s": "Kalle",
+     "t": "Wir haben es wirklich geschafft? Nach all den Platten und der Sabotage?"
+    }
+   ]
+  },
+  {
+   "p": "a real whole golden pineapple standing upright like a little character, two calm googly eyes and a small painted smile on the pineapple skin, green crown leaves on top, a thin black band around it with a small blank glowing green panel, a tiny gold watch, tiny stubby stick arms and legs, the pineapple itself is the whole character, no hair, fruit toy photo, handing over a stack of cash to a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo, and a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo, receiving the rest",
+   "konto": {
+    "Anton": 4800000,
+    "Kalle": 1012,
+    "Melli": 300
+   },
+   "lines": [
+    {
+     "s": "Anton",
+     "t": "Hier ist der Preis. Aber bedenkt: Dieses Geld ist nur der Anfang. Euer Wert liegt in eurer Arbeit."
+    },
+    {
+     "s": "Melli",
+     "t": "Siehst du die Zahl? Tausendzwölf und dreihundert! Wir sind offiziell keine Bankdrücker mehr!"
+    }
+   ]
+  },
+  {
+   "p": "a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo, hugging a real whole round green striped watermelon standing upright like a little character, two googly eyes and a smug painted grin on the rind, a thin black band around it with a small blank glowing green panel, tiny stubby stick arms and legs, the watermelon itself is the whole character, no hair, fruit toy photo, in front of a bright window with sunlight streaming in",
+   "konto": {
+    "Kalle": 1012,
+    "Melli": 300
+   },
+   "lines": [
+    {
+     "s": "Kalle",
+     "t": "Danke, dass du mir geholfen hast, Melli. Ohne dich wäre mein Rad nie repariert worden."
+    },
+    {
+     "s": "Melli",
+     "t": "Und ohne deine Ehrlichkeit hätte ich nie gemerkt, wie sehr ich mich geirrt habe. Wir sind ein Team."
+    }
+   ]
+  },
+  {
+   "p": "a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo, standing alone in a dark hallway, looking at a completely blank glowing green panel on its thin black band, no other characters present, empty background",
+   "konto": {},
+   "lines": [
+    {
+     "s": "Erzähler",
+     "t": "Und dann trat ein neuer Mitschüler in die Klasse. Sein Stirnband leuchtete. Darunter stand: Null."
+    }
+   ]
+  }
+ ]
+}
