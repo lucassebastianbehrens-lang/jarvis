@@ -1,6 +1,6 @@
 {
- "updated": 1796428301,
- "lagebild": "Weltweit steht das geopolitische Spannungsfeld um Russland und die Ukraine im Fokus, insbesondere die anhaltenden Angriffe auf Kiew und die von der EU bereitgestellten zusätzlichen Hilfsgelder. Gleichzeitig sorgen die Differenzen beim EU‑Haushaltsplan und die neue EU‑weite Regelung für digitale Fahrzeugscheine für Unsicherheit an den Finanz‑ und Energiemärkten. Für Lucas in Deutschland bedeutet das direkte Auswirkungen auf Preise, Spritkosten und die Börsenentwicklung.",
+ "updated": 1796432515,
+ "lagebild": "Weltweit stehen die geopolitischen Spannungen im Fokus, insbesondere die anhaltenden Angriffe auf Kiew und die Entscheidung des US Supreme Court, militärische Einrichtungen für Attentäter zuzulassen. Zudem sorgt die EU‑Debatte über digitale Fahrzeugscheine und die neue US‑Exportbeschränkung für Chipherstellung für wirtschaftliche Unsicherheit in Europa. Aus den vorliegenden Meldungen ergeben sich für Lucas in Deutschland jedoch keine konkreten Informationen zu Preis‑, Sprit‑ oder Börsenentwicklungen.",
  "orte": [
   {
    "land": "Russland",
@@ -861,49 +861,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42001,
+   "wert": 40650,
    "einheit": "€",
-   "pct": -14.4,
+   "pct": -17.0,
    "verlauf": [
-    54705,
     54202,
     54847,
     54720,
     54922,
     54309,
     48911,
-    41965
+    41886,
+    40650
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1317.14,
+   "wert": 1288.31,
    "einheit": "€",
-   "pct": -11.96
+   "pct": -13.61
   },
   {
    "name": "Solana",
-   "wert": 53.34,
+   "wert": 51.88,
    "einheit": "€",
-   "pct": -16.45
-  },
-  {
-   "name": "EUR/CHF",
-   "wert": 0.9223,
-   "einheit": "",
-   "pct": 0.0
-  },
-  {
-   "name": "EUR/GBP",
-   "wert": 0.83413,
-   "einheit": "",
-   "pct": 0.0
-  },
-  {
-   "name": "EUR/USD",
-   "wert": 1.0801,
-   "einheit": "",
-   "pct": 0.0
+   "pct": -19.05
   }
  ],
  "fx": {
