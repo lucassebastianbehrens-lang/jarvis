@@ -1,14 +1,20 @@
 {
- "updated": 1796564205,
- "lagebild": "Der Krieg zwischen Russland und der Ukraine bleibt weltweit die drängendste Krise, wobei laut den Meldungen mehr als 600 000 russische Soldaten gefallen sind und Russland weitere Zivilisten in Kiew tötet. Die EU hat beschlossen, weitere Hilfsgelder für die Ukraine zu zahlen, was die Energie‑ und Rohstoffpreise in Deutschland zusätzlich belastet. Gleichzeitig alarmiert die EU über US‑Exportbeschränkungen für Halbleiter, was an den Börsen für Unsicherheit sorgt und die deutschen Aktienkurse beeinflusst.",
+ "updated": 1796593641,
+ "lagebild": "Das derzeit wichtigste globale Ereignis ist der US‑Druck auf Halbleiterexporte, weil die EU über einen „Zwang“ zu Exportbeschränkungen alarmiert ist.  \nDieser Konflikt erzeugt Unsicherheit an den Finanzmärkten, wie die wiederholten Aussagen des Nvidia‑Chefs belegen.  \nFür Lucas in Deutschland hat das direkte Folgen für Preise, Spritkosten und die Börse.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 32,
-   "heiss": 9,
+   "anzahl": 29,
+   "heiss": 6,
    "meldungen": [
+    {
+     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
      "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht ko",
@@ -25,12 +31,6 @@
      "titel": "EU zahlt Ukraine weitere Hilfsgelder",
      "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-     "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -51,8 +51,8 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 11,
+   "anzahl": 18,
+   "heiss": 10,
    "meldungen": [
     {
      "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
@@ -93,67 +93,22 @@
    ]
   },
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 12,
-   "meldungen": [
-    {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
-     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
-     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 28,
-   "heiss": 4,
+   "anzahl": 24,
+   "heiss": 5,
    "meldungen": [
-    {
-     "titel": "Gemälde von TV-Maler Bob Ross versteigert",
-     "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
-     "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
      "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gemälde von TV-Maler Bob Ross versteigert",
+     "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
+     "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -183,91 +138,91 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 11,
-   "heiss": 7,
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 14,
+   "heiss": 10,
    "meldungen": [
     {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
-     "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+     "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
+     "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
-     "text": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
-     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
-     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
-     "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
-     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 9,
-   "heiss": 7,
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 8,
+   "heiss": 5,
    "meldungen": [
     {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+     "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt. Wer dafür verantwortlich ist, ist unklar. Die iranische Armee spricht von \"friendly fire\".",
+     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
-     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "titel": "USA melden Zerstörung von iranischer Seedrohne",
+     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
-     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
-     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
+     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
+     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
-     "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
-     "quelle": "tagesschau"
+     "titel": "Führt die Inflation im Iran zu einer Ernährungskrise?",
+     "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
+     "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
-     "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
-     "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
-     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf",
+     "titel": "Im Iran werden Medikamente immer knapper",
+     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
+     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -276,7 +231,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 14,
+   "anzahl": 13,
    "heiss": 2,
    "meldungen": [
     {
@@ -318,47 +273,170 @@
    ]
   },
   {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 7,
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 8,
    "heiss": 4,
    "meldungen": [
     {
-     "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-     "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt. Wer dafür verantwortlich ist, ist unklar. Die iranische Armee spricht von \"friendly fire\".",
-     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+     "titel": "Eisenkot meldet Regierungsbildung in Israel",
+     "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewi",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "USA melden Zerstörung von iranischer Seedrohne",
-     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
-     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
+     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Im Iran werden Medikamente immer knapper",
-     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
-     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
+     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
+     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
+     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
+     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 7,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
+     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
+     "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
+     "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
+     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Grand Prix von Katar: Warum ignoriert die Formel 1 die Reisewarnung?",
-     "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
-     "url": "https://www.dw.com/de/grand-prix-von-katar-warum-ignoriert-die-formel-1-die-reisewarnung/a-80061664?maca=de-rss-de-all-1119-rdf",
+     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
+     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
+     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    },
+    {
+     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
+     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
+     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 5,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "CDU-Landesvorstand will nun doch eigenen Kandidaten bei Ministerpräsidentenwahl in Sachsen-Anhalt aufstellen, Ministerpräsidentin Meloni wirbt bei Kongress ihrer Partei für bessere Zusammenarbeit mir Rechtspopulisten in Frankreich und Spani",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696360.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Frankreichs Präsidentschaftskandidatin Le Pen zu Gast bei Festveranstaltung von Melonis Partei in Italien",
+     "text": "Frankreichs Präsidentschaftskandidatin Le Pen zu Gast bei Festveranstaltung von Melonis Partei in Italien",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696338.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
+     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
+     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 5,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "CDU-Landesvorstand will nun doch eigenen Kandidaten bei Ministerpräsidentenwahl in Sachsen-Anhalt aufstellen, Ministerpräsidentin Meloni wirbt bei Kongress ihrer Partei für bessere Zusammenarbeit mir Rechtspopulisten in Frankreich und Spani",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696360.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Frankreichs Präsidentschaftskandidatin Le Pen zu Gast bei Festveranstaltung von Melonis Partei in Italien",
+     "text": "Frankreichs Präsidentschaftskandidatin Le Pen zu Gast bei Festveranstaltung von Melonis Partei in Italien",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696338.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Verena Schälter, ARD Rom, über die Festveranstaltung von Melonis Partei",
+     "text": "Verena Schälter, ARD Rom, über die Festveranstaltung von Melonis Partei",
+     "url": "https://www.tagesschau.de/video/video-1696196.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -549,70 +627,22 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-     "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
-     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
-     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
-     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
-     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Die OSZE führt nur noch ein Schattendasein",
-     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-     "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
-     "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
-     "text": "Die Superreichen werden immer reicher - und es gibt immer mehr von ihnen. Das hat die Schweizer Großbank UBS in einer Studie errechnet. Demnach leben weltweit mehr als 3.000 Milliardäre, knapp 200 von ihnen in Deutschland.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
-   "anzahl": 2,
+   "anzahl": 3,
    "heiss": 1,
    "meldungen": [
     {
      "titel": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
      "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B.",
      "url": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Klopp-Team bei EM-Quali gegen Wales oder die Türkei",
+     "text": "Noch steht nicht fest, in welcher Gruppe das DFB-Team in der EM-Qualifikation antreten muss. Gegner können unter anderem aber Wales oder die Türkei sein.",
+     "url": "https://www.sportschau.de/fussball/quali-zur-em-2028-wird-am-6-dezember-ausgelost,em-2028-qualifikation-auslosung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -645,6 +675,21 @@
    ]
   },
   {
+   "land": "Saudi-Arabien",
+   "lat": 23.9,
+   "lon": 45.1,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+     "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff. Sie hatte schon tags zuvor gedroht, den Turm zu attackieren.",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Polen",
    "lat": 52.1,
    "lon": 19.4,
@@ -668,6 +713,21 @@
      "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
      "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Die OSZE führt nur noch ein Schattendasein",
+     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -699,22 +759,16 @@
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 2,
-   "heiss": 0,
+   "land": "Japan",
+   "lat": 36.2,
+   "lon": 138.3,
+   "anzahl": 1,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Italiens Rechte bei Parteitreffen von Ministerpräsidentin Meloni",
-     "text": "Italiens Rechte bei Parteitreffen von Ministerpräsidentin Meloni",
-     "url": "https://www.tagesschau.de/video/video-1696100.html",
+     "titel": "85 Jahre nach japanischen Angriff auf US-Stützpunkt Pearl Harbor",
+     "text": "85 Jahre nach japanischen Angriff auf US-Stützpunkt Pearl Harbor",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696346.html",
      "quelle": "tagesschau"
     }
    ]
@@ -741,66 +795,25 @@
    ]
   },
   {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Deutschland gegen Peru: DFB-Frauen feiern Kantersieg im zweiten Südamerika-Test",
-     "text": "Die deutschen Fußballerinnen zeigen eine gute Reaktion auf die enttäuschende Leistung gegen Argentinien und gewinnen gegen allerdings auch völlig überforderte Peruanerinnen klar mit 10:0.",
-     "url": "https://www.ndr.de/sport/fussball/dfb-frauen-deutschland-peru-spielbericht,dfbfrauen-216.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
-     "text": "Tausende Menschen sind in Argentinien, Kolumbien und Mexiko verschwunden. Die Täter müssen kaum mit Strafverfolgung rechnen. Die Suche nach den Vermissten lastet vor allem auf den Schultern der Familien.",
-     "url": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
-     "text": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
+     "titel": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+     "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Mexiko",
-   "lat": 23.6,
-   "lon": -102.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
-     "text": "Tausende Menschen sind in Argentinien, Kolumbien und Mexiko verschwunden. Die Täter müssen kaum mit Strafverfolgung rechnen. Die Suche nach den Vermissten lastet vor allem auf den Schultern der Familien.",
-     "url": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
-   "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
-   "url": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -819,27 +832,32 @@
    "quelle": "tagesschau"
   },
   {
+   "titel": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+   "url": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
    "url": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+   "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
    "quelle": "tagesschau"
   },
   {
    "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
    "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Geiselnahme an Kupfermine in Pakistan",
-   "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43054,
+   "wert": 43037,
    "einheit": "€",
-   "pct": 12.29,
+   "pct": 6.56,
    "verlauf": [
     54847,
     54720,
@@ -848,20 +866,20 @@
     48911,
     41886,
     39751,
-    42990
+    43029
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1320.48,
+   "wert": 1332.14,
    "einheit": "€",
-   "pct": 12.21
+   "pct": 7.65
   },
   {
    "name": "Solana",
-   "wert": 56.39,
+   "wert": 57.13,
    "einheit": "€",
-   "pct": 13.43
+   "pct": 7.99
   },
   {
    "name": "EUR/CHF",
