@@ -1,0 +1,62 @@
+{
+ "id": "zt-19-du-ziehst-eine-alte-wint",
+ "series": "Stell dir vor",
+ "episode": 19,
+ "title": "Die Winterjacke",
+ "caption": "Stell dir vor, du greifst in deine alte Jacke und findest plötzlich Geld. 🧥 Was hast du schon mal in einer Tasche wiedergefunden? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#alltag",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du ziehst eine alte Winterjacke an und findest in der Tasche einen vergessen gewesenen Fünf-Euro-Schein.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "keins",
+   "text": "Stell dir vor, du greifst zum ersten Mal im Winter in deine alte Jackentasche – und spürst sofort Geld.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Deine Hand gleitet tiefer. Du fühlst ein Stück Papier, zusammengefaltet und ganz zerknittert.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "geld",
+   "pause": 0.9,
+   "zahl": 5,
+   "zahl_label": "€",
+   "text": "Du ziehst es heraus. Ein Fünf-Euro-Schein, den du vor Monaten vergessen hast."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "geld",
+   "text": "Es sind nur fünf Euro. Aber in genau dieser Sekunde fühlt es sich an wie ein Geschenk an dich selbst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "geld",
+   "text": "Du gehst raus in die Kälte und holst dir davon etwas Warmes beim Bäcker. Gratis-Glück.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Was war das Beste, was du jemals zufällig in einer alten Tasche wiedergefunden hast?",
+   "pause": 0.0
+  }
+ ]
+}

@@ -20,7 +20,7 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du wachst auf und dein Smartphone zeigt an, dass du 3 Stunden extra Schlaf gewonnen hast. (zt-16-du-wachst-auf-und-dein-s)
 - [x] Du tippst eine Ausrede in dein Handy, aber es sendet stattdessen die ehrliche Wahrheit an deine Freunde. (zt-17-du-tippst-eine-ausrede-i)
 - [x] Du öffnest deine Musik-App und sie zeigt dir an, dass du denselben Song diesen Monat exakt 412 Mal gehört hast. (zt-18-du-oeffnest-deine-musik)
-- [ ] Du ziehst eine alte Winterjacke an und findest in der Tasche einen vergessen gewesenen Fünf-Euro-Schein.
+- [x] Du ziehst eine alte Winterjacke an und findest in der Tasche einen vergessen gewesenen Fünf-Euro-Schein. (zt-19-du-ziehst-eine-alte-wint)
 - [ ] Du sitzt im Supermarkt an der Kasse und bemerkst, dass genau du der hundertste Kunde bist und deinen Einkauf geschenkt bekommst.
 - [ ] Du willst gerade dein Zimmer aufräumen, als plötzlich jedes Chaos von alleine an seinen Platz fliegt.
 - [ ] Du schaust auf den Regen draußen und merkst, dass jeder Tropfen genau im Takt deiner Lieblingsmusik auf die Fensterscheibe fällt.
