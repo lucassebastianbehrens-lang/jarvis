@@ -1,6 +1,6 @@
 {
- "updated": 1796593641,
- "lagebild": "Das derzeit wichtigste globale Ereignis ist der US‑Druck auf Halbleiterexporte, weil die EU über einen „Zwang“ zu Exportbeschränkungen alarmiert ist.  \nDieser Konflikt erzeugt Unsicherheit an den Finanzmärkten, wie die wiederholten Aussagen des Nvidia‑Chefs belegen.  \nFür Lucas in Deutschland hat das direkte Folgen für Preise, Spritkosten und die Börse.",
+ "updated": 1796594107,
+ "lagebild": "Das anhaltende Kriegsgeschehen zwischen Russland und der Ukraine prägt derzeit die weltweite Lage. In Deutschland führt das zu höheren Spritpreisen und wirkt sich über die EU‑weite Einführung digitaler Fahrzeugscheine auf die Fahrzeugkosten aus. Zusätzlich belasten US‑Exportbeschränkungen für Halbleiter die Börsen, was Lucas an den deutschen Märkten spürt.",
  "orte": [
   {
    "land": "Deutschland",
@@ -855,9 +855,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43037,
+   "wert": 43007,
    "einheit": "€",
-   "pct": 6.56,
+   "pct": 6.71,
    "verlauf": [
     54847,
     54720,
@@ -866,20 +866,20 @@
     48911,
     41886,
     39751,
-    43029
+    42994
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1332.14,
+   "wert": 1331.94,
    "einheit": "€",
-   "pct": 7.65
+   "pct": 7.82
   },
   {
    "name": "Solana",
-   "wert": 57.13,
+   "wert": 57.12,
    "einheit": "€",
-   "pct": 7.99
+   "pct": 8.12
   },
   {
    "name": "EUR/CHF",
