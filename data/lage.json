@@ -1,6 +1,6 @@
 {
- "updated": 1796563053,
- "lagebild": "Der Krieg in der Ukraine dauert an, mit über 600 000 getöteten russischen Soldaten.  \nDie israelische Armee hat den Militärchef der Hamas im Gazastreifen getötet.  \nIn den vorliegenden Meldungen gibt es keine Angaben zu Preisen, Sprit oder Börsenentwicklungen, die Lucas in Deutschland direkt betreffen.",
+ "updated": 1796564205,
+ "lagebild": "Der Krieg zwischen Russland und der Ukraine bleibt weltweit die drängendste Krise, wobei laut den Meldungen mehr als 600 000 russische Soldaten gefallen sind und Russland weitere Zivilisten in Kiew tötet. Die EU hat beschlossen, weitere Hilfsgelder für die Ukraine zu zahlen, was die Energie‑ und Rohstoffpreise in Deutschland zusätzlich belastet. Gleichzeitig alarmiert die EU über US‑Exportbeschränkungen für Halbleiter, was an den Börsen für Unsicherheit sorgt und die deutschen Aktienkurse beeinflusst.",
  "orte": [
   {
    "land": "Deutschland",
@@ -712,8 +712,8 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Italiens Rechte bei Partei-Treffen von Ministerpräsidentin Meloni",
-     "text": "Italiens Rechte bei Partei-Treffen von Ministerpräsidentin Meloni",
+     "titel": "Italiens Rechte bei Parteitreffen von Ministerpräsidentin Meloni",
+     "text": "Italiens Rechte bei Parteitreffen von Ministerpräsidentin Meloni",
      "url": "https://www.tagesschau.de/video/video-1696100.html",
      "quelle": "tagesschau"
     }
@@ -837,9 +837,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43079,
+   "wert": 43054,
    "einheit": "€",
-   "pct": 11.84,
+   "pct": 12.29,
    "verlauf": [
     54847,
     54720,
@@ -848,20 +848,20 @@
     48911,
     41886,
     39751,
-    43109
+    42990
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1323.1,
+   "wert": 1320.48,
    "einheit": "€",
-   "pct": 12.26
+   "pct": 12.21
   },
   {
    "name": "Solana",
-   "wert": 56.75,
+   "wert": 56.39,
    "einheit": "€",
-   "pct": 13.82
+   "pct": 13.43
   },
   {
    "name": "EUR/CHF",
