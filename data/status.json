@@ -1,67 +1,66 @@
 {
- "updated": 1796512146,
+ "updated": 1796529266,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 26 Min"
   },
   {
    "name": "Automaton-Schwarm",
-   "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "läuft gerade"
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Meme-Makler Max",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 14 h"
+   "info": "ok · vor 19 h"
   },
   {
    "name": "Agentin Ada",
    "ok": true,
-   "info": "ok · vor 3 h"
+   "info": "ok · vor 37 Min"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 9 h"
+   "info": "ok · vor 14 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 41 Min"
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Postbote Paul",
-   "ok": false,
-   "info": "letzter Lauf vor 2 h (erwartet alle 2 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Regisseurin Rita",
-   "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/47576950110"
+   "ok": true,
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 94 Min aktualisiert"
+   "info": "zuletzt vor 71 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -71,14 +70,11 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.3 s"
+   "info": "antwortet in 0.5 s"
   }
  ],
  "repariert": [
-  "Automaton-Schwarm",
-  "Meme-Makler Max",
-  "Postbote Paul",
-  "Regisseurin Rita"
+  "Meme-Makler Max"
  ],
  "verlauf": [
   {
@@ -224,6 +220,11 @@
   {
    "t": 1796512146,
    "ok": 10,
+   "n": 14
+  },
+  {
+   "t": 1796529266,
+   "ok": 13,
    "n": 14
   }
  ]
