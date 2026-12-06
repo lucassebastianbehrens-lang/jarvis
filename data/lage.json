@@ -1,12 +1,12 @@
 {
- "updated": 1796502970,
- "lagebild": "Der Krieg gegen die Ukraine dominiert derzeit die globale Lage, mit über 600 000 getöteten russischen Soldaten. Die EU leistet der Ukraine weiterhin Hilfsgelder, wie die aktuelle Finanzierung bestätigt. Die von den USA aufgelegten Exportbeschränkungen für die Chip‑Herstellung belasten die EU‑Wirtschaft und können die deutschen Börsenkurse sowie damit verbundene Preise für Lucas in Deutschland beeinflussen.",
+ "updated": 1796527044,
+ "lagebild": "Die anhaltenden Kämpfe in der Ukraine dominieren die weltweite Lage, wobei über 600 000 russische Soldaten getötet wurden und weitere Angriffe auf Kiew verzeichnet werden. Gleichzeitig hat die EU beschlossen, zusätzliche Hilfsgelder an die Ukraine zu zahlen, was die Haushaltsbelastung des Blocks erhöht. Für Lucas in Deutschland bedeutet diese Situation voraussichtlich steigende Spritpreise und erhöhte Unsicherheit an den Börsen.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 33,
+   "anzahl": 32,
    "heiss": 8,
    "meldungen": [
     {
@@ -51,7 +51,7 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
+   "anzahl": 20,
    "heiss": 13,
    "meldungen": [
     {
@@ -96,7 +96,7 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
+   "anzahl": 15,
    "heiss": 12,
    "meldungen": [
     {
@@ -145,6 +145,12 @@
    "heiss": 4,
    "meldungen": [
     {
+     "titel": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
+     "text": "In den USA werden regelmäßig Todesurteile vollstreckt. Doch die Hinrichtung von Nidal Hasan hat besonders viel Aufmerksamkeit bekommen. Woran liegt das? Und wie steht die amerikanische Gesellschaft generell zur Todesstrafe?",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Trump benennt Berg und Wald nach Western-Star John Wayne",
      "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
@@ -173,12 +179,6 @@
      "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
-     "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,7 +186,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 15,
+   "anzahl": 16,
    "heiss": 3,
    "meldungen": [
     {
@@ -435,6 +435,39 @@
    ]
   },
   {
+   "land": "Indien",
+   "lat": 21.0,
+   "lon": 78.0,
+   "anzahl": 4,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
+     "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
+     "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "\"Streaming-Kampf\" zwischen Indien und Pakistan",
+     "text": "Indien und Pakistan verbieten sich gegenseitig, Filme und Serien des jeweils anderen Landes über Streaming-Dienste auszustrahlen.",
+     "url": "https://www.dw.com/de/streaming-kampf-zwischen-indien-und-pakistan/a-80125952?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
+     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
+     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Indien: Der Mut der Frauen hinter den \"Kakerlaken\"-Protesten",
+     "text": "Trotz Polizeigewalt, Festnahmen und Online-Hetze gehen Frauen in Indien weiter auf die Straße. Sie lassen sich nicht einschüchtern und weigern sich, in die Opferrolle gedrängt zu werden.",
+     "url": "https://www.dw.com/de/indien-der-mut-der-frauen-hinter-den-kakerlaken-protesten/a-79723993?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
@@ -603,33 +636,6 @@
    ]
   },
   {
-   "land": "Kanada",
-   "lat": 56.1,
-   "lon": -106.3,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Kanadischer Premierminister Carney erhält Karlspreis",
-     "text": "Adenauer, Selenskyj und zuletzt Draghi: Sie alle haben den Karlspreis bereits bekommen - die wichtigste Auszeichnung für Verdienste um die europäische Einigung. Der nächste Preisträger kommt erstmals aus Kanada.",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/karlspreis-fuer-carney-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mark Carney erhält Internationalen Karlspreis 2027",
-     "text": "Der alljährlich in Aachen verliehene Karlspreis zählt zu Europas bedeutendsten Ehrungen. Im kommenden Jahr wird Kanadas Premier damit ausgezeichnet.",
-     "url": "https://www.dw.com/de/mark-carney-erhält-internationalen-karlspreis-2027/a-80148528?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
-     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
-     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Nordkorea",
    "lat": 40.3,
    "lon": 127.5,
@@ -658,6 +664,27 @@
      "titel": "Nordkorea und China: Ziemlich beste Freunde",
      "text": "Der Staatsbesuch von Kim Jong Un in Peking zielt darauf ab, die Beziehungen zu China zu festigen. Gleichzeitig pflegt Nordkorea gute Kontakte zu Moskau und strebt möglicherweise direkte Gespräche mit Donald Trump an.",
      "url": "https://www.dw.com/de/nordkorea-und-china-ziemlich-beste-freunde/a-80129110?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Kanada",
+   "lat": 56.1,
+   "lon": -106.3,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Mark Carney erhält Internationalen Karlspreis 2027",
+     "text": "Der alljährlich in Aachen verliehene Karlspreis zählt zu Europas bedeutendsten Ehrungen. Im kommenden Jahr wird Kanadas Premier damit ausgezeichnet.",
+     "url": "https://www.dw.com/de/mark-carney-erhält-internationalen-karlspreis-2027/a-80148528?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
+     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -701,33 +728,6 @@
      "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
      "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Indien",
-   "lat": 21.0,
-   "lon": 78.0,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "\"Streaming-Kampf\" zwischen Indien und Pakistan",
-     "text": "Indien und Pakistan verbieten sich gegenseitig, Filme und Serien des jeweils anderen Landes über Streaming-Dienste auszustrahlen.",
-     "url": "https://www.dw.com/de/streaming-kampf-zwischen-indien-und-pakistan/a-80125952?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
-     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
-     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Indien: Der Mut der Frauen hinter den \"Kakerlaken\"-Protesten",
-     "text": "Trotz Polizeigewalt, Festnahmen und Online-Hetze gehen Frauen in Indien weiter auf die Straße. Sie lassen sich nicht einschüchtern und weigern sich, in die Opferrolle gedrängt zu werden.",
-     "url": "https://www.dw.com/de/indien-der-mut-der-frauen-hinter-den-kakerlaken-protesten/a-79723993?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -800,11 +800,6 @@
  ],
  "ohne_land": [
   {
-   "titel": "Geiselnahme an Kupfermine in Pakistan",
-   "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
    "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
    "quelle": "tagesschau"
@@ -830,44 +825,49 @@
    "quelle": "tagesschau"
   },
   {
+   "titel": "Geiselnahme an Kupfermine in Pakistan",
+   "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot",
    "url": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
-   "url": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
+   "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
+   "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
    "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 39875,
+   "wert": 40731,
    "einheit": "€",
-   "pct": -11.14,
+   "pct": 0.47,
    "verlauf": [
-    54202,
     54847,
     54720,
     54922,
     54309,
     48911,
     41886,
-    39866
+    39751,
+    40820
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1215.44,
+   "wert": 1277.23,
    "einheit": "€",
-   "pct": -14.46
+   "pct": 0.25
   },
   {
    "name": "Solana",
-   "wert": 52.1,
+   "wert": 54.62,
    "einheit": "€",
-   "pct": -8.48
+   "pct": 4.83
   },
   {
    "name": "EUR/CHF",
