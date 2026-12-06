@@ -1,38 +1,51 @@
 {
- "t": 1796480005,
- "datum": "Samstag, 05.12.2026",
- "fazit": "Deine Bots haben 46 Aufträge erledigt, nur einer hatte einen Fehler, und Ava hat sich selbst neu gestartet. Wichtig: den fehlerhaften Bot sofort analysieren und beheben.",
+ "t": 1796566761,
+ "datum": "Sonntag, 06.12.2026",
+ "fazit": "Deine Bots erledigten 51 Aufträge (2 Fehler), die Krypto‑ und Memecoin‑Bots legten leicht zu, es kamen 2 neue Aufträge und das Tool Offlane AI, und mehrere Bots reparierten sich selbst – Ava lief seit 10 Std. nicht. Wichtig heute: Schaue sofort nach, dass Automaton Ava wieder planmäßig läuft.",
  "zeilen": [
-  "🤖 12 Bots haben 46 Aufträge erledigt, 1 mit Fehler.",
-  "📈 Krypto-Bot: 933,32 € (-66,68 € in 24 h), 5 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 762,31 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📚 8 neue Tools/Trends entdeckt – Top: CleverUtils MCP-Server.",
-  "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Meme-Makler Max, Forscherin Frieda, Agentin Ada, Postbote Paul."
+  "🤖 12 Bots haben 51 Aufträge erledigt, 2 mit Fehler.",
+  "📈 Krypto-Bot: 936,26 € (+2,94 € in 24 h), 0 Trades – Spielgeld",
+  "📈 Memecoin-Bot: 764,70 € (+2,39 € in 24 h), 2 Trades – Spielgeld",
+  "🔭 2 neue Aufträge gefunden, z. B. „PDF-Korrekturlesen und Grammatikprüfung“.",
+  "📚 4 neue Tools/Trends entdeckt – Top: Offlane AI.",
+  "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 10 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
+  {
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 7,
+   "fehler": 0
+  },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
    "ok": 5,
-   "fehler": 1
+   "fehler": 2
   },
   {
-   "name": "Automaton Ava",
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 6,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
    "icon": "🧬",
    "ok": 6,
    "fehler": 0
   },
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
-   "ok": 6,
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 5,
    "fehler": 0
   },
   {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 6,
+   "name": "Agentin Ada",
+   "icon": "🛰️",
+   "ok": 5,
    "fehler": 0
   },
   {
@@ -42,38 +55,26 @@
    "fehler": 0
   },
   {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 5,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
    "name": "Wächter Willi",
    "icon": "🛡️",
-   "ok": 3,
-   "fehler": 0
-  },
-  {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
-   "ok": 2,
+   "ok": 4,
    "fehler": 0
   },
   {
    "name": "Royale",
    "icon": "🎰",
-   "ok": 2,
+   "ok": 3,
    "fehler": 0
   },
   {
    "name": "Scout Sam",
    "icon": "🔭",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Forscherin Frieda",
+   "icon": "📚",
    "ok": 1,
    "fehler": 0
   },
@@ -86,48 +87,56 @@
  ],
  "trading": {
   "Krypto-Bot": {
-   "wert": 933.32,
-   "diff": -66.68,
-   "trades": 5,
-   "gewinner": 1,
-   "pnl": -66.69
-  },
-  "Memecoin-Bot": {
-   "wert": 762.31,
-   "diff": 0.0,
+   "wert": 936.26,
+   "diff": 2.94,
    "trades": 0,
    "gewinner": 0,
    "pnl": 0
+  },
+  "Memecoin-Bot": {
+   "wert": 764.7,
+   "diff": 2.39,
+   "trades": 2,
+   "gewinner": 2,
+   "pnl": 2.4
   }
  },
  "neu": [
   {
-   "titel": "CleverUtils MCP-Server",
-   "nutzen": "Reduziert die Komplexität der Video- und Vorlagen-Pipeline, indem alle Dateiformat-Umwandlungen kostenlos und Keyless direkt im Agenten-Workstatt abgewickelt werden.",
-   "url": "https://mcpcollection.com/best/free-no-api-key"
+   "titel": "Offlane AI",
+   "nutzen": "Ermöglicht Lucas, ohne Server‑Kosten vielfältige Bild‑/Audio‑/Video‑Aufgaben zu erledigen und so die Produktivität seiner Online‑Geschäfte zu steigern",
+   "url": "https://grafy.ai/news/offlaneai-launches-browser-based-ai-tools-with-zero-uploads"
   },
   {
-   "titel": "drawio-design",
-   "nutzen": "Bereitet hochwertige, editierbare technische Darstellungen und Prozess-Flows für seine Etsy-Vorlagen und die Dokumentation der Handwerker-Vorlagen-Bundles vor.",
-   "url": "https://github.com/MitchStares/drawio-design"
+   "titel": "Amazon Ergo",
+   "nutzen": "Kann als kostengünstiger Backend‑Agent für Jarvis dienen, um Texte, Code‑Snippets oder Automatisierungen zu generieren",
+   "url": "https://dailyai.report/amazon-releases-ergo-free-1-1t-parameter-open-weight-coding-model"
   },
   {
-   "titel": "unprompted",
-   "nutzen": "Verbessert qualidade der von Jarvis generierten Landingpages für Handwerker oder Etsy-Shops, indem es visuell triviale KI-Generates verhindert.",
-   "url": "https://github.com/mocasus/unprompted"
+   "titel": "Phrasly Lite",
+   "nutzen": "Hilft Lucas, Inhalte für Etsy‑Vorlagen und Handwerker‑Marketingtexte zu humanisieren und ansprechender zu gestalten",
+   "url": "https://phrasly.com/lite"
   },
   {
-   "titel": "mist-institute-free-ai-api",
-   "nutzen": "Reduziert die Infrastrukturkosten für Lucas' KI-Botschaften und -Videos auf null, indem er als kostenloser Backend soll zum Groq-API funktioniert.",
-   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
-  },
-  {
-   "titel": "ora-community",
-   "nutzen": "Ermöglicht Lucas, parallele, kostenintensive KI-Aufgaben sicher auf derselben Subscription zu verteilen, was den Reifungsprozess für TikTok-Skripte beschleunigt.",
-   "url": "https://github.com/CityChampionBoutique/orca-community"
+   "titel": "FernTool MCP‑Server",
+   "nutzen": "Ermöglicht Lucas, Routine‑Aufgaben (z. B. QR‑Codes für Produkt‑Links) direkt in Jarvis zu erledigen",
+   "url": "https://www.ferntool.com/mcp"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796480005,
+   "datum": "Samstag, 05.12.2026",
+   "fazit": "Deine Bots haben 46 Aufträge erledigt, nur einer hatte einen Fehler, und Ava hat sich selbst neu gestartet. Wichtig: den fehlerhaften Bot sofort analysieren und beheben.",
+   "zeilen": [
+    "🤖 12 Bots haben 46 Aufträge erledigt, 1 mit Fehler.",
+    "📈 Krypto-Bot: 933,32 € (-66,68 € in 24 h), 5 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 762,31 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📚 8 neue Tools/Trends entdeckt – Top: CleverUtils MCP-Server.",
+    "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Meme-Makler Max, Forscherin Frieda, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1796363486,
    "datum": "Freitag, 04.12.2026",
@@ -298,18 +307,6 @@
     "🤖 8 Bots haben 48 Aufträge erledigt, alle fehlerfrei.",
     "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
     "📈 Memecoin-Bot: 938,80 € (-16,32 € in 24 h), 28 Trades – Spielgeld",
-    "🔭 5 neue Aufträge gefunden, z. B. „Futuristic Streetwear Prompts“.",
-    "🛡️ Wächter: alles läuft."
-   ]
-  },
-  {
-   "t": 1795468317,
-   "datum": "Montag, 23.11.2026",
-   "fazit": "",
-   "zeilen": [
-    "🤖 9 Bots haben 58 Aufträge erledigt, alle fehlerfrei.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h). 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 938,80 € (-16,32 € in 24 h). 28 Trades – Spielgeld",
     "🔭 5 neue Aufträge gefunden, z. B. „Futuristic Streetwear Prompts“.",
     "🛡️ Wächter: alles läuft."
    ]
