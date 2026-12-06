@@ -39,3 +39,11 @@
 - [x] Elektrogrill vs Gasgrill – 1 kg Steak, Energieverbrauch (sim-18-elektrogrill-vs-gasgrill)
 - [x] Smartphone-Ladegerät vs Powerbank – 50% Aufladung, Zeit (sim-19-smartphone-ladegeraet-vs-power)
 - [x] Papiernotiz vs digitale Notiz-App – 100 Einträge, Materialverbrauch (sim-20-papiernotiz-vs-digitale-notiz-)
+- [x] Öffentliche Bibliothek vs E‑Book – 2 Stunden Lesen, Kosten (sim-21-oeffentliche-bibliothek-vs-e-b)
+- [ ] Wäschetrockner vs Wäscheständer – 5 kg Wäsche, Energie & Zeit
+- [ ] Zug vs Fernbus – 200 km Strecke, Reisezeit & Preis
+- [ ] Solarofen vs Grill – 1 Pizza, Strom‑ & Gasverbrauch
+- [ ] Bleistift vs Kugelschreiber – 1000 Schreibungen, Kosten
+- [ ] Handwäsche vs Waschmaschine – 20 T‑Shirts, Wasser & Zeit
+- [ ] Induktionskochfeld vs Gasherd – 1 l Suppe, Kochzeit & Energie
+- [ ] Laptop‑Normalmodus vs Stromsparmodus – 8 h Nutzung, Stromverbrauch

@@ -1,0 +1,109 @@
+{
+  "id": "sim-21-oeffentliche-bibliothek-vs-e-b",
+  "titel": [
+    "BIBLIOTHEK",
+    "E-BOOK"
+  ],
+  "frage": [
+    "Zwei Stunden Lesen –",
+    "WER KOSTET WENIGER?"
+  ],
+  "modell": {
+    "typ": "generisch",
+    "einheit": "€",
+    "zaehler": "Kostenvolumen",
+    "besser": "weniger"
+  },
+  "a": {
+    "name": "BIBLIOTHEK",
+    "figur": "geher",
+    "dauer_s": 45.0,
+    "menge": 0.6,
+    "info": "0,30 €/Stunde"
+  },
+  "b": {
+    "name": "E-BOOK",
+    "figur": "rad",
+    "dauer_s": 120.0,
+    "menge": 8.0,
+    "info": "8 € Kaufpreis"
+  },
+  "skala": [
+    "Start",
+    "4 €",
+    "8 €"
+  ],
+  "ergebnis": "um {p} % günstiger",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "8 Euro vs. 60 Cent?"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Preisunterschied ist größer, als du denkst."
+    },
+    {
+      "phase": "race",
+      "t": "Die Bibliothek kostet dich nur 0,60 Euro. Das sind 30 Cent pro Stunde für den Bibliotheksnutzer."
+    },
+    {
+      "phase": "race",
+      "t": "Das E-Book kostet 8 Euro Kaufpreis. Die Stromkosten sind kaum sichtbar."
+    },
+    {
+      "phase": "race",
+      "t": "In zwei Stunden hast du beim E-Reader 8 Euro ausgegeben."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die Bibliothek ist um 92,5 Prozent günstiger. Sparen lohnt sich hier wirklich."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Was kostet 2 Stunden Lesen wirklich?",
+    "8 Euro vs. 60 Cent?",
+    "Bibliothek ist deutlich günstiger."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Bibliothek vs. E-Book: Wer ist nach 2 Stunden günstiger? Zahlen & Fakten im Video. 📚📱 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#bibliothek",
+    "#ebook",
+    "#sparen",
+    "#lernenmittiktok"
+  ],
+  "quelle": "Verbraucherzentrale, Studie 2023 (Kosten Bibliothek & Preisvergleich). Hersteller-Spezifikationen (Amazon Kindle) + durchschnittlicher Strompreis Deutschland 2024 (Stromkosten E-Reader).",
+  "fakten": [
+    {
+      "satz": "Durchschnittliche Kosten pro Lesestunde beim Ausleihen eines Buches in einer öffentlichen Bibliothek (Finanzierung über kommunale Mittel)",
+      "wert": "~0,30 € / Stunde",
+      "quelle": "Verbraucherzentrale, Studie 2023"
+    },
+    {
+      "satz": "Stromverbrauch eines typischen E‑Ink‑Lesegeräts (z. B. Kindle) bei 2 Stunden Lesen",
+      "wert": "~1 Wh (0,001 kWh) → Kosten ca. 0,0003 € bei 0,30 €/kWh",
+      "quelle": "Hersteller‑Spezifikationen (Amazon Kindle) + durchschnittlicher Strompreis Deutschland 2024"
+    },
+    {
+      "satz": "CO₂‑Emissionen pro Lesestunde eines gedruckten Buches (Produktions‑ und Transportanteil)",
+      "wert": "~0,05 kg CO₂ / Stunde (bei durchschnittlicher Lebensdauer von 10 Lese‑Stunden pro Buch)",
+      "quelle": "Umweltbundesamt, Bericht \"Umweltwirkungen von Büchern\" 2022"
+    },
+    {
+      "satz": "CO₂‑Emissionen pro Lesestunde eines E‑Readers (Herstellungs‑Amortisation + Stromverbrauch)",
+      "wert": "~0,02 kg CO₂ / Stunde (0,019 kg aus Produktion + 0,00003 kg aus Strom)",
+      "quelle": "Hersteller‑Angaben (Kindle) + Umweltbundesamt, Daten zu Elektronik‑Herstellung 2023"
+    },
+    {
+      "satz": "Durchschnittlicher Kaufpreis eines E‑Books vs. eines Print‑Buches (Standard‑Taschenbuch) in Deutschland",
+      "wert": "E‑Book ≈ 8 €, Print‑Buch ≈ 12 €",
+      "quelle": "Verbraucherzentrale, Preisvergleich 2023"
+    }
+  ]
+}
