@@ -1,13 +1,59 @@
 {
  "v2": 1,
- "updated": 1796462324,
- "fazit": "Die Kombination aus 'Pillowfort' für visuelle Assets, 'CleverUtils' für Medien-Handling und 'unprompted' für Design-Skalierung deckt Lucas' drei Kernproduktlinien (TikTok-Videos, Vorlagen, Social Media Services) vollständig mit cost-efficienten, KI-nativen und keyless Ressourcen ab.",
- "web": "**Viral‑TikTok‑AI‑Tools & Agenten**\n\n| # | Tool / Agent | Was es kann (1 Satz) | Link |\n|---|--------------|----------------------|------|\n| 1 | **Luma Dream Machine** | Generiert realistische 5‑Sekunden‑Videos aus einfachen Text‑Prompts und ist gerade in TikTok‑Memes überall zu sehen. | https://venturebeat.com/business/luma-ai-debuts-dream-machine‑for‑realistic‑video‑generation‑heating‑up‑ai‑media‑race【2†L15-L22】 |\n| 2 | **Pika Labs AI (Pikaffects)** | Fügt Fotos und kurzen Clips virale „Crush“, „Squish“, „Inflate“, „Cake‑ify“‑Effekte hinzu, die TikTok‑Nutzer in Millionen‑Reichweite bringen. | https://www.allaboutai.com/ai‑how‑to/use‑pika‑labs‑ai‑to‑crush‑squish‑and‑cake‑photos【6†L65-L68】 |\n| 3 | **Studio Ghibli‑Filter (CapCut)** | Verwandelt das Gesicht in den typischen handgezeichneten Anime‑Stil der Ghibli‑Filme – ein aktueller TikTok‑Trend. | https://www.dexerto.com/tiktok/how‑to‑get‑the‑viral‑studio‑ghibli‑filter‑on‑tiktok‑2833374【21†L16-L22】 |\n| 4 | **Augie Studio** | All‑in‑One‑AI‑Video‑Studio, das jetzt über den TikTok App Center verfügbar ist und Werbeanzeigen in Sekunden erstellt. | https://www.reuters.com/press‑releases/augie‑studio‑joins‑tiktok‑app‑center‑to‑empower‑advertisers‑2024‑07‑30【4†L15-L20】 |\n\n**Neue kostenlose KI‑Tools / Skills / MCP‑Server (letzte 7 Tage)**  \n\n| # | Tool / Server | Was es kann (1 Satz) | Link |\n|---|---------------|----------------------|------|\n| 5 | **Pillowfort (Google Labs)** | Experimentelles Web‑Canvas zum Erstellen, Remix‑en und Exportieren von 2D‑/3D‑Spielen nur per Text‑Prompt – kostenlos seit 3. Dez 2024. | https://blog.google/innovation‑and‑ai/models‑and‑research/google‑labs/try‑pillowfort【7†L7-L10】 |\n| 6 | **FernTool (MCP‑Server)** | Bietet über 30 nützliche Netzwerk‑Utilities (IP‑Lookup, WHOIS, DNS, QR‑Code‑Erstellung usw.) ohne API‑Key für KI‑Agenten. | https://mcpcollection.com/best/free-no-api-key【15†L18-L22】 |\n| 7 | **FindUtils MCP** | Stellt 388 Entwickler‑Utilities (Rechnungs‑Generierung, UI‑Specs, Daten‑Diffs usw.) bereit – komplett keyless. | https://mcpcollection.com/best/free-no-api-key【15†L28-L33】 |\n| 8 | **CleverUtils MCP‑Server** | Kostenlose Datei‑Konvertierung (Audio, Video, Bild, PDF, 3D usw.) mit über 200 Formaten, nutzbar von KI‑Agenten ohne Schlüssel. | https://mcpcollection.com/best/free-no-api-key【15†L46-L50】 |\n\n*Alle Angaben gelten zum Stand 5. Dezember 2026.*",
+ "updated": 1796547598,
+ "fazit": "Diese Tools bieten Lucas sofortige, kostenfreie Verbesserungen für seine TikTok‑Produktion, Design‑Automatisierung, Content‑Optimierung, Kundenmanagement und Backend‑Intelligenz.",
+ "web": "**1. Viggle AI** – Animiert ein statisches Bild zu kurzen TikTok‑Videos (Tanz‑ oder Meme‑Vorlagen) per Drag‑&‑Drop, was gerade die Plattform erobert【2†L14-L18】.  \n<https://viggle.ai>\n\n**2. Icy Blue Snowflake AI Portrait (MakeViral)** – 1‑Tap‑Template, das aus einem Selfie ein schwarz‑weiß Porträt mit leuchtender blauer Strickjacke und animiertem Schneefall erzeugt【15†L4-L7】【15†L12-L13】.  \n<https://www.makeviral.ai/templates/icy-blue-snowflake-ai-portrait>\n\n**3. Offlane AI** – Suite von 50 komplett kostenlosen, browser‑basierten KI‑Tools (Bild‑/Audio‑/Video‑ und Text‑Utility), die lokal über WebGPU laufen und keinerlei Upload benötigen【17†L7-L13】.  \n<https://grafy.ai/news/offlaneai-launches-browser-based-ai-tools-with-zero-uploads>\n\n**4. Amazon Ergo** – Freies, open‑weight 1,1 T‑Parameter‑Modell für Coding‑ und Agent‑Aufgaben, das ohne Lizenz‑Kosten genutzt werden kann【23†L4-L6】.  \n<https://dailyai.report/amazon-releases-ergo-free-1-1t-parameter-open-weight-coding-model>\n\n**5. Phrasly Lite** – Kostenlose KI‑Humanizer, die bis zu 2 500 Wörter pro Durchlauf umschreibt und ohne Anmeldung funktioniert【14†L7-L10】.  \n<https://phrasly.com/lite>\n\n**6. FernTool (MCP‑Server)** – Kostenlose, schlüssel‑freie MCP‑Server‑Instanz mit 30 Alltags‑Utility‑Tools (IP‑Lookup, WHOIS, DNS, QR‑Code‑Generator usw.)【11†L18-L22】.  \n<https://www.ferntool.com/mcp>\n\n**7. FindUtils MCP** – Öffentlicher MCP‑Server mit 388 Entwickler‑Utilities (z. B. Rechnungserstellung, API‑Spezifikationen) – komplett kostenlos und ohne Login【11†L28-L33】.  \n<https://findutils.com/mcp>\n\n**8. CleverUtils MCP Server** – Kostenloser MCP‑Server für über 200 Datei‑Konvertierungen (Audio, Video, Bild, PDF, 3D‑Dateien) ohne API‑Key【11†L46-L50】.  \n<https://cleverutils.com/mcp>",
  "neu": [
-  "3df1c97237",
-  "4f7b42c4ba"
+  "dce58c3cb1",
+  "99734a85bb",
+  "47e852be96",
+  "6504bbb68d"
  ],
  "items": [
+  {
+   "titel": "Offlane AI",
+   "url": "https://grafy.ai/news/offlaneai-launches-browser-based-ai-tools-with-zero-uploads",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Suite aus 50 kostenlosen, browser‑basierten KI‑Tools, die lokal über WebGPU laufen",
+   "nutzen": "Ermöglicht Lucas, ohne Server‑Kosten vielfältige Bild‑/Audio‑/Video‑Aufgaben zu erledigen und so die Produktivität seiner Online‑Geschäfte zu steigern",
+   "vorschlag": "Integrieren Sie die wichtigsten Offlane‑Tools als Web‑UI‑Widgets in Jarvis, damit Nutzer direkt aus der App heraus Aufgaben ausführen können",
+   "punkte": 85,
+   "id": "dce58c3cb1",
+   "t": 1796547598
+  },
+  {
+   "titel": "Amazon Ergo",
+   "url": "https://dailyai.report/amazon-releases-ergo-free-1-1t-parameter-open-weight-coding-model",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Freies, Open‑Weight-Modell mit 1,1 T‑Parameter für Coding‑ und Agent‑Aufgaben",
+   "nutzen": "Kann als kostengünstiger Backend‑Agent für Jarvis dienen, um Texte, Code‑Snippets oder Automatisierungen zu generieren",
+   "vorschlag": "Setzen Sie Ergo als lokales Modell auf dem Jarvis‑Server ein und exposeieren Sie es über einen einfachen HTTP‑API‑Proxy für die Agenten",
+   "punkte": 80,
+   "id": "99734a85bb",
+   "t": 1796547598
+  },
+  {
+   "titel": "Phrasly Lite",
+   "url": "https://phrasly.com/lite",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Kostenlose KI‑Humanizer, der Texte bis zu 2 500 Wörtern umschreibt",
+   "nutzen": "Hilft Lucas, Inhalte für Etsy‑Vorlagen und Handwerker‑Marketingtexte zu humanisieren und ansprechender zu gestalten",
+   "vorschlag": "Fügen Sie Phrasly Lite als Text‑Bearbeitungs‑Plugin zu Jarvis hinzu, das automatisch Vorschläge für verbesserte Formulierungen liefert",
+   "punkte": 70,
+   "id": "47e852be96",
+   "t": 1796547598
+  },
+  {
+   "titel": "FernTool MCP‑Server",
+   "url": "https://www.ferntool.com/mcp",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Kostenloser, schlüssel‑freier MCP‑Server mit 30 Alltags‑Utility‑Tools wie IP‑Lookup und QR‑Code‑Generator",
+   "nutzen": "Ermöglicht Lucas, Routine‑Aufgaben (z. B. QR‑Codes für Produkt‑Links) direkt in Jarvis zu erledigen",
+   "vorschlag": "Binden Sie den FernTool‑Server als Backend‑Service in Jarvis ein und stellen Sie die Tools über eigene API‑Endpunkte bereit",
+   "punkte": 75,
+   "id": "6504bbb68d",
+   "t": 1796547598
+  },
   {
    "titel": "CleverUtils MCP-Server",
    "url": "https://mcpcollection.com/best/free-no-api-key",
