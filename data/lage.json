@@ -1,13 +1,13 @@
 {
- "updated": 1796527044,
- "lagebild": "Die anhaltenden Kämpfe in der Ukraine dominieren die weltweite Lage, wobei über 600 000 russische Soldaten getötet wurden und weitere Angriffe auf Kiew verzeichnet werden. Gleichzeitig hat die EU beschlossen, zusätzliche Hilfsgelder an die Ukraine zu zahlen, was die Haushaltsbelastung des Blocks erhöht. Für Lucas in Deutschland bedeutet diese Situation voraussichtlich steigende Spritpreise und erhöhte Unsicherheit an den Börsen.",
+ "updated": 1796563053,
+ "lagebild": "Der Krieg in der Ukraine dauert an, mit über 600 000 getöteten russischen Soldaten.  \nDie israelische Armee hat den Militärchef der Hamas im Gazastreifen getötet.  \nIn den vorliegenden Meldungen gibt es keine Angaben zu Preisen, Sprit oder Börsenentwicklungen, die Lucas in Deutschland direkt betreffen.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 32,
-   "heiss": 8,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -51,19 +51,25 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 20,
-   "heiss": 13,
+   "anzahl": 19,
+   "heiss": 11,
    "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
      "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -83,12 +89,6 @@
      "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,19 +96,25 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 15,
+   "anzahl": 16,
    "heiss": 12,
    "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
      "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -128,12 +134,6 @@
      "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
      "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
-     "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
-     "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,9 +141,21 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 29,
+   "anzahl": 28,
    "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Gemälde von TV-Maler Bob Ross versteigert",
+     "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
+     "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
+     "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
      "text": "In den USA werden regelmäßig Todesurteile vollstreckt. Doch die Hinrichtung von Nidal Hasan hat besonders viel Aufmerksamkeit bekommen. Woran liegt das? Und wie steht die amerikanische Gesellschaft generell zur Todesstrafe?",
@@ -157,12 +169,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
-     "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
      "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
@@ -173,57 +179,51 @@
      "text": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
      "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-     "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 16,
-   "heiss": 3,
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 11,
+   "heiss": 7,
    "meldungen": [
     {
-     "titel": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
-     "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
-     "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-     "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
+     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
-     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
+     "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
+     "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
-     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
+     "text": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
-     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
+     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
+     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
-     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
-     "quelle": "tagesschau"
+     "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
+     "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
+     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -231,9 +231,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 7,
-   "heiss": 4,
+   "anzahl": 9,
+   "heiss": 7,
    "meldungen": [
+    {
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
      "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
@@ -259,16 +265,55 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israelische Siedler attackieren Kirchen im Westjordanland",
-     "text": "Extremistische israelische Siedler haben im Westjordanland zwei Kirchen angegriffen. Ministerpräsident Netanjahu spricht von beschämenden Taten. Kritiker bemängeln, dass die Siedlergewalt häufig straffrei bleibt.",
-     "url": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-rdf",
+     "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
+     "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
+     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 14,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+     "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
+     "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
-     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
-     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
+     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
+     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul in China: Eine fast unbemerkte Kurskorrektur",
+     "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wie China den Bau von Rechenzentren vorantreibt",
+     "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -318,56 +363,11 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 7,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
-     "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
-     "text": "Heftige Unwetter verschärfen die Not der Menschen im Gazastreifen. Zelte wurden überflutet und bereits beschädigte Gebäude drohen komplett einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
-     "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
-     "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
-     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
-     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 7,
-   "heiss": 1,
+   "anzahl": 6,
+   "heiss": 0,
    "meldungen": [
     {
      "titel": "Europas Konservative blockieren das Ethikgremium",
@@ -408,28 +408,34 @@
    ]
   },
   {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 3,
-   "heiss": 3,
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 4,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
-     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-     "quelle": "tagesschau"
+     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
+     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
+     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
-     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
-     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
-     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
+     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
+     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -468,39 +474,6 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
-     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
-     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
-     "text": "Marode Haftanstalten und fehlende Kapazitäten zwingen immer mehr europäische Länder zum Handeln. Großbritannien, Belgien und andere Staaten setzen auf vorzeitige Entlassungen - eine Strategie mit Risiken.",
-     "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -518,6 +491,27 @@
      "text": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
      "url": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
+     "text": "Immer wieder wagen sich Menschen aus Westafrika auf den Atlantik, um nach Spanien zu gelangen. Ein lebensgefährliches Unterfangen - wie jetzt ein aktueller Fall aus Mauretanien zeigt.",
+     "url": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -582,33 +576,6 @@
    ]
   },
   {
-   "land": "Venezuela",
-   "lat": 6.4,
-   "lon": -66.6,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
-     "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wirtschaftliche Lage in Venezuela",
-     "text": "Wirtschaftliche Lage in Venezuela",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695930.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Venezuelas Oppositioneller González kehrt aus Exil zurück",
-     "text": "Gut einen Monat nach Oppositionsführerin María Corina Machado ist auch der frühere Präsidentschaftskandidat Edmundo González wieder in Venezuela. Beide wollen nach Maduros Sturz den demokratischen Wandel vorantreiben.",
-     "url": "https://www.dw.com/de/venezuelas-oppositioneller-gonzález-kehrt-aus-exil-zurück/a-80139133?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Schweiz",
    "lat": 46.8,
    "lon": 8.2,
@@ -636,35 +603,23 @@
    ]
   },
   {
-   "land": "Nordkorea",
-   "lat": 40.3,
-   "lon": 127.5,
-   "anzahl": 4,
-   "heiss": 0,
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 2,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
-     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "titel": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
+     "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B.",
+     "url": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
-     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
+     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
-     "text": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nordkorea und China: Ziemlich beste Freunde",
-     "text": "Der Staatsbesuch von Kim Jong Un in Peking zielt darauf ab, die Beziehungen zu China zu festigen. Gleichzeitig pflegt Nordkorea gute Kontakte zu Moskau und strebt möglicherweise direkte Gespräche mit Donald Trump an.",
-     "url": "https://www.dw.com/de/nordkorea-und-china-ziemlich-beste-freunde/a-80129110?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -717,16 +672,49 @@
    ]
   },
   {
-   "land": "Taiwan",
-   "lat": 23.7,
-   "lon": 121.0,
-   "anzahl": 1,
-   "heiss": 1,
+   "land": "Nordkorea",
+   "lat": 40.3,
+   "lon": 127.5,
+   "anzahl": 3,
+   "heiss": 0,
    "meldungen": [
     {
-     "titel": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?",
-     "text": "Die Kommunalwahlen in Taiwan waren ein doppelter Stimmungstest: für die Regierungspartei DPP mit Blick auf die Präsidentschaftswahl 2028, aber auch für China, das Anspruch auf Taiwan erhebt. Welche Erkenntnisse können sie daraus ziehen? Von",
-     "url": "https://www.tagesschau.de/ausland/asien/taiwan-kommunalwahlen-verhaeltnis-peking-100.html",
+     "titel": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+     "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking",
+     "text": "Kim Jong Un ist nicht das erste Mal in China - es ist jedoch sein erster offizieller Staatsbesuch im Nachbarland. Eine Aufwertung für den nordkoreanischen Machthaber. Dabei geht es wohl nicht nur um die Beziehung beider Länder.",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nordkorea und China: Ziemlich beste Freunde",
+     "text": "Der Staatsbesuch von Kim Jong Un in Peking zielt darauf ab, die Beziehungen zu China zu festigen. Gleichzeitig pflegt Nordkorea gute Kontakte zu Moskau und strebt möglicherweise direkte Gespräche mit Donald Trump an.",
+     "url": "https://www.dw.com/de/nordkorea-und-china-ziemlich-beste-freunde/a-80129110?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Italiens Rechte bei Partei-Treffen von Ministerpräsidentin Meloni",
+     "text": "Italiens Rechte bei Partei-Treffen von Ministerpräsidentin Meloni",
+     "url": "https://www.tagesschau.de/video/video-1696100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -753,17 +741,23 @@
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 1,
+   "land": "Argentinien",
+   "lat": -38.4,
+   "lon": -63.6,
+   "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-     "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna ",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "titel": "Deutschland gegen Peru: DFB-Frauen feiern Kantersieg im zweiten Südamerika-Test",
+     "text": "Die deutschen Fußballerinnen zeigen eine gute Reaktion auf die enttäuschende Leistung gegen Argentinien und gewinnen gegen allerdings auch völlig überforderte Peruanerinnen klar mit 10:0.",
+     "url": "https://www.ndr.de/sport/fussball/dfb-frauen-deutschland-peru-spielbericht,dfbfrauen-216.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
+     "text": "Tausende Menschen sind in Argentinien, Kolumbien und Mexiko verschwunden. Die Täter müssen kaum mit Strafverfolgung rechnen. Die Suche nach den Vermissten lastet vor allem auf den Schultern der Familien.",
+     "url": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -783,22 +777,32 @@
    ]
   },
   {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
+   "land": "Mexiko",
+   "lat": 23.6,
+   "lon": -102.6,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
-     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
-     "quelle": "tagesschau"
+     "titel": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
+     "text": "Tausende Menschen sind in Argentinien, Kolumbien und Mexiko verschwunden. Die Täter müssen kaum mit Strafverfolgung rechnen. Die Suche nach den Vermissten lastet vor allem auf den Schultern der Familien.",
+     "url": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+   "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+   "url": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
    "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
@@ -828,24 +832,14 @@
    "titel": "Geiselnahme an Kupfermine in Pakistan",
    "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot",
-   "url": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
-   "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 40731,
+   "wert": 43079,
    "einheit": "€",
-   "pct": 0.47,
+   "pct": 11.84,
    "verlauf": [
     54847,
     54720,
@@ -854,20 +848,20 @@
     48911,
     41886,
     39751,
-    40820
+    43109
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1277.23,
+   "wert": 1323.1,
    "einheit": "€",
-   "pct": 0.25
+   "pct": 12.26
   },
   {
    "name": "Solana",
-   "wert": 54.62,
+   "wert": 56.75,
    "einheit": "€",
-   "pct": 4.83
+   "pct": 13.82
   },
   {
    "name": "EUR/CHF",
