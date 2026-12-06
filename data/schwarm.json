@@ -18,7 +18,7 @@
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 1.84,
+   "verbrauch": 1.89,
    "abgegeben": 0.0,
    "idee": {
     "titel": "Familien-Event-Planungs-Toolkit",
@@ -38,6 +38,12 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1796515459,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1796512155,
      "ep": "BEAT  /herz",
@@ -227,12 +233,13 @@
     8.31,
     8.26,
     8.21,
-    8.16
+    8.16,
+    8.11
    ],
    "kinder": [],
    "letztes_panel": 1796361238,
    "geschaeft_seit": 1796045285,
-   "wallet": 8.16
+   "wallet": 8.11
   }
  ],
  "feed": [
@@ -295,12 +302,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 8.16,
+  "wallets": 8.11,
   "einnahmen": 0.0,
-  "verbrauch": 1.84,
+  "verbrauch": 1.89,
   "shops": 1,
-  "gewinn": -1.84
+  "gewinn": -1.89
  },
  "paypal": false,
- "updated": 1796512155
+ "updated": 1796515459
 }
