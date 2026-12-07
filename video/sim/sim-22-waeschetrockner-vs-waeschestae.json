@@ -1,0 +1,105 @@
+{
+  "id": "sim-22-waeschetrockner-vs-waeschestae",
+  "titel": [
+    "WÄSCHETROCKNER",
+    "WÄSCHESTÄNDER"
+  ],
+  "frage": [
+    "5 kg Wäsche –",
+    "WAS VERBRAUCHT WENIGER?"
+  ],
+  "a": {
+    "name": "WÄSCHETROCKNER",
+    "figur": "auto",
+    "dauer_s": 5.0,
+    "menge": 2.0,
+    "info": "2 kWh pro Ladung"
+  },
+  "b": {
+    "name": "WÄSCHESTÄNDER",
+    "figur": "rad",
+    "dauer_s": 10.0,
+    "menge": 0.05,
+    "info": "0,05 kWh pro Ladung"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energie",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Niedrig",
+    "Mittel",
+    "Hoch"
+  ],
+  "ergebnis": "etwa {p} % weniger Energie",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 0,05 kWh beim Lufttrocknen!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Trockner braucht nur eine Stunde, der Ständer mehrere Stunden."
+    },
+    {
+      "phase": "race",
+      "t": "Der Trockner verbraucht rund 2 kWh pro Ladung – das entspricht 0,8 kg CO₂."
+    },
+    {
+      "phase": "race",
+      "t": "Der Wäscheständer verdunstet nur 0,05 kWh – weniger als 0,02 kg CO₂."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Wäscheständer verbraucht etwa 98 Prozent weniger Energie."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welcher verbraucht weniger Energie?",
+    "Nur 0,05 kWh beim Lufttrocknen!",
+    "Mythos: Trockner ist schneller, aber teurer."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Trockner vs. Wäscheständer – wer spart mehr Energie? 🌱💡 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#energie",
+    "#umwelt",
+    "#waschen",
+    "#tipp"
+  ],
+  "quelle": "Ein durchschnittlicher Kondensationstrockner verbraucht 2 kWh (Herstellerangaben), Lufttrocknen 0,05 kWh (Umweltbundesamt), CO₂‑Emissionen 0,8 kg CO₂ vs <0,02 kg CO₂ (Umweltbundesamt), Kosten 0,60 € vs ≈0 € (Verbraucherzentrale).",
+  "fakten": [
+    {
+      "satz": "Ein durchschnittlicher Kondensationstrockner verbraucht pro 5 kg Wäsche etwa 2 kWh elektrische Energie.",
+      "wert": "2 kWh",
+      "quelle": "Herstellerangaben (z. B. Bosch, AEG)"
+    },
+    {
+      "satz": "Beim Lufttrocknen wird die Restfeuchte von ca. 1,5 % (≈0,075 kg Wasser) verdampft, was ca. 0,05 kWh Energie entspricht.",
+      "wert": "0,05 kWh",
+      "quelle": "Umweltbundesamt, Berechnung latenter Wärme"
+    },
+    {
+      "satz": "Ein Trockenvorgang dauert typischerweise 60 Minuten, während Lufttrocknen bei 15 °C und 60 % relativer Luftfeuchte etwa 6–8 Stunden benötigt.",
+      "wert": "1 h / 6–8 h",
+      "quelle": "Verbraucherzentrale, Erfahrungswerte"
+    },
+    {
+      "satz": "Bei einem deutschen Strommix von 0,4 kg CO₂/kWh verursacht der Trockner ca. 0,8 kg CO₂ pro Ladung; Lufttrocknen verursacht <0,02 kg CO₂.",
+      "wert": "0,8 kg CO₂ / <0,02 kg CO₂",
+      "quelle": "Umweltbundesamt, Emissionsfaktoren"
+    },
+    {
+      "satz": "Bei einem Strompreis von 0,30 €/kWh kostet ein Trocknungsvorgang rund 0,60 €, das Lufttrocknen ist praktisch kostenfrei.",
+      "wert": "0,60 € / ≈0 €",
+      "quelle": "Verbraucherzentrale, Strompreisentwicklung 2024"
+    }
+  ]
+}
