@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "fl-40854912",
+   "t": 1796663307,
+   "datum": "07.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/data-management/Simple-Data-Entry-Cover-Letter",
+   "titel": "Anschreiben für eine Data-Entry-Stelle",
+   "original": "Simple Data Entry Cover Letter",
+   "auftrag": "I need a simple and friendly job application cover letter for a data entry job.\n\nPlease use my background naturally: I am Shaik Sarfaraj from Telangana, India, currently pursuing B.Com 1st Year after completing Intermediate (12th). I have strong computer knowledge and Advanced Excel skills, including Pivot Tables, VLOOKUP, data cleaning, and dashboards.\n\nThe letter should highlight that I am hardworking, honest, a quick learner, and eager to gain practical experience, improve my skills, and take on new challenges. It should be clear, professional, and ready to submit to employers.",
+   "punkte": 88,
+   "warum": "Das kurze Anschreiben lässt sich vollständig aus der Beschreibung erstellen, in 48 Stunden liefern und in wenigen Minuten prüfen.",
+   "preis_eur": 25,
+   "lieferzeit": "Within 1 day",
+   "angebot": "I’ll write a clear, friendly, and professional cover letter using your background and the skills you provided. I’ll keep it suitable for submitting to employers, with placeholders where job-specific details are needed. Delivery: within 1 day. Fixed price: 25 EUR. Please review the draft and confirm any placeholders before using it.",
+   "ergebnis": "Dear Hiring Manager,\n\nI am writing to apply for the Data Entry position at [Company Name]. My name is Shaik Sarfaraj, and I am from Telangana, India. I am currently pursuing my first year of B.Com after completing Intermediate (12th).\n\nI have strong computer knowledge and Advanced Excel skills, including Pivot Tables, VLOOKUP, data cleaning, and dashboards. I am hardworking, honest, and a quick learner. I am eager to gain practical experience, improve my skills, and take on new challenges.\n\nI would welcome the opportunity to contribute to your team and support accurate, well-organized data entry work. Thank you for considering my application. I would be glad to discuss how I could contribute to the role.\n\nSincerely,\nShaik Sarfaraj\n[Phone Number]\n[Email Address]",
+   "schritte": [
+    "Prüfe, ob du den Firmennamen ergänzen möchtest.",
+    "Ergänze vor dem Versand deine Telefonnummer und E-Mail-Adresse.",
+    "Lies das Anschreiben auf Passung zur konkreten Stellenanzeige gegen und bestätige die Angaben."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261206",
    "t": 1796567326,
    "datum": "06.12.2026",
@@ -711,11 +736,11 @@
    "status": "neu"
   }
  ],
- "stand": "06.12.2026 23:30",
+ "stand": "07.12.2026 18:08",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 229,
+  "gefunden": 226,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
