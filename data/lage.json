@@ -1,6 +1,6 @@
 {
- "updated": 1796594107,
- "lagebild": "Das anhaltende Kriegsgeschehen zwischen Russland und der Ukraine prägt derzeit die weltweite Lage. In Deutschland führt das zu höheren Spritpreisen und wirkt sich über die EU‑weite Einführung digitaler Fahrzeugscheine auf die Fahrzeugkosten aus. Zusätzlich belasten US‑Exportbeschränkungen für Halbleiter die Börsen, was Lucas an den deutschen Märkten spürt.",
+ "updated": 1796613695,
+ "lagebild": "Weltweit dominiert weiterhin der Krieg in der Ukraine sowie die fortschreitende Rüstungsaufrüstung, wie der SIPRI‑Bericht und die hohen Verluste auf russischer Seite zeigen. Durch die von den USA angekündigten Exportbeschränkungen für Halbleiter steigen die Preise für Elektronikgeräte und belasten den deutschen Aktienmarkt – ein direkter Effekt für Lucas. Gleichzeitig soll die EU‑weite Einführung digitaler Fahrzeugscheine den Autokauf und -betrieb in Deutschland vereinfachen und die Preise stabilisieren.",
  "orte": [
   {
    "land": "Deutschland",
@@ -9,12 +9,6 @@
    "anzahl": 29,
    "heiss": 6,
    "meldungen": [
-    {
-     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
      "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht ko",
@@ -34,15 +28,21 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
      "text": "Die Bundesregierung will möglichst bald Straftäter und Gefährder nach Syrien abschieben - doch die syrische Regierung knüpft das an Bedingungen: Zuerst müsse sich die Lage im Land verbessern. Von Isabel Schayani.",
      "url": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
-     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
-     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -52,8 +52,14 @@
    "lat": 61.5,
    "lon": 90.0,
    "anzahl": 18,
-   "heiss": 10,
+   "heiss": 9,
    "meldungen": [
+    {
+     "titel": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
+     "text": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches Unternehmen im Ranking auf. Von Jana Sinram.",
+     "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
      "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
@@ -83,12 +89,6 @@
      "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
-     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -97,8 +97,14 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 24,
-   "heiss": 5,
+   "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
      "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
@@ -128,12 +134,6 @@
      "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
-     "text": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,8 +141,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 14,
-   "heiss": 10,
+   "anzahl": 13,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
@@ -183,47 +183,47 @@
    ]
   },
   {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 8,
-   "heiss": 5,
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 9,
+   "heiss": 4,
    "meldungen": [
     {
-     "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-     "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt. Wer dafür verantwortlich ist, ist unklar. Die iranische Armee spricht von \"friendly fire\".",
-     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+     "titel": "Eisenkot meldet Regierungsbildung in Israel",
+     "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewi",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
+     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "USA melden Zerstörung von iranischer Seedrohne",
-     "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
-     "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Führt die Inflation im Iran zu einer Ernährungskrise?",
-     "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
-     "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
+     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Im Iran werden Medikamente immer knapper",
-     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
-     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Björn Dake, ARD Tel Aviv, über Eisenkots Pläne für eine Minderheitsregierung in Israel",
+     "text": "Björn Dake, ARD Tel Aviv, über Eisenkots Pläne für eine Minderheitsregierung in Israel",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1696404.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -273,47 +273,47 @@
    ]
   },
   {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
    "anzahl": 8,
    "heiss": 4,
    "meldungen": [
     {
-     "titel": "Eisenkot meldet Regierungsbildung in Israel",
-     "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewi",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
+     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+     "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+     "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt. Wer dafür verantwortlich ist, ist unklar. Die iranische Armee spricht von \"friendly fire\".",
+     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
-     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
+     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
+     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
-     "quelle": "tagesschau"
+     "titel": "Führt die Inflation im Iran zu einer Ernährungskrise?",
+     "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
+     "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
-     "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
-     "text": "Moshe Zimmermann hatte sich der deutschen Geschichte verschrieben, studierte und lehrte sie. Als Sohn jüdischer Flüchtlinge blickte er dabei vor allem auf das Leben der Juden in Deutschland. Nun ist der Historiker mit 82 Jahren gestorben.",
-     "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
-     "quelle": "tagesschau"
+     "titel": "Im Iran werden Medikamente immer knapper",
+     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
+     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -436,6 +436,27 @@
      "titel": "Verena Schälter, ARD Rom, über die Festveranstaltung von Melonis Partei",
      "text": "Verena Schälter, ARD Rom, über die Festveranstaltung von Melonis Partei",
      "url": "https://www.tagesschau.de/video/video-1696196.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Japan",
+   "lat": 36.2,
+   "lon": 138.3,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
+     "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schicksal von japanischstämmigen Amerikanern nach dem Angriff auf Pearl Harbor vor 85 Jahren",
+     "text": "Schicksal von japanischstämmigen Amerikanern nach dem Angriff auf Pearl Harbor vor 85 Jahren",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1696408.html",
      "quelle": "tagesschau"
     }
    ]
@@ -675,21 +696,6 @@
    ]
   },
   {
-   "land": "Saudi-Arabien",
-   "lat": 23.9,
-   "lon": 45.1,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-     "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff. Sie hatte schon tags zuvor gedroht, den Turm zu attackieren.",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Polen",
    "lat": 52.1,
    "lon": 19.4,
@@ -732,6 +738,21 @@
    ]
   },
   {
+   "land": "Saudi-Arabien",
+   "lat": 23.9,
+   "lon": 45.1,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+     "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff. Sie hatte schon tags zuvor gedroht, den Turm zu attackieren.",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Nordkorea",
    "lat": 40.3,
    "lon": 127.5,
@@ -755,21 +776,6 @@
      "text": "Der Staatsbesuch von Kim Jong Un in Peking zielt darauf ab, die Beziehungen zu China zu festigen. Gleichzeitig pflegt Nordkorea gute Kontakte zu Moskau und strebt möglicherweise direkte Gespräche mit Donald Trump an.",
      "url": "https://www.dw.com/de/nordkorea-und-china-ziemlich-beste-freunde/a-80129110?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Japan",
-   "lat": 36.2,
-   "lon": 138.3,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "85 Jahre nach japanischen Angriff auf US-Stützpunkt Pearl Harbor",
-     "text": "85 Jahre nach japanischen Angriff auf US-Stützpunkt Pearl Harbor",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696346.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -812,11 +818,6 @@
  ],
  "ohne_land": [
   {
-   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
-   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
    "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
    "quelle": "tagesschau"
@@ -850,36 +851,41 @@
    "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
    "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Geiselnahme an Kupfermine in Pakistan",
+   "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43007,
+   "wert": 43493,
    "einheit": "€",
-   "pct": 6.71,
+   "pct": 6.79,
    "verlauf": [
-    54847,
     54720,
     54922,
     54309,
     48911,
     41886,
     39751,
-    42994
+    42881,
+    43500
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1331.94,
+   "wert": 1357.85,
    "einheit": "€",
-   "pct": 7.82
+   "pct": 6.2
   },
   {
    "name": "Solana",
-   "wert": 57.12,
+   "wert": 56.84,
    "einheit": "€",
-   "pct": 8.12
+   "pct": 4.2
   },
   {
    "name": "EUR/CHF",
