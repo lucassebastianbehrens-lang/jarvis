@@ -1,15 +1,59 @@
 {
  "v2": 1,
- "updated": 1796547598,
- "fazit": "Diese Tools bieten Lucas sofortige, kostenfreie Verbesserungen für seine TikTok‑Produktion, Design‑Automatisierung, Content‑Optimierung, Kundenmanagement und Backend‑Intelligenz.",
- "web": "**1. Viggle AI** – Animiert ein statisches Bild zu kurzen TikTok‑Videos (Tanz‑ oder Meme‑Vorlagen) per Drag‑&‑Drop, was gerade die Plattform erobert【2†L14-L18】.  \n<https://viggle.ai>\n\n**2. Icy Blue Snowflake AI Portrait (MakeViral)** – 1‑Tap‑Template, das aus einem Selfie ein schwarz‑weiß Porträt mit leuchtender blauer Strickjacke und animiertem Schneefall erzeugt【15†L4-L7】【15†L12-L13】.  \n<https://www.makeviral.ai/templates/icy-blue-snowflake-ai-portrait>\n\n**3. Offlane AI** – Suite von 50 komplett kostenlosen, browser‑basierten KI‑Tools (Bild‑/Audio‑/Video‑ und Text‑Utility), die lokal über WebGPU laufen und keinerlei Upload benötigen【17†L7-L13】.  \n<https://grafy.ai/news/offlaneai-launches-browser-based-ai-tools-with-zero-uploads>\n\n**4. Amazon Ergo** – Freies, open‑weight 1,1 T‑Parameter‑Modell für Coding‑ und Agent‑Aufgaben, das ohne Lizenz‑Kosten genutzt werden kann【23†L4-L6】.  \n<https://dailyai.report/amazon-releases-ergo-free-1-1t-parameter-open-weight-coding-model>\n\n**5. Phrasly Lite** – Kostenlose KI‑Humanizer, die bis zu 2 500 Wörter pro Durchlauf umschreibt und ohne Anmeldung funktioniert【14†L7-L10】.  \n<https://phrasly.com/lite>\n\n**6. FernTool (MCP‑Server)** – Kostenlose, schlüssel‑freie MCP‑Server‑Instanz mit 30 Alltags‑Utility‑Tools (IP‑Lookup, WHOIS, DNS, QR‑Code‑Generator usw.)【11†L18-L22】.  \n<https://www.ferntool.com/mcp>\n\n**7. FindUtils MCP** – Öffentlicher MCP‑Server mit 388 Entwickler‑Utilities (z. B. Rechnungserstellung, API‑Spezifikationen) – komplett kostenlos und ohne Login【11†L28-L33】.  \n<https://findutils.com/mcp>\n\n**8. CleverUtils MCP Server** – Kostenloser MCP‑Server für über 200 Datei‑Konvertierungen (Audio, Video, Bild, PDF, 3D‑Dateien) ohne API‑Key【11†L46-L50】.  \n<https://cleverutils.com/mcp>",
+ "updated": 1796637610,
+ "fazit": "",
+ "web": "Hier sind 8 virale KI-Trends und neue Tools der letzten 7 Tage:\n\n**TikTok-Virals (KI-Tools & Automatisierungen)**\n\n1. **Hedra (Character-AI)** – Erweckt Porträts und Fotos durch realistische Lippensynchronisation und Audio-Driven Animation zum Leben. [Hedra](https://www.hedra.com)\n2. **Kling AI** – Ein extrem gehypter Video-Generator für fotorealistische, physikalisch korrekte Szenen, der aktuell TikTok mit cinematischen Clips flutet. [Kling AI](https://klingai.com)\n3. **Make.com + OpenAI (Lead-Automatisierung)** – Virale Tutorials zeigen, wie man automatisiert TikTok-Kommentare abgreift, per KI analysiert und personalisierte DM-Antworten sendet. [Make](https://www.make.com)\n4. **CapCut Auto-Captions & AI Script** – Der Dauerbrenner für TikToker: Generiert Skripte per KI und schneidet virale Untertitel vollautomatisch ein. [CapCut](https://www.capcut.com)\n\n**Neue kostenlose Tools, Skills & MCP-Server (letzte 7 Tage)**\n\n5. **Claude Desktop MCP (Model Context Protocol) Server by Cloudflare** – Ermöglicht es Claude, direkt auf Cloudflare-Dienste und -Daten zuzugreifen. [GitHub Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare)\n6. **Obsidian MCP Server** – Ein neuer Open-Source-Server, der KI-Assistenten direkten, lokalen Lese- und Schreibzugriff auf deine Obsidian-Notizen gibt. [GitHub Obsidian MCP](https://github.com/calclavia/mcp-obsidian)\n7. **Black Forest Labs FLUX.1 Kontext-Tools** – Neue Open-Source-Community-Skripte zur lokalen, kostenlosen Bildbearbeitung und Inpainting mit FLUX. [Hugging Face FLUX](https://huggingface.co/black-forest-labs)\n8. **Groq API Free Tier Erweiterung** – Aktuell das Lieblingstool für Entwickler, um Open-Source-Modelle (wie Llama 3.3) extrem schnell und kostenlos lokal zu testen. [Groq Console](https://console.groq.com)",
  "neu": [
-  "dce58c3cb1",
-  "99734a85bb",
-  "47e852be96",
-  "6504bbb68d"
+  "f2b3f676ba",
+  "89a358c0b8",
+  "22091f8b20",
+  "2b2c8dfbc1"
  ],
  "items": [
+  {
+   "titel": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "quelle": "GitHub",
+   "was": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "nutzen": "",
+   "vorschlag": "",
+   "punkte": null,
+   "id": "f2b3f676ba",
+   "t": 1796637610
+  },
+  {
+   "titel": "okimesem1983/blender-ai-mcp-addon",
+   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "quelle": "GitHub",
+   "was": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
+   "nutzen": "",
+   "vorschlag": "",
+   "punkte": null,
+   "id": "89a358c0b8",
+   "t": 1796637610
+  },
+  {
+   "titel": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "quelle": "GitHub",
+   "was": "Game-Anything: Play Games. Learn Anything",
+   "nutzen": "",
+   "vorschlag": "",
+   "punkte": null,
+   "id": "22091f8b20",
+   "t": 1796637610
+  },
+  {
+   "titel": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "quelle": "Hacker News",
+   "was": "",
+   "nutzen": "",
+   "vorschlag": "",
+   "punkte": null,
+   "id": "2b2c8dfbc1",
+   "t": 1796637610
+  },
   {
    "titel": "Offlane AI",
    "url": "https://grafy.ai/news/offlaneai-launches-browser-based-ai-tools-with-zero-uploads",
