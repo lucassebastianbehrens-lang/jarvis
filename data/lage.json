@@ -1,12 +1,57 @@
 {
- "updated": 1796655873,
- "lagebild": "Der Brand in einer Wasserstoff‑Pipeline legt den Rotterdamer Hafen lahm und sorgt weltweit für Energie‑Unsicherheit. Dadurch steigen die Kraftstoff‑ und Energiepreise in Europa, was Lucas in Deutschland unmittelbar belastet. Gleichzeitig führen US‑Exportbeschränkungen für Chipherstellung zu Turbulenzen an den Börsen, die auch die deutsche Börse und Lucas’ Anlagen betreffen.",
+ "updated": 1796657468,
+ "lagebild": "Der Brand in einer Wasserstoff‑Pipeline hat den Rotterdamer Hafen lahmgelegt.  \nDieses Ereignis dürfte die Kraftstoffversorgung beeinträchtigen und damit die Spritpreise in Deutschland erhöhen.  \nFür Lucas bedeutet das mögliche Kostensteigerungen beim Tanken und zusätzliche Schwankungen an der Börse.",
  "orte": [
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 24,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
+     "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht ko",
+     "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Branchenverband VDMA: Nur noch jedes fünfte Maschinenbau-Unternehmen investiert in Ausbau in Deutschland",
+     "text": "Branchenverband VDMA: Nur noch jedes fünfte Maschinenbau-Unternehmen investiert in Ausbau in Deutschland",
+     "url": "https://www.tagesschau.de/video/video-1696740.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Drohnenangriffe: Abwehrtruppe der Bundeswehr in Lüneburg aufgestellt",
+     "text": "Gefahren durch Drohnen und andere Flugkörper nehmen zu. Die Bundeswehr reagiert - und hat die vor 14 Jahren aufgelöste Heeresflugabwehrtruppe neu aufgestellt. Verteidigungsminister Pistorius sprach von einem \"bewegenden Moment\".",
+     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/gegen-luftangriffe-neue-abwehrtruppe-in-lueneburg-aufgestellt,bundeswehr-1288.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 17,
+   "anzahl": 16,
    "heiss": 10,
    "meldungen": [
     {
@@ -43,51 +88,6 @@
      "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
      "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 23,
-   "heiss": 6,
-   "meldungen": [
-    {
-     "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
-     "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht ko",
-     "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
-     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Drohnenangriffe: Abwehrtruppe der Bundeswehr in Lüneburg aufgestellt",
-     "text": "Gefahren durch Drohnen und andere Flugkörper nehmen zu. Die Bundeswehr reagiert - und hat die vor 14 Jahren aufgelöste Heeresflugabwehrtruppe neu aufgestellt. Verteidigungsminister Pistorius sprach von einem \"bewegenden Moment\".",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/gegen-luftangriffe-neue-abwehrtruppe-in-lueneburg-aufgestellt,bundeswehr-1288.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Niedriglohnsektor in Deutschland schrumpft",
-     "text": "Jeder achte Job in Deutschland wird noch immer mit einem sogenannten Niedriglohn bezahlt. Frauen sind davon häufiger betroffen als Männer. Trotzdem wird der Abstand zwischen Gering- und den Besserverdienenden kleiner.",
-     "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,7 +141,7 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 21,
+   "anzahl": 20,
    "heiss": 3,
    "meldungen": [
     {
@@ -363,39 +363,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Fake-Telefonat von Macron und Burnham: Welches Ziel verfolgt Moskau?",
-     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
-     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welches-ziel-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
-     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
-     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
@@ -483,6 +450,33 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
+     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
+     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
@@ -505,72 +499,6 @@
      "titel": "Libyens rivalisierende Regierungen suchen Nähe zur Türkei",
      "text": "Libyens rivalisierende Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
      "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 5,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Europas Konservative blockieren das Ethikgremium",
-     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-     "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Parlament: Förderung der rechtsextremen ESN vor dem Aus?",
-     "text": "Das rechtsextreme Parteienbündnis Europa der Souveränen Nationen (ESN) hat nach Einschätzung eines EU-Expertengremiums gegen die Grundwerte der Europäischen Union verstoßen. Ihr könnten Millionen verloren gehen.",
-     "url": "https://www.dw.com/de/eu-parlament-förderung-der-rechtsextremen-esn-vor-dem-aus/a-80149360?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Citroën-Fabrik wird zum Kunstmuseum: In Brüssel eröffnet das mit Spannung erwartete \"Kanal-Centre Pompidou\".",
-     "text": "Europas Kulturlandschaft bekommt Zuwachs: Auf dem Areal der einstigen Citroën-Fabrik in Brüssel öffnet das \"Kanal-Centre Pompidou\" seine Tore. Ein Museum, das auch Begegnungsstätte und Ideenschmiede sein will.",
-     "url": "https://www.dw.com/de/citroën-fabrik-wird-zum-kunstmuseum-in-brüssel-eröffnet-das-mit-spannung-erwartete-kanal-centre-pompidou/a-80075866?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
-     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
-     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fake-Telefonat von Macron und Burnham: Welches Ziel verfolgt Moskau?",
-     "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
-     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welches-ziel-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -610,6 +538,60 @@
      "titel": "Afghanistans Frauen: Fußball-Nationalmannschaft ohne Heimat",
      "text": "Nach fünf Jahren wird die afghanische Frauen-Nationalmannschaft offiziell von der FIFA anerkannt. Nun wollen die Spielerinnen auf und neben dem Platz Geschichte schreiben.",
      "url": "https://www.dw.com/de/afghanistans-frauen-fußball-nationalmannschaft-ohne-heimat/a-78939136?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Europas Konservative blockieren das Ethikgremium",
+     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
+     "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Parlament: Förderung der rechtsextremen ESN vor dem Aus?",
+     "text": "Das rechtsextreme Parteienbündnis Europa der Souveränen Nationen (ESN) hat nach Einschätzung eines EU-Expertengremiums gegen die Grundwerte der Europäischen Union verstoßen. Ihr könnten Millionen verloren gehen.",
+     "url": "https://www.dw.com/de/eu-parlament-förderung-der-rechtsextremen-esn-vor-dem-aus/a-80149360?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -717,10 +699,10 @@
    ]
   },
   {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
-   "anzahl": 2,
+   "land": "Brasilien",
+   "lat": -14.2,
+   "lon": -51.9,
+   "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
@@ -728,19 +710,13 @@
      "text": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
      "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
-     "text": "Tausende Menschen sind in Argentinien, Kolumbien und Mexiko verschwunden. Die Täter müssen kaum mit Strafverfolgung rechnen. Die Suche nach den Vermissten lastet vor allem auf den Schultern der Familien.",
-     "url": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Brasilien",
-   "lat": -14.2,
-   "lon": -51.9,
+   "land": "Argentinien",
+   "lat": -38.4,
+   "lon": -63.6,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
@@ -813,9 +789,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42996,
+   "wert": 43305,
    "einheit": "€",
-   "pct": 1.49,
+   "pct": 0.43,
    "verlauf": [
     54720,
     54922,
@@ -824,38 +800,38 @@
     41886,
     39751,
     42881,
-    43246
+    43481
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1339.76,
+   "wert": 1338.45,
    "einheit": "€",
-   "pct": 1.93
+   "pct": 0.63
   },
   {
    "name": "Solana",
-   "wert": 56.25,
+   "wert": 56.17,
    "einheit": "€",
-   "pct": -0.18
+   "pct": -1.45
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9259,
    "einheit": "",
-   "pct": 0.39
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.8367,
    "einheit": "",
-   "pct": 0.31
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0865,
    "einheit": "",
-   "pct": 0.59
+   "pct": 0.0
   }
  ],
  "fx": {
