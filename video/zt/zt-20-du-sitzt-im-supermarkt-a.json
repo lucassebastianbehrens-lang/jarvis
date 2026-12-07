@@ -1,0 +1,64 @@
+{
+ "id": "zt-20-du-sitzt-im-supermarkt-a",
+ "series": "Stell dir vor",
+ "episode": 20,
+ "title": "Kostenloser Einkauf",
+ "caption": "Stell dir vor, du bist an der Kasse der hundertste Kunde und bekommst alles geschenkt … Was würdest du tun? Kann dir das auch passieren? Wie würde dein Tag aussehen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#supermarkt",
+  "#fyp",
+  "#zeichentrick"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du sitzt im Supermarkt an der Kasse und bemerkst, dass genau du der hundertste Kunde bist und deinen Einkauf geschenkt bekommst.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "neutral",
+   "prop": "keins",
+   "pause": 1.0,
+   "zahl": 100,
+   "zahl_label": "Kunde",
+   "text": "Stell dir vor, du stehst an der Kasse und das Schild sagt, du bist der hundertste Kunde."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Der Kassierer lächelt und ruft: Alles für dich, das ist unser Dankeschön. Du siehst das rote Band, das deine Produkte umhüllt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "geld",
+   "text": "Du fühlst das Kribbeln, weil dein Einkauf jetzt kostenlos ist.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "keins",
+   "pause": 1.2,
+   "zahl": 101,
+   "zahl_label": "Kunde",
+   "text": "Hundert eins Kunden, einer bekommt das Glück."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Ein warmes Gefühl breitet sich aus, du überlegst, was du jetzt mit dem freien Geld machst. Vielleicht gönnst du dir ein Eis oder sparst es für das nächste Wochenende.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und du? Was würdest du mit einem kostenlosen Einkauf tun?",
+   "pause": 0.0
+  }
+ ]
+}
