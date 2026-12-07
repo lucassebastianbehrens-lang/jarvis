@@ -1,6 +1,6 @@
 {
- "updated": 1796613695,
- "lagebild": "Weltweit dominiert weiterhin der Krieg in der Ukraine sowie die fortschreitende Rüstungsaufrüstung, wie der SIPRI‑Bericht und die hohen Verluste auf russischer Seite zeigen. Durch die von den USA angekündigten Exportbeschränkungen für Halbleiter steigen die Preise für Elektronikgeräte und belasten den deutschen Aktienmarkt – ein direkter Effekt für Lucas. Gleichzeitig soll die EU‑weite Einführung digitaler Fahrzeugscheine den Autokauf und -betrieb in Deutschland vereinfachen und die Preise stabilisieren.",
+ "updated": 1796614397,
+ "lagebild": "Der anhaltende Krieg zwischen Russland und der Ukraine dominiert die weltweiten Schlagzeilen, mit über 600 000 gefallenen russischen Soldaten und täglichen Angriffen auf Kiew. Die EU hat kürzlich weitere Hilfsgelder für die Ukraine beschlossen, während Kanzler Merz in Rom nur Haushaltsdifferenzen innerhalb der EU meldete. Diese geopolitische Instabilität belastet die deutschen Energie‑ und Finanzmärkte, sodass Lucas mit steigenden Spritpreisen und schwankenden Börsenkursen konfrontiert ist.",
  "orte": [
   {
    "land": "Deutschland",
@@ -861,9 +861,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43493,
+   "wert": 43315,
    "einheit": "€",
-   "pct": 6.79,
+   "pct": 5.68,
    "verlauf": [
     54720,
     54922,
@@ -872,20 +872,20 @@
     41886,
     39751,
     42881,
-    43500
+    43310
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1357.85,
+   "wert": 1353.52,
    "einheit": "€",
-   "pct": 6.2
+   "pct": 4.7
   },
   {
    "name": "Solana",
-   "wert": 56.84,
+   "wert": 56.62,
    "einheit": "€",
-   "pct": 4.2
+   "pct": 3.07
   },
   {
    "name": "EUR/CHF",
