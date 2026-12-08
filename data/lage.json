@@ -1,13 +1,58 @@
 {
- "updated": 1796657468,
- "lagebild": "Der Brand in einer Wasserstoff‑Pipeline hat den Rotterdamer Hafen lahmgelegt.  \nDieses Ereignis dürfte die Kraftstoffversorgung beeinträchtigen und damit die Spritpreise in Deutschland erhöhen.  \nFür Lucas bedeutet das mögliche Kostensteigerungen beim Tanken und zusätzliche Schwankungen an der Börse.",
+ "updated": 1796703431,
+ "lagebild": "Das wichtigste aktuelle Ereignis weltweit ist der Brand einer Wasserstoff‑Pipeline, der den Rotterdamer Hafen lahmgelegt hat. Durch die Unterbrechung des Hafens steigen die Kraftstoff‑ und Energiepreise in Deutschland spürbar. Gleichzeitig drückt die Störung die deutschen Börsenkurse, was Lucas' Geldanlage unmittelbar berührt.",
  "orte": [
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 18,
+   "heiss": 12,
+   "meldungen": [
+    {
+     "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+     "text": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
+     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
+     "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 24,
-   "heiss": 6,
+   "anzahl": 25,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -34,15 +79,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Branchenverband VDMA: Nur noch jedes fünfte Maschinenbau-Unternehmen investiert in Ausbau in Deutschland",
-     "text": "Branchenverband VDMA: Nur noch jedes fünfte Maschinenbau-Unternehmen investiert in Ausbau in Deutschland",
-     "url": "https://www.tagesschau.de/video/video-1696740.html",
+     "titel": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
+     "text": "Zur Ministerpräsidentenwahl in Magdeburg sind zahlreiche Proteste angekündigt. In Sachsen-Anhalts Landeshauptstadt werden neben Demonstranten auch Bundestagsabgeordnete und prominente Gäste erwartet.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Drohnenangriffe: Abwehrtruppe der Bundeswehr in Lüneburg aufgestellt",
-     "text": "Gefahren durch Drohnen und andere Flugkörper nehmen zu. Die Bundeswehr reagiert - und hat die vor 14 Jahren aufgelöste Heeresflugabwehrtruppe neu aufgestellt. Verteidigungsminister Pistorius sprach von einem \"bewegenden Moment\".",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/gegen-luftangriffe-neue-abwehrtruppe-in-lueneburg-aufgestellt,bundeswehr-1288.html",
+     "titel": "Medienberichte: Rentenpaket offenbar verschoben",
+     "text": "Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,8 +96,8 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 16,
-   "heiss": 10,
+   "anzahl": 17,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
@@ -93,57 +138,18 @@
    ]
   },
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 14,
-   "heiss": 10,
-   "meldungen": [
-    {
-     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
-     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
-     "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
-     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 20,
+   "anzahl": 21,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+     "text": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
+     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
      "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
@@ -173,12 +179,6 @@
      "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
-     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,19 +186,13 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 14,
+   "anzahl": 11,
    "heiss": 4,
    "meldungen": [
     {
      "titel": "Israel: Eisenkots wackeliges Regierungskonstrukt",
      "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
-     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -220,9 +214,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
+     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
+     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
+     "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -273,22 +273,61 @@
    ]
   },
   {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 8,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
+     "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
+     "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+     "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
+     "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
+     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
+     "text": "Bundesaußenminister Johann Wadephul setzt auf Chinas Unterstützung, um den Krieg in der Ukraine rasch zu beenden. Zudem steht das rekordverdächtige Handelsdefizit zwischen beiden Ländern im Fokus seines Besuchs.",
+     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Der schwierige Umgang mit China",
+     "text": "In Europa wird derzeit eine öffentliche Debatte darüber geführt, ob China als wichtiger Handels- und Technologiepartner ein Risiko darstellt. Politik und Wirtschaft sind sich in dieser Frage uneinig.",
+     "url": "https://www.dw.com/de/der-schwierige-umgang-mit-china/a-80152839?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Satelliten-Krieg? Was Waffen im Weltraum können",
+     "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
+     "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
     {
      "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
      "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
      "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-     "text": "Anfang November übernahmen israelische Siedler Häuser und Land am Rand von Jericho. Seitdem herrscht in der Stadt im Westjordanland die Unsicherheit - die dort lebenden Palästinenser berichten von massiven Schikanen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -314,50 +353,11 @@
      "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
      "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 9,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-     "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
-     "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
-     "quelle": "tagesschau"
     },
     {
-     "titel": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
-     "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
-     "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
-     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wie China den Bau von Rechenzentren vorantreibt",
-     "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Der schwierige Umgang mit China",
-     "text": "In Europa wird derzeit eine öffentliche Debatte darüber geführt, ob China als wichtiger Handels- und Technologiepartner ein Risiko darstellt. Politik und Wirtschaft sind sich in dieser Frage uneinig.",
-     "url": "https://www.dw.com/de/der-schwierige-umgang-mit-china/a-80152839?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Satelliten-Krieg? Was Waffen im Weltraum können",
-     "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
-     "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -366,9 +366,15 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 4,
+   "anzahl": 5,
    "heiss": 1,
    "meldungen": [
+    {
+     "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+     "text": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
+     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
      "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
@@ -392,6 +398,60 @@
      "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
      "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Macron weiht trotz Kritik moderne Kirchenfenster in Notre-Dame ein",
+     "text": "Rund zwei Jahre nach der Wiedereröffnung der Kathedrale Notre-Dame hat Frankreichs Präsident Macron sechs neue Kirchenfenster enthüllt. Die Scheiben ernteten Lob, aber auch Kritik - unter anderem von Denkmalschützern. Von Cai Rienäcker.",
+     "url": "https://www.tagesschau.de/kultur/kirchenfenster-notre-dame-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
+     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
+     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Die OSZE führt nur noch ein Schattendasein",
+     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneut Hackerangriffe auf große Unternehmen",
+     "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -450,49 +510,16 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
-     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
-     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
-   "anzahl": 3,
+   "anzahl": 2,
    "heiss": 1,
    "meldungen": [
     {
      "titel": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
      "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B.",
      "url": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "BKA warnt vor türkischer Mafia in Deutschland",
-     "text": "Türkeistämmige Verbrecherbanden werden in Deutschland offenbar immer mächtiger: In einer vertraulichen Analyse schlägt das Bundeskriminalamt nach Recherchen von WDR, NDR und SZ jetzt Alarm.",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -504,18 +531,33 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
-   "anzahl": 5,
+   "anzahl": 4,
    "heiss": 0,
    "meldungen": [
-    {
-     "titel": "Streichen die Taliban wirklich die Namen von Frauen?",
-     "text": "Die Taliban in Afghanistan streichen die Namen von Frauen aus Krankenakten und ersetzen sie durch \"Bibi\" oder Kuh - diese Nachricht ging in den Sozialen Medien viral. Doch so ganz stimmt die Geschichte offenbar nicht. Von F. Amler",
-     "url": "https://www.tagesschau.de/ausland/asien/afghanistan-frauen-namen-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Afghanistan: Wie Frauen sich eine Existenz aufbauen",
      "text": "Während die Taliban Frauen aus weiten Teilen des öffentlichen Lebens verdrängen, versuchen viele Afghaninnen, durch kleine Unternehmen, Teppichknüpferei oder Kunsthandwerk ihre Familien zu ernähren.",
@@ -546,7 +588,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 4,
+   "anzahl": 3,
    "heiss": 0,
    "meldungen": [
     {
@@ -562,36 +604,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "EU-Parlament: Förderung der rechtsextremen ESN vor dem Aus?",
-     "text": "Das rechtsextreme Parteienbündnis Europa der Souveränen Nationen (ESN) hat nach Einschätzung eines EU-Expertengremiums gegen die Grundwerte der Europäischen Union verstoßen. Ihr könnten Millionen verloren gehen.",
-     "url": "https://www.dw.com/de/eu-parlament-förderung-der-rechtsextremen-esn-vor-dem-aus/a-80149360?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
      "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
      "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
      "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -634,21 +649,6 @@
      "titel": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
      "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
      "url": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Die OSZE führt nur noch ein Schattendasein",
-     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -699,6 +699,21 @@
    ]
   },
   {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Brasilien",
    "lat": -14.2,
    "lon": -51.9,
@@ -727,21 +742,6 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
@@ -753,11 +753,6 @@
   {
    "titel": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
    "url": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
-   "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -784,36 +779,41 @@
    "titel": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
    "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
+   "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43305,
+   "wert": 43294,
    "einheit": "€",
-   "pct": 0.43,
+   "pct": -0.63,
    "verlauf": [
-    54720,
     54922,
     54309,
     48911,
     41886,
     39751,
     42881,
-    43481
+    43616,
+    43308
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1338.45,
+   "wert": 1323.74,
    "einheit": "€",
-   "pct": 0.63
+   "pct": -2.31
   },
   {
    "name": "Solana",
-   "wert": 56.17,
+   "wert": 54.6,
    "einheit": "€",
-   "pct": -1.45
+   "pct": -3.6
   },
   {
    "name": "EUR/CHF",
