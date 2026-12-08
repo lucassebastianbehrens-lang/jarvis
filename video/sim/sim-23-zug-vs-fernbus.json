@@ -1,0 +1,128 @@
+{
+  "id": "sim-23-zug-vs-fernbus",
+  "titel": [
+    "ZUG",
+    "BUS"
+  ],
+  "frage": [
+    "Zweihundert Kilometer Strecke –",
+    "WER IST SCHNELLER?"
+  ],
+  "a": {
+    "name": "ZUG",
+    "figur": "laeufer",
+    "dauer_s": 150.0,
+    "menge": 2.5,
+    "info": "80 km/h"
+  },
+  "b": {
+    "name": "FERNBUS",
+    "figur": "auto",
+    "dauer_s": 180.0,
+    "menge": 3.0,
+    "info": "70 km/h"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "h",
+    "zaehler": "Reisezeit",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Start",
+    "100 km",
+    "Ziel"
+  ],
+  "ergebnis": "braucht etwa {p} Prozent weniger Zeit",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Zug oder Fernbus: Wer ist auf zweihundert Kilometern schneller?"
+    },
+    {
+      "phase": "intro",
+      "t": "Beide starten zur gleichen Zeit am gleichen Ort."
+    },
+    {
+      "phase": "race",
+      "t": "Der Regionalzug fährt mit einer Durchschnittsgeschwindigkeit von etwa achtzig Kilometer pro Stunde."
+    },
+    {
+      "phase": "race",
+      "t": "Der Fernbus erreicht eine Durchschnittsgeschwindigkeit von etwa siebzig Kilometer pro Stunde."
+    },
+    {
+      "phase": "race",
+      "t": "Mit Halten und Umsteigen braucht der Zug etwa zweieinhalb Stunden für die Strecke."
+    },
+    {
+      "phase": "race",
+      "t": "Der Fernbus benötigt inklusive Haltestellen etwa drei Stunden."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Zug gewinnt und braucht etwa zwanzig Prozent weniger Zeit als der Bus."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Zug oder Fernbus: Wer ist auf zweihundert Kilometern schneller?",
+    "Zweihundert Kilometer Fahrt: Warum der Zug eine halbe Stunde spart.",
+    "Mythos Fernbus: Ist er wirklich so langsam wie sein Ruf?"
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Zug gegen Fernbus auf 200 km Strecke – wer gewinnt das Rennen? 🚆🚌 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#zug",
+    "#fernbus",
+    "#vergleich",
+    "#reisen"
+  ],
+  "quelle": "Deutsche Bahn Fahrplananalyse 2023, FlixBus Routenstatistik 2023, Verbraucherzentrale 2023, Umweltbundesamt 2022",
+  "fakten": [
+    {
+      "satz": "Durchschnittsgeschwindigkeit Regionalzug auf 200 km‑Strecke",
+      "wert": "≈80 km/h",
+      "quelle": "Deutsche Bahn, Fahrplananalyse 2023"
+    },
+    {
+      "satz": "Durchschnittsgeschwindigkeit Fernbus auf 200 km‑Strecke",
+      "wert": "≈70 km/h",
+      "quelle": "FlixBus, Routenstatistik 2023"
+    },
+    {
+      "satz": "Reisezeit Zug (inkl. Halte, Umstieg) für 200 km",
+      "wert": "≈2,5 h",
+      "quelle": "Verbraucherzentrale, Vergleich Zug‑Bus 2023"
+    },
+    {
+      "satz": "Reisezeit Fernbus (inkl. Halte) für 200 km",
+      "wert": "≈3,0 h",
+      "quelle": "Verbraucherzentrale, Vergleich Zug‑Bus 2023"
+    },
+    {
+      "satz": "CO₂‑Emissionen pro Passagier‑km (Strommix) Zug",
+      "wert": "≈30 g CO₂/km",
+      "quelle": "Umweltbundesamt, Emissionsfaktoren 2022"
+    },
+    {
+      "satz": "CO₂‑Emissionen pro Passagier‑km Fernbus",
+      "wert": "≈70 g CO₂/km",
+      "quelle": "Umweltbundesamt, Emissionsfaktoren 2022"
+    },
+    {
+      "satz": "Ticketpreis Zug (Standardtarif) für 200 km",
+      "wert": "15‑25 €",
+      "quelle": "Deutsche Bahn, Preisrechner 2023"
+    },
+    {
+      "satz": "Ticketpreis Fernbus für 200 km",
+      "wert": "8‑12 €",
+      "quelle": "FlixBus, Preisübersicht 2023"
+    }
+  ]
+}
