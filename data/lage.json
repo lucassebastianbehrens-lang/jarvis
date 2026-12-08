@@ -1,6 +1,6 @@
 {
- "updated": 1796747717,
- "lagebild": "Der anhaltende Krieg in der Ukraine bleibt das wichtigste globale Thema – laut NATO sind seit Kriegsbeginn 700 000 russische Soldaten gefallen. Ein Brand in einer Wasserstoff‑Pipeline hat den Hafen von Rotterdam lahmgelegt und treibt die Energie‑ und Spritpreise in Europa nach oben. Für Lucas in Deutschland bedeutet das steigende Sprit‑ und Lebenserhaltungskosten sowie eine volatile Börse, weil die EU weitere Hilfsgelder an die Ukraine bereitstellt.",
+ "updated": 1796755130,
+ "lagebild": "Der Krieg in der Ukraine bleibt das zentrale globale Geschehen, über 600 000 russische Soldaten wurden laut NATO getötet.  \nDer Brand in einer Wasserstoff‑Pipeline hat den Hafen von Rotterdam lahmgelegt und gefährdet damit die Kraftstoffversorgung, was die Spritpreise in Deutschland nach oben treiben könnte.  \nDie von den USA ausgeübte Beschränkung bei Chip‑Exporten sorgt für Verunsicherung an den deutschen Börsen, weil sie die Technologie‑Aktien belastet.",
  "orte": [
   {
    "land": "Ukraine",
@@ -85,9 +85,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Steinmeier mahnt Siegmund zur Verfassungstreue",
-     "text": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+     "titel": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
+     "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz will der Bundesvorstand noch heute den Parteiausschluss in die Wege leiten.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,7 +141,7 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 17,
+   "anzahl": 18,
    "heiss": 2,
    "meldungen": [
     {
@@ -186,7 +186,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 10,
+   "anzahl": 9,
    "heiss": 4,
    "meldungen": [
     {
@@ -214,15 +214,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "KI-Boom treibt Chinas Handelsüberschuss",
-     "text": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
      "text": "Bundesaußenminister Johann Wadephul setzt auf Chinas Unterstützung, um den Krieg in der Ukraine rasch zu beenden. Zudem steht das rekordverdächtige Handelsdefizit zwischen beiden Ländern im Fokus seines Besuchs.",
      "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Der schwierige Umgang mit China",
+     "text": "In Europa wird derzeit eine öffentliche Debatte darüber geführt, ob China als wichtiger Handels- und Technologiepartner ein Risiko darstellt. Politik und Wirtschaft sind sich in dieser Frage uneinig.",
+     "url": "https://www.dw.com/de/der-schwierige-umgang-mit-china/a-80152839?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -819,9 +819,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42618,
+   "wert": 43739,
    "einheit": "€",
-   "pct": -2.48,
+   "pct": -0.79,
    "verlauf": [
     54922,
     54309,
@@ -830,38 +830,38 @@
     39751,
     42881,
     43616,
-    42613
+    43694
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1299.71,
+   "wert": 1321.58,
    "einheit": "€",
-   "pct": -3.05
+   "pct": -2.11
   },
   {
    "name": "Solana",
-   "wert": 54.22,
+   "wert": 56.06,
    "einheit": "€",
-   "pct": -2.36
+   "pct": 0.83
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9278,
    "einheit": "",
-   "pct": 0.21
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.8349,
    "einheit": "",
-   "pct": -0.22
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0846,
    "einheit": "",
-   "pct": -0.17
+   "pct": 0.0
   }
  ],
  "fx": {
