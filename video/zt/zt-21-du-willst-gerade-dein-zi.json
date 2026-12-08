@@ -1,0 +1,57 @@
+{
+ "id": "zt-21-du-willst-gerade-dein-zi",
+ "series": "Stell dir vor",
+ "episode": 21,
+ "title": "Alles an seinem Platz",
+ "caption": "Stell dir vor, du willst aufräumen und plötzlich fliegt alles von allein an seinen Platz. 🌀 Hättest du auch so viel Mühe? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#chaos",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du willst gerade dein Zimmer aufräumen, als plötzlich jedes Chaos von alleine an seinen Platz fliegt.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "traurig",
+   "prop": "keins",
+   "zahl": 14,
+   "zahl_label": "Socken",
+   "text": "Stell dir vor, du stehst mitten in deinem Chaos. Vierzehn Socken auf dem Boden, Bücher auf dem Tisch, überall Papier.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du seufzt. Du weißt, dass du das in einer Woche schon wieder sein wirst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 52,
+   "zahl_label": "Dinge",
+   "pause": 1.2,
+   "text": "Plötzlich bewegt sich die erste Socke. Dann die zweite. Dann fünfzig Dinge gleichzeitig."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Es fliegt alles an seinen Platz. Regal, Schublade, Bett. Ohne dass du einen Finger rührst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "laptop",
+   "text": "Dein Leben wäre dann so: Du sitzt einfach da, trinkst Tee und schaust zu, wie deine Arbeit erledigt wird. Wie oft wünschst du dir das?",
+   "pause": 0.0
+  }
+ ]
+}
