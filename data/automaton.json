@@ -8,22 +8,22 @@
  "kind_budget_max": 10.0,
  "kind_lebenstage_ohne_einnahmen": 30,
  "modus": "normal",
- "topf": 20.89,
+ "topf": 20.86,
  "paypal": {
   "verbunden": false,
   "kontostand": null,
-  "geprueft": 1796747706
+  "geprueft": 1796756510
  },
  "kinder": [],
  "vorschlag": null,
  "log": [],
  "kosten": {
-  "server_bisher": 4.11,
+  "server_bisher": 4.14,
   "server_monat": 9.5
  },
  "einnahmen_gesamt": 0.0,
  "einnahmen_30t": 0,
  "reichweite_tage": 66,
  "hinweis": "PayPal noch nicht verbunden – Jarvis läuft normal weiter. Anleitung: docs/AUTOMATON.md",
- "updated": 1796747706
+ "updated": 1796756510
 }
