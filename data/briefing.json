@@ -1,52 +1,17 @@
 {
- "t": 1796662348,
- "datum": "Montag, 07.12.2026",
- "fazit": "Heute haben 12 Bots 44 Aufträge erledigt (2 mit Fehlern), die Krypto‑ und Memecoin‑Bots halten ihr Spielgeld‑Portfolio stabil und wir haben 4 neue Tools entdeckt, während Automaton Ava eigenständig neu gestartet wurde. Wichtig: Behalte den automatischen Neustart von Automaton Ava im Auge, um weitere Ausfälle zu vermeiden.",
+ "t": 1796747638,
+ "datum": "Dienstag, 08.12.2026",
+ "fazit": "12 Bots erledigten 24 Aufträge (2 fehlerhaft), die Krypto‑ und Memecoin‑Bots blieben bei Spielgeld, und wir haben 2 neue Aufträge, 2 neue Tools sowie 6 Wächter‑Probleme entdeckt, wobei Ava sich selbst neu startete. Heute solltest du dich vorrangig um den kritischen Wächter‑Fehler bei Ava kümmern.",
  "zeilen": [
-  "🤖 12 Bots haben 44 Aufträge erledigt, 2 mit Fehler.",
+  "🤖 12 Bots haben 24 Aufträge erledigt, 2 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 769,44 € (+4,74 € in 24 h), 2 Trades – Spielgeld",
-  "📚 4 neue Tools/Trends entdeckt – Top: wrong-nebula/forma.",
-  "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 11 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 769,44 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+  "🔭 2 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
+  "📚 2 neue Tools/Trends entdeckt – Top: AI Trend Club.",
+  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 12 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 5,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 4,
-   "fehler": 0
-  },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
@@ -54,15 +19,51 @@
    "fehler": 2
   },
   {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
+   "name": "Postbote Paul",
+   "icon": "📮",
    "ok": 3,
    "fehler": 0
   },
   {
-   "name": "Royale",
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 3,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Meme-Makler Max",
    "icon": "🎰",
    "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Agentin Ada",
+   "icon": "🛰️",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Scout Sam",
+   "icon": "🔭",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 1,
    "fehler": 0
   },
   {
@@ -72,15 +73,15 @@
    "fehler": 0
   },
   {
-   "name": "Scout Sam",
-   "icon": "🔭",
+   "name": "Wächter Willi",
+   "icon": "🛡️",
    "ok": 1,
    "fehler": 0
   },
   {
-   "name": "Butler Bruno",
-   "icon": "🎩",
-   "ok": 0,
+   "name": "Royale",
+   "icon": "🎰",
+   "ok": 1,
    "fehler": 0
   }
  ],
@@ -94,35 +95,38 @@
   },
   "Memecoin-Bot": {
    "wert": 769.44,
-   "diff": 4.74,
-   "trades": 2,
-   "gewinner": 2,
-   "pnl": 4.74
+   "diff": 0.0,
+   "trades": 0,
+   "gewinner": 0,
+   "pnl": 0
   }
  },
  "neu": [
   {
-   "titel": "wrong-nebula/forma",
-   "nutzen": "",
-   "url": "https://github.com/wrong-nebula/forma"
+   "titel": "AI Trend Club",
+   "nutzen": "Ermöglicht Lucas, schnell virale TikTok‑Videos zu erstellen, ohne selbst Videos zu schneiden, was Zeit spart und die Online‑Geschäfte vorantreibt.",
+   "url": "https://aitrendclub.com"
   },
   {
-   "titel": "okimesem1983/blender-ai-mcp-addon",
-   "nutzen": "",
-   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
-  },
-  {
-   "titel": "HKUDS/Game-Anything",
-   "nutzen": "",
-   "url": "https://github.com/HKUDS/Game-Anything"
-  },
-  {
-   "titel": "Making open-source models reliable research assistants for mathematicians",
-   "nutzen": "",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+   "titel": "Runway Gen‑2 + Beatoven",
+   "nutzen": "Lucas kann komplett automatisierte, hochqualitative TikTok‑Clips erstellen und damit seine Reichweite erhöhen.",
+   "url": "https://dev.to/leojulieta/como-criar-tiktoks-virais-com-ia-usando-runway-gen-2-e-beatoven-n6a"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796662348,
+   "datum": "Montag, 07.12.2026",
+   "fazit": "Heute haben 12 Bots 44 Aufträge erledigt (2 mit Fehlern), die Krypto‑ und Memecoin‑Bots halten ihr Spielgeld‑Portfolio stabil und wir haben 4 neue Tools entdeckt, während Automaton Ava eigenständig neu gestartet wurde. Wichtig: Behalte den automatischen Neustart von Automaton Ava im Auge, um weitere Ausfälle zu vermeiden.",
+   "zeilen": [
+    "🤖 12 Bots haben 44 Aufträge erledigt, 2 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 769,44 € (+4,74 € in 24 h), 2 Trades – Spielgeld",
+    "📚 4 neue Tools/Trends entdeckt – Top: wrong-nebula/forma.",
+    "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 11 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1796566761,
    "datum": "Sonntag, 06.12.2026",
@@ -296,19 +300,6 @@
     "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
     "📈 Memecoin-Bot: 938,80 € (-16,32 € in 24 h), 27 Trades – Spielgeld",
     "🔭 3 neue Aufträge gefunden, z. B. „Futuristic Streetwear Prompts“.",
-    "🛡️ Wächter: alles läuft."
-   ]
-  },
-  {
-   "t": 1795468958,
-   "datum": "Montag, 23.11.2026",
-   "fazit": "Zuhause ist das Team von 11 Bots hat 52 Aufträge erfolgreich abgewickelt, die Krypto‑ und Memecoin‑Bots bleiben auf dem Simulation‑Level, neue Projekte wie „Futuristic Streetwear Prompts“ und Tools wie \\\"erkamyaman/rust-anything\\\" werden aktiv. Wichtig: Starte heute das neue Auftrags‑Projekt „Futuristic Streetwear Prompts“ und beobachte die ersten 28 Trades blind.",
-   "zeilen": [
-    "🤖 11 Bots haben 52 Aufträge erledigt, alle fehlerfrei.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 938,80 € (-16,32 € in 24 h), 28 Trades – Spielgeld",
-    "🔭 3 neue Aufträge gefunden, z. B. „Futuristic Streetwear Prompts“.",
-    "📚 6 neue Tools/Trends entdeckt – Top: erkamyaman/rust-anything.",
     "🛡️ Wächter: alles läuft."
    ]
   }
