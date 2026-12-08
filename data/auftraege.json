@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "eigen-20261208",
+   "t": 1796704856,
+   "datum": "08.12.2026",
+   "quelle": "Eigenes Tagesangebot",
+   "plattform": false,
+   "url": "",
+   "titel": "Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter",
+   "original": "Übersetzung Deutsch ↔ Englisch bis 1.000 Wörter",
+   "auftrag": "Kein passender fremder Auftrag gefunden – eigenes Angebot zum Posten (Kleinanzeigen, Facebook-Gruppen, Instagram, WhatsApp-Status).",
+   "punkte": 0,
+   "warum": "",
+   "preis_eur": 25,
+   "lieferzeit": "Innerhalb von 2 Werktagen",
+   "angebot": "Du brauchst eine Übersetzung zwischen Deutsch und Englisch? Lucas und sein KI-Team übersetzen Texte bis 1.000 Wörter – klar, gut lesbar und passend zum gewünschten Ton. Lieferung innerhalb von 2 Werktagen. Festpreis: 25 €. Schreib uns mit deinem Text und der Sprachrichtung. Vertrauliche Inhalte bitte vorher kenntlich machen.\n\nBezahlen per PayPal: https://paypal.me/LucasBehrenski/25EUR",
+   "ergebnis": "Original: „Wir freuen uns auf Ihre Rückmeldung.“\nEnglisch: “We look forward to hearing from you.”",
+   "schritte": [
+    "Text und Sprachrichtung senden",
+    "Übersetzung wird erstellt und geprüft",
+    "Fertige Übersetzung digital erhalten"
+   ],
+   "paypal": "https://paypal.me/LucasBehrenski/25EUR",
+   "zahlung": "Direkt per PayPal-Link.",
+   "status": "neu"
+  },
+  {
    "id": "fl-40854912",
    "t": 1796663307,
    "datum": "07.12.2026",
@@ -736,10 +761,10 @@
    "status": "neu"
   }
  ],
- "stand": "07.12.2026 18:08",
+ "stand": "08.12.2026 05:40",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 226,
+  "gefunden": 230,
   "gefiltert": 12,
   "neu": 1
  }
