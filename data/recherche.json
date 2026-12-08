@@ -1,15 +1,35 @@
 {
  "v2": 1,
- "updated": 1796637610,
+ "updated": 1796731060,
  "fazit": "",
- "web": "Hier sind 8 virale KI-Trends und neue Tools der letzten 7 Tage:\n\n**TikTok-Virals (KI-Tools & Automatisierungen)**\n\n1. **Hedra (Character-AI)** – Erweckt Porträts und Fotos durch realistische Lippensynchronisation und Audio-Driven Animation zum Leben. [Hedra](https://www.hedra.com)\n2. **Kling AI** – Ein extrem gehypter Video-Generator für fotorealistische, physikalisch korrekte Szenen, der aktuell TikTok mit cinematischen Clips flutet. [Kling AI](https://klingai.com)\n3. **Make.com + OpenAI (Lead-Automatisierung)** – Virale Tutorials zeigen, wie man automatisiert TikTok-Kommentare abgreift, per KI analysiert und personalisierte DM-Antworten sendet. [Make](https://www.make.com)\n4. **CapCut Auto-Captions & AI Script** – Der Dauerbrenner für TikToker: Generiert Skripte per KI und schneidet virale Untertitel vollautomatisch ein. [CapCut](https://www.capcut.com)\n\n**Neue kostenlose Tools, Skills & MCP-Server (letzte 7 Tage)**\n\n5. **Claude Desktop MCP (Model Context Protocol) Server by Cloudflare** – Ermöglicht es Claude, direkt auf Cloudflare-Dienste und -Daten zuzugreifen. [GitHub Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare)\n6. **Obsidian MCP Server** – Ein neuer Open-Source-Server, der KI-Assistenten direkten, lokalen Lese- und Schreibzugriff auf deine Obsidian-Notizen gibt. [GitHub Obsidian MCP](https://github.com/calclavia/mcp-obsidian)\n7. **Black Forest Labs FLUX.1 Kontext-Tools** – Neue Open-Source-Community-Skripte zur lokalen, kostenlosen Bildbearbeitung und Inpainting mit FLUX. [Hugging Face FLUX](https://huggingface.co/black-forest-labs)\n8. **Groq API Free Tier Erweiterung** – Aktuell das Lieblingstool für Entwickler, um Open-Source-Modelle (wie Llama 3.3) extrem schnell und kostenlos lokal zu testen. [Groq Console](https://console.groq.com)",
+ "web": "**Trend‑ und Free‑Tools (Stand 8. Dez 2026)**  \n\n| # | Tool / Agent | Kurzbeschreibung (1 Satz) | Link |\n|---|--------------|---------------------------|------|\n| 1 | **AI Trend Club** | Ein KI‑Video‑Studio, das TikTok‑Trends in Vorlagen packt – Nutzer laden ihr Foto hoch und erhalten ein fertiges Trend‑Video. | https://aitrendclub.com【4†L8-L13】 |\n| 2 | **CapCut AI‑Templates** | CapCut‑Vorlagen werden in TikTok‑Trends als „AI‑Version“ gezählt und ermöglichen das automatisierte Erstellen von viralen Clips. | https://trendtemplate.com/tiktok-ai-trends/2026-12-08【3†L105-L106】 |\n| 3 | **Runway Gen‑2 + Beatoven** | KI‑Video‑Generator (Runway Gen‑2) kombiniert mit KI‑Musik (Beatoven) liefert in Minuten fertig synchronisierte TikTok‑Videos, die gerade viral gehen. | https://dev.to/leojulieta/como-criar-tiktoks-virais-com-ia-usando-runway-gen-2-e-beatoven-n6a【16†L13-L21】【16†L54-L66】 |\n| 4 | **Google Pillowfort** | Kostenloses, experimentelles KI‑Tool, das mit Gemini 4 spielbare 2D‑ und 3D‑Spiele aus Text‑ oder Bild‑Prompt erzeugt. | https://www.techrepublic.com/article/news-google-pillowfort-ai-game-builder/【7†L6-L8】【7†L15-L27】 |\n| 5 | **AI SENSE Free Public MCP Server** | Öffentlicher MCP‑Server (https://aisenseapi.com/mcp) mit über 30 Werkzeugen (z. B. UUID, DNS, Human‑Approval) – keine API‑Keys nötig. | https://aisense.no/free-public-mcp-server【8†L6-L22】【8†L20-L21】 |\n| 6 | **Open‑Meteo MCP Server** | MCP‑Endpoint für Wetter‑ und Klimadaten (Vorhersage, historische Werte, Luftqualität) – aktualisiert vor 7 Tagen. | https://mcppedia.com/free-mcp-servers【9†L80-L86】 |\n| 7 | **HeyClaude MCP Server** | Community‑Server mit Claude‑Tools, Skills und Workflow‑Utilities (z. B. Agent‑Queue, Human‑Approval). | https://mcppedia.com/free-mcp-servers【9†L140-L146】 |\n| 8 | **Agentic Mermaid MCP Server** | MCP‑Server, der Mermaid‑Diagramme rendern, prüfen und sicher bearbeiten kann – neu vor 5 Tagen veröffentlicht. | https://mcppedia.com/free-mcp-servers【9†L237-L242】 |\n\n*Alle genannten Tools/Server wurden in den letzten 7 Tagen (oder kurz davor) veröffentlicht bzw. sind aktuell viral / frei verfügbar.*",
  "neu": [
-  "f2b3f676ba",
-  "89a358c0b8",
-  "22091f8b20",
-  "2b2c8dfbc1"
+  "b93d092d9d",
+  "b117cc9abf"
  ],
  "items": [
+  {
+   "titel": "AI Trend Club",
+   "url": "https://aitrendclub.com",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Ein KI‑Video‑Studio, das TikTok‑Trends in Vorlagen packt – Nutzer laden ihr Foto hoch und erhalten ein fertiges Trend‑Video.",
+   "nutzen": "Ermöglicht Lucas, schnell virale TikTok‑Videos zu erstellen, ohne selbst Videos zu schneiden, was Zeit spart und die Online‑Geschäfte vorantreibt.",
+   "vorschlag": "Jarvis kann als API‑Wrapper die Bild‑Upload‑Funktion nutzen, das fertige Video herunterladen und automatisch auf TikTok posten.",
+   "punkte": 90,
+   "id": "b93d092d9d",
+   "t": 1796731060
+  },
+  {
+   "titel": "Runway Gen‑2 + Beatoven",
+   "url": "https://dev.to/leojulieta/como-criar-tiktoks-virais-com-ia-usando-runway-gen-2-e-beatoven-n6a",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "KI‑Video‑Generator (Runway Gen‑2) kombiniert mit KI‑Musik (Beatoven) liefert in Minuten fertig synchronisierte TikTok‑Videos, die gerade viral gehen.",
+   "nutzen": "Lucas kann komplett automatisierte, hochqualitative TikTok‑Clips erstellen und damit seine Reichweite erhöhen.",
+   "vorschlag": "Jarvis startet einen Workflow, ruft Runway und Beatoven über ihre APIs auf, speichert das Video und legt es in die Posting‑Queue.",
+   "punkte": 88,
+   "id": "b117cc9abf",
+   "t": 1796731060
+  },
   {
    "titel": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
