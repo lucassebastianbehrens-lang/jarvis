@@ -1,6 +1,6 @@
 {
- "updated": 1796703431,
- "lagebild": "Das wichtigste aktuelle Ereignis weltweit ist der Brand einer Wasserstoff‑Pipeline, der den Rotterdamer Hafen lahmgelegt hat. Durch die Unterbrechung des Hafens steigen die Kraftstoff‑ und Energiepreise in Deutschland spürbar. Gleichzeitig drückt die Störung die deutschen Börsenkurse, was Lucas' Geldanlage unmittelbar berührt.",
+ "updated": 1796706360,
+ "lagebild": "Der Krieg in der Ukraine bleibt das drängendste weltweite Thema, da er die geopolitische Lage in Europa stark beeinflusst. Gleichzeitig hat ein Brand in einer Wasserstoff‑Pipeline den Rotterdamer Hafen lahmgelegt, was die europäischen Energiepreise erhöht und damit die Spritkosten in Deutschland, die Lucas direkt betreffen, steigen lässt. Diese Unsicherheit sorgt zudem für Schwankungen an den Börsen, die Lucas' Geldanlage unmittelbar beeinflussen.",
  "orte": [
   {
    "land": "Ukraine",
@@ -789,9 +789,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43294,
+   "wert": 43604,
    "einheit": "€",
-   "pct": -0.63,
+   "pct": -0.55,
    "verlauf": [
     54922,
     54309,
@@ -800,20 +800,20 @@
     39751,
     42881,
     43616,
-    43308
+    43569
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1323.74,
+   "wert": 1333.33,
    "einheit": "€",
-   "pct": -2.31
+   "pct": -2.62
   },
   {
    "name": "Solana",
-   "wert": 54.6,
+   "wert": 55.12,
    "einheit": "€",
-   "pct": -3.6
+   "pct": -3.34
   },
   {
    "name": "EUR/CHF",
