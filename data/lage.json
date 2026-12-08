@@ -1,18 +1,30 @@
 {
- "updated": 1796706360,
- "lagebild": "Der Krieg in der Ukraine bleibt das drängendste weltweite Thema, da er die geopolitische Lage in Europa stark beeinflusst. Gleichzeitig hat ein Brand in einer Wasserstoff‑Pipeline den Rotterdamer Hafen lahmgelegt, was die europäischen Energiepreise erhöht und damit die Spritkosten in Deutschland, die Lucas direkt betreffen, steigen lässt. Diese Unsicherheit sorgt zudem für Schwankungen an den Börsen, die Lucas' Geldanlage unmittelbar beeinflussen.",
+ "updated": 1796747717,
+ "lagebild": "Der anhaltende Krieg in der Ukraine bleibt das wichtigste globale Thema – laut NATO sind seit Kriegsbeginn 700 000 russische Soldaten gefallen. Ein Brand in einer Wasserstoff‑Pipeline hat den Hafen von Rotterdam lahmgelegt und treibt die Energie‑ und Spritpreise in Europa nach oben. Für Lucas in Deutschland bedeutet das steigende Sprit‑ und Lebenserhaltungskosten sowie eine volatile Börse, weil die EU weitere Hilfsgelder an die Ukraine bereitstellt.",
  "orte": [
   {
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 18,
-   "heiss": 12,
+   "anzahl": 19,
+   "heiss": 14,
    "meldungen": [
     {
-     "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-     "text": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
-     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+     "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+     "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne A",
+     "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -32,18 +44,6 @@
      "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
-     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,8 +51,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 25,
-   "heiss": 7,
+   "anzahl": 29,
+   "heiss": 8,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -79,15 +79,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
-     "text": "Zur Ministerpräsidentenwahl in Magdeburg sind zahlreiche Proteste angekündigt. In Sachsen-Anhalts Landeshauptstadt werden neben Demonstranten auch Bundestagsabgeordnete und prominente Gäste erwartet.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
+     "titel": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
+     "text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Medienberichte: Rentenpaket offenbar verschoben",
-     "text": "Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+     "titel": "Steinmeier mahnt Siegmund zur Verfassungstreue",
+     "text": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,13 +96,19 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 17,
-   "heiss": 11,
+   "anzahl": 18,
+   "heiss": 13,
    "meldungen": [
     {
-     "titel": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-     "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. ",
-     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -128,12 +134,6 @@
      "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
      "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,19 +141,19 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 21,
-   "heiss": 3,
+   "anzahl": 17,
+   "heiss": 2,
    "meldungen": [
-    {
-     "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-     "text": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
-     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
      "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+     "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -169,16 +169,106 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
-     "text": "In den USA werden regelmäßig Todesurteile vollstreckt. Doch die Hinrichtung von Nidal Hasan hat besonders viel Aufmerksamkeit bekommen. Woran liegt das? Und wie steht die amerikanische Gesellschaft generell zur Todesstrafe?",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
+     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Trump benennt Berg und Wald nach Western-Star John Wayne",
-     "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
+     "titel": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung",
+     "text": "Ein Mittel aus den USA soll verhindern, dass sich HI-Viren vermehren können. Die Nachfrage nach Lenacapavir ist auch in Kenia groß, und es wird dauern, bis Millionen Menschen versorgt werden können. Von K. Bensch.",
+     "url": "https://www.tagesschau.de/ausland/afrika/kenia-hiv-medikament-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 10,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
+     "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
+     "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+     "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
+     "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
+     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "KI-Boom treibt Chinas Handelsüberschuss",
+     "text": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
+     "text": "Bundesaußenminister Johann Wadephul setzt auf Chinas Unterstützung, um den Krieg in der Ukraine rasch zu beenden. Zudem steht das rekordverdächtige Handelsdefizit zwischen beiden Ländern im Fokus seines Besuchs.",
+     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 7,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
+     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
+     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Führt die Inflation im Iran zu einer Ernährungskrise?",
+     "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
+     "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Im Iran werden Medikamente immer knapper",
+     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
+     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Grand Prix von Katar: Warum ignoriert die Formel 1 die Reisewarnung?",
+     "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
+     "url": "https://www.dw.com/de/grand-prix-von-katar-warum-ignoriert-die-formel-1-die-reisewarnung/a-80061664?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -186,8 +276,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 11,
-   "heiss": 4,
+   "anzahl": 8,
+   "heiss": 2,
    "meldungen": [
     {
      "titel": "Israel: Eisenkots wackeliges Regierungskonstrukt",
@@ -228,146 +318,11 @@
    ]
   },
   {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 8,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
-     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-     "text": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt. Wer dafür verantwortlich ist, ist unklar. Die iranische Armee spricht von \"friendly fire\".",
-     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Führt die Inflation im Iran zu einer Ernährungskrise?",
-     "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
-     "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Im Iran werden Medikamente immer knapper",
-     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
-     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 8,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-     "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
-     "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
-     "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
-     "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
-     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
-     "text": "Bundesaußenminister Johann Wadephul setzt auf Chinas Unterstützung, um den Krieg in der Ukraine rasch zu beenden. Zudem steht das rekordverdächtige Handelsdefizit zwischen beiden Ländern im Fokus seines Besuchs.",
-     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Der schwierige Umgang mit China",
-     "text": "In Europa wird derzeit eine öffentliche Debatte darüber geführt, ob China als wichtiger Handels- und Technologiepartner ein Risiko darstellt. Politik und Wirtschaft sind sich in dieser Frage uneinig.",
-     "url": "https://www.dw.com/de/der-schwierige-umgang-mit-china/a-80152839?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Satelliten-Krieg? Was Waffen im Weltraum können",
-     "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
-     "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 6,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
-     "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
-     "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
-     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Gaza: Humanitäre Lage verschärft sich, politische Lösung bleibt aus",
-     "text": "Heftige Regenfälle haben in Gaza Tausende Zelte überflutet, mehrere Menschen starben. Kann Trumps Friedensgremium mit Druck auf Israel und die Hamas die humanitäre Not lindern?",
-     "url": "https://www.dw.com/de/gaza-humanitäre-lage-verschärft-sich-politische-lösung-bleibt-aus/a-79946973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 5,
-   "heiss": 1,
+   "anzahl": 6,
+   "heiss": 2,
    "meldungen": [
     {
      "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
@@ -380,6 +335,12 @@
      "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pakistan greift Ziele in Afghanistan aus der Luft an",
+     "text": "Nach einem tödlichen Überfall auf eine Mine in Pakistan hat die Armee des Landes Luftangriffe in Afghanistan geflogen. Beide Seiten machen unterschiedliche Angaben zu den Opfern. Auch Indien gerät in den Konflikt.",
+     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "Neue Suche nach verschwundenem Flug MH370 gestartet",
@@ -402,10 +363,49 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 5,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+     "text": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
+     "text": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10614.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "News kompakt: Ministerpräsidenten-Wahl in Sachsen-Anhalt",
+     "text": "Ulrich Siegmund will sich als erster AfD-Politiker zum Regierungschef eines deutschen Bundeslandes wählen lassen. ​In Großbritannien ist ab Mai Schluss mit Social Media für unter 16-Jährige. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-ministerpräsidenten-wahl-in-sachsen-anhalt/a-80164024?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 4,
+   "anzahl": 5,
    "heiss": 1,
    "meldungen": [
     {
@@ -415,9 +415,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Macron weiht trotz Kritik moderne Kirchenfenster in Notre-Dame ein",
+     "titel": "Sechs moderne Kirchenfenster in Notre-Dame trotz Kritik einweiht",
      "text": "Rund zwei Jahre nach der Wiedereröffnung der Kathedrale Notre-Dame hat Frankreichs Präsident Macron sechs neue Kirchenfenster enthüllt. Die Scheiben ernteten Lob, aber auch Kritik - unter anderem von Denkmalschützern. Von Cai Rienäcker.",
      "url": "https://www.tagesschau.de/kultur/kirchenfenster-notre-dame-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "11KM: Nickel, Macht und Rohstoffgier - Spielball Neukaledonien",
+     "text": "Nickel steckt in fast allen Batterien und hat Neukaledonien reich gemacht – und zum strategischen Konfliktort. 11KM über das Ringen um Macht in der ehemaligen französischen Kolonie.",
+     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-nickel-rohstoff-neukaledonien-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -438,7 +444,7 @@
    "land": "Schweiz",
    "lat": 46.8,
    "lon": 8.2,
-   "anzahl": 2,
+   "anzahl": 3,
    "heiss": 2,
    "meldungen": [
     {
@@ -448,10 +454,88 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
+     "text": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10614.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Erneut Hackerangriffe auf große Unternehmen",
      "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Afghanistan",
+   "lat": 33.9,
+   "lon": 67.7,
+   "anzahl": 5,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Pakistan greift Ziele in Afghanistan aus der Luft an",
+     "text": "Nach einem tödlichen Überfall auf eine Mine in Pakistan hat die Armee des Landes Luftangriffe in Afghanistan geflogen. Beide Seiten machen unterschiedliche Angaben zu den Opfern. Auch Indien gerät in den Konflikt.",
+     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Afghanistan: Wie Frauen sich eine Existenz aufbauen",
+     "text": "Während die Taliban Frauen aus weiten Teilen des öffentlichen Lebens verdrängen, versuchen viele Afghaninnen, durch kleine Unternehmen, Teppichknüpferei oder Kunsthandwerk ihre Familien zu ernähren.",
+     "url": "https://www.dw.com/de/afghanistan-wie-frauen-sich-eine-existenz-aufbauen/a-80156954?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
+     "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
+     "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
+     "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
+     "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Afghanistans Frauen: Fußball-Nationalmannschaft ohne Heimat",
+     "text": "Nach fünf Jahren wird die afghanische Frauen-Nationalmannschaft offiziell von der FIFA anerkannt. Nun wollen die Spielerinnen auf und neben dem Platz Geschichte schreiben.",
+     "url": "https://www.dw.com/de/afghanistans-frauen-fußball-nationalmannschaft-ohne-heimat/a-78939136?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 4,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
+     "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
+     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
+     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -523,63 +607,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Libyens rivalisierende Regierungen suchen Nähe zur Türkei",
-     "text": "Libyens rivalisierende Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Afghanistan",
-   "lat": 33.9,
-   "lon": 67.7,
-   "anzahl": 4,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Afghanistan: Wie Frauen sich eine Existenz aufbauen",
-     "text": "Während die Taliban Frauen aus weiten Teilen des öffentlichen Lebens verdrängen, versuchen viele Afghaninnen, durch kleine Unternehmen, Teppichknüpferei oder Kunsthandwerk ihre Familien zu ernähren.",
-     "url": "https://www.dw.com/de/afghanistan-wie-frauen-sich-eine-existenz-aufbauen/a-80156954?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
-     "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
-     "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
-     "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
-     "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Afghanistans Frauen: Fußball-Nationalmannschaft ohne Heimat",
-     "text": "Nach fünf Jahren wird die afghanische Frauen-Nationalmannschaft offiziell von der FIFA anerkannt. Nun wollen die Spielerinnen auf und neben dem Platz Geschichte schreiben.",
-     "url": "https://www.dw.com/de/afghanistans-frauen-fußball-nationalmannschaft-ohne-heimat/a-78939136?maca=de-rss-de-all-1119-rdf",
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -607,33 +637,6 @@
      "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
      "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
      "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
-     "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
-     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -684,16 +687,43 @@
    ]
   },
   {
-   "land": "Kanada",
-   "lat": 56.1,
-   "lon": -106.3,
-   "anzahl": 1,
-   "heiss": 1,
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 2,
+   "heiss": 0,
    "meldungen": [
     {
-     "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
-     "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
-     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
+     "titel": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
+     "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera ",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Syrien zwei Jahre nach Assad: Zwischen Reform und Machtkonzentration",
+     "text": "Zwei Jahre nach Assad erhält Syriens neue Führung internationale Anerkennung und Hilfe beim Wiederaufbau. Doch im Inneren bleiben ungelöste Konflikte sowie Defizite bei Rechtsstaat und Minderheitenschutz.",
+     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
+     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -746,13 +776,13 @@
  ],
  "ohne_land": [
   {
-   "titel": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
-   "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
+   "titel": "Albaniens schwieriger Kampf gegen die Mafia",
+   "url": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
-   "url": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html",
+   "titel": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+   "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -771,6 +801,11 @@
    "quelle": "tagesschau"
   },
   {
+   "titel": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
+   "url": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
    "url": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
    "quelle": "tagesschau"
@@ -779,19 +814,14 @@
    "titel": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
    "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
-   "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43604,
+   "wert": 42618,
    "einheit": "€",
-   "pct": -0.55,
+   "pct": -2.48,
    "verlauf": [
     54922,
     54309,
@@ -800,44 +830,44 @@
     39751,
     42881,
     43616,
-    43569
+    42613
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1333.33,
+   "wert": 1299.71,
    "einheit": "€",
-   "pct": -2.62
+   "pct": -3.05
   },
   {
    "name": "Solana",
-   "wert": 55.12,
+   "wert": 54.22,
    "einheit": "€",
-   "pct": -3.34
+   "pct": -2.36
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9259,
+   "wert": 0.9278,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.21
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.8367,
+   "wert": 0.8349,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.22
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0865,
+   "wert": 1.0846,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.17
   }
  ],
  "fx": {
-  "CHF": 0.9259,
-  "GBP": 0.8367,
-  "USD": 1.0865
+  "CHF": 0.9278,
+  "GBP": 0.8349,
+  "USD": 1.0846
  },
  "fehler": []
 }
