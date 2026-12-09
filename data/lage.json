@@ -1,13 +1,13 @@
 {
- "updated": 1796833569,
- "lagebild": "Der Krieg in der Ukraine hat laut NATO mehr als 600.000 russische Soldaten getötet. Durch die anhaltenden Kampfhandlungen steigen die Energie‑ und Spritpreise in Deutschland, was Lucas direkt belastet. Die geopolitische Unsicherheit drückt die Börsen, sodass auch Lucas mit volatilen Kursen rechnen muss.",
+ "updated": 1796850717,
+ "lagebild": "Der anhaltende Krieg in der Ukraine kostet laut NATO über 600 000 russische Soldaten und treibt die weltweiten Energie‑ und Rohstoffpreise in die Höhe. Der Brand einer Wasserstoff‑Pipeline im Hafen von Rotterdam hat den Kraftstofftransport behindert und lässt die Spritpreise in Deutschland weiter steigen. Die drohende US‑Regierungsstilllegung und angekündigte Chip‑Exportbeschränkungen belasten die globalen Börsen, was sich unmittelbar auf Lucas’ Aktienportfolio auswirkt.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 43,
-   "heiss": 12,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "EU zahlt Ukraine weitere Hilfsgelder",
@@ -28,21 +28,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
-     "text": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+     "titel": "Organspende: Bundestag stimmt für Widerspruchslösung",
+     "text": "Hunderte Schwerkranke warten auf ein neues Organ, doch davon gibt es nicht genug. Deshalb hat der Bundestag nun eine neue Regelung beschlossen: Künftig sind alle Bürger potenzielle Organspender - außer, sie haben zu Lebzeiten ausdrücklich w",
+     "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "AfD will \"einschneidende Veränderungen\" - erst im Land, dann im Bund",
-     "text": "Die AfD stellt erstmals eine Landesregierung - bald will sie auch auf Bundesebene mitregieren. Wie, dazu hat sich die Parteispitze geäußert. Bei der Brandmauer forderte sie ein Umdenken der CDU. Auch zum jüdischen Leben in Deutschland äußer",
-     "url": "https://www.tagesschau.de/inland/afd-weidel-wahl-siegmund-100.html",
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien ",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698610.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundeskanzler Merz stellt sich nach Siegmund-Beben dem Bundestag",
-     "text": "Bundeskanzler Merz stellt sich nach Siegmund-Beben dem Bundestag",
-     "url": "https://www.tagesschau.de/video/video-1698400.html",
+     "titel": "Bundeskanzler Merz stellt sich nach dem Siegmund-Beben im Bundestag",
+     "text": "Bundeskanzler Merz stellt sich nach dem Siegmund-Beben im Bundestag",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698594.html",
      "quelle": "tagesschau"
     }
    ]
@@ -138,6 +138,51 @@
    ]
   },
   {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 17,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
+     "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+     "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Arkansas: Tornado verwüstet US-Kleinstadt",
+     "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gemälde von TV-Maler Bob Ross versteigert",
+     "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
+     "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung",
+     "text": "Ein Mittel aus den USA soll verhindern, dass sich HI-Viren vermehren können. Die Nachfrage nach Lenacapavir ist auch in Kenia groß, und es wird dauern, bis Millionen Menschen versorgt werden können. Von K. Bensch.",
+     "url": "https://www.tagesschau.de/ausland/afrika/kenia-hiv-medikament-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
@@ -183,51 +228,6 @@
    ]
   },
   {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 16,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
-     "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-     "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
-     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Arkansas: Tornado verwüstet US-Kleinstadt",
-     "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Gemälde von TV-Maler Bob Ross versteigert",
-     "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
-     "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
-     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung",
-     "text": "Ein Mittel aus den USA soll verhindern, dass sich HI-Viren vermehren können. Die Nachfrage nach Lenacapavir ist auch in Kenia groß, und es wird dauern, bis Millionen Menschen versorgt werden können. Von K. Bensch.",
-     "url": "https://www.tagesschau.de/ausland/afrika/kenia-hiv-medikament-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
@@ -268,51 +268,6 @@
      "titel": "Satelliten-Krieg? Was Waffen im Weltraum können",
      "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
      "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 6,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Vom Tabu zum Gesprächspartner: Frankreich und der RN",
-     "text": "Unternehmer treffen Marine Le Pen, in den Ministerien wächst die Offenheit für den RN. Ein Sieg bei der Präsidentenwahl im kommenden Jahr gilt als realistisch. Was ist vom einstigen Abwehrbündnis noch übrig?",
-     "url": "https://www.dw.com/de/vom-tabu-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
-     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
-     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Frankreich: Rechtspopulistin Marine Le Pen startet Wahlkampf",
-     "text": "Nach den Unruhen in Frankreich gewinnt Marine Le Pen in Umfragen hinzu. Auf einem Parteitag des \"Rassemblement National\" (RN) in Orléans eröffnet sie offiziell den Wahlkampf.",
-     "url": "https://www.dw.com/de/frankreich-rechtspopulistin-marine-le-pen-startet-wahlkampf/a-79759731?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Marine Le Pen kandidiert: Was bedeutet das für Deutschland?",
-     "text": "Frankreichs Rechtspopulistin Le Pen hält trotz des Berufungsurteils gegen sie an einer Kandidatur für die Präsidentschaftswahl fest. Ihre Chancen stehen nicht schlecht. Ihre Partei RN geht bereits auf Deutschland zu.",
-     "url": "https://www.dw.com/de/marine-le-pen-kandidiert-was-bedeutet-das-für-deutschland/a-77848905?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -486,6 +441,39 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Vom Tabu zum Gesprächspartner: Frankreich und der RN",
+     "text": "Unternehmer treffen Marine Le Pen, in den Ministerien wächst die Offenheit für den RN. Ein Sieg bei der Präsidentenwahl im kommenden Jahr gilt als realistisch. Was ist vom einstigen Abwehrbündnis noch übrig?",
+     "url": "https://www.dw.com/de/vom-tabu-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
+     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
+     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
@@ -553,6 +541,39 @@
      "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
      "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
      "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 4,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
+     "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera ",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien ",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698610.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zwei Jahre ohne Assad: Langsamer Wiederaufbau in Syrien",
+     "text": "Zwei Jahre ohne Assad: Langsamer Wiederaufbau in Syrien",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698604.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Syrien zwei Jahre nach Assad: Zwischen Reform und Machtkonzentration",
+     "text": "Zwei Jahre nach Assad erhält Syriens neue Führung internationale Anerkennung und Hilfe beim Wiederaufbau. Doch im Inneren bleiben ungelöste Konflikte sowie Defizite bei Rechtsstaat und Minderheitenschutz.",
+     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -726,27 +747,6 @@
    ]
   },
   {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
-     "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera ",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Syrien zwei Jahre nach Assad: Zwischen Reform und Machtkonzentration",
-     "text": "Zwei Jahre nach Assad erhält Syriens neue Führung internationale Anerkennung und Hilfe beim Wiederaufbau. Doch im Inneren bleiben ungelöste Konflikte sowie Defizite bei Rechtsstaat und Minderheitenschutz.",
-     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -819,7 +819,7 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Prinzessin Dianas \"Rachekleid\" wird versteigert",
+   "titel": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
    "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
    "quelle": "tagesschau"
   },
@@ -837,9 +837,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46622,
+   "wert": 46033,
    "einheit": "€",
-   "pct": 9.27,
+   "pct": 5.39,
    "verlauf": [
     54309,
     48911,
@@ -848,38 +848,38 @@
     42881,
     43616,
     43534,
-    46776
+    46226
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1397.14,
+   "wert": 1384.87,
    "einheit": "€",
-   "pct": 7.38
+   "pct": 5.02
   },
   {
    "name": "Solana",
-   "wert": 57.38,
+   "wert": 56.92,
    "einheit": "€",
-   "pct": 5.78
+   "pct": 3.21
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9303,
    "einheit": "",
-   "pct": 0.27
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.8339,
    "einheit": "",
-   "pct": -0.12
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.088,
    "einheit": "",
-   "pct": 0.31
+   "pct": 0.0
   }
  ],
  "fx": {
