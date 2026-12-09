@@ -1,69 +1,69 @@
 {
- "t": 1796747638,
- "datum": "Dienstag, 08.12.2026",
- "fazit": "12 Bots erledigten 24 Aufträge (2 fehlerhaft), die Krypto‑ und Memecoin‑Bots blieben bei Spielgeld, und wir haben 2 neue Aufträge, 2 neue Tools sowie 6 Wächter‑Probleme entdeckt, wobei Ava sich selbst neu startete. Heute solltest du dich vorrangig um den kritischen Wächter‑Fehler bei Ava kümmern.",
+ "t": 1796842238,
+ "datum": "Mittwoch, 09.12.2026",
+ "fazit": "Die Bots haben 31 Aufträge erledigt, nur ein Fehler, und es gibt neue Aufträge und Tools, aber die Kontostände bleiben unverändert. Wichtig für heute: den neuen „How-to‑Blogartikel für Einsteiger“ schnell bearbeiten, damit die Auftragslage weiterläuft.",
  "zeilen": [
-  "🤖 12 Bots haben 24 Aufträge erledigt, 2 mit Fehler.",
+  "🤖 12 Bots haben 31 Aufträge erledigt, 1 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
   "📈 Memecoin-Bot: 769,44 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 2 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
-  "📚 2 neue Tools/Trends entdeckt – Top: AI Trend Club.",
-  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 12 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "🔭 1 neue Aufträge gefunden, z. B. „How-to-Blogartikel für Einsteiger“.",
+  "📚 3 neue Tools/Trends entdeckt – Top: kaomei/explainer-video.",
+  "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 11 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
-   "name": "Regisseurin Rita",
-   "icon": "🎬",
-   "ok": 2,
-   "fehler": 2
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 4,
+   "fehler": 0
   },
   {
    "name": "Postbote Paul",
    "icon": "📮",
-   "ok": 3,
+   "ok": 4,
    "fehler": 0
   },
   {
    "name": "Trader Toni",
    "icon": "📈",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Regisseurin Rita",
+   "icon": "🎬",
+   "ok": 2,
+   "fehler": 1
+  },
+  {
+   "name": "Agentin Ada",
+   "icon": "🛰️",
    "ok": 3,
    "fehler": 0
   },
   {
    "name": "Automaton-Schwarm",
    "icon": "🧬",
-   "ok": 2,
+   "ok": 3,
    "fehler": 0
   },
   {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Meme-Makler Max",
+   "name": "Royale",
    "icon": "🎰",
    "ok": 2,
    "fehler": 0
   },
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
+   "name": "Wächter Willi",
+   "icon": "🛡️",
    "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Scout Sam",
-   "icon": "🔭",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Butler Bruno",
-   "icon": "🎩",
-   "ok": 1,
    "fehler": 0
   },
   {
@@ -73,15 +73,15 @@
    "fehler": 0
   },
   {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 1,
    "fehler": 0
   },
   {
-   "name": "Royale",
-   "icon": "🎰",
-   "ok": 1,
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 0,
    "fehler": 0
   }
  ],
@@ -103,17 +103,36 @@
  },
  "neu": [
   {
-   "titel": "AI Trend Club",
-   "nutzen": "Ermöglicht Lucas, schnell virale TikTok‑Videos zu erstellen, ohne selbst Videos zu schneiden, was Zeit spart und die Online‑Geschäfte vorantreibt.",
-   "url": "https://aitrendclub.com"
+   "titel": "kaomei/explainer-video",
+   "nutzen": "Ermöglicht Lucas, TikTok‑Videos schnell und kostengünstig zu produzieren, was seine Online‑Geschäfte skalierbarer macht",
+   "url": "https://github.com/kaomei/explainer-video"
   },
   {
-   "titel": "Runway Gen‑2 + Beatoven",
-   "nutzen": "Lucas kann komplett automatisierte, hochqualitative TikTok‑Clips erstellen und damit seine Reichweite erhöhen.",
-   "url": "https://dev.to/leojulieta/como-criar-tiktoks-virais-com-ia-usando-runway-gen-2-e-beatoven-n6a"
+   "titel": "Nano Banana 3",
+   "nutzen": "Ermöglicht Lucas hochqualitative Bildgenerierung ohne API‑Kosten für seine TikTok‑Videos und Etsy‑Vorlagen",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  {
+   "titel": "relay-hub",
+   "nutzen": "Lucas kann Inhalte automatisch über verschiedene Kanäle verbreiten, was Reichweite und Effizienz steigert",
+   "url": "https://github.com/mocasus/relay-hub"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796747638,
+   "datum": "Dienstag, 08.12.2026",
+   "fazit": "12 Bots erledigten 24 Aufträge (2 fehlerhaft), die Krypto‑ und Memecoin‑Bots blieben bei Spielgeld, und wir haben 2 neue Aufträge, 2 neue Tools sowie 6 Wächter‑Probleme entdeckt, wobei Ava sich selbst neu startete. Heute solltest du dich vorrangig um den kritischen Wächter‑Fehler bei Ava kümmern.",
+   "zeilen": [
+    "🤖 12 Bots haben 24 Aufträge erledigt, 2 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 769,44 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 2 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
+    "📚 2 neue Tools/Trends entdeckt – Top: AI Trend Club.",
+    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 12 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1796662348,
    "datum": "Montag, 07.12.2026",
@@ -289,18 +308,6 @@
     "📚 11 neue Tools/Trends entdeckt – Top: INK-Q/agy-fast.",
     "🛡️ Wächter: 1 Problem(e) – Meme-Makler Max: letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet",
     "🔧 Selbst repariert: Meme-Makler Max."
-   ]
-  },
-  {
-   "t": 1795469226,
-   "datum": "Montag, 23.11.2026",
-   "fazit": "",
-   "zeilen": [
-    "🤖 11 Bots haben 57 Aufträge erledigt, alle fehlerfrei.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 938,80 € (-16,32 € in 24 h), 27 Trades – Spielgeld",
-    "🔭 3 neue Aufträge gefunden, z. B. „Futuristic Streetwear Prompts“.",
-    "🛡️ Wächter: alles läuft."
    ]
   }
  ]
