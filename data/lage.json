@@ -1,12 +1,12 @@
 {
- "updated": 1796791832,
- "lagebild": "Ein Brand in einer Wasserstoff‑Pipeline hat den Rotterdamer Hafen lahmgelegt und löst weltweit Bedenken hinsichtlich der Energieversorgung aus. Durch die Unterbrechung wichtiger Energiewege steigen in Deutschland die Preise für Sprit und andere Rohstoffe spürbar. Die dadurch entstehende Unsicherheit drückt zudem die deutschen Börsen, wo Energie‑ und Logistikaktien stark schwanken.",
+ "updated": 1796833569,
+ "lagebild": "Der Krieg in der Ukraine hat laut NATO mehr als 600.000 russische Soldaten getötet. Durch die anhaltenden Kampfhandlungen steigen die Energie‑ und Spritpreise in Deutschland, was Lucas direkt belastet. Die geopolitische Unsicherheit drückt die Börsen, sodass auch Lucas mit volatilen Kursen rechnen muss.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 33,
+   "anzahl": 43,
    "heiss": 12,
    "meldungen": [
     {
@@ -28,21 +28,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
-     "text": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck. Von T. Handel.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+     "titel": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
+     "text": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
-     "text": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur Verfassungstreu",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+     "titel": "AfD will \"einschneidende Veränderungen\" - erst im Land, dann im Bund",
+     "text": "Die AfD stellt erstmals eine Landesregierung - bald will sie auch auf Bundesebene mitregieren. Wie, dazu hat sich die Parteispitze geäußert. Bei der Brandmauer forderte sie ein Umdenken der CDU. Auch zum jüdischen Leben in Deutschland äußer",
+     "url": "https://www.tagesschau.de/inland/afd-weidel-wahl-siegmund-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-     "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz hat der Bundesvorstand bereits den Parteiausschluss in die Wege geleitet.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+     "titel": "Bundeskanzler Merz stellt sich nach Siegmund-Beben dem Bundestag",
+     "text": "Bundeskanzler Merz stellt sich nach Siegmund-Beben dem Bundestag",
+     "url": "https://www.tagesschau.de/video/video-1698400.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,21 +51,9 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 19,
+   "anzahl": 17,
    "heiss": 14,
    "meldungen": [
-    {
-     "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
-     "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne A",
-     "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
-     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
      "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
@@ -89,6 +77,18 @@
      "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,19 +96,13 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 14,
+   "anzahl": 16,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
      "text": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches Unternehmen im Ranking auf. Von Jana Sinram.",
      "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
-     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -134,6 +128,57 @@
      "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 9,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
+     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
+     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
+     "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
+     "url": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Luftfahrt: Irankrieg zwingt Airlines zu Millionen Extra-Kilometern",
+     "text": "Lufträume über Kriegsgebieten sind für zivile Flugzeuge tabu. Das gilt für die Ukraine ebenso wie für den Iran. Und allein der Krieg am Golf hat die Airlines zu Umwegen von 73 Millionen Kilometern gezwungen.",
+     "url": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -141,7 +186,7 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 18,
+   "anzahl": 16,
    "heiss": 2,
    "meldungen": [
     {
@@ -186,7 +231,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 8,
+   "anzahl": 7,
    "heiss": 4,
    "meldungen": [
     {
@@ -228,46 +273,46 @@
    ]
   },
   {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 7,
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 6,
    "heiss": 4,
    "meldungen": [
     {
-     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
-     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-     "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
-     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Führt die Inflation im Iran zu einer Ernährungskrise?",
-     "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
-     "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-rdf",
+     "titel": "Vom Tabu zum Gesprächspartner: Frankreich und der RN",
+     "text": "Unternehmer treffen Marine Le Pen, in den Ministerien wächst die Offenheit für den RN. Ein Sieg bei der Präsidentenwahl im kommenden Jahr gilt als realistisch. Was ist vom einstigen Abwehrbündnis noch übrig?",
+     "url": "https://www.dw.com/de/vom-tabu-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Im Iran werden Medikamente immer knapper",
-     "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
-     "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
+     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
+     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
+     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Frankreich: Rechtspopulistin Marine Le Pen startet Wahlkampf",
+     "text": "Nach den Unruhen in Frankreich gewinnt Marine Le Pen in Umfragen hinzu. Auf einem Parteitag des \"Rassemblement National\" (RN) in Orléans eröffnet sie offiziell den Wahlkampf.",
+     "url": "https://www.dw.com/de/frankreich-rechtspopulistin-marine-le-pen-startet-wahlkampf/a-79759731?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Marine Le Pen kandidiert: Was bedeutet das für Deutschland?",
+     "text": "Frankreichs Rechtspopulistin Le Pen hält trotz des Berufungsurteils gegen sie an einer Kandidatur für die Präsidentschaftswahl fest. Ihre Chancen stehen nicht schlecht. Ihre Partei RN geht bereits auf Deutschland zu.",
+     "url": "https://www.dw.com/de/marine-le-pen-kandidiert-was-bedeutet-das-für-deutschland/a-77848905?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -276,9 +321,21 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 8,
-   "heiss": 2,
+   "anzahl": 9,
+   "heiss": 1,
    "meldungen": [
+    {
+     "titel": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
+     "text": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es",
+     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Teile von umstrittener Justizreform von israelischem Parlament gekippt",
+     "text": "Drei Jahre ist es her, dass Israels Premier Netanjahu mit seinen Plänen für eine Justizreform monatelange Proteste auslöste. Jetzt hat das neu zusammengesetzte Parlament wesentliche Teile zurückgenommen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israel im Umbruch: Netanjahu droht Machtverlust",
      "text": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier.",
@@ -302,18 +359,6 @@
      "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-     "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
-     "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -324,6 +369,12 @@
    "anzahl": 6,
    "heiss": 2,
    "meldungen": [
+    {
+     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
+     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
+     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
      "text": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
@@ -343,12 +394,6 @@
      "quelle": "DW"
     },
     {
-     "titel": "Neue Suche nach verschwundenem Flug MH370 gestartet",
-     "text": "Mehr als zwölf Jahre nach dem Verschwinden einer Passagiermaschine mit 239 Menschen an Bord gibt es einen neuen Versuch, das Wrack zu finden. Ein Spezialschiff soll ein unerforschtes Gebiet im Indischen Ozean absuchen.",
-     "url": "https://www.dw.com/de/neue-suche-nach-verschwundenem-flug-mh370-gestartet/a-80156857?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
      "titel": "\"Streaming-Kampf\" zwischen Indien und Pakistan",
      "text": "Indien und Pakistan verbieten sich gegenseitig, Filme und Serien des jeweils anderen Landes über Streaming-Dienste auszustrahlen.",
      "url": "https://www.dw.com/de/streaming-kampf-zwischen-indien-und-pakistan/a-80125952?maca=de-rss-de-all-1119-rdf",
@@ -363,79 +408,79 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
    "anzahl": 5,
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
-     "text": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+     "titel": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
+     "text": "Die Zahl der getöteten Journalisten ist weltweit stark zurückgegangen. Laut Reporter ohne Grenzen liegt das vor allem daran, dass im Gazastreifen weniger Medienschaffende starben. Insbesondere Lateinamerika bleibt für Reporter hochgefährlic",
+     "url": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
-     "text": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10614.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "News kompakt: Ministerpräsidenten-Wahl in Sachsen-Anhalt",
-     "text": "Ulrich Siegmund will sich als erster AfD-Politiker zum Regierungschef eines deutschen Bundeslandes wählen lassen. ​In Großbritannien ist ab Mai Schluss mit Social Media für unter 16-Jährige. Der DW-Nachrichtenüberblick.",
-     "url": "https://www.dw.com/de/news-kompakt-ministerpräsidenten-wahl-in-sachsen-anhalt/a-80164024?maca=de-rss-de-all-1119-rdf",
+     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
+     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
+     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
+     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
+     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
    "anzahl": 5,
-   "heiss": 1,
+   "heiss": 2,
    "meldungen": [
     {
-     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "titel": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
+     "text": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Sechs moderne Kirchenfenster in Notre-Dame trotz Kritik einweiht",
-     "text": "Rund zwei Jahre nach der Wiedereröffnung der Kathedrale Notre-Dame hat Frankreichs Präsident Macron sechs neue Kirchenfenster enthüllt. Die Scheiben ernteten Lob, aber auch Kritik - unter anderem von Denkmalschützern. Von Cai Rienäcker.",
-     "url": "https://www.tagesschau.de/kultur/kirchenfenster-notre-dame-100.html",
+     "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+     "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "11KM: Nickel, Macht und Rohstoffgier - Spielball Neukaledonien",
-     "text": "Nickel steckt in fast allen Batterien und hat Neukaledonien reich gemacht – und zum strategischen Konfliktort. 11KM über das Ringen um Macht in der ehemaligen französischen Kolonie.",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-nickel-rohstoff-neukaledonien-100.html",
+     "titel": "Europas Konservative blockieren das Ethikgremium",
+     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "titel": "EU-Hardliner Marco Chiesa in Schweizer Regierung gewählt",
+     "text": "Die Schweiz bekommt einen neuen Bundesrat: Der nationalkonservative Politiker Marco Chiesa übernimmt Anfang 2027 einen Regierungsposten. Seine ablehnende Haltung gegenüber der EU könnte für Spannungen sorgen.",
+     "url": "https://www.dw.com/de/eu-hardliner-marco-chiesa-in-schweizer-regierung-gewählt/a-80177330?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
-     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
-     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -480,6 +525,39 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 4,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+     "text": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ermittler decken globale Netzwerke für Sexualstraftaten auf",
+     "text": "Tausende Männer tauschen sich offenbar im Internet über die Betäubung und Vergewaltigung von Frauen aus. Britische Ermittler haben Hunderte Online-Netzwerke entdeckt. Viele Opfer wissen nichts von den Übergriffen.",
+     "url": "https://www.dw.com/de/ermittler-decken-globale-netzwerke-für-sexualstraftaten-auf/a-80175321?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Saudi-Arabien",
    "lat": 23.9,
    "lon": 45.1,
@@ -497,39 +575,6 @@
      "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-     "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wieviel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Europas Konservative blockieren das Ethikgremium",
-     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-     "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
-     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
-     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -588,33 +633,6 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
@@ -666,23 +684,23 @@
    ]
   },
   {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
    "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
-     "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera ",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+     "titel": "Hisbollah legt Verkehr in Beirut lahm",
+     "text": "Brennende Barrikaden, geschlossene Schulen und blockierte Hauptstraßen: Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Hisbollah-Anhänger weite Teile Beiruts lahmgelegt. Soldaten räumten die Straßen nach rund vier Stunden.",
+     "url": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Syrien zwei Jahre nach Assad: Zwischen Reform und Machtkonzentration",
-     "text": "Zwei Jahre nach Assad erhält Syriens neue Führung internationale Anerkennung und Hilfe beim Wiederaufbau. Doch im Inneren bleiben ungelöste Konflikte sowie Defizite bei Rechtsstaat und Minderheitenschutz.",
-     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+     "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -703,6 +721,27 @@
      "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
      "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
      "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
+     "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera ",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Syrien zwei Jahre nach Assad: Zwischen Reform und Machtkonzentration",
+     "text": "Zwei Jahre nach Assad erhält Syriens neue Führung internationale Anerkennung und Hilfe beim Wiederaufbau. Doch im Inneren bleiben ungelöste Konflikte sowie Defizite bei Rechtsstaat und Minderheitenschutz.",
+     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -751,24 +790,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-     "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Weltgesundheitsorganisation: Malaria breitet sich immer stärker aus",
+   "url": "https://www.tagesschau.de/ausland/europa/who-weltmalariareport-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Albaniens schwieriger Kampf gegen die Mafia",
    "url": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
@@ -790,18 +819,13 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
-   "url": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
+   "titel": "Prinzessin Dianas \"Rachekleid\" wird versteigert",
+   "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
    "quelle": "tagesschau"
   },
   {
    "titel": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
    "url": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
-   "url": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -813,9 +837,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43660,
+   "wert": 46622,
    "einheit": "€",
-   "pct": 0.48,
+   "pct": 9.27,
    "verlauf": [
     54309,
     48911,
@@ -824,44 +848,44 @@
     42881,
     43616,
     43534,
-    43676
+    46776
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1306.76,
+   "wert": 1397.14,
    "einheit": "€",
-   "pct": -1.63
+   "pct": 7.38
   },
   {
    "name": "Solana",
-   "wert": 54.81,
+   "wert": 57.38,
    "einheit": "€",
-   "pct": -0.04
+   "pct": 5.78
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9278,
+   "wert": 0.9303,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.27
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.8349,
+   "wert": 0.8339,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.12
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0846,
+   "wert": 1.088,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.31
   }
  ],
  "fx": {
-  "CHF": 0.9278,
-  "GBP": 0.8349,
-  "USD": 1.0846
+  "CHF": 0.9303,
+  "GBP": 0.8339,
+  "USD": 1.088
  },
  "fehler": []
 }
