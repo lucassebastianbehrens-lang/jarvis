@@ -1,0 +1,59 @@
+{
+ "id": "zt-22-du-schaust-auf-den-regen",
+ "series": "Stell dir vor",
+ "episode": 22,
+ "title": "Regen im Takt",
+ "caption": "Stell dir vor, jeder Regentropfen tanzt zu deiner Lieblingsmusik – wie klingt dein persönlicher Regen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#serie",
+  "#regen",
+  "#musik",
+  "#zeichentrick"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du schaust auf den Regen draußen und merkst, dass jeder Tropfen genau im Takt deiner Lieblingsmusik auf die Fensterscheibe fällt.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 120,
+   "zahl_label": "Tropfen",
+   "text": "Stell dir vor, du sitzt am Fenster und jeder Regentropfen fällt exakt im Takt deiner Lieblingsmusik – 120 Tropfen pro Minute.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Der Rhythmus lässt dein Herz schneller schlagen, du fühlst dich plötzlich im Konzert der Natur.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 150,
+   "zahl_label": "Tropfen",
+   "text": "Nach ein paar Minuten steigt das Tempo, jetzt 150 Tropfen pro Minute, und du kannst nicht anders, als mitzusingen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "neutral",
+   "prop": "keins",
+   "zahl": 180,
+   "zahl_label": "Tropfen",
+   "pause": 1.2,
+   "text": "Der Regen erreicht 180 Tropfen, das Tempo deines Songs. Du merkst, wie jeder Tropfen ein kleiner Beat ist."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt: Hast du schon mal einen Regen erlebt, der so perfekt zu deiner Musik passt? Erzähle es in den Kommentaren.",
+   "pause": 0.0
+  }
+ ]
+}

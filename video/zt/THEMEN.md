@@ -23,6 +23,6 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du ziehst eine alte Winterjacke an und findest in der Tasche einen vergessen gewesenen Fünf-Euro-Schein. (zt-19-du-ziehst-eine-alte-wint)
 - [x] Du sitzt im Supermarkt an der Kasse und bemerkst, dass genau du der hundertste Kunde bist und deinen Einkauf geschenkt bekommst. (zt-20-du-sitzt-im-supermarkt-a)
 - [x] Du willst gerade dein Zimmer aufräumen, als plötzlich jedes Chaos von alleine an seinen Platz fliegt. (zt-21-du-willst-gerade-dein-zi)
-- [ ] Du schaust auf den Regen draußen und merkst, dass jeder Tropfen genau im Takt deiner Lieblingsmusik auf die Fensterscheibe fällt.
+- [x] Du schaust auf den Regen draußen und merkst, dass jeder Tropfen genau im Takt deiner Lieblingsmusik auf die Fensterscheibe fällt. (zt-22-du-schaust-auf-den-regen)
 - [ ] Du willst im Dunkeln nach deinem Lichtschalter greifen, aber deine Hand leuchtet im schummrigen Raum von alleine grün.
 - [ ] Du setzt deine Kopfhörer auf dem Heimweg ab und hörst, wie alle um dich herum summen, was du gerade gedacht hast.
