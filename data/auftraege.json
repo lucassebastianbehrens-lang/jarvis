@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "fl-40858568",
+   "t": 1796842992,
+   "datum": "09.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/ai-content-creation/Product-Image-Prompt",
+   "titel": "Reusable Product Ad Image Prompt",
+   "original": "Product Ad Image Prompt",
+   "auftrag": "I need a well-crafted AI image-generation prompt for creating product or advertising images for social media posts or ads. The prompt should produce visually appealing, marketing-ready artwork with clear product focus, strong composition, and space for ad messaging where appropriate.\n\nPlease provide a polished, reusable prompt that I can adapt for different products and campaigns.",
+   "punkte": 90,
+   "warum": "Ein wiederverwendbarer Bildprompt lässt sich allein aus der Beschreibung erstellen und in kurzer Zeit auf Vollständigkeit und Verständlichkeit prüfen.",
+   "preis_eur": 124,
+   "lieferzeit": "Within 1 day",
+   "angebot": "I’ll create a polished, reusable image-generation prompt for product and advertising visuals, with clear product focus, strong composition, and optional space for campaign messaging. I’ll include simple placeholders and adaptation guidance so you can tailor it to different products and social campaigns. Delivery: within 1 day. Fixed price: 124 EUR. Please review the generated artwork before using it in a campaign, as results vary by image model and may need adjustment.",
+   "ergebnis": "Reusable Product & Social Ad Image Prompt\n\nCreate a polished, high-impact advertising image for **[PRODUCT]**, designed for **[PLATFORM / FORMAT]** and the campaign **[CAMPAIGN GOAL OR THEME]**.\n\n**Product and visual focus:** Show **[PRODUCT]** as the unmistakable hero of the image. Preserve its key identifying features: **[SHAPE, MATERIAL, COLOR, PACKAGING, OR OTHER IMPORTANT DETAILS]**. Make the product crisp, attractive, and easy to recognize at a glance. Do not alter or invent logos, labels, product text, or brand details.\n\n**Composition:** Use a clean, intentional composition with a clear visual hierarchy. Position the product **[POSITION: e.g., centered, on the right, or in the lower third]**. Leave uncluttered negative space at **[AREA FOR AD COPY, IF NEEDED]** for later placement of a headline or call to action. Keep the product prominent and ensure the scene remains legible at **[TARGET SIZE / PLACEMENT]**.\n\n**Art direction:** Create a **[STYLE: e.g., premium studio, playful lifestyle, minimalist editorial]** look using **[BACKGROUND / SETTING]**, **[COLOR PALETTE]**, and **[LIGHTING]**. Use appealing textures and supporting props only where they reinforce the product and campaign theme. Keep the overall image cohesive, professional, and suitable for marketing.\n\n**Output requirements:** **[ASPECT RATIO]**, high visual detail, balanced contrast, clean edges, and a deliberate focal point. Do not include extra products, distracting elements, watermarks, fake interface elements, or unintended text. Avoid visual clutter and ensure the reserved copy area stays clear.\n\n**Optional copy guidance:** Do not render text in the image unless specifically requested. Add the headline or call to action separately in the design tool to keep wording accurate and editable.\n\n**Before generating, replace:** [PRODUCT], [PLATFORM / FORMAT], [CAMPAIGN GOAL OR THEME], product details, composition, copy-space area, style, background, palette, lighting, and aspect ratio. Review the result for product accuracy, legibility, brand compliance, and suitability before publishing. Image-generation models may not reproduce packaging or product details exactly.",
+   "schritte": [
+    "Prüfe, ob du die Lieferzeit von einem Tag einhalten kannst.",
+    "Passe den Prompt bei Bedarf an die tatsächlich verwendeten Bildgeneratoren oder bekannten Kundenanforderungen an.",
+    "Kontrolliere Angebot und Ergebnis auf Preis, Sprache und fehlende Kundendaten, bevor du sie absendest."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40857067",
    "t": 1796779732,
    "datum": "09.12.2026",
@@ -787,10 +812,10 @@
    "status": "neu"
   }
  ],
- "stand": "09.12.2026 02:28",
+ "stand": "09.12.2026 20:03",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 233,
+  "gefunden": 235,
   "gefiltert": 12,
   "neu": 1
  }
