@@ -1,58 +1,13 @@
 {
- "updated": 1796755130,
- "lagebild": "Der Krieg in der Ukraine bleibt das zentrale globale Geschehen, über 600 000 russische Soldaten wurden laut NATO getötet.  \nDer Brand in einer Wasserstoff‑Pipeline hat den Hafen von Rotterdam lahmgelegt und gefährdet damit die Kraftstoffversorgung, was die Spritpreise in Deutschland nach oben treiben könnte.  \nDie von den USA ausgeübte Beschränkung bei Chip‑Exporten sorgt für Verunsicherung an den deutschen Börsen, weil sie die Technologie‑Aktien belastet.",
+ "updated": 1796783478,
+ "lagebild": "Der Brand in einer Wasserstoff‑Pipeline legt den Rotterdamer Hafen lahm und stellt damit ein zentrales Ereignis im weltweiten Energiemarkt dar. Gleichzeitig hat die EU eine Einigung über digitale Fahrzeugscheine erzielt, die künftig EU‑weit gelten sollen. Für Lucas in Deutschland bedeutet das steigende Spritpreis‑Niveau und die dadurch ausgelöste Volatilität an der Börse, weil die Energiekrise die Wirtschaft belastet.",
  "orte": [
-  {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 19,
-   "heiss": 14,
-   "meldungen": [
-    {
-     "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
-     "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne A",
-     "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
-     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
-     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
-     "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 29,
-   "heiss": 8,
+   "anzahl": 32,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
@@ -79,15 +34,60 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
-     "text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+     "titel": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
+     "text": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur Verfassungstreu",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-     "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz will der Bundesvorstand noch heute den Parteiausschluss in die Wege leiten.",
+     "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz hat der Bundesvorstand bereits den Parteiausschluss in die Wege geleitet.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 19,
+   "heiss": 14,
+   "meldungen": [
+    {
+     "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+     "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne A",
+     "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+     "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
+     "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,19 +96,13 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 13,
+   "anzahl": 19,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Wadephul in China - Putin, Handel und viel Schnee",
      "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
      "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -121,6 +115,12 @@
      "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
      "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
      "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -231,8 +231,8 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 7,
-   "heiss": 4,
+   "anzahl": 6,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
@@ -265,9 +265,9 @@
      "quelle": "DW"
     },
     {
-     "titel": "Grand Prix von Katar: Warum ignoriert die Formel 1 die Reisewarnung?",
-     "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
-     "url": "https://www.dw.com/de/grand-prix-von-katar-warum-ignoriert-die-formel-1-die-reisewarnung/a-80061664?maca=de-rss-de-all-1119-rdf",
+     "titel": "Folge des Krieges: Neue Auswanderungswelle im Iran",
+     "text": "Der Iran-Krieg beschleunigt den Brain Drain aus dem Iran. Immer mehr gut ausgebildete junge Menschen kehren ihrer Heimat den Rücken. Akademiker und Fachkräfte sehen im eigenen Land kaum noch eine Zukunftsperspektive.",
+     "url": "https://www.dw.com/de/folge-des-krieges-neue-auswanderungswelle-im-iran/a-79955831?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -276,7 +276,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 8,
+   "anzahl": 7,
    "heiss": 2,
    "meldungen": [
     {
@@ -310,10 +310,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
-     "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
-     "quelle": "tagesschau"
+     "titel": "Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
+     "text": "Nach wochenlangen Koalitionsverhandlungen zeichnet sich in Israel ein Machtwechsel ab. Doch das Bündnis um Oppositionsführer Gadi Eisenkot hat keine eigene Mehrheit. Arabischen Parteien kommt eine Schlüsselrolle zu.",
+     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -441,33 +441,6 @@
    ]
   },
   {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 3,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Die OSZE führt nur noch ein Schattendasein",
-     "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-     "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
-     "text": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10614.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Erneut Hackerangriffe auf große Unternehmen",
-     "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
@@ -507,34 +480,34 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
    "anzahl": 4,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+     "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wieviel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
-     "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
+     "titel": "Europas Konservative blockieren das Ethikgremium",
+     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
+     "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -594,6 +567,33 @@
    ]
   },
   {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
+     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
+     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
@@ -615,29 +615,23 @@
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 3,
-   "heiss": 0,
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 2,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Europas Konservative blockieren das Ethikgremium",
-     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
+     "titel": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
+     "text": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10614.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-     "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
+     "titel": "Erneut Hackerangriffe auf große Unternehmen",
+     "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
-     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
-     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -819,31 +813,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43739,
+   "wert": 43544,
    "einheit": "€",
-   "pct": -0.79,
+   "pct": -0.06,
    "verlauf": [
-    54922,
     54309,
     48911,
     41886,
     39751,
     42881,
     43616,
-    43694
+    43534,
+    43546
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1321.58,
+   "wert": 1311.24,
    "einheit": "€",
-   "pct": -2.11
+   "pct": -1.21
   },
   {
    "name": "Solana",
-   "wert": 56.06,
+   "wert": 54.85,
    "einheit": "€",
-   "pct": 0.83
+   "pct": -0.12
   },
   {
    "name": "EUR/CHF",
