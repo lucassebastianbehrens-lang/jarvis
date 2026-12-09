@@ -1,0 +1,105 @@
+{
+  "id": "sim-24-solarofen-vs-grill",
+  "titel": [
+    "SOLAROFEN",
+    "GRILL"
+  ],
+  "frage": [
+    "Eine Pizza backen –",
+    "WAS VERBRAUCHT WENIGER?"
+  ],
+  "a": {
+    "name": "SOLAROFEN",
+    "figur": "rad",
+    "dauer_s": 3600.0,
+    "menge": 0.0,
+    "info": "0 g CO₂ (Solar)"
+  },
+  "b": {
+    "name": "GRILL",
+    "figur": "rad",
+    "dauer_s": 327.0,
+    "menge": 61.0,
+    "info": "≈61 g CO₂ (Gas)"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "g",
+    "zaehler": "CO₂",
+    "besser": "weniger"
+  },
+  "skala": [
+    "0 g",
+    "30 g",
+    "60 g"
+  ],
+  "ergebnis": "ca. 100 % weniger CO₂",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Kann ein Sonnenofen eine Pizza ohne Gas backen?"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Solarofen nutzt reine Sonnenenergie, der Grill verbrennt Gas."
+    },
+    {
+      "phase": "race",
+      "t": "Solarofen: 0,3 kWh Wärmebedarf, bei 45 Prozent Effizienz 1 kW Sonne, ca. 40 Minuten."
+    },
+    {
+      "phase": "race",
+      "t": "Grill: 12 MJ/h Gas, für 0,3 kWh nötig etwa 5,5 Minuten, erzeugt etwa 61 g CO₂."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Solarofen spart fast alles – ca. 100 Prozent weniger CO₂."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Kann ein Sonnenofen eine Pizza ohne Gas backen?",
+    "Nur 0 g CO₂ – das schafft der Solarofen!",
+    "Mythos: Grill ist immer schneller und sauberer."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Solarofen vs Grill: Wie viel CO₂ spart eine Pizza? 🌞🍕 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#energie",
+    "#umwelt",
+    "#pizza",
+    "#nachhaltig"
+  ],
+  "quelle": "Verbraucherzentrale, \"Energieverbrauch beim Kochen\" (2023); Herstellerangaben (Sunflair Solar Oven), Umweltbundesamt – Solartechnik (2022); Umweltbundesamt, \"Solarstrahlung in Deutschland\" (2023); Herstellerangaben (Weber Genesis II, 2022); Umweltbundesamt, \"Treiber CO₂‑Emissionen\" (2023)",
+  "fakten": [
+    {
+      "satz": "Energiebedarf zum Backen einer Standard‑Pizza (Durchmesser ≈ 30 cm, 250 °C, 8 min) liegt bei etwa 0,3 kWh (≈1 MJ)",
+      "wert": "0,3 kWh",
+      "quelle": "Verbraucherzentrale, \"Energieverbrauch beim Kochen\" (2023)"
+    },
+    {
+      "satz": "Thermische Gesamteffizienz von handelsüblichen Solaröfen liegt bei 30 % bis 45 % unter optimaler Sonneneinstrahlung",
+      "wert": "30‑45 %",
+      "quelle": "Herstellerangaben (z. B. Sunflair Solar Oven), Umweltbundesamt – Solartechnik (2022)"
+    },
+    {
+      "satz": "Mittlere solare Spitzenstrahlung in Mitteleuropa beträgt ca. 1 kW/m²; die tägliche Globalstrahlung liegt bei etwa 2,5 kWh/m² (Sonnenscheindauer ≈ 5 h)",
+      "wert": "2,5 kWh/m²/Tag",
+      "quelle": "Umweltbundesamt, \"Solarstrahlung in Deutschland\" (2023)"
+    },
+    {
+      "satz": "Ein typischer Gas‑Grill verbraucht bei mittlerer Leistung rund 12 MJ/h (≈3,3 kWh) Gas",
+      "wert": "12 MJ/h",
+      "quelle": "Herstellerangaben (Weber Genesis II, 2022)"
+    },
+    {
+      "satz": "CO₂‑Emissionsfaktor für deutschen Strommix: ca. 400 g CO₂/kWh; für Erdgas: ca. 56 g CO₂/MJ",
+      "wert": "400 g CO₂/kWh (Strom), 56 g CO₂/MJ (Gas)",
+      "quelle": "Umweltbundesamt, \"Treiber CO₂‑Emissionen\" (2023)"
+    }
+  ]
+}

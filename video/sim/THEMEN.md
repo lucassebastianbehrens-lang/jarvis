@@ -42,7 +42,7 @@
 - [x] Öffentliche Bibliothek vs E‑Book – 2 Stunden Lesen, Kosten (sim-21-oeffentliche-bibliothek-vs-e-b)
 - [x] Wäschetrockner vs Wäscheständer – 5 kg Wäsche, Energie & Zeit (sim-22-waeschetrockner-vs-waeschestae)
 - [x] Zug vs Fernbus – 200 km Strecke, Reisezeit & Preis (sim-23-zug-vs-fernbus)
-- [ ] Solarofen vs Grill – 1 Pizza, Strom‑ & Gasverbrauch
+- [x] Solarofen vs Grill – 1 Pizza, Strom‑ & Gasverbrauch (sim-24-solarofen-vs-grill)
 - [ ] Bleistift vs Kugelschreiber – 1000 Schreibungen, Kosten
 - [ ] Handwäsche vs Waschmaschine – 20 T‑Shirts, Wasser & Zeit
 - [ ] Induktionskochfeld vs Gasherd – 1 l Suppe, Kochzeit & Energie
