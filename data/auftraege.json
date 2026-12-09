@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40857067",
+   "t": 1796779732,
+   "datum": "09.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40857067",
+   "titel": "How-to-Blogartikel für Einsteiger",
+   "original": "Beginner-Friendly How-To Blog Articles",
+   "auftrag": "I need helpful how-to blog articles written for beginners with little experience. Each article should explain the basics step by step in clear, simple language that is easy to follow.\n\nThe content should be well-structured, practical, accurate, and engaging, with a focus on helping readers build confidence as they learn.",
+   "punkte": 82,
+   "warum": "Einmalige How-to-Artikel lassen sich digital aus der Beschreibung erstellen und als klar prüfbare Texte innerhalb von 48 Stunden liefern.",
+   "preis_eur": 230,
+   "lieferzeit": "3 Tage",
+   "angebot": "Hi! I understand you need practical, beginner-friendly how-to articles that explain the basics clearly and help readers feel confident as they learn. I can create well-structured, engaging drafts with simple step-by-step instructions. Please share the topics, target audience, desired article length, and any style or accuracy requirements so I can tailor the content. I’ll deliver the agreed draft within 3 days for a fixed price of 230 EUR. Please review the articles for accuracy and suitability before publishing or putting them into use.",
+   "ergebnis": "# [Article topic: Add topic here]\n\n*Beginner-friendly how-to guide*\n\n## Introduction\nLearning how to [task or skill] can feel challenging at first, especially if you have little experience. The good news is that you can get started with a few simple steps. This guide explains the basics in clear language so you can work through the process at your own pace.\n\n## What you’ll need\nBefore you begin, gather:\n- [Tool, material, or account needed]\n- [Additional item, if applicable]\n- A little time to follow the steps carefully\n\n[Check that each item is genuinely needed for the chosen topic.]\n\n## Step-by-step instructions\n\n### 1. Understand the goal\nFirst, decide what you want to achieve: [describe the intended outcome]. Knowing your goal makes it easier to choose the right approach and recognize when you have finished.\n\n### 2. Get set up\n[Explain the first preparation step in plain language.] If there are settings, materials, or safety precautions involved, describe them here and explain why they matter.\n\n### 3. Follow the main process\nNow, [describe the first main action]. Then [describe the next action]. Take your time and check each step before moving on. If something looks different from what you expected, pause and review the instructions rather than guessing.\n\n### 4. Check your result\nCompare what you have done with your original goal. Look for [topic-specific signs of a successful result]. If something needs adjustment, [explain a safe, practical way to correct it].\n\n### 5. Practice and improve\nIt is normal for a first attempt to take longer. With practice, you may find a routine that works well for you. Make a note of anything that was confusing so you can improve your next attempt.\n\n## Common beginner mistakes\n- **Skipping preparation:** Take a moment to check your tools and instructions first.\n- **Trying to do everything at once:** Work through one step at a time.\n- **Assuming every situation is identical:** Follow guidance that applies to your specific tools, materials, or circumstances.\n\n## Quick tips\n- Read the full instructions before you start.\n- Keep your workspace or process organized.\n- Ask for qualified help if the task involves safety, legal, financial, or health risks.\n\n## Conclusion\nYou now have a clear starting point for [task or skill]. Begin with the basics, follow each step carefully, and give yourself time to learn. Once you share the article topic and requirements, this draft structure can be turned into a complete, topic-specific guide.\n\n**Editorial note:** Replace all bracketed text with verified, topic-specific details. Check factual claims and any safety guidance before publication.",
+   "schritte": [
+    "Prüfe, ob Lucas die Themen, Zielgruppe, gewünschte Länge und Stilvorgaben vom Kunden erhalten hat.",
+    "Ersetze im Entwurf alle Platzhalter durch recherchierte, passende Inhalte; erfinde keine Fakten.",
+    "Prüfe Aussagen und Sicherheitshinweise anhand verlässlicher Quellen und passe die Lieferzeit bei Bedarf an.",
+    "Sende das Angebot und den fertigen, geprüften Entwurf gemeinsam ab."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261208",
    "t": 1796704856,
    "datum": "08.12.2026",
@@ -761,11 +787,11 @@
    "status": "neu"
   }
  ],
- "stand": "08.12.2026 17:48",
+ "stand": "09.12.2026 02:28",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 236,
+  "gefunden": 233,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
