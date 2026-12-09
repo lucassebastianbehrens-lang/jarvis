@@ -1,20 +1,14 @@
 {
- "updated": 1796783478,
- "lagebild": "Der Brand in einer Wasserstoff‑Pipeline legt den Rotterdamer Hafen lahm und stellt damit ein zentrales Ereignis im weltweiten Energiemarkt dar. Gleichzeitig hat die EU eine Einigung über digitale Fahrzeugscheine erzielt, die künftig EU‑weit gelten sollen. Für Lucas in Deutschland bedeutet das steigende Spritpreis‑Niveau und die dadurch ausgelöste Volatilität an der Börse, weil die Energiekrise die Wirtschaft belastet.",
+ "updated": 1796791832,
+ "lagebild": "Ein Brand in einer Wasserstoff‑Pipeline hat den Rotterdamer Hafen lahmgelegt und löst weltweit Bedenken hinsichtlich der Energieversorgung aus. Durch die Unterbrechung wichtiger Energiewege steigen in Deutschland die Preise für Sprit und andere Rohstoffe spürbar. Die dadurch entstehende Unsicherheit drückt zudem die deutschen Börsen, wo Energie‑ und Logistikaktien stark schwanken.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 32,
-   "heiss": 11,
+   "anzahl": 33,
+   "heiss": 12,
    "meldungen": [
-    {
-     "titel": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
-     "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht ko",
-     "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "EU zahlt Ukraine weitere Hilfsgelder",
      "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
@@ -31,6 +25,12 @@
      "titel": "Warum die Bundeswehr im Senegal trainiert",
      "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
      "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
+     "text": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck. Von T. Handel.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -61,12 +61,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
-     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
      "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
      "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
@@ -89,6 +83,12 @@
      "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -99,12 +99,6 @@
    "anzahl": 19,
    "heiss": 14,
    "meldungen": [
-    {
-     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
-     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
      "text": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches Unternehmen im Ranking auf. Von Jana Sinram.",
@@ -133,6 +127,12 @@
      "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
      "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
      "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,7 +186,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
+   "anzahl": 8,
    "heiss": 4,
    "meldungen": [
     {
@@ -208,12 +208,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
-     "text": "Behörden in China haben angeordnet, mehrere Golfplätzen zu schließen. Sie gelten als konspirative Treffpunkte. Beobachter vermuten, dass ihre Schließung Teil einer Säuberungswelle in der kommunistischen Partei ist. Von C. Kober.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
      "text": "Bundesaußenminister Johann Wadephul setzt auf Chinas Unterstützung, um den Krieg in der Ukraine rasch zu beenden. Zudem steht das rekordverdächtige Handelsdefizit zwischen beiden Ländern im Fokus seines Besuchs.",
      "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf",
@@ -224,6 +218,12 @@
      "text": "In Europa wird derzeit eine öffentliche Debatte darüber geführt, ob China als wichtiger Handels- und Technologiepartner ein Risiko darstellt. Politik und Wirtschaft sind sich in dieser Frage uneinig.",
      "url": "https://www.dw.com/de/der-schwierige-umgang-mit-china/a-80152839?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    },
+    {
+     "titel": "Satelliten-Krieg? Was Waffen im Weltraum können",
+     "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
+     "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -231,9 +231,15 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 6,
-   "heiss": 3,
+   "anzahl": 7,
+   "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
      "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
@@ -263,12 +269,6 @@
      "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
      "url": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Folge des Krieges: Neue Auswanderungswelle im Iran",
-     "text": "Der Iran-Krieg beschleunigt den Brain Drain aus dem Iran. Immer mehr gut ausgebildete junge Menschen kehren ihrer Heimat den Rücken. Akademiker und Fachkräfte sehen im eigenen Land kaum noch eine Zukunftsperspektive.",
-     "url": "https://www.dw.com/de/folge-des-krieges-neue-auswanderungswelle-im-iran/a-79955831?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -276,9 +276,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 7,
+   "anzahl": 8,
    "heiss": 2,
    "meldungen": [
+    {
+     "titel": "Israel im Umbruch: Netanjahu droht Machtverlust",
+     "text": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israel: Eisenkots wackeliges Regierungskonstrukt",
      "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
@@ -308,12 +314,6 @@
      "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-     "text": "Nach wochenlangen Koalitionsverhandlungen zeichnet sich in Israel ein Machtwechsel ab. Doch das Bündnis um Oppositionsführer Gadi Eisenkot hat keine eigene Mehrheit. Arabischen Parteien kommt eine Schlüsselrolle zu.",
-     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -480,6 +480,27 @@
    ]
   },
   {
+   "land": "Saudi-Arabien",
+   "lat": 23.9,
+   "lon": 45.1,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+     "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
@@ -615,27 +636,6 @@
    ]
   },
   {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
-     "text": "Banksy-Werk in London, Orionnebel, Schwarzes Eis in der Schweiz",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10614.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Erneut Hackerangriffe auf große Unternehmen",
-     "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Japan",
    "lat": 36.2,
    "lon": 138.3,
@@ -646,21 +646,6 @@
      "titel": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
      "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
      "url": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Saudi-Arabien",
-   "lat": 23.9,
-   "lon": 45.1,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-     "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -766,6 +751,21 @@
      "quelle": "tagesschau"
     }
    ]
+  },
+  {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+     "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
   }
  ],
  "ohne_land": [
@@ -813,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43544,
+   "wert": 43660,
    "einheit": "€",
-   "pct": -0.06,
+   "pct": 0.48,
    "verlauf": [
     54309,
     48911,
@@ -824,20 +824,20 @@
     42881,
     43616,
     43534,
-    43546
+    43676
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1311.24,
+   "wert": 1306.76,
    "einheit": "€",
-   "pct": -1.21
+   "pct": -1.63
   },
   {
    "name": "Solana",
-   "wert": 54.85,
+   "wert": 54.81,
    "einheit": "€",
-   "pct": -0.12
+   "pct": -0.04
   },
   {
    "name": "EUR/CHF",
