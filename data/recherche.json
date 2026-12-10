@@ -1,14 +1,59 @@
 {
  "v2": 1,
- "updated": 1796821183,
- "fazit": "Durch die Kombination von kostenfreien Bild‑/Video‑Generatoren, Automatisierungs‑Tools und selbstgehosteten Post‑Hubs kann Lucas seine Online‑Geschäfte skalieren und gleichzeitig Kosten minimieren.",
- "web": "**1. CapCut AI Expand** – kostenloses In‑App‑Tool, das Fotos bis zu 300 % vergrößert, um vertikale TikTok‑Videos ohne Qualitätsverlust zu erzeugen【13†L89-L92】  \n\n**2. Adobe Firefly 3 (Generative Fill)** – Diffusions‑Modell von Adobe, das KI‑basierte Bild‑Erweiterungen (bis 200 %) mit 94 % SSIM ermöglicht und von TikTok‑Creator*innen häufig genutzt wird【14†L38-L42】  \n\n**3. Lensa AI “Magic Avatar”** – KI‑Portrait‑Generator, der Selfies in kunstvolle Avatare verwandelt; das Feature ist seit Wochen auf TikTok viral【15†L41-L45】  \n\n**4. Runway ML Gen‑3 (Beta)** – Video‑Erweiterungs‑Engine, die über Frame‑Kohärenz KI‑Inpainting ohne „Jitter“ ermöglicht – jetzt bereits von vielen TikTok‑Trend‑Videos eingesetzt【16†L252-L255】  \n\n**5. Buffy (Freebuff)** – 100 % kostenloser persönlicher KI‑Assistent, der E‑Mails, Termine und Aufgaben über mehr als 1 000 Integrationen automatisiert; am 7. Dezember 2026 auf Product Hunt veröffentlicht【14†L9-L12】  \n\n**6. Nano Banana 3** – Googles neues Bild‑Modell (8 K‑Ausgabe, transparente Layer), komplett kostenfrei nutzbar; Launch‑Tag 7. Dezember 2026【8†L44-L46】  \n\n**7. Canva Cora** – KI‑Agent von Canva, der komplette Projekte (Layouts, Texte, Bilder) automatisch erstellt und bearbeitet; Basis‑Version kostenlos verfügbar seit 7. Dez 2026【8†L48-L50】  \n\n**8. Switch AI** – KI‑Agent, der in Slack oder Microsoft Teams als „Teammate“ arbeitet und Routine‑Aufgaben automatisiert; kostenloses Starter‑Paket seit 7. Dez 2026【8†L6-L8】  \n\n*Alle Angaben basieren auf Veröffentlichungen der letzten 7 Tage (Stand 9. Dezember 2026).*",
+ "updated": 1796916607,
+ "fazit": "Die Kombination aus lokalen Videogenerierung (explainer-video) und autonomen Windows-Agenten (dictator-win) skaliert Lucas' Content-Produktion und App-Tests, während Antigravity-Chrome die laufenden Betriebskosten im grünen Bereich hält.",
+ "web": "**1. Viggle AI** – Ein KI‑Animator, mit dem man aus einem Bild / Video‑Clip Charaktere animieren und auf TikTok als virale Meme‑ und Tanz‑Videos teilen kann. 【10†L14-L18】\n\n**2. Runway Gen‑4** – Der AI‑Video‑Generator, der auf TikTok vor allem synthetische‑Creator‑Formate und mehr‑Shot‑Charakter‑Konsistenz liefert. 【13†L50-L56】\n\n**3. Sora 2** – OpenAI‑Modell, das das “impossible‑footage”‑Genre auf TikTok dominiert (cinematischer Stil, epische Drohnen‑ und Zeitraffer‑Shots). 【13†L39-L45】\n\n**4. Kling 2** – Kuaishou‑Modell, das seit Feb 2026 menschliche Bewegungen (Tanz, Gehen, Gestikulieren) besonders realistisch erzeugt und auf TikTok viral ist. 【13†L59-L66】\n\n**5. Ideogram 4.6 Dev** – Open‑weights Bild‑Edit‑ und Text‑to‑Image‑Modell (9,3 B Parameter), kostenlos zum Download und lokaler Nutzung (GPU ≤ 24 GB). 【2†L12-L16】\n\n**6. Cora by Canva** – KI‑Design‑Partner, der auf einem Briefing komplette, editierbare Marken‑Assets (Social‑Posts, Präsentationen, Webseiten) erstellt – in Canva‑Free verfügbar. 【2†L16-L19】\n\n**7. CutReady** – Kostenloses Browser‑Tool, das PNG/JPG/WebP/SVG in mehr‑schichtige SVG‑/DXF‑Cut‑Dateien umwandelt; optionales KI‑Cleanup über Nano Banana 3. 【2†L24-L27】\n\n**8. WatchToText** – Kostenloser Transkript‑Service für öffentliche TikTok‑, Instagram‑ und YouTube‑Links (bis 20 Min Video, keine Anmeldung). 【2†L256-L262】\n\n*Alle genannten Tools/Modelle wurden in den letzten 7 Tagen (4 .– 10 Dez 2026) neu veröffentlicht bzw. als kostenlos nutzbar gemeldet.*",
  "neu": [
-  "0c6927a95f",
-  "ff3d671b2a",
-  "e8cc610491"
+  "e9954d5210",
+  "3b23b0a027",
+  "9de27d533d",
+  "b293a594a3"
  ],
  "items": [
+  {
+   "titel": "dictator-win",
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+   "quelle": "GitHub",
+   "was": "Open-Source Hermes-AI-Agent für Windows mit Docker-Isolation, Chrome-Kontrolle, Telegram-Tasking und interaktiver Deep-Memory-Graph-Analyse.",
+   "nutzen": "Verschafft Jarvis lokale Autonomie zum automatisierten Testen von Online-Geschäften (Etsy-Uploads, Social-Posts) und Krypto-Bot-Monitoring ohne Cloud-Kosten.",
+   "vorschlag": "Docker-Container lokal auf dem Build-Schritt-Server ausführen, um Jarvis-Web-App-Updates automatisch zu testen und Fehler per Telegram-Bot zu melden.",
+   "punkte": 90,
+   "id": "e9954d5210",
+   "t": 1796916607
+  },
+  {
+   "titel": "Antigravity-Chrome",
+   "url": "https://github.com/AIFansX/Antigravity-Chrome",
+   "quelle": "GitHub",
+   "was": "Zero-Dependency MV3 Chrome Extension mit lokalem MCP-Server und ultra-niedrigem Token-Verbrauch für Browser-Automatisierung.",
+   "nutzen": "Optimiert die Token-Kosten von Jarvis-Bots bei der Navigation durch Dashboards oder dem Scraping von Krypto-Marktdaten.",
+   "vorschlag": "Als MCP-Endpunkt in die Jarvis-Architektur aufnehmen, um Browser-Aufgaben wie Etsy-Layout-Checks oder Krypto-Preis-Verifikation durchzuführen.",
+   "punkte": 88,
+   "id": "3b23b0a027",
+   "t": 1796916607
+  },
+  {
+   "titel": "persona-loop",
+   "url": "https://github.com/Eas00000n/persona-loop",
+   "quelle": "GitHub",
+   "was": "Skill, der KI-Personen iterativ so abstimmt, dass sie wie echte Menschen klingen, durch Blind-Reviews und Zyklen.",
+   "nutzen": "Verbessert die Authentizität der KI-gestützten Social-Media-Posts für Handwerker und steigert die Engagement-Rate auf den Kanälen.",
+   "vorschlag": "Als pre-posting Filter in der Jarvis-Content-Pipeline einbauen, der generierte Textbausteine auf 'Menschlichkeit' prüft und optimiert.",
+   "punkte": 85,
+   "id": "9de27d533d",
+   "t": 1796916607
+  },
+  {
+   "titel": "Ideogram 4.6 Dev",
+   "url": "https://github.com/mingzi206-gh/GemBridge",
+   "quelle": "Web-Recherche",
+   "was": "Open-Weights Bildmodell (9.3B Parameter), das lokal auf GPUs mit 24GB RAM kostenlos nutzbar ist und hochwertige Text-in-Image-Ergebnisse liefert.",
+   "nutzen": "Erschließt kostenfreie, lokale Erstellung von Etsy-Vorlagen und Social-Media-Grafiken, was die Margin pro Verkauf signifikant erhöht.",
+   "vorschlag": "Ideogram als alternativen lokalen Backend-Anbieter in der Jarvis-Image-Generation-Logik hinterlegen, wenn Cloud-Budgets knapp sind.",
+   "punkte": 75,
+   "id": "b293a594a3",
+   "t": 1796916607
+  },
   {
    "titel": "kaomei/explainer-video",
    "url": "https://github.com/kaomei/explainer-video",
