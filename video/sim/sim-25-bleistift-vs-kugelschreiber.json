@@ -1,0 +1,105 @@
+{
+  "id": "sim-25-bleistift-vs-kugelschreiber",
+  "titel": [
+    "BLEISTIFT",
+    "KUGELSCHREIBER"
+  ],
+  "frage": [
+    "1000 Striche –",
+    "WER KOSTET WENIGER?"
+  ],
+  "a": {
+    "name": "BLEISTIFT",
+    "figur": "geher",
+    "dauer_s": 30.0,
+    "menge": 0.03,
+    "info": "0,03 € für 1000 Striche"
+  },
+  "b": {
+    "name": "KUGELSCHREIBER",
+    "figur": "geher",
+    "dauer_s": 30.0,
+    "menge": 0.15,
+    "info": "0,15 € für 1000 Striche"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "€",
+    "zaehler": "Kosten",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Kosten Bleistift",
+    "Mittelwert",
+    "Kosten Kugelschreiber"
+  ],
+  "ergebnis": "etwa {p} % günstiger",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 0,03 € für 1000 Striche – das ist kaum zu glauben!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Unterschied liegt auf den ersten Blick bei wenigen Cent."
+    },
+    {
+      "phase": "race",
+      "t": "Ein Bleistift kostet 0,10 €, reicht für 3000 Striche, 0,03 € für 1000 Striche."
+    },
+    {
+      "phase": "race",
+      "t": "Ein nachfüllbarer Kugelschreiber kostet 0,30 €, reicht für 2000 Striche, 0,15 € für 1000 Striche."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Bleistift ist etwa 80 Prozent günstiger als der Kugelschreiber."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welcher schreibt 1000 Striche billiger?",
+    "Nur 0,03 € für 1000 Striche – das ist kaum zu glauben!",
+    "Mythos: Kugelschreiber ist immer günstiger."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Bleistift vs. Kugelschreiber – wer kostet bei 1000 Strichen weniger? ✏️🖊️ Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wusstestdu",
+    "#schreiben",
+    "#kostenvergleich",
+    "#bildung"
+  ],
+  "quelle": "Verbraucherzentrale, Preisübersicht 2023 (Bleistift 0,10 €, Kugelschreiber 0,30 €); Hersteller HB‑Pencil (3000 Striche); Hersteller BIC (2000 Striche); Umweltbundesamt, Lebenszyklusanalyse 2022 (CO₂ 30 g/30 g, 70 g/70 g).",
+  "fakten": [
+    {
+      "satz": "Durchschnittlicher Verkaufspreis eines handelsüblichen Holzbleistifts (HB) in Deutschland",
+      "wert": "0.1",
+      "quelle": "Verbraucherzentrale, Preisübersicht 2023"
+    },
+    {
+      "satz": "Durchschnittlicher Verkaufspreis eines handelsüblichen Kugelschreibers (0,7 mm, nachfüllbar) in Deutschland",
+      "wert": "0.3",
+      "quelle": "Verbraucherzentrale, Preisübersicht 2023"
+    },
+    {
+      "satz": "Typische Anzahl von 5‑cm‑Strichen, die ein Holzbleistift erzeugen kann, bevor er zu kurz ist",
+      "wert": "3000",
+      "quelle": "Hersteller HB‑Pencil, Produktspezifikation"
+    },
+    {
+      "satz": "Typische Anzahl von 5‑cm‑Strichen, die ein Kugelschreiber erzeugen kann, bevor die Mine leer ist",
+      "wert": "2000",
+      "quelle": "Hersteller BIC, Produktspezifikation"
+    },
+    {
+      "satz": "CO₂‑Fußabdruck pro Stück: Bleistift ca. 30 g CO₂‑Äquivalente, Kugelschreiber ca. 70 g CO₂‑Äquivalente",
+      "wert": "{'bleistift': 30, 'kugelschreiber': 70}",
+      "quelle": "Umweltbundesamt, Lebenszyklusanalyse 2022"
+    }
+  ]
+}

@@ -43,7 +43,7 @@
 - [x] Wäschetrockner vs Wäscheständer – 5 kg Wäsche, Energie & Zeit (sim-22-waeschetrockner-vs-waeschestae)
 - [x] Zug vs Fernbus – 200 km Strecke, Reisezeit & Preis (sim-23-zug-vs-fernbus)
 - [x] Solarofen vs Grill – 1 Pizza, Strom‑ & Gasverbrauch (sim-24-solarofen-vs-grill)
-- [ ] Bleistift vs Kugelschreiber – 1000 Schreibungen, Kosten
+- [x] Bleistift vs Kugelschreiber – 1000 Schreibungen, Kosten (sim-25-bleistift-vs-kugelschreiber)
 - [ ] Handwäsche vs Waschmaschine – 20 T‑Shirts, Wasser & Zeit
 - [ ] Induktionskochfeld vs Gasherd – 1 l Suppe, Kochzeit & Energie
 - [ ] Laptop‑Normalmodus vs Stromsparmodus – 8 h Nutzung, Stromverbrauch
