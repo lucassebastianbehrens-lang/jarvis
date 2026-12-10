@@ -1,13 +1,13 @@
 {
- "updated": 1796885244,
- "lagebild": "Weltweit bleibt der Krieg in der Ukraine zentral, wobei nach NATO‑Angaben über 600.000 russische Soldaten gefallen sind. In den USA wurde nach einer Leitzinserhöhung von Trump kritisiert, was die globalen Finanzmärkte verunsichert. Der Brand einer Wasserstoff‑Pipeline, der den Hafen von Rotterdam lahmlegte, gefährdet die Kraftstoffversorgung und treibt die Preise in Deutschland – und damit Lucas’ Lebenshaltungskosten sowie die Börse – nach oben.",
+ "updated": 1796898465,
+ "lagebild": "Weltweit prägt der Brand einer Wasserstoff‑Pipeline, der den Rotterdamer Hafen lahmlegte, die Energie‑Sicherheit. Dieser Vorfall lässt die Energie‑ und Spritpreise in Europa steigen und betrifft Lucas direkt in Deutschland. Gleichzeitig alarmiert die EU über US‑Exportbeschränkungen bei der Chipherstellung, was die Börsenkurse drückt und Lucas’ Aktienanlagen belastet.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 33,
-   "heiss": 11,
+   "anzahl": 34,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "EU zahlt Ukraine weitere Hilfsgelder",
@@ -28,9 +28,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "tagesschau 20:00 Uhr",
-     "text": "Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien ",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698610.html",
+     "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
+     "text": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch? Merz steht eine unangenehmen Debatte bevor. Von K. Palzer.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -51,8 +51,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 13,
+   "anzahl": 17,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
@@ -96,8 +96,8 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 14,
-   "heiss": 12,
+   "anzahl": 15,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
@@ -145,9 +145,9 @@
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
-     "text": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine Schimpftirade. Von Martin Ganslmeier.",
-     "url": "https://www.tagesschau.de/ausland/amerika/leitzinserhoehung-trump-us-notenbank-100.html",
+     "titel": "Nobelpreise in Stockholm: \"Das erlebt man nur einmal im Leben\"",
+     "text": "Heute werden in Oslo und Stockholm die Nobelpreise verliehen. Zusammen mit einem US-Amerikaner erhalten in diesem Jahr mit Georg Nagel und Peter Hegemann gleich zwei Deutsche die begehrteste Auszeichnung der Welt. Von Jana Simran.",
+     "url": "https://www.tagesschau.de/ausland/europa/stockholm-nobelpreise-verleihung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -276,8 +276,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 10,
-   "heiss": 1,
+   "anzahl": 11,
+   "heiss": 0,
    "meldungen": [
     {
      "titel": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
@@ -321,7 +321,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 6,
+   "anzahl": 7,
    "heiss": 2,
    "meldungen": [
     {
@@ -349,15 +349,15 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
+     "text": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
+     "url": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "EU-Hardliner Marco Chiesa in Schweizer Regierung gewählt",
      "text": "Die Schweiz bekommt einen neuen Bundesrat: Der nationalkonservative Politiker Marco Chiesa übernimmt Anfang 2027 einen Regierungsposten. Seine ablehnende Haltung gegenüber der EU könnte für Spannungen sorgen.",
      "url": "https://www.dw.com/de/eu-hardliner-marco-chiesa-in-schweizer-regierung-gewählt/a-80177330?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
-     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
-     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -447,41 +447,41 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
    "anzahl": 5,
-   "heiss": 2,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
-     "text": "Die Zahl der getöteten Journalisten ist weltweit stark zurückgegangen. Laut Reporter ohne Grenzen liegt das vor allem daran, dass im Gazastreifen weniger Medienschaffende starben. Insbesondere Lateinamerika bleibt für Reporter hochgefährlic",
-     "url": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html",
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-     "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-     "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
+     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
-     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
-     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "KI-Firmen müssen sich nach KI-Angriff in Australien erklären",
+     "text": "KI-Firmen wie OpenAI und Anthropic haben großes Interesse an Australien, etwa um Rechenzentren zu bauen. Doch ein Übergriff eines KI-Agenten auf ein Regierungsportal wirft Fragen auf. Die Regierung will Gesetze verschärfen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/ki-anhoerung-australien-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-     "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-     "url": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Walfang-Konferenz in Australien: Schutzgebiet scheitert erneut",
+     "text": "Die Internationale Walfangkommission hat in Australien über die weltweiten Bestände beraten. Auf ein großes Schutzgebiet konnten sich die Mitglieder nicht verständigen - dafür aber auf andere Maßnahmen. Von Jennifer Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-walschutz-konferenz-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Jennifer Johnston, ARD Singapur, zzt. Sydney, zum Social-Media-Verbot für Kinder und Jugendliche in Australien",
+     "text": "Jennifer Johnston, ARD Singapur, zzt. Sydney, zum Social-Media-Verbot für Kinder und Jugendliche in Australien",
+     "url": "https://www.tagesschau.de/video/video-1698814.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -520,72 +520,6 @@
      "titel": "Afghanistans Frauen: Fußball-Nationalmannschaft ohne Heimat",
      "text": "Nach fünf Jahren wird die afghanische Frauen-Nationalmannschaft offiziell von der FIFA anerkannt. Nun wollen die Spielerinnen auf und neben dem Platz Geschichte schreiben.",
      "url": "https://www.dw.com/de/afghanistans-frauen-fußball-nationalmannschaft-ohne-heimat/a-78939136?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
-     "text": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ermittler decken globale Netzwerke für Sexualstraftaten auf",
-     "text": "Tausende Männer tauschen sich offenbar im Internet über die Betäubung und Vergewaltigung von Frauen aus. Britische Ermittler haben Hunderte Online-Netzwerke entdeckt. Viele Opfer wissen nichts von den Übergriffen.",
-     "url": "https://www.dw.com/de/ermittler-decken-globale-netzwerke-für-sexualstraftaten-auf/a-80175321?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
-     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
-     "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera ",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "tagesschau 20:00 Uhr",
-     "text": "Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien ",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698610.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Podcast 15 Minuten: Widerspruchsregelung bei Organspende, Rückkehr nach Syrien?",
-     "text": "Änderungen bei der Organspende - was ist die Widerspruchsregelung? Zwei Jahre nach dem Sturz von Assad in Syrien. Eure kreativen und alternativen Weihnachtsbäume. Die Themen in 15 Minuten.",
-     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15minuten-widerspruchsloesung-organspende-rueckkehr-syrien-weihnachtsbaeume-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Syrien zwei Jahre nach Assad: Zwischen Reform und Machtkonzentration",
-     "text": "Zwei Jahre nach Assad erhält Syriens neue Führung internationale Anerkennung und Hilfe beim Wiederaufbau. Doch im Inneren bleiben ungelöste Konflikte sowie Defizite bei Rechtsstaat und Minderheitenschutz.",
-     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -633,35 +567,56 @@
    ]
   },
   {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 4,
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 3,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "titel": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+     "text": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
-     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "KI-Firmen müssen sich nach KI-Angriff in Australien erklären",
-     "text": "KI-Firmen wie OpenAI und Anthropic haben großes Interesse an Australien, etwa um Rechenzentren zu bauen. Doch ein Übergriff eines KI-Agenten auf ein Regierungsportal wirft Fragen auf. Die Regierung will Gesetze verschärfen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/ki-anhoerung-australien-100.html",
+     "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
+     "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
+     "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
+     "text": "Die Zahl der getöteten Journalisten ist weltweit stark zurückgegangen. Laut Reporter ohne Grenzen liegt das vor allem daran, dass im Gazastreifen weniger Medienschaffende starben. Insbesondere Lateinamerika bleibt für Reporter hochgefährlic",
+     "url": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Walfang-Konferenz in Australien: Schutzgebiet scheitert erneut",
-     "text": "Die Internationale Walfangkommission hat in Australien über die weltweiten Bestände beraten. Auf ein großes Schutzgebiet konnten sich die Mitglieder nicht verständigen - dafür aber auf andere Maßnahmen. Von Jennifer Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-walschutz-konferenz-100.html",
-     "quelle": "tagesschau"
+     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
+     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
+     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -759,6 +714,48 @@
    ]
   },
   {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
+     "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera ",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Podcast 15 Minuten: Widerspruchsregelung bei Organspende, Rückkehr nach Syrien?",
+     "text": "Änderungen bei der Organspende - was ist die Widerspruchsregelung? Zwei Jahre nach dem Sturz von Assad in Syrien. Eure kreativen und alternativen Weihnachtsbäume. Die Themen in 15 Minuten.",
+     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15minuten-widerspruchsloesung-organspende-rueckkehr-syrien-weihnachtsbaeume-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Kanada",
+   "lat": 56.1,
+   "lon": -106.3,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Fed stemmt sich mit Zinserhöhung gegen Forderungen Trumps",
+     "text": "Während der US-Präsident gegen die Zentralbank austeilt, zeigen ihm die Entscheider der Fed nur die kalte Schulter. Auch in Kanada fürchten die Währungshüter eine sich verfestigende Inflation.",
+     "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Trägt ChatGPT Mitschuld an einem Amoklauf in Kanada?",
+     "text": "Hat ChatGPT einer Amokläuferin geholfen, ihre Tat zu planen? Chatprotokolle, die durch einen Gerichtsprozess öffentlich wurden, legen das nahe. Und es ist nicht der erste Fall dieser Art.",
+     "url": "https://www.dw.com/de/trägt-chatgpt-mitschuld-an-einem-amoklauf-in-kanada/a-80182074?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -787,24 +784,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
-     "text": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Kinostart vor 25 Jahren: Hobbingen begeistert Touristen noch immer",
+   "url": "https://www.tagesschau.de/ausland/ozeanien/herr-der-ringe-neuseeland-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Albaniens schwieriger Kampf gegen die Mafia",
    "url": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
@@ -839,19 +826,14 @@
    "titel": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
    "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
-   "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44780,
+   "wert": 44030,
    "einheit": "€",
-   "pct": 2.42,
+   "pct": -1.69,
    "verlauf": [
     48911,
     41886,
@@ -860,20 +842,20 @@
     43616,
     43534,
     46304,
-    44755
+    43932
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1365.14,
+   "wert": 1346.95,
    "einheit": "€",
-   "pct": 4.82
+   "pct": 1.02
   },
   {
    "name": "Solana",
-   "wert": 55.87,
+   "wert": 54.94,
    "einheit": "€",
-   "pct": 2.13
+   "pct": -1.62
   },
   {
    "name": "EUR/CHF",
