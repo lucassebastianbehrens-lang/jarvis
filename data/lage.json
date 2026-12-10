@@ -1,12 +1,12 @@
 {
- "updated": 1796850717,
- "lagebild": "Der anhaltende Krieg in der Ukraine kostet laut NATO über 600 000 russische Soldaten und treibt die weltweiten Energie‑ und Rohstoffpreise in die Höhe. Der Brand einer Wasserstoff‑Pipeline im Hafen von Rotterdam hat den Kraftstofftransport behindert und lässt die Spritpreise in Deutschland weiter steigen. Die drohende US‑Regierungsstilllegung und angekündigte Chip‑Exportbeschränkungen belasten die globalen Börsen, was sich unmittelbar auf Lucas’ Aktienportfolio auswirkt.",
+ "updated": 1796885244,
+ "lagebild": "Weltweit bleibt der Krieg in der Ukraine zentral, wobei nach NATO‑Angaben über 600.000 russische Soldaten gefallen sind. In den USA wurde nach einer Leitzinserhöhung von Trump kritisiert, was die globalen Finanzmärkte verunsichert. Der Brand einer Wasserstoff‑Pipeline, der den Hafen von Rotterdam lahmlegte, gefährdet die Kraftstoffversorgung und treibt die Preise in Deutschland – und damit Lucas’ Lebenshaltungskosten sowie die Börse – nach oben.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 43,
+   "anzahl": 33,
    "heiss": 11,
    "meldungen": [
     {
@@ -28,21 +28,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Organspende: Bundestag stimmt für Widerspruchslösung",
-     "text": "Hunderte Schwerkranke warten auf ein neues Organ, doch davon gibt es nicht genug. Deshalb hat der Bundestag nun eine neue Regelung beschlossen: Künftig sind alle Bürger potenzielle Organspender - außer, sie haben zu Lebzeiten ausdrücklich w",
-     "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "tagesschau 20:00 Uhr",
      "text": "Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien ",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698610.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundeskanzler Merz stellt sich nach dem Siegmund-Beben im Bundestag",
-     "text": "Bundeskanzler Merz stellt sich nach dem Siegmund-Beben im Bundestag",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698594.html",
+     "titel": "Nach der Wahl in Sachsen-Anhalt wächst der Druck auf Merz",
+     "text": "Nach der Wahl in Sachsen-Anhalt wächst der Druck auf Merz",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1698666.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundestag stimmt bei Organspende für Widerspruchslösung",
+     "text": "Bundestag stimmt bei Organspende für Widerspruchslösung",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1698674.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,8 +51,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 17,
-   "heiss": 14,
+   "anzahl": 16,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
@@ -96,15 +96,9 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 16,
-   "heiss": 13,
+   "anzahl": 14,
+   "heiss": 12,
    "meldungen": [
-    {
-     "titel": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
-     "text": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches Unternehmen im Ranking auf. Von Jana Sinram.",
-     "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
      "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
@@ -134,6 +128,12 @@
      "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+     "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
+     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,9 +141,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 17,
+   "anzahl": 20,
    "heiss": 2,
    "meldungen": [
+    {
+     "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+     "text": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine Schimpftirade. Von Martin Ganslmeier.",
+     "url": "https://www.tagesschau.de/ausland/amerika/leitzinserhoehung-trump-us-notenbank-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
      "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
@@ -160,12 +166,6 @@
      "titel": "Arkansas: Tornado verwüstet US-Kleinstadt",
      "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
      "url": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Gemälde von TV-Maler Bob Ross versteigert",
-     "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
-     "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -186,8 +186,8 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 9,
-   "heiss": 6,
+   "anzahl": 8,
+   "heiss": 5,
    "meldungen": [
     {
      "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
@@ -214,15 +214,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
-     "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
-     "url": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Luftfahrt: Irankrieg zwingt Airlines zu Millionen Extra-Kilometern",
      "text": "Lufträume über Kriegsgebieten sind für zivile Flugzeuge tabu. Das gilt für die Ukraine ebenso wie für den Iran. Und allein der Krieg am Golf hat die Airlines zu Umwegen von 73 Millionen Kilometern gezwungen.",
      "url": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Führt die Inflation im Iran zu einer Ernährungskrise?",
+     "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
+     "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -276,9 +276,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 9,
+   "anzahl": 10,
    "heiss": 1,
    "meldungen": [
+    {
+     "titel": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
+     "text": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
      "text": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es",
@@ -308,12 +314,51 @@
      "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewi",
      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 6,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
+     "text": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-     "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+     "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+     "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Europas Konservative blockieren das Ethikgremium",
+     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
+     "text": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich nun auf einen Rechtsrahmen geeinigt. Damit soll Europa unabhängiger von US-Anbietern wie Visa oder PayPal werden.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Hardliner Marco Chiesa in Schweizer Regierung gewählt",
+     "text": "Die Schweiz bekommt einen neuen Bundesrat: Der nationalkonservative Politiker Marco Chiesa übernimmt Anfang 2027 einen Regierungsposten. Seine ablehnende Haltung gegenüber der EU könnte für Spannungen sorgen.",
+     "url": "https://www.dw.com/de/eu-hardliner-marco-chiesa-in-schweizer-regierung-gewählt/a-80177330?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -363,6 +408,45 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 5,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Frankreich: Folklore unter Verdacht",
+     "text": "In Frankreich ist eine folkloristische Event-Reihe unter Verdacht geraten. Der \"Canon Français\" tourt seit fünf Jahren durch das Land und füllt riesige Hallen. Doch die Macher stehen im Verdacht, rechtsnationale Ziele zu verfolgen. Von J. B",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Vom Geächteten zum Gesprächspartner - Frankreich und der RN",
+     "text": "Unternehmer treffen Marine Le Pen, in den Ministerien wächst die Offenheit für den RN. Ein Sieg bei der Präsidentenwahl im kommenden Jahr gilt als realistisch. Was ist vom einstigen Abwehrbündnis noch übrig?",
+     "url": "https://www.dw.com/de/vom-geächteten-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
+     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
+     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
+     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
+     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
@@ -397,78 +481,6 @@
      "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
      "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
      "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
-     "text": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-     "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Europas Konservative blockieren das Ethikgremium",
-     "text": "Es sollte eine Lehre aus dem Korruptionsskandal im EU-Parlament vor vier Jahren sein: ein unabhängiges Ethikgremium. Doch ausgerechnet aus dem Parlament gibt es Widerstand - von der konservativen EVP um CDU und CSU. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ethikgremium-evp-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Hardliner Marco Chiesa in Schweizer Regierung gewählt",
-     "text": "Die Schweiz bekommt einen neuen Bundesrat: Der nationalkonservative Politiker Marco Chiesa übernimmt Anfang 2027 einen Regierungsposten. Seine ablehnende Haltung gegenüber der EU könnte für Spannungen sorgen.",
-     "url": "https://www.dw.com/de/eu-hardliner-marco-chiesa-in-schweizer-regierung-gewählt/a-80177330?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
-     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
-     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-     "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Vom Tabu zum Gesprächspartner: Frankreich und der RN",
-     "text": "Unternehmer treffen Marine Le Pen, in den Ministerien wächst die Offenheit für den RN. Ein Sieg bei der Präsidentenwahl im kommenden Jahr gilt als realistisch. Was ist vom einstigen Abwehrbündnis noch übrig?",
-     "url": "https://www.dw.com/de/vom-tabu-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ist Tränengas für Frauen besonders gefährlich?",
-     "text": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas unterschätzt – und sollte es verboten werden?",
-     "url": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -565,9 +577,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zwei Jahre ohne Assad: Langsamer Wiederaufbau in Syrien",
-     "text": "Zwei Jahre ohne Assad: Langsamer Wiederaufbau in Syrien",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698604.html",
+     "titel": "Podcast 15 Minuten: Widerspruchsregelung bei Organspende, Rückkehr nach Syrien?",
+     "text": "Änderungen bei der Organspende - was ist die Widerspruchsregelung? Zwei Jahre nach dem Sturz von Assad in Syrien. Eure kreativen und alternativen Weihnachtsbäume. Die Themen in 15 Minuten.",
+     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15minuten-widerspruchsloesung-organspende-rueckkehr-syrien-weihnachtsbaeume-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -794,11 +806,6 @@
  ],
  "ohne_land": [
   {
-   "titel": "Weltgesundheitsorganisation: Malaria breitet sich immer stärker aus",
-   "url": "https://www.tagesschau.de/ausland/europa/who-weltmalariareport-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Albaniens schwieriger Kampf gegen die Mafia",
    "url": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
    "quelle": "tagesschau"
@@ -832,36 +839,41 @@
    "titel": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
    "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
+   "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46033,
+   "wert": 44780,
    "einheit": "€",
-   "pct": 5.39,
+   "pct": 2.42,
    "verlauf": [
-    54309,
     48911,
     41886,
     39751,
     42881,
     43616,
     43534,
-    46226
+    46304,
+    44755
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1384.87,
+   "wert": 1365.14,
    "einheit": "€",
-   "pct": 5.02
+   "pct": 4.82
   },
   {
    "name": "Solana",
-   "wert": 56.92,
+   "wert": 55.87,
    "einheit": "€",
-   "pct": 3.21
+   "pct": 2.13
   },
   {
    "name": "EUR/CHF",
