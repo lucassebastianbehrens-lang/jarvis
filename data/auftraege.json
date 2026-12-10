@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "fl-40859194",
+   "t": 1796882306,
+   "datum": "10.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/business-writing/Explain-Bulleted-Lists-for-Business",
+   "titel": "Erklärung zu Aufzählungslisten im Geschäftsalltag",
+   "original": "Explain Bulleted Lists for Business",
+   "auftrag": "I need a clear, easy-to-understand explanation of what bulleted lists are for office or business readers. The content should explain their purpose, how they help present information clearly, and how they can be used in professional writing. Please keep the language simple, accurate, and suitable for readers who may be unfamiliar with the concept.",
+   "punkte": 85,
+   "warum": "Ein klar begrenzter Erklärungstext lässt sich allein aus der Beschreibung erstellen und schnell auf Verständlichkeit prüfen.",
+   "preis_eur": 124,
+   "lieferzeit": "1 day",
+   "angebot": "Hi, I can prepare a clear, reader-friendly explanation of bulleted lists for office and business readers. It will cover what they are, why they’re useful, and how to use them in professional writing, with simple and accurate language. I’ll deliver a polished draft within 1 day for the fixed price of €124. Please review the content before using or publishing it so you can confirm it fits your audience and style.",
+   "ergebnis": "# What Are Bulleted Lists?\n\nA bulleted list is a way to present related items as separate lines, each marked with a symbol called a bullet. Bullets are usually dots, but other simple symbols may also be used. Unlike a numbered list, a bulleted list does not show a required order or ranking.\n\n## Why Use Bulleted Lists?\n\nBulleted lists help readers find and understand information quickly. They break up long paragraphs, draw attention to key points, and make several related details easier to scan. This is especially useful when readers need to review information quickly, such as in emails, reports, instructions, or presentations.\n\n## Using Bulleted Lists in Professional Writing\n\nUse a bulleted list when you want to present a group of related points without implying that they must be followed in a particular order. For example, an email describing items needed for a meeting might list:\n\n- The meeting agenda\n- The latest project update\n- A list of questions for discussion\n\nUse a numbered list when the order matters, such as for steps in a process. Keep list items concise and grammatically consistent. Introduce the list with a sentence or phrase that makes its purpose clear, and avoid adding bullets when a short sentence or paragraph would be easier to read.\n\nA well-organized bulleted list makes professional communication clearer and easier to navigate.",
+   "schritte": [
+    "Prüfe, ob 1 Tag für deine tatsächliche Lieferzeit passt.",
+    "Kontrolliere den Festpreis: exakt 124 EUR.",
+    "Lies den Entwurf auf Stil und mögliche Vorgaben des Kunden gegen; der Kunde soll ihn vor der Verwendung prüfen."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40858568",
    "t": 1796842992,
    "datum": "09.12.2026",
@@ -812,10 +837,10 @@
    "status": "neu"
   }
  ],
- "stand": "09.12.2026 20:03",
+ "stand": "10.12.2026 07:00",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 235,
+  "gefunden": 230,
   "gefiltert": 12,
   "neu": 1
  }
