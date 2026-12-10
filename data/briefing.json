@@ -1,46 +1,28 @@
 {
- "t": 1796842238,
- "datum": "Mittwoch, 09.12.2026",
- "fazit": "Die Bots haben 31 Aufträge erledigt, nur ein Fehler, und es gibt neue Aufträge und Tools, aber die Kontostände bleiben unverändert. Wichtig für heute: den neuen „How-to‑Blogartikel für Einsteiger“ schnell bearbeiten, damit die Auftragslage weiterläuft.",
+ "t": 1796935579,
+ "datum": "Donnerstag, 10.12.2026",
+ "fazit": "Deine Bots haben 21 Aufträge erledigt – nur ein Fehler – und laufen im Spielgeld‑Modus, ein neuer Auftrag wurde gefunden und vier Tools entdeckt. Wichtig: Kümmere dich zuerst um die Erklärung zu Aufzählungslisten im Geschäftsalltag.",
  "zeilen": [
-  "🤖 12 Bots haben 31 Aufträge erledigt, 1 mit Fehler.",
+  "🤖 12 Bots haben 21 Aufträge erledigt, 1 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 769,44 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „How-to-Blogartikel für Einsteiger“.",
-  "📚 3 neue Tools/Trends entdeckt – Top: kaomei/explainer-video.",
-  "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 11 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 763,07 € (-6,37 € in 24 h), 1 Trades – Spielgeld",
+  "🔭 1 neue Aufträge gefunden, z. B. „Erklärung zu Aufzählungslisten im Geschäftsalltag“.",
+  "📚 4 neue Tools/Trends entdeckt – Top: dictator-win.",
+  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
-  {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 4,
-   "fehler": 0
-  },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
    "ok": 2,
    "fehler": 1
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 3,
+   "fehler": 0
   },
   {
    "name": "Agentin Ada",
@@ -51,18 +33,24 @@
   {
    "name": "Automaton-Schwarm",
    "icon": "🧬",
-   "ok": 3,
-   "fehler": 0
-  },
-  {
-   "name": "Royale",
-   "icon": "🎰",
    "ok": 2,
    "fehler": 0
   },
   {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
    "ok": 2,
    "fehler": 0
   },
@@ -73,8 +61,20 @@
    "fehler": 0
   },
   {
+   "name": "Wächter Willi",
+   "icon": "🛡️",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
    "name": "Scout Sam",
    "icon": "🔭",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Royale",
+   "icon": "🎰",
    "ok": 1,
    "fehler": 0
   },
@@ -94,31 +94,50 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 769.44,
-   "diff": 0.0,
-   "trades": 0,
+   "wert": 763.07,
+   "diff": -6.37,
+   "trades": 1,
    "gewinner": 0,
-   "pnl": 0
+   "pnl": -6.37
   }
  },
  "neu": [
   {
-   "titel": "kaomei/explainer-video",
-   "nutzen": "Ermöglicht Lucas, TikTok‑Videos schnell und kostengünstig zu produzieren, was seine Online‑Geschäfte skalierbarer macht",
-   "url": "https://github.com/kaomei/explainer-video"
+   "titel": "dictator-win",
+   "nutzen": "Verschafft Jarvis lokale Autonomie zum automatisierten Testen von Online-Geschäften (Etsy-Uploads, Social-Posts) und Krypto-Bot-Monitoring ohne Cloud-Kosten.",
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
   },
   {
-   "titel": "Nano Banana 3",
-   "nutzen": "Ermöglicht Lucas hochqualitative Bildgenerierung ohne API‑Kosten für seine TikTok‑Videos und Etsy‑Vorlagen",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   "titel": "Antigravity-Chrome",
+   "nutzen": "Optimiert die Token-Kosten von Jarvis-Bots bei der Navigation durch Dashboards oder dem Scraping von Krypto-Marktdaten.",
+   "url": "https://github.com/AIFansX/Antigravity-Chrome"
   },
   {
-   "titel": "relay-hub",
-   "nutzen": "Lucas kann Inhalte automatisch über verschiedene Kanäle verbreiten, was Reichweite und Effizienz steigert",
-   "url": "https://github.com/mocasus/relay-hub"
+   "titel": "persona-loop",
+   "nutzen": "Verbessert die Authentizität der KI-gestützten Social-Media-Posts für Handwerker und steigert die Engagement-Rate auf den Kanälen.",
+   "url": "https://github.com/Eas00000n/persona-loop"
+  },
+  {
+   "titel": "Ideogram 4.6 Dev",
+   "nutzen": "Erschließt kostenfreie, lokale Erstellung von Etsy-Vorlagen und Social-Media-Grafiken, was die Margin pro Verkauf signifikant erhöht.",
+   "url": "https://github.com/mingzi206-gh/GemBridge"
   }
  ],
  "verlauf": [
+  {
+   "t": 1796842238,
+   "datum": "Mittwoch, 09.12.2026",
+   "fazit": "Die Bots haben 31 Aufträge erledigt, nur ein Fehler, und es gibt neue Aufträge und Tools, aber die Kontostände bleiben unverändert. Wichtig für heute: den neuen „How-to‑Blogartikel für Einsteiger“ schnell bearbeiten, damit die Auftragslage weiterläuft.",
+   "zeilen": [
+    "🤖 12 Bots haben 31 Aufträge erledigt, 1 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 769,44 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „How-to-Blogartikel für Einsteiger“.",
+    "📚 3 neue Tools/Trends entdeckt – Top: kaomei/explainer-video.",
+    "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 11 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1796747638,
    "datum": "Dienstag, 08.12.2026",
@@ -294,20 +313,6 @@
     "🔭 3 neue Aufträge gefunden, z. B. „Heartfelt Romantic Poem Offer“.",
     "🛡️ Wächter: 4 Problem(e) – Trader Toni: letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet",
     "🔧 Selbst repariert: Trader Toni, Meme-Makler Max, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1795535075,
-   "datum": "Dienstag, 24.11.2026",
-   "fazit": "14 Bots haben 84 Aufträge erledigt (davon 4 fehlerhaft), der Memecoin‑Bot hat 48,48 € Gewinn gemacht und 3 neue Aufträge – u. a. ein Liebesgedicht‑Entwurf – wurden gefunden. Wichtig ist heute, den gerade neu gestarteten Meme‑Makler Max im Blick zu behalten.",
-   "zeilen": [
-    "🤖 14 Bots haben 84 Aufträge erledigt, 4 mit Fehler.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 987,28 € (+48,48 € in 24 h), 10 Trades – Spielgeld",
-    "🔭 3 neue Aufträge gefunden, z. B. „Romantic Love Poem Draft“.",
-    "📚 11 neue Tools/Trends entdeckt – Top: INK-Q/agy-fast.",
-    "🛡️ Wächter: 1 Problem(e) – Meme-Makler Max: letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet",
-    "🔧 Selbst repariert: Meme-Makler Max."
    ]
   }
  ]
