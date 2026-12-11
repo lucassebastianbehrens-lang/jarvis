@@ -1,0 +1,105 @@
+{
+  "id": "sim-26-handwaesche-vs-waschmaschine",
+  "titel": [
+    "HANDWÄSCHE",
+    "WASCHMASCHINE"
+  ],
+  "frage": [
+    "20 T‑Shirts –",
+    "WER IST SCHNELLER?"
+  ],
+  "a": {
+    "name": "Handwäsche",
+    "figur": "geher",
+    "dauer_s": 6000.0,
+    "menge": 100.0,
+    "info": "≈100 min"
+  },
+  "b": {
+    "name": "Waschmaschine",
+    "figur": "auto",
+    "dauer_s": 7200.0,
+    "menge": 120.0,
+    "info": "≈120 min"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "min",
+    "zaehler": "Zeit",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Schnell",
+    "Mittel",
+    "Langsam"
+  ],
+  "ergebnis": "etwa {p} % schneller",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Handwäsche oder Maschine – wer ist schneller?"
+    },
+    {
+      "phase": "intro",
+      "t": "Die Maschine braucht ca. 2 h, Handwäsche etwa 100 Minuten."
+    },
+    {
+      "phase": "race",
+      "t": "Beim Handwaschen dauert jedes Shirt 5 Minuten – insgesamt 100 Minuten."
+    },
+    {
+      "phase": "race",
+      "t": "Der Waschgang bei 40 °C läuft 120 Minuten."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Handwäsche ist etwa 17 Prozent schneller."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Handwäsche oder Maschine – wer ist schneller?",
+    "Nur 20 % mehr Zeit in der Waschmaschine!",
+    "Mythos: Handwäsche dauert ewig – stimmt das?"
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Handwäsche vs Waschmaschine – wer reinigt 20 T‑Shirts schneller? 🕒💦 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wusstestdu",
+    "#handwäsche",
+    "#waschmaschine",
+    "#zeitvergleich"
+  ],
+  "quelle": "Verbraucherzentrale, Schätzungen 2022; Waschmaschinen‑Bedienungsanleitung, 2022",
+  "fakten": [
+    {
+      "satz": "Ein moderner Frontlader verbraucht im 40 °C‑Programm ca. 40 L Wasser pro Waschgang.",
+      "wert": "≈40 L",
+      "quelle": "Umweltbundesamt, 2023"
+    },
+    {
+      "satz": "Handwäsche von T‑Shirts in einem Becken benötigt etwa 2 L Wasser pro Shirt.",
+      "wert": "≈2 L/ Shirt → ≈40 L für 20 Shirts",
+      "quelle": "Verbraucherzentrale, 2022"
+    },
+    {
+      "satz": "Ein Waschgang bei 40 °C verbraucht rund 0,8 kWh Strom (hauptsächlich zum Erhitzen des Wassers).",
+      "wert": "≈0,8 kWh",
+      "quelle": "Hersteller‑Richtwerte (z. B. Bosch, 2021)"
+    },
+    {
+      "satz": "Die Gesamtdauer eines 40 °C‑Waschprogramms liegt bei ca. 2 h.",
+      "wert": "≈120 min",
+      "quelle": "Waschmaschinen‑Bedienungsanleitung, 2022"
+    },
+    {
+      "satz": "Handwäsche dauert pro Shirt etwa 5 min, also rund 100 min für 20 Shirts.",
+      "wert": "≈100 min",
+      "quelle": "Verbraucherzentrale, Schätzungen 2022"
+    }
+  ]
+}
