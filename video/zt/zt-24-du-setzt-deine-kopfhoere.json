@@ -1,0 +1,66 @@
+{
+ "id": "zt-24-du-setzt-deine-kopfhoere",
+ "series": "Stell dir vor",
+ "episode": 24,
+ "title": "Die Melodie",
+ "caption": "Stell dir vor, du nimmst die Kopfhörer ab und merkst, dass alle deine Gedanken summen. 🎶 Welcher Song lief bei dir zuletzt? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#gedanken",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du setzt deine Kopfhörer auf dem Heimweg ab und hörst, wie alle um dich herum summen, was du gerade gedacht hast.",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "keins",
+   "text": "Stell dir vor, du gehst nach Hause, nimmst die Kopfhörer ab und hörst plötzlich Musik.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Person",
+   "text": "Es ist genau der Ohrwurm, den du vor einer Sekunde noch im Kopf hattest.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 12,
+   "zahl_label": "Personen",
+   "pause": 1.0,
+   "text": "Du schaust dich um. Zwölf Leute auf dem Gehweg summen exakt dieselbe Melodie."
+  },
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 45,
+   "zahl_label": "Personen",
+   "pause": 1.5,
+   "text": "An der Ampel stimmen plötzlich alle mit ein. Die ganze Straße singt deinen Gedanken."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Du lächelst kurz, ziehst die Jacke aus und fragst dich, was wohl die anderen gerade denken.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt ehrlich: Welcher Song lief bei dir gerade als Letztes im Ohr?",
+   "pause": 0.0
+  }
+ ]
+}
