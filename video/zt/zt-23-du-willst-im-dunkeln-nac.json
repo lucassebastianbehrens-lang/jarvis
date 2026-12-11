@@ -1,0 +1,64 @@
+{
+ "id": "zt-23-du-willst-im-dunkeln-nac",
+ "series": "Stell dir vor",
+ "episode": 23,
+ "title": "Grünes Licht",
+ "caption": "Stell dir vor, du wachst nachts auf und deine Hand leuchtet plötzlich von allein. 🟢 Was würdest du als Erstes damit machen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#geheimnis",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du willst im Dunkeln nach deinem Lichtschalter greifen, aber deine Hand leuchtet im schummrigen Raum von alleine grün.",
+ "scenes": [
+  {
+   "bg": "nacht",
+   "pose": "schock",
+   "prop": "keins",
+   "text": "Stell dir vor, du wachst nachts auf und willst im Dunkeln nach dem Lichtschalter greifen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "nacht",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "leuchtende Hand",
+   "text": "Aber deine Hand leuchtet im schummrigen Zimmer von alleine in einem hellen Grün.",
+   "pause": 0.0
+  },
+  {
+   "bg": "nacht",
+   "pose": "denken",
+   "prop": "keins",
+   "zahl": 5,
+   "zahl_label": "Minuten starren",
+   "pause": 1.0,
+   "text": "Du erstarrst. Fünf Minuten lang bewegst du dich einfach gar nicht."
+  },
+  {
+   "bg": "nacht",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Dann hebst du sie höher und merkst: Es tut gar nicht weh. Es wärmt nur ein bisschen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Du liest plötzlich jedes Buch im Dunkeln, ohne überhaupt das Zimmerlicht anzumachen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Und jetzt du: Was wäre das Erste, das du mit einer leuchtenden Hand ausprobieren würdest?",
+   "pause": 0.0
+  }
+ ]
+}
