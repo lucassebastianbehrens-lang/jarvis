@@ -1,12 +1,12 @@
 {
- "updated": 1796947224,
- "lagebild": "Der Brand in einer Wasserstoff‑Pipeline hat den Hafen von Rotterdam lahmgelegt und damit ein zentrales Drehkreuz der europäischen Energieversorgung gestört. Gleichzeitig wurde die Entscheidung über den europäischen Haushalt auf Januar verschoben, was die Finanzmärkte unsicherer macht. Für Lucas in Deutschland bedeutet das höhere Risiko von Energieengpässen steigende Sprit‑ und Heizkosten sowie volatilere Börsenkurse.",
+ "updated": 1796968600,
+ "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste globale Thema, wobei laut NATO seit Kriegsbeginn rund 700 000 russische Soldaten gefallen sind. Ein Brand in einer Wasserstoff‑Pipeline hat den Rotterdamer Hafen lahmgelegt und damit die Energieversorgung in Europa beeinträchtigt, was die Spritpreise in Deutschland direkt nach oben treiben kann. Die EU‑Einigkeit, dass Militärtransporte im Krisenfall Vorfahrt haben, verschärft die geopolitische Lage und belastet zugleich die europäischen Börsen, was auch Lucas‘ Investment‑Entscheidungen betrifft.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 36,
+   "anzahl": 35,
    "heiss": 8,
    "meldungen": [
     {
@@ -48,57 +48,18 @@
    ]
   },
   {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 14,
-   "meldungen": [
-    {
-     "titel": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
-     "text": "Russlands Präsident Putin zeigt sich bei seiner Jahrespressekonferenz siegessicher: Die Einnahme des Donbass sei \"unausweichlich\". Doch sogar bei diesem streng kontrollierten Medienereignis fragten die Bürger mehrfach, wann der Krieg vorbei",
-     "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
-     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
-     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 14,
+   "anzahl": 17,
+   "heiss": 15,
    "meldungen": [
+    {
+     "titel": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+     "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Transportwege: Unternehmen in der Ukraine mussten sich mit ganz neuen Strategien an die Produktion unter Beschuss einstellen. Dazu zählt auch engere Kooperation untereinander. Von Florian Kel",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
      "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
@@ -128,6 +89,45 @@
      "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 18,
+   "heiss": 14,
+   "meldungen": [
+    {
+     "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+     "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
+     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+     "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU zahlt Ukraine weitere Hilfsgelder",
+     "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+     "quelle": "tagesschau"
     },
     {
      "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
@@ -141,7 +141,7 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 19,
+   "anzahl": 17,
    "heiss": 2,
    "meldungen": [
     {
@@ -186,12 +186,18 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 17,
+   "anzahl": 18,
    "heiss": 1,
    "meldungen": [
     {
+     "titel": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
+     "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
-     "text": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef und bisherige Oppositionsführer löst damit Benjamin Netanjahu als Ministerpräsident ab.",
+     "text": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef und bisherige Oppositionsführer löst damit Benjamin Netanjahu als Premierminister ab.",
      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
      "quelle": "tagesschau"
     },
@@ -217,12 +223,6 @@
      "titel": "Israel: Eisenkots wackeliges Regierungskonstrukt",
      "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Eisenkot meldet Regierungsbildung in Israel",
-     "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewi",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -321,7 +321,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
     {
@@ -355,10 +355,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
-     "text": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich nun auf einen Rechtsrahmen geeinigt. Damit soll Europa unabhängiger von US-Anbietern wie Visa oder PayPal werden.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
-     "quelle": "tagesschau"
+     "titel": "EU-Hardliner Marco Chiesa in Schweizer Regierung gewählt",
+     "text": "Die Schweiz bekommt einen neuen Bundesrat: Der nationalkonservative Politiker Marco Chiesa übernimmt Anfang 2027 einen Regierungsposten. Seine ablehnende Haltung gegenüber der EU könnte für Spannungen sorgen.",
+     "url": "https://www.dw.com/de/eu-hardliner-marco-chiesa-in-schweizer-regierung-gewählt/a-80177330?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -757,11 +757,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Entscheidung über europäischen Haushalt auf Januar verschoben",
-   "url": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Albaniens schwieriger Kampf gegen die Mafia",
    "url": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
    "quelle": "tagesschau"
@@ -790,54 +785,59 @@
    "titel": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
    "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
+   "url": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43585,
+   "wert": 43304,
    "einheit": "€",
-   "pct": -5.9,
+   "pct": -3.17,
    "verlauf": [
-    48911,
     41886,
     39751,
     42881,
     43616,
     43534,
     46304,
-    43074
+    43580,
+    43363
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1346.37,
+   "wert": 1342.25,
    "einheit": "€",
-   "pct": -2.92
+   "pct": -1.13
   },
   {
    "name": "Solana",
-   "wert": 53.85,
+   "wert": 53.43,
    "einheit": "€",
-   "pct": -5.99
+   "pct": -4.28
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9324,
    "einheit": "",
-   "pct": 0.23
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83418,
    "einheit": "",
-   "pct": 0.03
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0855,
    "einheit": "",
-   "pct": -0.23
+   "pct": 0.0
   }
  ],
  "fx": {
