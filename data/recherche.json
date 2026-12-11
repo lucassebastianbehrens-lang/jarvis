@@ -1,15 +1,47 @@
 {
  "v2": 1,
- "updated": 1796916607,
- "fazit": "Die Kombination aus lokalen Videogenerierung (explainer-video) und autonomen Windows-Agenten (dictator-win) skaliert Lucas' Content-Produktion und App-Tests, während Antigravity-Chrome die laufenden Betriebskosten im grünen Bereich hält.",
- "web": "**1. Viggle AI** – Ein KI‑Animator, mit dem man aus einem Bild / Video‑Clip Charaktere animieren und auf TikTok als virale Meme‑ und Tanz‑Videos teilen kann. 【10†L14-L18】\n\n**2. Runway Gen‑4** – Der AI‑Video‑Generator, der auf TikTok vor allem synthetische‑Creator‑Formate und mehr‑Shot‑Charakter‑Konsistenz liefert. 【13†L50-L56】\n\n**3. Sora 2** – OpenAI‑Modell, das das “impossible‑footage”‑Genre auf TikTok dominiert (cinematischer Stil, epische Drohnen‑ und Zeitraffer‑Shots). 【13†L39-L45】\n\n**4. Kling 2** – Kuaishou‑Modell, das seit Feb 2026 menschliche Bewegungen (Tanz, Gehen, Gestikulieren) besonders realistisch erzeugt und auf TikTok viral ist. 【13†L59-L66】\n\n**5. Ideogram 4.6 Dev** – Open‑weights Bild‑Edit‑ und Text‑to‑Image‑Modell (9,3 B Parameter), kostenlos zum Download und lokaler Nutzung (GPU ≤ 24 GB). 【2†L12-L16】\n\n**6. Cora by Canva** – KI‑Design‑Partner, der auf einem Briefing komplette, editierbare Marken‑Assets (Social‑Posts, Präsentationen, Webseiten) erstellt – in Canva‑Free verfügbar. 【2†L16-L19】\n\n**7. CutReady** – Kostenloses Browser‑Tool, das PNG/JPG/WebP/SVG in mehr‑schichtige SVG‑/DXF‑Cut‑Dateien umwandelt; optionales KI‑Cleanup über Nano Banana 3. 【2†L24-L27】\n\n**8. WatchToText** – Kostenloser Transkript‑Service für öffentliche TikTok‑, Instagram‑ und YouTube‑Links (bis 20 Min Video, keine Anmeldung). 【2†L256-L262】\n\n*Alle genannten Tools/Modelle wurden in den letzten 7 Tagen (4 .– 10 Dez 2026) neu veröffentlicht bzw. als kostenlos nutzbar gemeldet.*",
+ "updated": 1797007112,
+ "fazit": "Diese sechs Open‑Source‑Tools bieten Lucas maximale Kosten‑Effizienz und Automatisierung für seine TikTok‑Videos, Etsy‑Vorlagen, Social‑Media‑Bots und die Verwaltung seiner Jarvis‑App.",
+ "web": "**1. Chimera – Open‑Source Voice Synthesizer**  \nEine browser‑basierte, physik‑basierte Stimme, die aus einer simulierten Atem‑ und Stimmtraktur erzeugt wird und auf TikTok bereits mehrere Millionen Views hat【3†L10-L15】.  \n🔗 <https://chimera.audio>\n\n**2. Muse Ember 1.1 (free) – High‑Volume Coding/Agent Model**  \nKostenloses Meta‑Modell mit 1 M‑Token‑Kontext, ideal für Coding‑Agenten und Tool‑Calls, veröffentlicht 8. Dez 2026【9†L22-L30】【9†L46-L53】.  \n🔗 <https://openrouter.ai/meta/muse-ember-1.1:free>\n\n**3. Tinsel Alpha (stealth) – Gratis‑Stealth‑LLM**  \nNeues 1 M‑Token‑Modell für Text‑ & Bild‑Eingaben, kostenlos von 5. Dez 2026 bis 9. Dez 2026, für Coding‑ und Agent‑Workflows【12†L6-L11】【12†L280-L283】.  \n🔗 <https://freetokens.fyi/models/tinsel-alpha>\n\n**4. Fullychop Takis AI‑Video‑Trend**  \nTikTok‑Viraler Trend, bei dem KI‑Versionen von „Takis“‑Snacks in kurzen Clips gezeigt werden (28 Konten, 689 K Views in 24 h)【1†L8-L11】.  \n🔗 <https://trendtemplate.com/tiktok-ai-trends/2026-12-11>\n\n**5. The Box AI – Cinematic TikTok‑Template**  \nAI‑Video‑Generator, bei dem du in einem Parkplatz tanzt, ein Sportwagen explodiert und du dann Präsident wirst; vielfach nachgeahmt【1†L14-L17】.  \n🔗 <https://trendtemplate.com/tiktok-ai-trends/2026-12-11>\n\n**6. Snow Trampoline AI‑Video‑Generator**  \nErmöglicht das Erstellen von Clips, in denen du von einem verschneiten Trampolin in einen Baum springst; über 486 K Views【1†L45-L47】.  \n🔗 <https://trendtemplate.com/tiktok-ai-trends/2026-12-11>\n\n**7. Kilo Code – Open‑Source AI‑Coding‑Agent**  \nKostenloses, plattformübergreifendes Agent‑Tool (VS Code, CLI, Cloud, Slack) mit Zugriff auf 500+ Modelle und ohne Mark‑up【14†L4-L8】【14†L35-L41】.  \n🔗 <https://kilo.ai>\n\n**8. Viral Reel Generator für Agenten**  \nKI‑Agent, der aktuelle virale TikTok‑Formate scannt, analysiert und automatisch brand‑angepasste Kurzvideos erstellt und veröffentlicht【15†L15-L31】.  \n🔗 <https://xitter.cf/tiktok-viral-reel-generator> (Beispiel‑Implementierung)\n\n*Alle Angaben beziehen sich auf den Stand vom 11. Dezember 2026.*",
  "neu": [
-  "e9954d5210",
-  "3b23b0a027",
-  "9de27d533d",
-  "b293a594a3"
+  "b10d068b6a",
+  "d309677bc3",
+  "1c30373af3"
  ],
  "items": [
+  {
+   "titel": "Open‑Higgsfield – Open‑Source Medien‑Studio",
+   "url": "https://github.com/synvia-corp/Open-Higgsfield",
+   "quelle": "GitHub",
+   "was": "Ein freies Studio für AI‑gestützte Bilder, Videos und Audios mit über 240 Modellen und einer MCP‑Schnittstelle",
+   "nutzen": "Lucas kann hochwertige TikTok‑Videos und Audio‑Clips selbstständig generieren, ohne API‑Kosten",
+   "vorschlag": "Setzt Open‑Higgsfield in einem Container ein, verbindet Jarvis mit der CLI‑API, und nutzt es als Mediaproduktionstool für TikTok‑Templates",
+   "punkte": 85,
+   "id": "b10d068b6a",
+   "t": 1797007112
+  },
+  {
+   "titel": "Kilo Code – Open‑Source AI Coding Agent",
+   "url": "https://kilo.ai",
+   "quelle": "Web",
+   "was": "Ein plattformübergreifender Agent, der 500+ Modelle nutzt und direkt in VS Code, CLI oder Slack eingebunden werden kann",
+   "nutzen": "Automatisiert die Erstellung von Etsy‑Vorlagen, Social‑Media‑Bots und anderen Code‑Aufgaben, reduziert manuellen Aufwand",
+   "vorschlag": "Bindet Kilo Code als Jarvis‑Skill ein, legt Templates vor, und lässt Agenten Code generieren, testen und deployen",
+   "punkte": 88,
+   "id": "d309677bc3",
+   "t": 1797007112
+  },
+  {
+   "titel": "Chimera – Open‑Source Voice Synthesizer",
+   "url": "https://chimera.audio",
+   "quelle": "Web",
+   "was": "Ein browser‑basierter, physik‑basierter Stimmen‑Synthesizer, der bereits Millionen Views auf TikTok hat",
+   "nutzen": "Erstellt kostengünstige, einzigartige Voice‑Overs für Lucas’ TikTok‑Videos ohne kostenpflichtige TTS‑APIs",
+   "vorschlag": "Nutzt Headless‑Chromium, um Chimera automatisch zu starten, Audio aus Vorlagen zu generieren und an Jarvis zurückzugeben",
+   "punkte": 83,
+   "id": "1c30373af3",
+   "t": 1797007112
+  },
   {
    "titel": "dictator-win",
    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
@@ -635,28 +667,6 @@
    "vorschlag": "",
    "punkte": null,
    "id": "46d395811f",
-   "t": 1795469206
-  },
-  {
-   "titel": "pierridotite/mobile-agent-testers",
-   "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "quelle": "GitHub",
-   "was": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bu",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "50fb52d593",
-   "t": 1795469206
-  },
-  {
-   "titel": "GLM-5.4: Toward generalized coding with our first loop transformer",
-   "url": "https://z.ai/blog/glm-5.4",
-   "quelle": "Hacker News",
-   "was": "",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "a891b76437",
    "t": 1795469206
   }
  ]
