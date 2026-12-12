@@ -1,0 +1,109 @@
+{
+  "id": "sim-27-induktionskochfeld-vs-gasherd",
+  "titel": [
+    "INDUKTION",
+    "GASHERD"
+  ],
+  "frage": [
+    "Ein Liter Suppe kochen –",
+    "WAS BRAUCHT WENIGER ENERGIE?"
+  ],
+  "a": {
+    "name": "INDUKTION",
+    "figur": "auto",
+    "dauer_s": 15.0,
+    "menge": 0.11,
+    "info": "85 Prozent Wirkungsgrad"
+  },
+  "b": {
+    "name": "GASHERD",
+    "figur": "auto",
+    "dauer_s": 23.0,
+    "menge": 0.2,
+    "info": "45 Prozent Wirkungsgrad"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energie",
+    "besser": "weniger"
+  },
+  "skala": [
+    "20 Grad",
+    "60 Grad",
+    "100 Grad"
+  ],
+  "ergebnis": "etwa 45 Prozent weniger Energie",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Wusstest du, dass Induktion fast doppelt so effizient kocht wie Gas?"
+    },
+    {
+      "phase": "intro",
+      "t": "Die benötigte Grundenergie zum Erhitzen von zwanzig auf einhundert Grad liegt bei etwa null komma null neun Kilowattstunden."
+    },
+    {
+      "phase": "race",
+      "t": "Dank einem Wirkungsgrad von etwa fünfundachtzig Prozent braucht das Induktionskochfeld nur etwa null komma elf Kilowattstunden."
+    },
+    {
+      "phase": "race",
+      "t": "Der Gasherd mit offener Flamme hat durch Abwärme nur einen Wirkungsgrad von etwa fünfundvierzig Prozent."
+    },
+    {
+      "phase": "race",
+      "t": "Somit verbraucht der Gasherd etwa null komma zwanzig Kilowattstunden Energie für dieselbe Suppe."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Induktion verbraucht etwa fünfundvierzig Prozent weniger Energie als der Gasherd."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welche Herdart braucht weniger Energie für einen Liter Suppe?",
+    "Wusstest du, dass Induktion fast doppelt so effizient kocht wie Gas?",
+    "Der Gasherd ist beim Kochen viel sparsamer als Induktion."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Induktion gegen Gasherd: Welches Gerät verbraucht weniger Energie für einen Liter Suppe? 🍲 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#kochen",
+    "#haushalt",
+    "#energie",
+    "#wusstestdu"
+  ],
+  "quelle": "Physik (spezifische Wärmekapazität), Herstellerangaben und Umweltbundesamt",
+  "fakten": [
+    {
+      "satz": "Energie zum Erhitzen von 1 l Wasser von 20 °C auf 100 °C",
+      "wert": "≈0,33 MJ (≈0,09 kWh)",
+      "quelle": "Physik (cₚ≈4,18 kJ kg⁻¹K⁻¹)"
+    },
+    {
+      "satz": "Wirkungsgrad eines modernen Induktionskochfeldes",
+      "wert": "≈85 % (Typ 80‑90 %)",
+      "quelle": "Herstellerangaben, z. B. Bosch, Siemens"
+    },
+    {
+      "satz": "Wirkungsgrad eines modernen Gasherds (offene Flamme)",
+      "wert": "≈45 % (Typ 40‑50 %)",
+      "quelle": "Umweltbundesamt, Energieeffizienz von Kochgeräten"
+    },
+    {
+      "satz": "CO₂‑Emissionsfaktor des deutschen Strommixes 2023",
+      "wert": "≈400 g CO₂/kWh",
+      "quelle": "Umweltbundesamt, Emissionsfaktoren 2023"
+    },
+    {
+      "satz": "CO₂‑Emissionsfaktor für Erdgas (Verbrennung) im Haushalt",
+      "wert": "≈200 g CO₂/kWh",
+      "quelle": "Umweltbundesamt, Emissionsfaktoren 2023"
+    }
+  ]
+}

@@ -45,5 +45,5 @@
 - [x] Solarofen vs Grill – 1 Pizza, Strom‑ & Gasverbrauch (sim-24-solarofen-vs-grill)
 - [x] Bleistift vs Kugelschreiber – 1000 Schreibungen, Kosten (sim-25-bleistift-vs-kugelschreiber)
 - [x] Handwäsche vs Waschmaschine – 20 T‑Shirts, Wasser & Zeit (sim-26-handwaesche-vs-waschmaschine)
-- [ ] Induktionskochfeld vs Gasherd – 1 l Suppe, Kochzeit & Energie
+- [x] Induktionskochfeld vs Gasherd – 1 l Suppe, Kochzeit & Energie (sim-27-induktionskochfeld-vs-gasherd)
 - [ ] Laptop‑Normalmodus vs Stromsparmodus – 8 h Nutzung, Stromverbrauch
