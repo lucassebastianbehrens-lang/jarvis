@@ -1,13 +1,13 @@
 {
- "updated": 1797032375,
- "lagebild": "Der Ukraine‑Krieg mit über 600 000 gefallenen russischen Soldaten bleibt das wichtigste globale Thema.  \nIn Deutschland sinkt die Zigaretten‑Freimenge aus dem EU‑Ausland deutlich, wodurch die Zigarettenpreise für Verbraucher steigen.  \nDer Brand einer Wasserstoff‑Pipeline hat den Hafen von Rotterdam lahmgelegt und wirkt sich auf die Kraftstoffversorgung aus.",
+ "updated": 1797061122,
+ "lagebild": "Der Krieg in der Ukraine bleibt mit tausenden Toten und schweren Angriffen, wie dem Busanschlag in Kiew und dem Treffer auf die Südbrücke, das wichtigste globale Geschehen. Gleichzeitig hat der US‑Kongress ein Haushaltsgesetz verabschiedet und damit einen Shutdown verhindert, was die weltweiten Finanzmärkte stabilisiert. Für Lucas bedeutet die stark gesunkene EU‑Freimenge für Zigaretten aus dem EU‑Ausland höhere Preise an den deutschen Kassen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 27,
-   "heiss": 21,
+   "anzahl": 24,
+   "heiss": 19,
    "meldungen": [
     {
      "titel": "Russische Teams werden von Sportwettbewerben in EU verbannt",
@@ -51,8 +51,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 21,
-   "heiss": 18,
+   "anzahl": 19,
+   "heiss": 17,
    "meldungen": [
     {
      "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
@@ -97,7 +97,7 @@
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 35,
-   "heiss": 9,
+   "heiss": 8,
    "meldungen": [
     {
      "titel": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
@@ -141,9 +141,27 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 19,
-   "heiss": 6,
+   "anzahl": 22,
+   "heiss": 8,
    "meldungen": [
+    {
+     "titel": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+     "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+     "text": "In letzter Sekunde ein Haushaltsgesetz verabschiedet: Der von Republikanern geführte US-Senat hat einen drohenden Stillstand der Regierungsgeschäfte verhindert. Von Präsident Trump gibt es schon eine Reaktion.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
+     "text": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
+     "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
      "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
@@ -160,24 +178,6 @@
      "titel": "Arkansas: Tornado verwüstet US-Kleinstadt",
      "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
      "url": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung",
-     "text": "Ein Mittel aus den USA soll verhindern, dass sich HI-Viren vermehren können. Die Nachfrage nach Lenacapavir ist auch in Kenia groß, und es wird dauern, bis Millionen Menschen versorgt werden können. Von K. Bensch.",
-     "url": "https://www.tagesschau.de/ausland/afrika/kenia-hiv-medikament-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
-     "text": "Im Zollstreit zwischen den USA und China gilt derzeit noch eine Pause, doch die Frist dafür endet im Januar. US-Präsident Trump hat nun eine Verlängerung in Aussicht gestellt. Beim G20-Gipfel will er mit Präsident Xi über das Thema beraten.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Marktbericht: Ist der KI-Boom zu Ende?",
-     "text": "Zinssorgen sowie Ängste um den Fortgang des KI-Booms in den USA schwappen derzeit geballt über den Atlantik. Dem konnte sich der DAX nicht entziehen. Er beendet die Woche mit Verlusten.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -228,10 +228,55 @@
    ]
   },
   {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 16,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+     "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
+     "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
+     "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
+     "text": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef löst damit Benjamin Netanjahu als Premierminister ab.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
+     "text": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 8,
+   "anzahl": 7,
    "heiss": 4,
    "meldungen": [
     {
@@ -268,51 +313,6 @@
      "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
      "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 15,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
-     "text": "Gadi Eisenkot hat Benjamin Netanjahu in Israel als Premierminister abgelöst. Der Ex-Generalstabschef verspricht Versöhnung, aber keinen kompletten Kurswechsel. Worauf können sich die Menschen einstellen? Von J. Segador.",
-     "url": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
-     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
-     "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
-     "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
-     "text": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef löst damit Benjamin Netanjahu als Premierminister ab.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
-     "text": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -645,21 +645,6 @@
    ]
   },
   {
-   "land": "Japan",
-   "lat": 36.2,
-   "lon": 138.3,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
-     "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Nordkorea",
    "lat": 40.3,
    "lon": 127.5,
@@ -744,6 +729,21 @@
    ]
   },
   {
+   "land": "Niederlande",
+   "lat": 52.1,
+   "lon": 5.3,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze",
+     "text": "Die Niederlande planen zwei neue Atomkraftwerke im Süden des Landes. Der Ministerrat entschied sich für einen Standort unweit der Grenze zu Belgien. Eemshaven ist damit zumindest vorerst nicht mehr als AKW-Standort im Rennen.",
+     "url": "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -786,11 +786,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
-   "url": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Offenbar Attentatsversuch auf Kolumbiens Präsident",
    "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
    "quelle": "tagesschau"
@@ -814,54 +809,59 @@
    "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
    "url": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43450,
+   "wert": 44057,
    "einheit": "€",
-   "pct": -0.65,
+   "pct": 1.94,
    "verlauf": [
-    41886,
     39751,
     42881,
     43616,
     43534,
     46304,
     43580,
-    43551
+    43528,
+    44070
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1340.06,
+   "wert": 1353.92,
    "einheit": "€",
-   "pct": -0.54
+   "pct": 1.27
   },
   {
    "name": "Solana",
-   "wert": 53.04,
+   "wert": 53.66,
    "einheit": "€",
-   "pct": -1.61
+   "pct": 1.19
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9297,
    "einheit": "",
-   "pct": -0.29
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83505,
    "einheit": "",
-   "pct": 0.1
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.082,
    "einheit": "",
-   "pct": -0.32
+   "pct": 0.0
   }
  ],
  "fx": {
