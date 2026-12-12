@@ -26,3 +26,11 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du schaust auf den Regen draußen und merkst, dass jeder Tropfen genau im Takt deiner Lieblingsmusik auf die Fensterscheibe fällt. (zt-22-du-schaust-auf-den-regen)
 - [x] Du willst im Dunkeln nach deinem Lichtschalter greifen, aber deine Hand leuchtet im schummrigen Raum von alleine grün. (zt-23-du-willst-im-dunkeln-nac)
 - [x] Du setzt deine Kopfhörer auf dem Heimweg ab und hörst, wie alle um dich herum summen, was du gerade gedacht hast. (zt-24-du-setzt-deine-kopfhoere)
+- [x] Du öffnest deinen Briefkasten und findest einen handgeschriebenen Zettel, der dir sagt, dass du heute unerwartet ein Kompliment von einer fremden Person bekommst (zt-25-du-oeffnest-deinen-brief)
+- [ ] Du stehst in der Küche und bemerkst, dass die Menge an Kaffee, die du gerade einschenkst, exakt der Anzahl der Nachrichten entspricht, die dir heute ein Lächeln schenken werden
+- [ ] Du gehst zur Bushaltestelle und die Anzeigetafel blinkt plötzlich mit der Botschaft, dass du gleich einen kurzen, aber perfekten Moment der Stille erleben wirst
+- [ ] Du siehst beim Blick auf deine Smartwatch, dass die Schrittzahl heute genau dem Betrag entspricht, den du dir später in Gedanken als kleine Belohnung gönnst
+- [ ] Du sitzt im Park und ein vorbeifliegender Vogel lässt einen winzigen, goldenen Stein fallen, der dir sofort ein spontanes Glücksgefühl gibt
+- [ ] Du öffnest den Kühlschrank und merkst, dass genau die Menge an Snacks, die du heute brauchst, bereits bereitsteht, ohne dass du nachschauen musst
+- [ ] Du gehst ins Büro und das erste Klingeln deiner Telefonleitung meldet, dass du gleich ein unerwartetes Lob von deinem Chef erhalten wirst
+- [ ] Du legst deine Kopfhörer auf den Tisch und plötzlich summen alle um dich herum leise im Rhythmus deiner Lieblingsmelodie, sodass du dich sofort motivierter fühlst

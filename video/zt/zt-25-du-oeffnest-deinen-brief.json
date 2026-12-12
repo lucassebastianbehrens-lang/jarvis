@@ -1,0 +1,73 @@
+{
+ "id": "zt-25-du-oeffnest-deinen-brief",
+ "series": "Stell dir vor",
+ "episode": 25,
+ "title": "Der Zettel",
+ "caption": "Stell dir vor, ein anonymer Zettel kündigt dir ein Kompliment an … und dann passiert es wirklich. ✉️ Welches Kompliment von Fremden hast du nie vergessen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kompliment",
+  "#alltag",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du öffnest deinen Briefkasten und findest einen handgeschriebenen Zettel, der dir sagt, dass du heute unerwartet ein Kompliment von einer fremden Person bekommst",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "brief",
+   "text": "Stell dir vor, auf einem Zettel in deinem Briefkasten steht ein einziger Satz: Heute macht dir ein Fremder ein echtes Kompliment.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "brief",
+   "text": "Kein Absender, nur blaue Tinte. Du steckst ihn ein und gehst nach draußen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "neutral",
+   "prop": "keins",
+   "zahl": 18,
+   "zahl_label": "Fremde",
+   "text": "Auf der Straße musterst du plötzlich jeden. Du zählst die Gesichter heimlich mit.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "zahl": 142,
+   "zahl_label": "Fremde",
+   "text": "Der Vormittag vergeht. Alle hetzen stumm an dir vorbei. Du glaubst fast, jemand hat sich einen Scherz erlaubt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 350,
+   "zahl_label": "Fremde",
+   "pause": 1.0,
+   "text": "Doch an einer Ampel tippt dir jemand auf die Schulter und sagt: Hey, du hast eine unfassbar tolle Ausstrahlung."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Die Person lächelt und geht weiter. Und du merkst, wie du plötzlich ein paar Zentimeter größer gehst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Welches Kompliment von einer völlig fremden Person hast du bis heute nie vergessen?",
+   "pause": 0.0
+  }
+ ]
+}
