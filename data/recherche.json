@@ -1,14 +1,35 @@
 {
  "v2": 1,
- "updated": 1797007112,
- "fazit": "Diese sechs Open‑Source‑Tools bieten Lucas maximale Kosten‑Effizienz und Automatisierung für seine TikTok‑Videos, Etsy‑Vorlagen, Social‑Media‑Bots und die Verwaltung seiner Jarvis‑App.",
- "web": "**1. Chimera – Open‑Source Voice Synthesizer**  \nEine browser‑basierte, physik‑basierte Stimme, die aus einer simulierten Atem‑ und Stimmtraktur erzeugt wird und auf TikTok bereits mehrere Millionen Views hat【3†L10-L15】.  \n🔗 <https://chimera.audio>\n\n**2. Muse Ember 1.1 (free) – High‑Volume Coding/Agent Model**  \nKostenloses Meta‑Modell mit 1 M‑Token‑Kontext, ideal für Coding‑Agenten und Tool‑Calls, veröffentlicht 8. Dez 2026【9†L22-L30】【9†L46-L53】.  \n🔗 <https://openrouter.ai/meta/muse-ember-1.1:free>\n\n**3. Tinsel Alpha (stealth) – Gratis‑Stealth‑LLM**  \nNeues 1 M‑Token‑Modell für Text‑ & Bild‑Eingaben, kostenlos von 5. Dez 2026 bis 9. Dez 2026, für Coding‑ und Agent‑Workflows【12†L6-L11】【12†L280-L283】.  \n🔗 <https://freetokens.fyi/models/tinsel-alpha>\n\n**4. Fullychop Takis AI‑Video‑Trend**  \nTikTok‑Viraler Trend, bei dem KI‑Versionen von „Takis“‑Snacks in kurzen Clips gezeigt werden (28 Konten, 689 K Views in 24 h)【1†L8-L11】.  \n🔗 <https://trendtemplate.com/tiktok-ai-trends/2026-12-11>\n\n**5. The Box AI – Cinematic TikTok‑Template**  \nAI‑Video‑Generator, bei dem du in einem Parkplatz tanzt, ein Sportwagen explodiert und du dann Präsident wirst; vielfach nachgeahmt【1†L14-L17】.  \n🔗 <https://trendtemplate.com/tiktok-ai-trends/2026-12-11>\n\n**6. Snow Trampoline AI‑Video‑Generator**  \nErmöglicht das Erstellen von Clips, in denen du von einem verschneiten Trampolin in einen Baum springst; über 486 K Views【1†L45-L47】.  \n🔗 <https://trendtemplate.com/tiktok-ai-trends/2026-12-11>\n\n**7. Kilo Code – Open‑Source AI‑Coding‑Agent**  \nKostenloses, plattformübergreifendes Agent‑Tool (VS Code, CLI, Cloud, Slack) mit Zugriff auf 500+ Modelle und ohne Mark‑up【14†L4-L8】【14†L35-L41】.  \n🔗 <https://kilo.ai>\n\n**8. Viral Reel Generator für Agenten**  \nKI‑Agent, der aktuelle virale TikTok‑Formate scannt, analysiert und automatisch brand‑angepasste Kurzvideos erstellt und veröffentlicht【15†L15-L31】.  \n🔗 <https://xitter.cf/tiktok-viral-reel-generator> (Beispiel‑Implementierung)\n\n*Alle Angaben beziehen sich auf den Stand vom 11. Dezember 2026.*",
+ "updated": 1797090147,
+ "fazit": "",
+ "web": "**1. Viggle** – KI‑Video‑Tool, das aus einem Bild und Text‑Prompt animierte TikTok‑Clips (Mix/Move) erzeugt und damit virale Tanz‑ und Meme‑Videos ermöglicht【1†L33-L41】.  \n**2. Luma Dream Machine** – Modell, das mit bis zu 30 Clips / Monat kostenlos realistische Zeit‑Reise‑Meme‑Videos erzeugt (z. B. “distracted boyfriend”)【5†L31-L33】【5†L60-L63】.  \n**3. Outshot MCP‑Server** – Open‑Standard‑Server, über den KI‑Agenten (Claude Code, Codex usw.) eigenständig TikTok‑, Instagram‑ und Shorts‑Videos erstellen und posten können【3†L4-L9】【3†L30-L38】.  \n**4. Google Whisk** – Experimentelles Bild‑zu‑Bild‑Tool (auf Imagen 3), das drei Bild‑Prompts (Subjekt, Szene, Stil) nutzt, um sofortige AI‑Visuals zu erzeugen; komplett kostenlos in den USA【8†L17-L22】【8†L79-L83】.  \n**5. xAI Grok‑2** – Das neueste, frei verfügbare Sprach‑Modell von Elon Musks xAI, das auf X (ehem. Twitter) ohne Kosten genutzt werden kann【7†L14-L16】【7†L44-L45】.  \n**6. Runway Free‑Plan** – Kostenlose Einstiegsebene mit 125 Credits, 5 GB Speicher und Zugang zu einer Auswahl an Bild‑/Video‑Modellen (inkl. Wasserzeichen)【12†L8-L11】【12†L19-L22】.  \n**7. Pika 1.5** – KI‑Video‑Generator mit „Pikaffects“ (Explodieren, Squish, Cake‑ify usw.), die Bild‑Objekte physikalisch verformen und damit virale TikTok‑Clips ermöglichen【14†L24-L33】.  \n**8. ElevenLabs Voice Isolator** – Kostenloses Tool (10 k Credits/Monat), das mithilfe von KI Hintergrundgeräusche aus Audio‑Aufnahmen entfernt und kristallklare Sprache liefert【17†L4-L9】【17†L108-L113】\n\n*Alle Angaben stammen aus Quellen, die in den letzten Tagen veröffentlicht wurden (Stand 12. Dezember 2026).*",
  "neu": [
-  "b10d068b6a",
-  "d309677bc3",
-  "1c30373af3"
+  "992ec3fb32",
+  "88ff2d10ac"
  ],
  "items": [
+  {
+   "titel": "machinas-ugc-studio",
+   "url": "https://github.com/machina-exm/machinas-ugc-studio",
+   "quelle": "GitHub",
+   "was": "Open‑source Studio zur lokalen AI‑Erstellung von UGC mit vier Agenten (Teardown, Scriptwriter, Montage etc.)",
+   "nutzen": "Ermöglicht Lucas, TikTok‑Videos und Etsy‑Vorlagen ohne teure APIs zu generieren",
+   "vorschlag": "Integriere das Studio als GitHub Action in Jarvis, um automatisierte Video‑ und Vorlage‑Workflows auszuführen",
+   "punkte": 90,
+   "id": "992ec3fb32",
+   "t": 1797090147
+  },
+  {
+   "titel": "muse-xkit",
+   "url": "https://github.com/Jonnyhlkw/muse-xkit",
+   "quelle": "GitHub",
+   "was": "Tool zum Lesen und Analysieren von X‑Posts ohne API‑Key",
+   "nutzen": "Lucas kann Trends, Hashtags und Wettbewerber in Echtzeit erfassen, um Inhalte zu optimieren",
+   "vorschlag": "Nutze Muse‑XKit in einem Jarvis‑Bot, der täglich Trend‑Reports generiert und Inhalte anpasst",
+   "punkte": 85,
+   "id": "88ff2d10ac",
+   "t": 1797090147
+  },
   {
    "titel": "Open‑Higgsfield – Open‑Source Medien‑Studio",
    "url": "https://github.com/synvia-corp/Open-Higgsfield",
@@ -645,28 +666,6 @@
    "vorschlag": "",
    "punkte": null,
    "id": "ac980b887d",
-   "t": 1795469206
-  },
-  {
-   "titel": "bookwjitchieni1986/blender-ai-mcp-addon",
-   "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-   "quelle": "GitHub",
-   "was": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "99096aaa72",
-   "t": 1795469206
-  },
-  {
-   "titel": "sybil-solutions/inference-optimisation-skill",
-   "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-   "quelle": "GitHub",
-   "was": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "46d395811f",
    "t": 1795469206
   }
  ]
