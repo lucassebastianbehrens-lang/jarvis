@@ -1,0 +1,57 @@
+{
+ "id": "zt-26-du-stehst-in-der-kueche",
+ "series": "Stell dir vor",
+ "episode": 26,
+ "title": "Kaffee und Nachrichten",
+ "caption": "Stell dir vor, dein Kaffee zählt die Nachrichten, die dich zum Lächeln bringen. Was wäre deine liebste Nachricht? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#kaffee",
+  "#nachrichten",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du stehst in der Küche und bemerkst, dass die Menge an Kaffee, die du gerade einschenkst, exakt der Anzahl der Nachrichten entspricht, die dir heute ein Lächeln schenken werden",
+ "scenes": [
+  {
+   "bg": "kueche",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 24,
+   "zahl_label": "Nachrichten",
+   "text": "Stell dir vor, du schüttest gerade Kaffee und die Menge entspricht 24 Nachrichten, die dir heute ein Lächeln schenken.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Kann dir das auch passieren? Stell dir vor, jede Tasse bringt ein kleines Lächeln von jemandem.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 36,
+   "zahl_label": "Nachrichten",
+   "pause": 0.9,
+   "text": "Jetzt siehst du, wie die Zahl auf 36 steigt, und du merkst, wie das warme Aroma mit jedem neuen Gruß aufblüht."
+  },
+  {
+   "bg": "kueche",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Wie sieht dein Leben dann aus, wenn du plötzlich 36 nette Zeilen bekommst?",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Erzähl uns, welche Nachricht dich heute am meisten zum Lächeln bringt und warum sie dir gut tut. 👇",
+   "pause": 0.0
+  }
+ ]
+}

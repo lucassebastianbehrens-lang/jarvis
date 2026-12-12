@@ -27,7 +27,7 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du willst im Dunkeln nach deinem Lichtschalter greifen, aber deine Hand leuchtet im schummrigen Raum von alleine grün. (zt-23-du-willst-im-dunkeln-nac)
 - [x] Du setzt deine Kopfhörer auf dem Heimweg ab und hörst, wie alle um dich herum summen, was du gerade gedacht hast. (zt-24-du-setzt-deine-kopfhoere)
 - [x] Du öffnest deinen Briefkasten und findest einen handgeschriebenen Zettel, der dir sagt, dass du heute unerwartet ein Kompliment von einer fremden Person bekommst (zt-25-du-oeffnest-deinen-brief)
-- [ ] Du stehst in der Küche und bemerkst, dass die Menge an Kaffee, die du gerade einschenkst, exakt der Anzahl der Nachrichten entspricht, die dir heute ein Lächeln schenken werden
+- [x] Du stehst in der Küche und bemerkst, dass die Menge an Kaffee, die du gerade einschenkst, exakt der Anzahl der Nachrichten entspricht, die dir heute ein Lächeln schenken werden (zt-26-du-stehst-in-der-kueche)
 - [ ] Du gehst zur Bushaltestelle und die Anzeigetafel blinkt plötzlich mit der Botschaft, dass du gleich einen kurzen, aber perfekten Moment der Stille erleben wirst
 - [ ] Du siehst beim Blick auf deine Smartwatch, dass die Schrittzahl heute genau dem Betrag entspricht, den du dir später in Gedanken als kleine Belohnung gönnst
 - [ ] Du sitzt im Park und ein vorbeifliegender Vogel lässt einen winzigen, goldenen Stein fallen, der dir sofort ein spontanes Glücksgefühl gibt
