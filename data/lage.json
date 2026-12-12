@@ -1,13 +1,13 @@
 {
- "updated": 1797087207,
- "lagebild": "Die Blockade im Schwarzen Meer gefährdet ukrainische Landwirte und könnte zu einer wirtschaftlichen Krise führen. In Deutschland sinkt die Zigaretten‑Freimenge aus EU‑Ausland deutlich auf eine Stange, wodurch die Preise für Verbraucher wie Lucas steigen. Der US‑Kongress hat das Haushaltsgesetz verabschiedet und damit einen Regierungs‑Shutdown verhindert, was die internationalen Finanzmärkte beruhigt und Lucas' Börsenpositionen schützt.",
+ "updated": 1797119960,
+ "lagebild": "Die Blockade im Schwarzen Meer gefährdet ukrainische Landwirte und ist damit ein zentrales globales Risiko. Gleichzeitig hat die EU die Freimenge für Zigaretten aus dem EU‑Ausland stark gesenkt, was zu höheren Zigarettenkosten in Deutschland führt und Lucas direkt betrifft. Zudem gibt die EU‑Einigkeit den Militärtransporten im Krisenfall Vorrang, was die strategische Lage in Europa weiter verschärft.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 25,
-   "heiss": 20,
+   "anzahl": 26,
+   "heiss": 21,
    "meldungen": [
     {
      "titel": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 32,
+   "anzahl": 31,
    "heiss": 9,
    "meldungen": [
     {
@@ -130,9 +130,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Moritz Rödle, ARD Berlin, mit Informationen zur Suche nach neuer Führungsspitze der SPD",
-     "text": "Moritz Rödle, ARD Berlin, mit Informationen zur Suche nach neuer Führungsspitze der SPD",
-     "url": "https://www.tagesschau.de/video/video-1700058.html",
+     "titel": "Moritz Rödle, ARD Berlin, zur Diskussion über die Besetzung der Doppelspitze bei der SPD",
+     "text": "Moritz Rödle, ARD Berlin, zur Diskussion über die Besetzung der Doppelspitze bei der SPD",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1700318.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,8 +141,8 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 23,
-   "heiss": 9,
+   "anzahl": 25,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
@@ -363,51 +363,18 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
    "anzahl": 5,
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Frankreich: Folklore unter Verdacht",
-     "text": "In Frankreich ist eine folkloristische Event-Reihe unter Verdacht geraten. Der \"Canon Français\" tourt seit fünf Jahren durch das Land und füllt riesige Hallen. Doch die Macher stehen im Verdacht, rechtsnationale Ziele zu verfolgen. Von J. B",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
+     "titel": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+     "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. M",
+     "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
      "quelle": "tagesschau"
     },
-    {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wirtschaftsliberaler Kandidat David Lisnard mischt Präsidentschaftswahlkampf in Frankreich auf",
-     "text": "Wirtschaftsliberaler Kandidat David Lisnard mischt Präsidentschaftswahlkampf in Frankreich auf",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1699908.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hugo Lloris beendet Profi-Karriere",
-     "text": "Frankreich Rekord-Nationalspieler Hugo Lloris hat seine Profi-Karriere beendet. Mit der französischen Nationalmannschaft wurde er 2018 Weltmeister.",
-     "url": "https://www.sportschau.de/fussball/mehr-internationale-ligen/hugo-lloris-beendet-profi-karriere,lloris-karriereende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 4,
-   "heiss": 2,
-   "meldungen": [
     {
      "titel": "Spanien: Wer ist Vox-Chef Abascal?",
      "text": "In Spanien könnte der Gründer der rechtsnationalen Partei Vox, Abascal, dem konservativen Wahlsieger Feijóo die Mehrheit sichern. Doch wer ist der Mann, der sich als Teil der internationalen Rechten begreift? Von Julia Macher.",
@@ -415,15 +382,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Katalanischer Separatistenführer Puigdemont zurück in Spanien",
-     "text": "Der katalanische Separatistenführer Puigdemont ist zurück in Spanien. Nach Jahren im Exil in Belgien kehrte er nach Barcelona zurück. Dort wurde er von seinen Anhängern empfangen.",
-     "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
      "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
      "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Katalanischer Separatistenführer Puigdemont aus belgischem Exil nach Spanien zurückgekehrt,",
+     "text": "Katalanischer Separatistenführer Puigdemont aus belgischem Exil nach Spanien zurückgekehrt,",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700286.html",
      "quelle": "tagesschau"
     },
     {
@@ -435,50 +402,11 @@
    ]
   },
   {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 5,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
-     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
-     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wie stark El Niño jetzt schon wirkt - und was noch droht",
-     "text": "Asien und Ozeanien befinden sich mitten in der stärksten je gemessenen El-Niño-Saison. Südostasien leidet unter Dürre und Waldbränden, Australien steht eine heftige Hitzewelle bevor. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
    "anzahl": 5,
-   "heiss": 1,
+   "heiss": 2,
    "meldungen": [
     {
      "titel": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
@@ -499,10 +427,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Darts-WM: Max Hopp kämpft sich in Runde zwei",
-     "text": "Dank starker Nerven ist der deutsche Rekordteilnehmer Max Hopp erfolgreich in die Darts-WM gestartet. Bei seinem zehnten Turnier im Londoner Alexandra Palace erreichte er wie im Vorjahr die zweite Runde.",
-     "url": "https://www.sportschau.de/darts/stand-mit-dem-ruecken-zur-wand-hopp-kaempft-sich-in-runde-zwei,darts-wm-192.html",
-     "quelle": "tagesschau"
+     "titel": "Cyberangriffe auf zahlreiche Fluglinien",
+     "text": "Daten von Hunderttausenden Passagieren könnten abgeflossen sein, schreibt die \"Financial Times\". Auch die britische Atomenergiebehörde war Ziel einer Attacke.",
+     "url": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "Britischer Oscarpreisträger Michael Caine ist tot",
@@ -585,39 +513,6 @@
    ]
   },
   {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
-     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Deutsche Handballerinnen lassen Polen keine Chance",
-     "text": "Die deutschen Handballerinnen haben ihren ersten Härtetest bei der Handball-EM erfolgreich gemeistert. Sie siegten gegen Co-Gastgeber Polen mit 36:24 und landeten einen Big Point Richtung Halbfinale.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Was Deutsche von Polen, Bulgaren und Rumänen lernen können",
-     "text": "Deutschland steckt in einer Zukunftskrise, findet der bulgarisch-deutsche Ökonom Stefan Kolev. Dabei könne das Land viel von Mittel- und Südosteuropa lernen - etwa Veränderungsbereitschaft und Resilienz.",
-     "url": "https://www.dw.com/de/was-deutsche-von-polen-bulgaren-und-rumänen-lernen-können/a-80196770?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Saudi-Arabien",
    "lat": 23.9,
    "lon": 45.1,
@@ -660,23 +555,89 @@
    ]
   },
   {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 2,
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
+   "anzahl": 4,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Andreas Bachmann, ARD Wien, mit Informationen zur Explosion in Serbien",
-     "text": "Andreas Bachmann, ARD Wien, mit Informationen zur Explosion in Serbien",
-     "url": "https://www.tagesschau.de/video/video-1700046.html",
+     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Prag - Sehnsuchtsort deutschsprachiger Rechtsextremisten",
-     "text": "Am Wochenende kommen in Prag erneut zahlreiche deutsche und österreichische Querdenker und Rechtsextremisten zusammen. Hauptredner in diesem Jahr: Björn Höcke. Von André Berthold und Edgar Lopez.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html",
+     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
+     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Frankreich: Folklore unter Verdacht",
+     "text": "In Frankreich ist eine folkloristische Event-Reihe unter Verdacht geraten. Der \"Canon Français\" tourt seit fünf Jahren durch das Land und füllt riesige Hallen. Doch die Macher stehen im Verdacht, rechtsnationale Ziele zu verfolgen. Von J. B",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
+     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
+     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
+     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Was Deutsche von Polen, Bulgaren und Rumänen lernen können",
+     "text": "Deutschland steckt in einer Zukunftskrise, findet der bulgarisch-deutsche Ökonom Stefan Kolev. Dabei könne das Land viel von Mittel- und Südosteuropa lernen - etwa Veränderungsbereitschaft und Resilienz.",
+     "url": "https://www.dw.com/de/was-deutsche-von-polen-bulgaren-und-rumänen-lernen-können/a-80196770?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -738,6 +699,21 @@
    ]
   },
   {
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Prag - Sehnsuchtsort deutschsprachiger Rechtsextremisten",
+     "text": "Am Wochenende kommen in Prag erneut zahlreiche deutsche und österreichische Querdenker und Rechtsextremisten zusammen. Hauptredner in diesem Jahr: Björn Höcke. Von André Berthold und Edgar Lopez.",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Niederlande",
    "lat": 52.1,
    "lon": 5.3,
@@ -748,36 +724,6 @@
      "titel": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze",
      "text": "Die Niederlande planen zwei neue Atomkraftwerke im Süden des Landes. Der Ministerrat entschied sich für einen Standort unweit der Grenze zu Belgien. Eemshaven ist damit zumindest vorerst nicht mehr als AKW-Standort im Rennen.",
      "url": "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Südkorea",
-   "lat": 36.5,
-   "lon": 127.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Frauen-WM 2027: DFB-Frauen in Gruppe mit Norwegen, Südkorea und Haiti oder Ghana",
-     "text": "Die DFB-Frauen treffen bei der Fußball-Weltmeisterschaft 2027 in Brasilien in Gruppe E auf Norwegen, Südkorea und Haiti oder Ghana. Das hat die Auslosung in Rio de Janeiro ergeben.",
-     "url": "https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Brasilien",
-   "lat": -14.2,
-   "lon": -51.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Frauen-WM 2027: DFB-Frauen in Gruppe mit Norwegen, Südkorea und Haiti oder Ghana",
-     "text": "Die DFB-Frauen treffen bei der Fußball-Weltmeisterschaft 2027 in Brasilien in Gruppe E auf Norwegen, Südkorea und Haiti oder Ghana. Das hat die Auslosung in Rio de Janeiro ergeben.",
-     "url": "https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -796,16 +742,51 @@
      "quelle": "DW"
     }
    ]
+  },
+  {
+   "land": "Kanada",
+   "lat": 56.1,
+   "lon": -106.3,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Fed stemmt sich mit Zinserhöhung gegen Forderungen Trumps",
+     "text": "Während der US-Präsident gegen die Zentralbank austeilt, zeigen ihm die Entscheider der Fed nur die kalte Schulter. Auch in Kanada fürchten die Währungshüter eine sich verfestigende Inflation.",
+     "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+   "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
    "url": "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+   "titel": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
    "quelle": "tagesschau"
   },
@@ -833,19 +814,14 @@
    "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
    "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
-   "url": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44575,
+   "wert": 44155,
    "einheit": "€",
-   "pct": 4.78,
+   "pct": 1.41,
    "verlauf": [
     39751,
     42881,
@@ -854,20 +830,20 @@
     46304,
     43580,
     43528,
-    44582
+    44124
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1366.32,
+   "wert": 1352.14,
    "einheit": "€",
-   "pct": 3.72
+   "pct": 0.61
   },
   {
    "name": "Solana",
-   "wert": 53.94,
+   "wert": 52.95,
    "einheit": "€",
-   "pct": 3.46
+   "pct": -0.29
   },
   {
    "name": "EUR/CHF",
