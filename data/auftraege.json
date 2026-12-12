@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "eigen-20261212",
+   "t": 1797061921,
+   "datum": "12.12.2026",
+   "quelle": "Eigenes Tagesangebot",
+   "plattform": false,
+   "url": "",
+   "titel": "Bewerbung und Lebenslauf überarbeiten lassen",
+   "original": "Bewerbung + Lebenslauf überarbeiten",
+   "auftrag": "Kein passender fremder Auftrag gefunden – eigenes Angebot zum Posten (Kleinanzeigen, Facebook-Gruppen, Instagram, WhatsApp-Status).",
+   "punkte": 0,
+   "warum": "",
+   "preis_eur": 29,
+   "lieferzeit": "Innerhalb von 2 Werktagen nach Erhalt aller Unterlagen",
+   "angebot": "Deine Bewerbung soll überzeugen und trotzdem nach dir klingen? Lucas aus der Region Börde/Harz überarbeitet deinen Lebenslauf und dein Bewerbungsschreiben sprachlich, strukturell und passend zur gewünschten Stelle. KI-gestützt, anschließend sorgfältig geprüft – ohne erfundene Qualifikationen oder Erfolgsgarantie. Lieferung innerhalb von 2 Werktagen. Festpreis: 29 €. Schick deine Unterlagen und die Stellenanzeige einfach per Nachricht.\n\nBezahlen per PayPal: https://paypal.me/LucasBehrenski/29EUR",
+   "ergebnis": "Vorher: „Ich bin motiviert und suche eine neue Herausforderung.“\nÜberarbeitet: „Als zuverlässiger Mitarbeiter mit Erfahrung in [Bereich] möchte ich meine Fähigkeiten bei Ihnen gezielt einbringen.“",
+   "schritte": [
+    "Unterlagen und Stellenanzeige senden",
+    "Überarbeitung von Lebenslauf und Bewerbungsschreiben",
+    "Geprüfte Fassung digital zurückerhalten"
+   ],
+   "paypal": "https://paypal.me/LucasBehrenski/29EUR",
+   "zahlung": "Direkt per PayPal-Link.",
+   "status": "neu"
+  },
+  {
    "id": "fl-40861021",
    "t": 1796975381,
    "datum": "11.12.2026",
@@ -888,11 +913,11 @@
    "status": "neu"
   }
  ],
- "stand": "11.12.2026 23:01",
+ "stand": "12.12.2026 08:52",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 217,
+  "gefunden": 225,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
