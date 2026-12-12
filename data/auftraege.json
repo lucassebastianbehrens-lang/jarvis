@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "fl-40863534",
+   "t": 1797108582,
+   "datum": "12.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/writing/Turn-Lecture-Notes-Into-Stories",
+   "titel": "Vorlesungsnotizen als verständliche Geschichte",
+   "original": "Turn Lecture Notes Into Stories",
+   "auftrag": "I need my lecture notes transformed into a clear, well-written story that communicates the lesson in an easy-to-follow way. The final piece should retain the key concepts and information from the notes while presenting them as a coherent narrative.\n\nPlease deliver polished, original writing with accurate grammar, logical flow, and no loss of important lecture content.",
+   "punkte": 69,
+   "warum": "Einmaliger Storytext ist digital lieferbar und schnell prüfbar, benötigt aber zuerst die Vorlesungsnotizen des Kunden.",
+   "preis_eur": 231,
+   "lieferzeit": "3 days after receiving the lecture notes",
+   "angebot": "Hi, I can turn your lecture notes into a clear, engaging narrative while preserving the key concepts and information. I’ll focus on accurate grammar, logical flow, and polished, original writing, and I’ll flag any unclear points rather than inventing missing content. I can deliver the finished draft within 3 days for a fixed price of 231 EUR. Please review the draft against your notes before using it to ensure all subject-specific details are correct.",
+   "ergebnis": "**First-draft framework — source notes needed**\n\nI’m ready to transform your lecture notes into a coherent, easy-to-follow story that retains the lesson’s key concepts and important details. The notes were not included with the request, so I can’t write the source-based narrative without risking invented content. Please provide the notes, and I’ll use them to create the polished story. Any unclear or incomplete points will be marked for confirmation rather than filled in with assumptions.",
+   "schritte": [
+    "Prüfe, ob Lucas die Vorlesungsnotizen tatsächlich erhalten hat; ohne sie keine inhaltlichen Details ergänzen.",
+    "Bestätige vor dem Absenden den Festpreis von exakt 231 EUR und die Lieferzeit von 3 Tagen nach Erhalt der Notizen.",
+    "Passe die Lieferzeit an, falls Lucas sie nicht verlässlich einhalten kann."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261212",
    "t": 1797061921,
    "datum": "12.12.2026",
@@ -913,10 +938,10 @@
    "status": "neu"
   }
  ],
- "stand": "12.12.2026 08:52",
+ "stand": "12.12.2026 21:49",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 225,
+  "gefunden": 227,
   "gefiltert": 12,
   "neu": 1
  }
