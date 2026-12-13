@@ -1,27 +1,39 @@
 {
- "t": 1797107881,
- "datum": "Samstag, 12.12.2026",
- "fazit": "12 Bots erledigten 25 Aufträge (2 mit Fehlern), die Krypto‑ und Memecoin‑Bots stehen bei Spielgeld, ein neuer Auftrag (Bewerbung/Lebenslauf) und zwei neue Tools wurden entdeckt, und 6 Probleme wurden teilweise selbst behoben. Heute solltest du den neuen Auftrag zur Überarbeitung deiner Bewerbung angehen.",
+ "t": 1797191480,
+ "datum": "Sonntag, 13.12.2026",
+ "fazit": "Deine Bots haben 31 Aufträge erledigt (2 mit Fehler), neue Aufträge und ein Top‑Tool‑Trend entdeckt; alles läuft weiter. Wichtigste Sache heute: sofort den Auftrag für 10 Produktbeschreibungen angehen.",
  "zeilen": [
-  "🤖 12 Bots haben 25 Aufträge erledigt, 2 mit Fehler.",
+  "🤖 12 Bots haben 31 Aufträge erledigt, 2 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 763,07 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Bewerbung und Lebenslauf überarbeiten lassen“.",
-  "📚 2 neue Tools/Trends entdeckt – Top: machinas-ugc-studio.",
-  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 752,48 € (-10,59 € in 24 h), 1 Trades – Spielgeld",
+  "🔭 2 neue Aufträge gefunden, z. B. „10 Produktbeschreibungen für deinen Onlineshop“.",
+  "📚 1 neue Tools/Trends entdeckt – Top: Jaksenc/icon-design.",
+  "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
-   "ok": 3,
+   "ok": 2,
    "fehler": 2
   },
   {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 3,
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 4,
    "fehler": 0
   },
   {
@@ -31,26 +43,20 @@
    "fehler": 0
   },
   {
-   "name": "Automaton-Schwarm",
+   "name": "Automaton Ava",
    "icon": "🧬",
-   "ok": 2,
+   "ok": 3,
    "fehler": 0
   },
   {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Meme-Makler Max",
+   "name": "Royale",
    "icon": "🎰",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Wächter Willi",
+   "icon": "🛡️",
    "ok": 2,
    "fehler": 0
   },
@@ -73,14 +79,8 @@
    "fehler": 0
   },
   {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Royale",
-   "icon": "🎰",
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
    "ok": 1,
    "fehler": 0
   }
@@ -94,26 +94,35 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 763.07,
-   "diff": 0.0,
-   "trades": 0,
+   "wert": 752.48,
+   "diff": -10.59,
+   "trades": 1,
    "gewinner": 0,
-   "pnl": 0
+   "pnl": -10.59
   }
  },
  "neu": [
   {
-   "titel": "machinas-ugc-studio",
-   "nutzen": "Ermöglicht Lucas, TikTok‑Videos und Etsy‑Vorlagen ohne teure APIs zu generieren",
-   "url": "https://github.com/machina-exm/machinas-ugc-studio"
-  },
-  {
-   "titel": "muse-xkit",
-   "nutzen": "Lucas kann Trends, Hashtags und Wettbewerber in Echtzeit erfassen, um Inhalte zu optimieren",
-   "url": "https://github.com/Jonnyhlkw/muse-xkit"
+   "titel": "Jaksenc/icon-design",
+   "nutzen": "Lucas kann individuell gestaltete Icons für seine Etsy‑Vorlagen und eigene Apps ohne Design‑Kosten erstellen",
+   "url": "https://github.com/Jaksenc/icon-design"
   }
  ],
  "verlauf": [
+  {
+   "t": 1797107881,
+   "datum": "Samstag, 12.12.2026",
+   "fazit": "12 Bots erledigten 25 Aufträge (2 mit Fehlern), die Krypto‑ und Memecoin‑Bots stehen bei Spielgeld, ein neuer Auftrag (Bewerbung/Lebenslauf) und zwei neue Tools wurden entdeckt, und 6 Probleme wurden teilweise selbst behoben. Heute solltest du den neuen Auftrag zur Überarbeitung deiner Bewerbung angehen.",
+   "zeilen": [
+    "🤖 12 Bots haben 25 Aufträge erledigt, 2 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 763,07 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Bewerbung und Lebenslauf überarbeiten lassen“.",
+    "📚 2 neue Tools/Trends entdeckt – Top: machinas-ugc-studio.",
+    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1797025994,
    "datum": "Freitag, 11.12.2026",
@@ -289,20 +298,6 @@
     "🔭 1 neue Aufträge gefunden, z. B. „Bewerbung und Lebenslauf überarbeiten lassen“.",
     "📚 5 neue Tools/Trends entdeckt – Top: nexu-io/opengame.",
     "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1795791386,
-   "datum": "Freitag, 27.11.2026",
-   "fazit": "Letzte Nacht erledigten 12 Bots 42 Aufträge (2 fehlerhaft), Krypto‑Bot liegt bei 1.000 €, Memecoin‑Bot bei 842,82 € (‑11,09 €), 2 neue Aufträge und 3 Tools wurden entdeckt, 6 Wächter‑Probleme gemeldet und Ava, Toni, Max, Ada sowie Paul wurden selbst repariert. Wichtig heute: den neuen Auftrag „Myntra Jewelry Catalog Listing Specialist“ sofort angehen.",
-   "zeilen": [
-    "🤖 12 Bots haben 42 Aufträge erledigt, 2 mit Fehler.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 842,82 € (-11,09 € in 24 h), 3 Trades – Spielgeld",
-    "🔭 2 neue Aufträge gefunden, z. B. „Myntra Jewelry Catalog Listing Specialist“.",
-    "📚 3 neue Tools/Trends entdeckt – Top: fewchat.",
-    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
