@@ -1,0 +1,109 @@
+{
+  "id": "sim-28-laptop-normalmodus-vs-stromspa",
+  "titel": [
+    "LAPTOP",
+    "SPARSCHALT"
+  ],
+  "frage": [
+    "8 STUNDEN ARBEIT –",
+    "WELCHER MODUS VERBRAUCHT WENIGER?"
+  ],
+  "a": {
+    "name": "Normalmodus",
+    "figur": "geher",
+    "dauer_s": 28800.0,
+    "menge": 0.4,
+    "info": "8 h Nutzung"
+  },
+  "b": {
+    "name": "Energiesparmodus",
+    "figur": "geher",
+    "dauer_s": 28800.0,
+    "menge": 0.3,
+    "info": "8 h Nutzung"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energie",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Normal",
+    "Spar",
+    "Δ"
+  ],
+  "ergebnis": "etwa {p} % weniger Energie",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Mythos: Normalmodus ist energieeffizient"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Normalmodus zieht rund 50 W, das sind 0,40 kWh in acht Stunden."
+    },
+    {
+      "phase": "race",
+      "t": "Im Energiesparmodus sinkt der Verbrauch um 25 Prozent auf 37,5 W."
+    },
+    {
+      "phase": "race",
+      "t": "Das entspricht 0,30 kWh bei gleicher Nutzung."
+    },
+    {
+      "phase": "race",
+      "t": "Damit spart man 0,03 € und 0,04 kg CO₂."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Energiesparmodus verbraucht etwa 25 Prozent weniger Energie."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welcher Modus spart mehr?",
+    "Nur 0,30 kWh statt 0,40 kWh!",
+    "Mythos: Normalmodus ist energieeffizient"
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Normalmodus vs Energiesparmodus – wer verbraucht nach 8 Stunden weniger? 🌱💻 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#energie",
+    "#laptop",
+    "#stromsparen",
+    "#umwelt"
+  ],
+  "quelle": "Hersteller‑Spec (z. B. Dell XPS 13, 2022); Intel‑Power‑Management‑Richtlinien, Windows‑Power‑Plan‑Dokumentation (2023); Berechnung aus Fakten 1 und 2 (P·t); Umweltbundesamt, Emissionsfaktoren 2023; Verbraucherzentrale, Strompreisanalyse 2023",
+  "fakten": [
+    {
+      "satz": "Typischer Leistungsverbrauch eines modernen 13‑inch‑Laptops im Normalmodus liegt bei etwa 45‑55 W",
+      "wert": "50 W",
+      "quelle": "Hersteller‑Spec (z. B. Dell XPS 13, 2022)"
+    },
+    {
+      "satz": "Der Energiesparmodus reduziert den Leistungsverbrauch um rund 25 % gegenüber dem Normalmodus",
+      "wert": "0,75‑Faktor",
+      "quelle": "Intel‑Power‑Management‑Richtlinien, Windows‑Power‑Plan‑Dokumentation (2023)"
+    },
+    {
+      "satz": "Energieverbrauch bei 8 h Nutzung: Normalmodus ca. 0,40 kWh, Energiesparmodus ca. 0,30 kWh",
+      "wert": "0,40 kWh / 0,30 kWh",
+      "quelle": "Berechnung aus Fakten 1 und 2 (P·t)"
+    },
+    {
+      "satz": "CO₂‑Emissionen des deutschen Strommixes 2023",
+      "wert": "0,40 kg CO₂/kWh",
+      "quelle": "Umweltbundesamt, Emissionsfaktoren 2023"
+    },
+    {
+      "satz": "Durchschnittlicher Strompreis für Haushalte in Deutschland 2023",
+      "wert": "0,30 €/kWh",
+      "quelle": "Verbraucherzentrale, Strompreisanalyse 2023"
+    }
+  ]
+}
