@@ -1,13 +1,23 @@
 {
  "v2": 1,
- "updated": 1797090147,
- "fazit": "",
- "web": "**1. Viggle** – KI‑Video‑Tool, das aus einem Bild und Text‑Prompt animierte TikTok‑Clips (Mix/Move) erzeugt und damit virale Tanz‑ und Meme‑Videos ermöglicht【1†L33-L41】.  \n**2. Luma Dream Machine** – Modell, das mit bis zu 30 Clips / Monat kostenlos realistische Zeit‑Reise‑Meme‑Videos erzeugt (z. B. “distracted boyfriend”)【5†L31-L33】【5†L60-L63】.  \n**3. Outshot MCP‑Server** – Open‑Standard‑Server, über den KI‑Agenten (Claude Code, Codex usw.) eigenständig TikTok‑, Instagram‑ und Shorts‑Videos erstellen und posten können【3†L4-L9】【3†L30-L38】.  \n**4. Google Whisk** – Experimentelles Bild‑zu‑Bild‑Tool (auf Imagen 3), das drei Bild‑Prompts (Subjekt, Szene, Stil) nutzt, um sofortige AI‑Visuals zu erzeugen; komplett kostenlos in den USA【8†L17-L22】【8†L79-L83】.  \n**5. xAI Grok‑2** – Das neueste, frei verfügbare Sprach‑Modell von Elon Musks xAI, das auf X (ehem. Twitter) ohne Kosten genutzt werden kann【7†L14-L16】【7†L44-L45】.  \n**6. Runway Free‑Plan** – Kostenlose Einstiegsebene mit 125 Credits, 5 GB Speicher und Zugang zu einer Auswahl an Bild‑/Video‑Modellen (inkl. Wasserzeichen)【12†L8-L11】【12†L19-L22】.  \n**7. Pika 1.5** – KI‑Video‑Generator mit „Pikaffects“ (Explodieren, Squish, Cake‑ify usw.), die Bild‑Objekte physikalisch verformen und damit virale TikTok‑Clips ermöglichen【14†L24-L33】.  \n**8. ElevenLabs Voice Isolator** – Kostenloses Tool (10 k Credits/Monat), das mithilfe von KI Hintergrundgeräusche aus Audio‑Aufnahmen entfernt und kristallklare Sprache liefert【17†L4-L9】【17†L108-L113】\n\n*Alle Angaben stammen aus Quellen, die in den letzten Tagen veröffentlicht wurden (Stand 12. Dezember 2026).*",
+ "updated": 1797172580,
+ "fazit": "Durch die Einbindung dieser kostenlosen, leistungsstarken Tools kann Lucas seine Online‑Geschäfte effizient skalieren und gleichzeitig die Qualität seiner TikTok‑Videos sowie seiner Etsy‑Vorlagen signifikant steigern.",
+ "web": "**Die 8 spannendsten KI‑Tools /‑Agenten (Stand 13. Dez 2026)**  \n\n| # | Name | Was es kann (ein Satz) | Link |\n|---|------|------------------------|------|\n| 1 | **Napkin AI** – Text‑zu‑Diagramm‑Generator | Verwandelt eingetippte Absätze sofort in Fluss‑, Venn‑ oder Mind‑Maps – ein Klick erzeugt bearbeitbare SVG‑ oder PNG‑Diagramme. 【1†L33-L44】 |\n| 2 | **Google Notebook LM** | Analysiert lange PDFs, Docs oder Textdateien und liefert zitierfähige Antworten – inkl. automatischer Audio‑Zusammenfassungen. 【1†L56-L66】 |\n| 3 | **Gamma App** | Erstellt aus einer kurzen Prompt‑Eingabe interaktive, web‑basierte Präsentationen mit automatischer Layout‑Optimierung. 【1†L77-L88】 |\n| 4 | **OpenAI Dot „Joe“** (KI‑Agent für TikTok) | Recherchiert TikTok‑Trends, erklärt deren Erfolgsfaktoren und baut automatisch angepasste Slideshows für Apps. 【3†L8-L14】【3†L21-L24】 |\n| 5 | **Gemini Transcribe 1** (Google) | Hochpräziser Speech‑to‑Text für vor­aufgezeichnete Audios (und Live‑Variante) – ideal für Meetings, Podcasts oder Voice‑Agents. 【5†L13-L16】【5†L38-L42】 |\n| 6 | **ToneStave** | KI‑gestütztes Stem‑Splitter‑Tool, das Songs in Gesang, Drums, Bass, Instrumental (oder 5‑Spur‑Variante) zerlegt. 【5†L27-L30】【5†L64-L70】 |\n| 7 | **PagePop** | Chat‑basierter Design‑Assistent, erzeugt Produkt‑Bilder, Poster, Social‑Posts und Mini‑Slide‑Decks (Free‑Plan mit Wasserzeichen). 【5†L31-L34】 |\n| 8 | **Scrapewise** (MCP‑Server) | Pay‑as‑you‑go Web‑Data‑APIs & Scraper mit eigenem MCP‑Server (mcp.scrapewise.ai/mcp) für automatisierte Daten‑Extraktion. 【5†L255-L259】 |\n\n*Alle genannten Tools wurden in den letzten 7 Tagen (6‑12 Dez 2026) auf **toolhype.dev** als neue kostenlose bzw. freemium‑Lösungen gelistet, und die TikTok‑Hits stammen aus dem aktuellen Viral‑Trend‑Report von **Smart Task Wire** (23 Oct 2026).*",
  "neu": [
-  "992ec3fb32",
-  "88ff2d10ac"
+  "38a5187bce"
  ],
  "items": [
+  {
+   "titel": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "quelle": "GitHub",
+   "was": "Ein Skill zur Generierung von App‑Icons für Claude Code, Codex und Cursor",
+   "nutzen": "Lucas kann individuell gestaltete Icons für seine Etsy‑Vorlagen und eigene Apps ohne Design‑Kosten erstellen",
+   "vorschlag": "Jarvis integriert den Icon‑Design‑Skill als Skript, um bei jedem neuen Produkt‑Upload automatisch passende Icons zu generieren",
+   "punkte": 65,
+   "id": "38a5187bce",
+   "t": 1797172580
+  },
   {
    "titel": "machinas-ugc-studio",
    "url": "https://github.com/machina-exm/machinas-ugc-studio",
@@ -655,17 +665,6 @@
    "vorschlag": "",
    "punkte": null,
    "id": "d388bcaca9",
-   "t": 1795469206
-  },
-  {
-   "titel": "EL4CTEO/fast-anything",
-   "url": "https://github.com/EL4CTEO/fast-anything",
-   "quelle": "GitHub",
-   "was": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "ac980b887d",
    "t": 1795469206
   }
  ]
