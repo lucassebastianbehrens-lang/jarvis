@@ -1,12 +1,83 @@
 {
  "v2": 1,
- "updated": 1797172580,
- "fazit": "Durch die Einbindung dieser kostenlosen, leistungsstarken Tools kann Lucas seine Online‑Geschäfte effizient skalieren und gleichzeitig die Qualität seiner TikTok‑Videos sowie seiner Etsy‑Vorlagen signifikant steigern.",
- "web": "**Die 8 spannendsten KI‑Tools /‑Agenten (Stand 13. Dez 2026)**  \n\n| # | Name | Was es kann (ein Satz) | Link |\n|---|------|------------------------|------|\n| 1 | **Napkin AI** – Text‑zu‑Diagramm‑Generator | Verwandelt eingetippte Absätze sofort in Fluss‑, Venn‑ oder Mind‑Maps – ein Klick erzeugt bearbeitbare SVG‑ oder PNG‑Diagramme. 【1†L33-L44】 |\n| 2 | **Google Notebook LM** | Analysiert lange PDFs, Docs oder Textdateien und liefert zitierfähige Antworten – inkl. automatischer Audio‑Zusammenfassungen. 【1†L56-L66】 |\n| 3 | **Gamma App** | Erstellt aus einer kurzen Prompt‑Eingabe interaktive, web‑basierte Präsentationen mit automatischer Layout‑Optimierung. 【1†L77-L88】 |\n| 4 | **OpenAI Dot „Joe“** (KI‑Agent für TikTok) | Recherchiert TikTok‑Trends, erklärt deren Erfolgsfaktoren und baut automatisch angepasste Slideshows für Apps. 【3†L8-L14】【3†L21-L24】 |\n| 5 | **Gemini Transcribe 1** (Google) | Hochpräziser Speech‑to‑Text für vor­aufgezeichnete Audios (und Live‑Variante) – ideal für Meetings, Podcasts oder Voice‑Agents. 【5†L13-L16】【5†L38-L42】 |\n| 6 | **ToneStave** | KI‑gestütztes Stem‑Splitter‑Tool, das Songs in Gesang, Drums, Bass, Instrumental (oder 5‑Spur‑Variante) zerlegt. 【5†L27-L30】【5†L64-L70】 |\n| 7 | **PagePop** | Chat‑basierter Design‑Assistent, erzeugt Produkt‑Bilder, Poster, Social‑Posts und Mini‑Slide‑Decks (Free‑Plan mit Wasserzeichen). 【5†L31-L34】 |\n| 8 | **Scrapewise** (MCP‑Server) | Pay‑as‑you‑go Web‑Data‑APIs & Scraper mit eigenem MCP‑Server (mcp.scrapewise.ai/mcp) für automatisierte Daten‑Extraktion. 【5†L255-L259】 |\n\n*Alle genannten Tools wurden in den letzten 7 Tagen (6‑12 Dez 2026) auf **toolhype.dev** als neue kostenlose bzw. freemium‑Lösungen gelistet, und die TikTok‑Hits stammen aus dem aktuellen Viral‑Trend‑Report von **Smart Task Wire** (23 Oct 2026).*",
+ "updated": 1797263701,
+ "fazit": "Die ausgewählten Tools stärken Jarvis sowohl bei der kostenlosen, hochwertigen Content‑Erstellung als auch bei automatisierten, token‑sparenden Workflows für Lucas' Geschäftsmodelle.",
+ "web": "Hier sind 8 der aktuell spannendsten KI-Tools, viralen Trends (u. a. auf TikTok) und neuen MCP-Servern:\n\n### 1. Wan 2.1 (Wan-Video)\n* **Was es kann:** Ein quelloffenes, extrem leistungsfähiges Video-Generierungsmodell von Alibaba, das aktuell auf TikTok und X viral geht, weil es cineastische Clips mit fotorealistischer Bewegung kostenlos und lokal generiert.\n* **Link:** [Wan-Video auf GitHub](https://github.com/Wan-Video/Wan2.1)\n\n### 2. Lovable.dev\n* **Was es kann:** Geht auf TikTok (#buildinpublic) viral, da man per Text-Prompt in Sekundenschnelle vollständige Web-Apps inklusive Backend und Supabase-Integration bauen und direkt deployen kann.\n* **Link:** [Lovable.dev](https://lovable.dev)\n\n### 3. Browser-Use (MCP Server)\n* **Was es kann:** Ermöglicht es KI-Agenten (z. B. via Claude Desktop), autonom wie ein Mensch im Webbrowser zu surfen, Formulare auszufüllen und Daten zu recherchieren.\n* **Link:** [Browser-Use auf GitHub](https://github.com/browser-use/browser-use)\n\n### 4. Hedra (Character-1)\n* **Was es kann:** Erzeugt virale Talking-Head-Videos auf TikTok aus einem einzigen Bild und einer Audiodatei mit bemerkenswert ausdrucksstarker Mimik und Lippensynchronität.\n* **Link:** [Hedra.com](https://www.hedra.com)\n\n### 5. Desktop-Commander MCP Server\n* **Was es kann:** Ein neuer Open-Source MCP-Server, mit dem LLMs lokale Befehle im Terminal ausführen, Systemdateien bearbeiten und die lokale Entwicklungsumgebung komplett steuern können.\n* **Link:** [Desktop-Commander MCP auf GitHub](https://github.com/wonderwhy-er/desktop-commander)\n\n### 6. n8n (mit DeepSeek R1 Integration)\n* **Was es kann:** Die Open-Source-Automatisierungsplattform trendet auf Social Media massiv für „Local AI Workflows“, da man Reasoning-Modelle wie DeepSeek R1 völlig kostenlos in automatisierte Agenten einbinden kann.\n* **Link:** [n8n.io](https://n8n.io)\n\n### 7. SQLite & Postgres MCP Server (Anthropic Reference)\n* **Was es kann:** Erlaubt Claude oder Cursor via MCP direkten Lese- und Schreibzugriff auf Datenbanken, um per Chat Schemas zu analysieren und Live-SQL-Queries auszuführen.\n* **Link:** [Model Context Protocol Servers auf GitHub](https://github.com/modelcontextprotocol/servers)\n\n### 8. Kling AI (Motion Brush & Video-Extensions)\n* **Was es kann:** Beliebt für virale TikTok-Surrealismus-Trends (z. B. Umarmungs-Memes oder physikalisch absurde Effekte), da man mit präzisen Bewegungspfaden bestimmte Bildbereiche gezielt animieren kann.\n* **Link:** [Kling AI](https://klingai.com)",
  "neu": [
-  "38a5187bce"
+  "0a540d4b96",
+  "2f48be63fe",
+  "9e7c4b48a4",
+  "3f00af3704",
+  "2fe9b140a4",
+  "ca2ec4f80e"
  ],
  "items": [
+  {
+   "titel": "Wan 2.1 (Video‑Generator)",
+   "url": "https://github.com/Wan-Video/Wan2.1",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Ein open‑source, lokal laufendes Modell von Alibaba, das fotorealistische, cineastische Videoclips aus Text‑Prompts erzeugt.",
+   "nutzen": "Lucas kann damit kostenlos virale TikTok‑KI‑Videos produzieren, ohne teure Cloud‑Kosten.",
+   "vorschlag": "In Jarvis als \"Video‑Skill\" einbinden: Prompt → WAN‑API → Video‑Datei → automatischer Upload zu TikTok über die vorhandene Schnittstelle.",
+   "punkte": 92,
+   "id": "0a540d4b96",
+   "t": 1797263701
+  },
+  {
+   "titel": "Browser‑Use (MCP‑Server)",
+   "url": "https://github.com/browser-use/browser-use",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Ermöglicht KI‑Agenten, autonom im Web zu surfen, Formulare auszufüllen und Daten zu extrahieren.",
+   "nutzen": "Für die Recherche von Trend‑Keywords, Produkt‑Ideen und Krypto‑Daten, ohne manuelle Eingriffe.",
+   "vorschlag": "Jarvis‑Agenten über MCP anbinden, damit sie automatisch Marktanalysen laufen lassen und Ergebnisse in Echtzeit an die Content‑Generator‑Skills weitergeben.",
+   "punkte": 88,
+   "id": "2f48be63fe",
+   "t": 1797263701
+  },
+  {
+   "titel": "Desktop‑Commander MCP",
+   "url": "https://github.com/wonderwhy-er/desktop-commander",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Open‑Source‑MCP‑Server, der LLMs erlaubt, lokale Terminal‑Befehle, Datei‑Operationen und Entwicklungs‑Umgebungen zu steuern.",
+   "nutzen": "Lucas kann automatisierte Builds, Bild‑Render‑Jobs und Skript‑Ausführungen für Etsy‑Vorlagen oder Krypto‑Bots ohne manuelles Eingreifen starten.",
+   "vorschlag": "Jarvis‑Modul \"Shell‑Executor\" einbauen, das über Desktop‑Commander Befehle wie \"ffmpeg\" oder \"git push\" ausführt und Status zurückmeldet.",
+   "punkte": 85,
+   "id": "9e7c4b48a4",
+   "t": 1797263701
+  },
+  {
+   "titel": "n8n mit DeepSeek‑R1 Integration",
+   "url": "https://n8n.io",
+   "quelle": "Web/TikTok‑Recherche",
+   "was": "Low‑code Automatisierungsplattform, die mit lokalen LLM‑Modellen wie DeepSeek R1 verknüpft werden kann.",
+   "nutzen": "Ermöglicht komplexe, token‑freie Workflows (z. B. Content‑Erstellung → Upload → Social‑Media‑Post) komplett offline.",
+   "vorschlag": "Jarvis‑Workflow‑Engine auf n8n aufsetzen, um wiederkehrende Prozesse (Video‑Render, Etsy‑Listing‑Upload, Krypto‑Bot‑Reporting) zu orchestrieren.",
+   "punkte": 90,
+   "id": "3f00af3704",
+   "t": 1797263701
+  },
+  {
+   "titel": "Lumo – Lokale AI‑Arbeitsplattform",
+   "url": "https://github.com/bubugx/lumo",
+   "quelle": "GitHub",
+   "was": "Ein lokaler AI‑Desktop, der Agent‑Zusammenarbeit, Plugin‑Erweiterungen und privaten Deployment unterstützt.",
+   "nutzen": "Bietet Lucas eine sichere, offline‑zentrale Umgebung für seine Agenten, wodurch Datenschutz‑ und Token‑Kosten reduziert werden.",
+   "vorschlag": "Jarvis‑Kernel auf Lumo aufsetzen, sodass alle Agent‑Skills (Video, Text, Datenbank) über ein gemeinsames Memory‑ und Plugin‑System kommunizieren.",
+   "punkte": 87,
+   "id": "2fe9b140a4",
+   "t": 1797263701
+  },
+  {
+   "titel": "Omega – Framework für autonome Agenten‑Teams",
+   "url": "https://github.com/future-agi/omega",
+   "quelle": "GitHub",
+   "was": "Ein Apache‑2.0‑lizenziertes Framework für langfristig selbstverbessernde, multi‑agent Systeme.",
+   "nutzen": "Ermöglicht Lucas, skalierbare Agent‑Teams zu bauen, die eigenständig Content‑Ideen generieren, testen und optimieren.",
+   "vorschlag": "Omega als Orchestrator in Jarvis einbinden, damit einzelne Skills (z. B. Video‑Skill, Prompt‑Skill, Daten‑Skill) koordiniert werden und kontinuierlich Lern‑Loops durchführen.",
+   "punkte": 91,
+   "id": "ca2ec4f80e",
+   "t": 1797263701
+  },
   {
    "titel": "Jaksenc/icon-design",
    "url": "https://github.com/Jaksenc/icon-design",
@@ -600,72 +671,6 @@
    "punkte": 65,
    "id": "965de15c34",
    "t": 1795686113
-  },
-  {
-   "titel": "INK-Q/agy-fast",
-   "url": "https://github.com/INK-Q/agy-fast",
-   "quelle": "GitHub",
-   "was": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "f4eacbb653",
-   "t": 1795518637
-  },
-  {
-   "titel": "danielwh2/sprite-stacking",
-   "url": "https://github.com/danielwh2/sprite-stacking",
-   "quelle": "GitHub",
-   "was": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "8ae8a78245",
-   "t": 1795518637
-  },
-  {
-   "titel": "erkamyaman/safe-anything",
-   "url": "https://github.com/erkamyaman/safe-anything",
-   "quelle": "GitHub",
-   "was": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "bb1bcc191a",
-   "t": 1795518637
-  },
-  {
-   "titel": "w01fb0ss/PiBot",
-   "url": "https://github.com/w01fb0ss/PiBot",
-   "quelle": "GitHub",
-   "was": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "bee697c87c",
-   "t": 1795518637
-  },
-  {
-   "titel": "qianyiai/kurocat",
-   "url": "https://github.com/qianyiai/kurocat",
-   "quelle": "GitHub",
-   "was": "KuroCat — Free open-source desktop typing cat pet & OBS overlay (Bongo Cat alternative, Tauri v2 + Rust + MCP)｜轻量级透明置顶桌面打字小黑猫伴侣（6款猫咪+鲸鱼娘大肥鱼 / 输密码防偷窥 / OBS透明源 / AI捏猫 / Win·Mac·Linux·Android）",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "cdc14addb9",
-   "t": 1795518637
-  },
-  {
-   "titel": "erkamyaman/rust-anything",
-   "url": "https://github.com/erkamyaman/rust-anything",
-   "quelle": "GitHub",
-   "was": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "d388bcaca9",
-   "t": 1795469206
   }
  ]
 }
