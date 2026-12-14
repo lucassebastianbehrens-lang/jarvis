@@ -1,18 +1,24 @@
 {
- "updated": 1797224447,
- "lagebild": "Weltweit stehen der G20-Gipfel in Miami mit der Hoffnung auf Wachstum und Sorge vor Eskalation, das schwere Erdbeben in China sowie ein neues geplantes Sanktionspaket der EU gegen Russland im Fokus. Für Lucas in Deutschland sind davon vor allem die EU-Außenministertreffen zu neuen Sanktionen sowie die spürbar sinkende Zigaretten-Freimenge aus dem EU-Ausland auf eine Stange direkt relevant. Angaben zu Preisen, Sprit oder der Börse sind in der aktuellen Nachrichtenlage nicht enthalten.",
+ "updated": 1797257993,
+ "lagebild": "Der von Großbritannien beschuldigte Cyberangriff Russlands auf den Energiesektor rückt aktuell weltweit in den Fokus. Gleichzeitig diskutieren die G‑20‑Staats- und Wirtschaftsführer in Miami über Wachstumsperspektiven und geopolitische Eskalationsrisiken, was die internationalen Finanzmärkte bewegt. Für Lucas in Deutschland bedeutet das erhöhte Risiko für Energieunterbrechungen steigende Preise für Strom und Sprit sowie mögliche Kursschwankungen an der Börse.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
    "anzahl": 25,
-   "heiss": 19,
+   "heiss": 18,
    "meldungen": [
     {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
+     "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
+     "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
+     "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -28,9 +34,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
-     "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
      "quelle": "tagesschau"
     },
     {
@@ -38,11 +44,50 @@
      "text": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 23,
+   "heiss": 9,
+   "meldungen": [
+    {
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Diminic Hebestreit, ARD Berlin, zur Suche nach einem SPD-Co-Vorsitzenden",
+     "text": "Diminic Hebestreit, ARD Berlin, zur Suche nach einem SPD-Co-Vorsitzenden",
+     "url": "https://www.tagesschau.de/video/video-1700892.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundeswehr eröffnet erstes Musterungszentrum in Schwerin",
+     "text": "Bundeswehr eröffnet erstes Musterungszentrum in Schwerin",
+     "url": "https://www.tagesschau.de/video/video-1700894.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ifo Institut senkt Wachstumsprognose für Deutschland",
+     "text": "Hohe Energiepreise, schwacher Konsum: Die deutsche Wirtschaft erholt sich, kommt aber nur langsam in Schwung. Das ifo Institut senkt seine Wachstumsprognosen für dieses und die kommenden Jahre leicht.",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
+     "text": "Schnee und Glätte haben vor allem im Norden Deutschlands zu teils schweren Unfällen geführt. Bei einem Busunfall auf der A24 starben zwei Menschen, viele wurden verletzt. Für den Nordosten warnen Meteorologen vor Schneefall.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,12 +96,18 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 30,
-   "heiss": 12,
+   "anzahl": 24,
+   "heiss": 8,
    "meldungen": [
     {
+     "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
+     "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
+     "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "G20 in Miami - Trumps etwas anderer Gipfel",
-     "text": "In der Nähe von Miami beginnt heute der G20-Gipfel. US-Präsident Trump lädt in sein Golfressort Doral ein. Inhaltlich setzen die USA andere Schwerpunkte als die Gastgeber der Vorjahre. Von Nina Barth.",
+     "text": "In der Nähe von Miami beginnt heute der G20-Gipfel. US-Präsident Trump lädt in sein Golfresort Doral ein. Inhaltlich setzen die USA andere Schwerpunkte als die Gastgeber der Vorjahre. Von Nina Barth.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
      "quelle": "tagesschau"
     },
@@ -83,12 +134,6 @@
      "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
-     "text": "In letzter Sekunde ein Haushaltsgesetz verabschiedet: Der von Republikanern geführte US-Senat hat einen drohenden Stillstand der Regierungsgeschäfte verhindert. Von Präsident Trump gibt es schon eine Reaktion.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,19 +141,13 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 17,
-   "heiss": 16,
+   "anzahl": 14,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
      "text": "Der Kanzler reist heute zum G20-Gipfel in Miami. Wachstum, Energiesicherheit und Deregulierung sind aus US-Sicht die Themen. Der Ukraine-Krieg fehlt zumindest auf der offiziellen Themenliste - noch? Von Tim Aßmann.",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
-     "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -134,50 +173,11 @@
      "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
      "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 28,
-   "heiss": 8,
-   "meldungen": [
-    {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
     },
     {
-     "titel": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
-     "text": "Wer Zigaretten im EU-Ausland kauft, kann zurzeit bis zu 800 Stück nach Deutschland mitbringen. In Zukunft soll das nicht mehr möglich sein. Das haben die EU-Finanzminister beschlossen.",
-     "url": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
-     "text": "Schnee und Glätte haben vor allem im Norden Deutschlands zu teils schweren Unfällen geführt. Bei einem Busunfall auf der A24 starben zwei Menschen, viele wurden verletzt. Für den Nordosten warnen Meteorologen vor Schneefall.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Deutschland ringt Frankreich im EM-Krimi nieder",
-     "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
-     "text": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+     "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
+     "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,19 +186,19 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 12,
-   "heiss": 6,
+   "anzahl": 13,
+   "heiss": 7,
    "meldungen": [
-    {
-     "titel": "Erdbeben in China - Mindestens 39 Tote im Nordwesten des Landes",
-     "text": "Ein Beben hat den Nordwesten China erschüttert. Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
      "text": "Die G20-Staaten wollen die schwache Weltkonjunktur ankurbeln. Doch China und die USA stehen in strategischem Wettbewerb. Das wachsende Misstrauen könnte beim heutigen Treffen in Miami zum Problem werden. Von E. Lamby-Schmitt.",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -214,16 +214,16 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wie Chinas Eintritt in die WTO die Welt verändert hat",
-     "text": "Der Globalisierungsschock nach Pekings Beitritt zur Welthandelsorganisation (WTO) vor 25 Jahren ist immer noch zu spüren. Wer hat am meisten vom wachsenden Welthandel profitiert: China oder der Westen?",
-     "url": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-verändert-hat/a-80212953?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "G20-Gipfel in den USA: Streit um Russlands Teilnahme und Chinas Handel",
+     "text": "G20-Gipfel in den USA: Streit um Russlands Teilnahme und Chinas Handel",
+     "url": "https://www.tagesschau.de/video/video-1700914.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "USA: Hackerangriffe auf Pentagon, Militär und Geheimdienste",
-     "text": "Eine Serie von Cyberangriffen sorgt in den USA für Sicherheitsbedenken. Auch das Pentagon ist betroffen. In einer wichtigen Software-Sammlung des Militärs wurden Programmteile aus China und Russland entdeckt.",
-     "url": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-militär-und-geheimdienste/a-80197917?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Mindestens 62 Tote bei Erdbeben in China",
+     "text": "Mindestens 62 Tote bei Erdbeben in China",
+     "url": "https://www.tagesschau.de/video/video-1700896.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -234,6 +234,18 @@
    "anzahl": 16,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen",
+     "text": "Winterliche Bedingungen verschärfen die humanitäre Lage im Gazastreifen. Die UN drängen auf rasche Ausweitung der Hilfsmaßnahmen - und setzen auf Gespräche mit Israels neuer Regierung.",
+     "url": "https://www.tagesschau.de/ausland/asien/un-gaza-winterhilfe-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
      "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
@@ -257,6 +269,72 @@
      "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
+   "anzahl": 8,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
+     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
+     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
+     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ein Jahr nach Terroranschlag am Bondi Beach in Australien",
+     "text": "Ein Jahr nach Terroranschlag am Bondi Beach in Australien",
+     "url": "https://www.tagesschau.de/video/video-1700898.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 6,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Russische Teams werden von Sportwettbewerben in EU verbannt",
+     "text": "Die neuen EU-Sanktionen gegen Russland treffen jetzt auch den Sport. Russische Mannschaften dürfen künftig nicht mehr bei Wettbewerben in der EU antreten. Für Einzelsportler soll es Ausnahmen geben.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "quelle": "tagesschau"
     },
     {
      "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
@@ -265,10 +343,22 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
-     "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
+     "titel": "\"Sport-Sanktion wird Moskau empfindlicher treffen\", Stephan Stuchlik, ARD Brüssel, zum EU-Außenministertreffen",
+     "text": "\"Sport-Sanktion wird Moskau empfindlicher treffen\", Stephan Stuchlik, ARD Brüssel, zum EU-Außenministertreffen",
+     "url": "https://www.tagesschau.de/video/video-1700816.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Sanktionen gefährden Münchens Olympiabewerbung",
+     "text": "Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.",
+     "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
+     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
+     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -318,55 +408,16 @@
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 5,
-   "heiss": 2,
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 4,
+   "heiss": 3,
    "meldungen": [
     {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russische Teams werden von Sportwettbewerben in EU verbannt",
-     "text": "Die neuen EU-Sanktionen gegen Russland treffen jetzt auch den Sport. Russische Mannschaften dürfen künftig nicht mehr bei Wettbewerben in der EU antreten. Für Einzelsportler soll es Ausnahmen geben.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
-     "text": "Wer Zigaretten im EU-Ausland kauft, kann zurzeit bis zu 800 Stück nach Deutschland mitbringen. In Zukunft soll das nicht mehr möglich sein. Das haben die EU-Finanzminister beschlossen.",
-     "url": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
-     "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum Berlin eine strengere EU-Handelspolitik gegen China unterstützt",
-     "text": "Deutschland hat sich aus Angst vor Vergeltungsmaßnahmen lange gegen strengere Maßnahmen gegen China gewehrt. Doch der zunehmende Druck auf Schlüsselindustrien führt nun zu einem härteren handelspolitischen Kurs.",
-     "url": "https://www.dw.com/de/warum-berlin-eine-strengere-eu-handelspolitik-gegen-china-unterstützt/a-79644973?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
-     "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
+     "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
+     "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -376,21 +427,99 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Deutschland ringt Frankreich im EM-Krimi nieder",
-     "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
+     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zwei Tote bei Busunglück auf A24 in Norddeutschland",
-     "text": "Der Winter hat Einzug in Norddeutschland gehalten, auf vielen Straßen ist es glatt. Auf der schneebedeckten Autobahn 24 verunglückt ein Reisebus, der auf dem Weg von Litauen nach Paris war.",
-     "url": "https://www.dw.com/de/zwei-tote-bei-busunglück-auf-a24-in-norddeutschland/a-80212332?maca=de-rss-de-all-1119-rdf",
+     "titel": "Cyberangriffe auf zahlreiche Fluglinien",
+     "text": "Daten von Hunderttausenden Passagieren könnten abgeflossen sein, schreibt die \"Financial Times\". Auch die britische Atomenergiebehörde war Ziel einer Attacke.",
+     "url": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Indien",
+   "lat": 21.0,
+   "lon": 78.0,
+   "anzahl": 6,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
+     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
+     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
+     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
+     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+     "text": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
+     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bilder des Tages: Vulkan Fuego, Flamingos in Indien, Seelöwen in Argentinien",
+     "text": "Bilder des Tages: Vulkan Fuego, Flamingos in Indien, Seelöwen in Argentinien",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10626.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Grubenunglück in Indien: Noch etwa 50 Arbeiter vermisst",
+     "text": "Bei einer heftigen Explosion in einer Kohlemine im indischen Bundesstaat Westbengalen sind mindestens zwei Menschen getötet worden. Zahlreiche Bergleute wurden verschüttet.",
+     "url": "https://www.dw.com/de/nach-grubenunglück-in-indien-noch-etwa-50-arbeiter-vermisst/a-80218414?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-     "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-     "url": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-rdf",
+     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
+     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
+     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 5,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen",
+     "text": "Winterliche Bedingungen verschärfen die humanitäre Lage im Gazastreifen. Die UN drängen auf rasche Ausweitung der Hilfsmaßnahmen - und setzen auf Gespräche mit Israels neuer Regierung.",
+     "url": "https://www.tagesschau.de/ausland/asien/un-gaza-winterhilfe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
+     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
+     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
+     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -399,7 +528,7 @@
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
-   "anzahl": 4,
+   "anzahl": 3,
    "heiss": 2,
    "meldungen": [
     {
@@ -419,22 +548,22 @@
      "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
      "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Tanker vor Ibiza gekentert: Ein Besatzungsmitglied tot",
-     "text": "Mit 8,2 Millionen Litern Dieseltreibstoff in den Tanks geriet die \"Med Emre\" vor der spanischen Insel Ibiza in Seenot. Dann kenterte das Schiff. Wird es sinken?",
-     "url": "https://www.dw.com/de/tanker-vor-ibiza-gekentert-ein-besatzungsmitglied-tot/a-80062333?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 3,
-   "heiss": 2,
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 1,
    "meldungen": [
+    {
+     "titel": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
+     "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
      "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
@@ -442,15 +571,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+     "titel": "\"Es war geil\" - Deutschland selbst von Frankreich nicht zu stoppen",
+     "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Cyberangriffe auf zahlreiche Fluglinien",
-     "text": "Daten von Hunderttausenden Passagieren könnten abgeflossen sein, schreibt die \"Financial Times\". Auch die britische Atomenergiebehörde war Ziel einer Attacke.",
-     "url": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-rdf",
+     "titel": "Zwei Tote bei Busunglück auf A24 in Norddeutschland",
+     "text": "Der Winter hat Einzug in Norddeutschland gehalten, auf vielen Straßen ist es glatt. Auf der schneebedeckten Autobahn 24 verunglückt ein Reisebus, der auf dem Weg von Litauen nach Paris war.",
+     "url": "https://www.dw.com/de/zwei-tote-bei-busunglück-auf-a24-in-norddeutschland/a-80212332?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -489,27 +618,6 @@
    ]
   },
   {
-   "land": "Saudi-Arabien",
-   "lat": 23.9,
-   "lon": 45.1,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
-     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-     "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -531,43 +639,10 @@
    ]
   },
   {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
-     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
-     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
-   "anzahl": 2,
+   "anzahl": 1,
    "heiss": 1,
    "meldungen": [
     {
@@ -575,72 +650,21 @@
      "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hisbollah legt Verkehr in Beirut lahm",
-     "text": "Brennende Barrikaden, geschlossene Schulen und blockierte Hauptstraßen: Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Hisbollah-Anhänger weite Teile Beiruts lahmgelegt. Soldaten räumten die Straßen nach rund vier Stunden.",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-verkehr-beirut-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Indien",
-   "lat": 21.0,
-   "lon": 78.0,
-   "anzahl": 4,
-   "heiss": 0,
+   "land": "Saudi-Arabien",
+   "lat": 23.9,
+   "lon": 45.1,
+   "anzahl": 1,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
-     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
+     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
-     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
-     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
-     "text": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
-     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
-     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
-     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
-     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
-     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -675,7 +699,7 @@
    "land": "Venezuela",
    "lat": 6.4,
    "lon": -66.6,
-   "anzahl": 2,
+   "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
@@ -683,56 +707,20 @@
      "text": "Im Zentrum von Venezuelas Ölindustrie hoffen die Menschen auf internationale Investitionen. Doch was von den Geschäften, die nun gemacht werden, bei ihnen ankommt, ist ungewiss - ebenso wie politische Veränderungen. Von M.-K. Boese.",
      "url": "https://www.tagesschau.de/ausland/amerika/venezuela-lage-oelindustrie-wiederaufbau-demokratie-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Venezuelas Oppositioneller González kehrt aus Exil zurück",
-     "text": "Gut einen Monat nach Oppositionsführerin María Corina Machado ist auch der frühere Präsidentschaftskandidat Edmundo González wieder in Venezuela. Beide wollen nach Maduros Sturz den demokratischen Wandel vorantreiben.",
-     "url": "https://www.dw.com/de/venezuelas-oppositioneller-gonzález-kehrt-aus-exil-zurück/a-80139133?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
+   "land": "Argentinien",
+   "lat": -38.4,
+   "lon": -63.6,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Snowboardcrosser Nörl rast in Cervinia zum Sieg",
-     "text": "Der deutsche Snowboardcrosser Martin Nörl ist beim Weltcup im italienischen Cervinia sensationell aufs Podest gefahren.",
-     "url": "https://www.sportschau.de/wintersport/snowboard/snowboardcross-martin-noerl-holt-sieg,snowboardcross-cervinia-maenner-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Prag - Sehnsuchtsort deutschsprachiger Rechtsextremisten",
-     "text": "Am Wochenende kommen in Prag erneut zahlreiche deutsche und österreichische Querdenker und Rechtsextremisten zusammen. Hauptredner in diesem Jahr: Björn Höcke. Von André Berthold und Edgar Lopez.",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Niederlande",
-   "lat": 52.1,
-   "lon": 5.3,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
-     "text": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim 4:2-Sieg des BVB gegen Augsburg zeigte er, warum.",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-veerman-mit-drei-assists-bvb-feiert-niederlaendischen-kroos-100.html",
+     "titel": "Bilder des Tages: Vulkan Fuego, Flamingos in Indien, Seelöwen in Argentinien",
+     "text": "Bilder des Tages: Vulkan Fuego, Flamingos in Indien, Seelöwen in Argentinien",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10626.html",
      "quelle": "tagesschau"
     }
    ]
@@ -766,9 +754,34 @@
      "quelle": "DW"
     }
    ]
+  },
+  {
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Ecuador ruft wegen El Niño Notstand aus",
+   "url": "https://www.tagesschau.de/ausland/ecuador-notstand-el-nino-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
@@ -798,24 +811,14 @@
    "titel": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
    "url": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
-   "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
-   "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43838,
+   "wert": 43518,
    "einheit": "€",
-   "pct": -1.71,
+   "pct": -1.95,
    "verlauf": [
     43616,
     43534,
@@ -824,20 +827,20 @@
     43528,
     44161,
     44115,
-    43836
+    43436
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1365.35,
+   "wert": 1351.92,
    "einheit": "€",
-   "pct": -0.19
+   "pct": -1.6
   },
   {
    "name": "Solana",
-   "wert": 53.7,
+   "wert": 53.56,
    "einheit": "€",
-   "pct": 0.06
+   "pct": 0.62
   },
   {
    "name": "EUR/CHF",
