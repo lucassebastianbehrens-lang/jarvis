@@ -47,3 +47,11 @@
 - [x] Handwäsche vs Waschmaschine – 20 T‑Shirts, Wasser & Zeit (sim-26-handwaesche-vs-waschmaschine)
 - [x] Induktionskochfeld vs Gasherd – 1 l Suppe, Kochzeit & Energie (sim-27-induktionskochfeld-vs-gasherd)
 - [x] Laptop‑Normalmodus vs Stromsparmodus – 8 h Nutzung, Stromverbrauch (sim-28-laptop-normalmodus-vs-stromspa)
+- [x] Kaffeemaschine vs French Press – 250 ml Kaffee, Zeit & Strom? (sim-29-kaffeemaschine-vs-french-press)
+- [ ] Brot toasten vs Pfanne – 2 Scheiben, Energie & Zeit?
+- [ ] Kartonverpackung vs Plastikverpackung – 1 kg Produkt, CO₂ & Kosten?
+- [ ] Handy‑Streaming vs Radio – 1 Stunde, Datenverbrauch & Strom?
+- [ ] Klimaanlage vs Ventilator – 4 Stunden Nutzung, Strom & Kühlleistung?
+- [ ] Batterie‑Handy vs Solarladegerät – 1 Tag Nutzung, Strombedarf?
+- [ ] Glas‑Wasserflasche vs Plastikflasche – 1 Liter, Gewicht & Umweltimpact?
+- [ ] Bettwäsche aus Baumwolle vs Mikrofaser – 1 Woche Waschen, Wasser & Energie?

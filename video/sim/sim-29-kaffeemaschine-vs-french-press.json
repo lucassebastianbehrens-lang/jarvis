@@ -1,0 +1,110 @@
+{
+  "id": "sim-29-kaffeemaschine-vs-french-press",
+  "titel": [
+    "KAFFEE",
+    "MASCHINE"
+  ],
+  "frage": [
+    "250 ml Kaffee –",
+    "WER VERBRAUCHT MEHR?"
+  ],
+  "a": {
+    "name": "FRENCH PRESS",
+    "figur": "auto",
+    "dauer_s": 300.0,
+    "menge": 250.0,
+    "info": "5 min, 0,025 kWh"
+  },
+  "b": {
+    "name": "DRIP KAFEE",
+    "figur": "auto",
+    "dauer_s": 300.0,
+    "menge": 250.0,
+    "info": "5 min, 0,05 kWh"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energie",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Niedrig",
+    "Mittel",
+    "Hoch"
+  ],
+  "ergebnis": "etwa {p} % weniger Energie",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "5 Minuten für beide – was überrascht?"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Haken: Beide brauchen 5 Minuten, aber ein Unterschied bleibt."
+    },
+    {
+      "phase": "race",
+      "t": "French Press nutzt 0,025 kWh, Drip Coffee 0,05 kWh – die Hälfte."
+    },
+    {
+      "phase": "race",
+      "t": "Beide brauchen 5 Minuten, der Unterschied liegt nur im Stromverbrauch."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: French Press verbraucht etwa 50 Prozent weniger Energie."
+    },
+    {
+      "phase": "result",
+      "t": "Welche Methode wählst du? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Wer kocht schneller Kaffee?",
+    "5 min für beide – was überrascht?",
+    "Myth: French Press braucht mehr Zeit."
+  ],
+  "kommentar_frage": "Welche Methode wählst du?",
+  "caption": "Kaffee: French Press vs Drip – 250 ml, Zeit & Strom. Wer gewinnt? ☕️⚡️ Welche Methode wählst du? 👇",
+  "hashtags": [
+    "#simulation",
+    "#kaffee",
+    "#frenchpress",
+    "#dripcoffee",
+    "#energie"
+  ],
+  "quelle": "Hersteller‑Richtwerte French Press; Verbraucherzentrale – Kaffeezubereitung; Physik: spezifische Wärmekapazität; Umweltbundesamt – Energieverbrauch Haushaltsgeräte",
+  "fakten": [
+    {
+      "satz": "Brew time for a 250 ml French Press is about 4 min steeping plus 1 min pressing, total ~5 min.",
+      "wert": "5 min",
+      "quelle": "Hersteller‑Richtwerte French Press"
+    },
+    {
+      "satz": "Brew time for a 250 ml drip coffee maker is about 5 min.",
+      "wert": "5 min",
+      "quelle": "Verbraucherzentrale – Kaffeezubereitung"
+    },
+    {
+      "satz": "Energy needed to heat 250 ml water from 20 °C to 90 °C is ~0.02 kWh; with kettle inefficiency ~0.025 kWh for French Press.",
+      "wert": "0.025 kWh",
+      "quelle": "Physik: spezifische Wärmekapazität"
+    },
+    {
+      "satz": "Energy for a 250 ml drip coffee maker (including heating pot) is ~0.05 kWh.",
+      "wert": "0.05 kWh",
+      "quelle": "Umweltbundesamt – Energieverbrauch Haushaltsgeräte"
+    },
+    {
+      "satz": "French Press uses a coarse grind (~2–3 mm) whereas drip coffee uses a medium grind (~1–2 mm).",
+      "wert": "coarse vs medium",
+      "quelle": "Hersteller‑Richtwerte"
+    },
+    {
+      "satz": "French Press retains coffee oils (no paper filter), drip coffee removes most oils with paper filter.",
+      "wert": "oils retained vs removed",
+      "quelle": "Verbraucherzentrale – Kaffeezubereitung"
+    }
+  ]
+}
