@@ -12,13 +12,13 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "verkaufen",
+   "phase": "idee",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 3.74,
+   "verbrauch": 3.79,
    "abgegeben": 0.0,
    "idee": {
     "titel": "Familien-Event-Planungs-Toolkit",
@@ -38,6 +38,12 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1797269167,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1797213304,
      "ep": "POST /panel",
@@ -211,12 +217,6 @@
      "ep": "BEAT  /herz",
      "eur": -0.05,
      "info": ""
-    },
-    {
-     "t": 1796395910,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
     }
    ],
    "puls": [
@@ -259,15 +259,21 @@
     6.71,
     6.66,
     6.61,
-    6.26
+    6.26,
+    6.21
    ],
    "kinder": [],
    "letztes_panel": 1797213305,
    "geschaeft_seit": 1796045285,
-   "wallet": 6.26
+   "wallet": 6.21
   }
  ],
  "feed": [
+  {
+   "t": 1797269167,
+   "a": "A-0001",
+   "text": "🔄 14 Tage ohne Verkauf – suche neue Idee (Shop bleibt archiviert)"
+  },
   {
    "t": 1797213305,
    "a": "A-0001",
@@ -342,12 +348,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 6.26,
+  "wallets": 6.21,
   "einnahmen": 0.0,
-  "verbrauch": 3.74,
+  "verbrauch": 3.79,
   "shops": 1,
-  "gewinn": -3.74
+  "gewinn": -3.79
  },
  "paypal": false,
- "updated": 1797213304
+ "updated": 1797269167
 }
