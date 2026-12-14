@@ -1,6 +1,83 @@
 {
  "auftraege": [
   {
+   "id": "fl-40865368",
+   "t": 1797227856,
+   "datum": "14.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/content-creation/Write-Clear-Engaging-Content-40865368",
+   "titel": "Angebot für klare, ansprechende Inhalte",
+   "original": "Write Clear, Engaging Content",
+   "auftrag": "I need help writing polished, engaging content. Please focus on clear language, strong structure, and a natural tone that suits the intended purpose. I will provide the topic, key points, and any supporting details once the project begins.",
+   "punkte": 70,
+   "warum": "Klar strukturierte Inhalte lassen sich nach Erhalt der Vorgaben digital erstellen, wobei die fehlenden Themenangaben die Arbeit zunächst von Kundendetails abhängig machen.",
+   "preis_eur": 35,
+   "lieferzeit": "2 days after receiving the necessary materials",
+   "angebot": "Hi, I can help turn your topic, key points, and supporting details into polished content with clear language, a strong structure, and a natural tone suited to its purpose. Once you share the project details, I’ll prepare a complete draft for your review. Delivery: within 2 days after receiving the necessary materials. Fixed price: 35 EUR. Please review the draft before using it so you can confirm that it matches your goals and any requirements.",
+   "ergebnis": "# [Content title or topic]\n\n[Opening paragraph: Introduce the topic and its relevance in a clear, engaging way, tailored to the intended audience and purpose.]\n\n## [Key point 1]\n[Explain the first key point using the details provided. Keep the language direct and the ideas easy to follow.]\n\n## [Key point 2]\n[Develop the next key point and connect it naturally to the overall message.]\n\n## [Key point 3, if applicable]\n[Include further supporting information, examples, or details provided for the project.]\n\n## Conclusion\n[Summarize the main message and, where appropriate, end with a clear next step or memorable closing thought.]\n\n[Note: This is a structure-ready first draft template. The topic, key points, supporting details, audience, and intended format have not yet been provided, so the final content can be written once those materials are received.]",
+   "schritte": [
+    "Prüfe vor dem Absenden, ob zwei Tage nach Erhalt der Materialien für dich realistisch sind.",
+    "Ergänze oder passe die Lieferzeit an, falls die Plattform eine andere Frist verlangt.",
+    "Bitte den Kunden vor dem Schreiben um Thema, Zielgruppe, Format, Ton und gewünschte Länge.",
+    "Ersetze nach Eingang der Details die Vorlage durch den vollständigen Entwurf und kontrolliere ihn vor der Lieferung."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40865430",
+   "t": 1797227907,
+   "datum": "14.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDF-Word-40865430",
+   "titel": "Text-PDF in Word umwandeln",
+   "original": "Convert Text PDF to Word",
+   "auftrag": "I need a mostly text-based PDF converted into a fully editable Microsoft Word document. Please retain all images and logos in the Word file while ensuring the text is accurate, selectable, and easy to edit.",
+   "punkte": 65,
+   "warum": "Einmalige digitale PDF-Konvertierung ist klar prüfbar, aber ohne Quelldatei schwer einzuschätzen und die Layouttreue samt Bildern kann Nacharbeit erfordern.",
+   "preis_eur": 231,
+   "lieferzeit": "[PRÜFEN: Lieferzeit nach Erhalt der PDF]",
+   "angebot": "Hi, I understand you need a mostly text-based PDF converted into a fully editable Word document, with the images and logos retained and the text accurate, selectable, and easy to edit. I’ll prepare the document and check the layout and content against the source PDF. Delivery time: [PRÜFEN: Lieferzeit nach Erhalt der PDF]. Fixed price: 231 EUR. Please review the finished document before using it, particularly any formatting or text that may need your approval.",
+   "ergebnis": "[Annahme: Die PDF-Datei wird vom Kunden bereitgestellt.]\n\nDeliverable: A Microsoft Word (.docx) document converted from the supplied PDF.\n\nThe document will be prepared to retain the source images and logos, with text made selectable and editable. The layout and text will be checked against the PDF as far as possible. Any content or formatting that cannot be confidently reproduced from the source will be marked for review rather than guessed.\n\n[PRÜFEN: Attach the completed .docx file before delivery.]",
+   "schritte": [
+    "Prüfe die gewünschte Lieferzeit und trage sie ein.",
+    "Stelle sicher, dass Lucas die Quelldatei erhalten hat und die Word-Datei tatsächlich erstellt wurde.",
+    "Vergleiche Text, Bilder, Logos und Seitenlayout mit der PDF; markiere unsichere Stellen zur Prüfung.",
+    "Hänge die fertige .docx-Datei an und sende das Angebot samt Ergebnis erst nach deiner Prüfung ab."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40865256",
+   "t": 1797227960,
+   "datum": "14.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/content-writing/Edit-Screenplay-Video-Script",
+   "titel": "Screenplay- oder Videoskript-Lektorat",
+   "original": "Edit My Screenplay or Video Script",
+   "auftrag": "I need existing creative content edited, specifically a Screenplay or video script. Please improve the writing for clarity, flow, dialogue, pacing, grammar, and overall readability while preserving the original story, tone, and intended message.\n\nThe final deliverable should be a polished, professionally edited version of the script with clear revisions or tracked changes where possible.",
+   "punkte": 60,
+   "warum": "Ein Skript lässt sich digital redigieren, doch Umfang und Qualität des Ausgangstextes sind unbekannt und die kreative Überarbeitung ist nicht in 15 Minuten zuverlässig prüfbar.",
+   "preis_eur": 125,
+   "lieferzeit": "Within 3 days of receiving the script",
+   "angebot": "Hi, I can edit your screenplay or video script for clarity, flow, dialogue, pacing, grammar, and readability while preserving its story, tone, and intended message. I’ll provide a polished version and, where the format allows, clearly marked revisions or tracked changes. Delivery: within 3 days of receiving the script. Fixed price: 125 EUR. Please review the edited script before using it to ensure every revision matches your intentions.",
+   "ergebnis": "## Editing plan\n\nI’ll edit the existing screenplay or video script for clarity, flow, dialogue, pacing, grammar, and overall readability, while preserving the original story, tone, and intended message.\n\n## Deliverable\n\nA polished, professionally edited version of the script, with clear revisions or tracked changes where the file format allows.\n\n**Source script:** [PRÜFEN: Kundendatei noch nicht bereitgestellt]\n\n*The script itself was not included in the brief, so the edited version can be prepared once the client provides the file.*",
+   "schritte": [
+    "Prüfe vor dem Absenden, ob du die Lieferzeit von 3 Tagen verbindlich einhalten kannst.",
+    "Bitte den Kunden nach dem Skript und kläre, welches Dateiformat er bevorzugt.",
+    "Prüfe, ob Änderungen im gelieferten Format nachvollziehbar markiert werden können."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261213",
    "t": 1797141996,
    "datum": "13.12.2026",
@@ -963,11 +1040,11 @@
    "status": "neu"
   }
  ],
- "stand": "13.12.2026 20:59",
+ "stand": "14.12.2026 06:59",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 226,
+  "gefunden": 225,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 3
  }
 }
