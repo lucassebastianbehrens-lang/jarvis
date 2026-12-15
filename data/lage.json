@@ -1,18 +1,18 @@
 {
- "updated": 1797338719,
- "lagebild": "Der G20‑Gipfel in Florida hat Energie und Innovation in den Vordergrund gestellt, während das EU‑Parlament über mehr Zeit für den Abschied vom Verbrenner abstimmt.  \nFür Lucas in Deutschland bedeutet die Verbrennerdiskussion höhere Unsicherheit und steigende Spritpreise.  \nDer 2,42 Milliarden‑Euro‑Patriot‑Raketen‑Kauf der NATO‑Länder treibt die Rüstungsbranche an und lässt die deutschen Börsenkurse steigen, was Lucas' Geldanlagen direkt betrifft.",
+ "updated": 1797352996,
+ "lagebild": "Der G20‑Gipfel in Florida und Miami, bei dem Energie und Innovation im Mittelpunkt standen, ist derzeit das wichtigste globale Ereignis. Gleichzeitig diskutiert das EU‑Parlament, den geplanten Ausstieg aus dem Verbrenner zu lockern, was die Debatte über Spritpreise in Deutschland neu entfacht. Für Lucas bedeutet das mögliche Aufschieben des Verbrenner‑Verbots höhere Kraftstoffkosten und damit steigende Lebenshaltungskosten.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 26,
+   "anzahl": 24,
    "heiss": 21,
    "meldungen": [
     {
-     "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-     "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+     "titel": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
      "quelle": "tagesschau"
     },
     {
@@ -40,9 +40,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
+     "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
+     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,12 +51,12 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 32,
-   "heiss": 13,
+   "anzahl": 29,
+   "heiss": 11,
    "meldungen": [
     {
-     "titel": "NATO-Länder kaufen Patriot-Raketen für 2,42 Milliarden Euro",
-     "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer Patriot-Rraketen beauftragt - im Umfang von 2,42 Milliarden Euro. Produziert wird in Bayern.",
+     "titel": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
+     "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
      "url": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html",
      "quelle": "tagesschau"
     },
@@ -96,13 +96,13 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 19,
-   "heiss": 17,
+   "anzahl": 18,
+   "heiss": 16,
    "meldungen": [
     {
-     "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-     "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+     "titel": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
      "quelle": "tagesschau"
     },
     {
@@ -115,6 +115,12 @@
      "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
      "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
+     "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
+     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
      "quelle": "tagesschau"
     },
     {
@@ -128,12 +134,6 @@
      "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-     "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Mehrere Menschen wurden bei Angriffen getötet.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,9 +141,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 27,
-   "heiss": 10,
+   "anzahl": 24,
+   "heiss": 9,
    "meldungen": [
+    {
+     "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
+     "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
+     "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
      "text": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
@@ -151,21 +157,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-     "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
      "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
      "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
-     "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
-     "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -179,6 +173,12 @@
      "text": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
+     "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,19 +186,13 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 16,
-   "heiss": 7,
+   "anzahl": 15,
+   "heiss": 6,
    "meldungen": [
     {
      "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
      "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
-     "text": "Die G20-Staaten wollen die schwache Weltkonjunktur ankurbeln. Doch China und die USA stehen in strategischem Wettbewerb. Das wachsende Misstrauen könnte beim heutigen Treffen in Miami zum Problem werden. Von E. Lamby-Schmitt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -223,6 +217,12 @@
      "titel": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
      "text": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Tempel in Bagan, Das Abendmahl, Weihnachten, Drachen in Peking",
+     "text": "Tempel in Bagan, Das Abendmahl, Weihnachten, Drachen in Peking",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10628.html",
      "quelle": "tagesschau"
     }
    ]
@@ -321,9 +321,21 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 6,
+   "anzahl": 9,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
+     "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
+     "text": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
+     "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
      "text": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
@@ -343,22 +355,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Der Internationale Strafgerichtshof bekommt den Sacharow-Preis",
-     "text": "Das EU-Parlament würdigt den Internationalen Strafgerichtshof mit dem Sacharow-Preis. Die Auszeichnung für Menschenrechte erfolgt zu einer Zeit, in der US-Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.",
-     "url": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "EU-Sanktionen gefährden Münchens Olympiabewerbung",
-     "text": "Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.",
-     "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Heraskewytsch begrüßt EU-Vorstoß gegen Athleten aus Russland",
-     "text": "Der ukrainische Skeletonfahrer Wladyslaw Heraskewytsch befürwortet Pläne der Europäischen Union, russische Sportler bei Wettkämpfen innerhalb der EU stärker einzuschränken.",
-     "url": "https://www.dw.com/de/heraskewytsch-begrüßt-eu-vorstoß-gegen-athleten-aus-russland/a-80076145?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
+     "text": "Die EU ebnet den Weg für eine Genehmigung des Tesla-Assistenten für teilautonomes Fahren. Vertreter der 27 Mitgliedstaaten stimmten in Brüssel dafür. Doch es bleiben Fragen zur Sicherheit der Technologie.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -531,72 +531,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
-     "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"Es war geil\" - Deutschland selbst von Frankreich nicht zu stoppen",
-     "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zwei Tote bei Busunglück auf A24 in Norddeutschland",
-     "text": "Der Winter hat Einzug in Norddeutschland gehalten, auf vielen Straßen ist es glatt. Auf der schneebedeckten Autobahn 24 verunglückt ein Reisebus, der auf dem Weg von Litauen nach Paris war.",
-     "url": "https://www.dw.com/de/zwei-tote-bei-busunglück-auf-a24-in-norddeutschland/a-80212332?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 4,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
-     "text": "\"Szlachetna Paczka\", das \"edle Paket\" ist eine der größten Spendenaktionen Polens. Dabei werden Bedürftigen vor Weihnachten Pakete überreicht - und viele Polen machen mit. An diesem Wochenende werden die Geschenke übergeben. Von P. Milling.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum Polen in der NATO immer selbstbewusster auftritt",
-     "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Was Deutsche von Polen, Bulgaren und Rumänen lernen können",
-     "text": "Deutschland steckt in einer Zukunftskrise, findet der bulgarisch-deutsche Ökonom Stefan Kolev. Dabei könne das Land viel von Mittel- und Südosteuropa lernen - etwa Veränderungsbereitschaft und Resilienz.",
-     "url": "https://www.dw.com/de/was-deutsche-von-polen-bulgaren-und-rumänen-lernen-können/a-80196770?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -614,6 +548,33 @@
      "text": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
      "url": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
+     "text": "\"Szlachetna Paczka\", das \"edle Paket\" ist eine der größten Spendenaktionen Polens. Dabei werden Bedürftigen vor Weihnachten Pakete überreicht - und viele Polen machen mit. An diesem Wochenende werden die Geschenke übergeben. Von P. Milling.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Was Deutsche von Polen, Bulgaren und Rumänen lernen können",
+     "text": "Deutschland steckt in einer Zukunftskrise, findet der bulgarisch-deutsche Ökonom Stefan Kolev. Dabei könne das Land viel von Mittel- und Südosteuropa lernen - etwa Veränderungsbereitschaft und Resilienz.",
+     "url": "https://www.dw.com/de/was-deutsche-von-polen-bulgaren-und-rumänen-lernen-können/a-80196770?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -639,29 +600,29 @@
    ]
   },
   {
-   "land": "Venezuela",
-   "lat": 6.4,
-   "lon": -66.6,
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
    "anzahl": 3,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
-     "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
-     "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+     "titel": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
+     "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Venezuelas Übergangspräsidentin Rodríguez begnadigt mehr als 1.000 politisch Gefangene",
-     "text": "Venezuelas Übergangspräsidentin Rodríguez begnadigt mehr als 1.000 politisch Gefangene",
-     "url": "https://www.tagesschau.de/video/video-1701312.html",
+     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Venezuela verkündet \"größte Amnestie-Aktion\" der Geschichte",
-     "text": "Kurz vor Weihnachten öffnen sich für zahlreiche politische Gefangene die Gefängnistore. Andere, die auf freiem Fuß sind, werden nicht weiter strafrechtlich verfolgt. Der US-Chefdiplomat applaudiert.",
-     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "\"Es war geil\" - Deutschland selbst von Frankreich nicht zu stoppen",
+     "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -718,6 +679,27 @@
      "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
      "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
      "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Venezuela",
+   "lat": 6.4,
+   "lon": -66.6,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
+     "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
+     "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Venezuela verkündet \"größte Amnestie-Aktion\" der Geschichte",
+     "text": "Kurz vor Weihnachten öffnen sich für zahlreiche politische Gefangene die Gefängnistore. Andere, die auf freiem Fuß sind, werden nicht weiter strafrechtlich verfolgt. Der US-Chefdiplomat applaudiert.",
+     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -786,6 +768,21 @@
    ]
   },
   {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
+     "text": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
+     "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Ungarn",
    "lat": 47.2,
    "lon": 19.5,
@@ -802,11 +799,6 @@
   }
  ],
  "ohne_land": [
-  {
-   "titel": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
-   "url": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
-   "quelle": "tagesschau"
-  },
   {
    "titel": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
@@ -841,14 +833,19 @@
    "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
    "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
+   "url": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42677,
+   "wert": 41729,
    "einheit": "€",
-   "pct": -1.88,
+   "pct": -4.31,
    "verlauf": [
     43534,
     46304,
@@ -857,44 +854,44 @@
     44161,
     44115,
     42549,
-    42632
+    41748
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1305.2,
+   "wert": 1283.94,
    "einheit": "€",
-   "pct": -3.16
+   "pct": -4.8
   },
   {
    "name": "Solana",
-   "wert": 52.51,
+   "wert": 51.35,
    "einheit": "€",
-   "pct": -1.18
+   "pct": -3.56
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9306,
+   "wert": 0.9321,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.16
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83538,
+   "wert": 0.83685,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.18
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0754,
+   "wert": 1.0733,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.2
   }
  ],
  "fx": {
-  "CHF": 0.9306,
-  "GBP": 0.83538,
-  "USD": 1.0754
+  "CHF": 0.9321,
+  "GBP": 0.83685,
+  "USD": 1.0733
  },
  "fehler": []
 }
