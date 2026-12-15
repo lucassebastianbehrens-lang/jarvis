@@ -21,6 +21,11 @@ import ki_router, threading, http.server
 for k in ("GEMINI_KEY", "OPENROUTER_KEY", "OLLAMA_URL"):
     os.environ.pop(k, None)
 check("KI-Weiche: ohne Schlüssel leer statt Absturz", ki_router.weiter([{"role": "user", "content": "hi"}]) == "")
+_k = ki_router.komprimiere([{"role": "user", "content": "A   B\n\n\n\nC\nC\nZahl 1.234,50 €  "}])[0]["content"]
+check("KI-Weiche: Komprimierung verlustfrei (Zahlen bleiben, Leerraum/Doppelzeilen weg)", _k == "A B\n\nC\nZahl 1.234,50 €")
+ki_router.kuehl("Test", "m1", 30)
+check("KI-Weiche: Modell mit Limit pausiert, anderes bleibt bereit", not ki_router.bereit("Test", "m1") and ki_router.bereit("Test", "m2"))
+check("KI-Weiche: Statistik nennt pausiertes Modell", "Test/m1" in ki_router.statistik()["pausiert"])
 class _Fake(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         self.rfile.read(int(self.headers["Content-Length"]))

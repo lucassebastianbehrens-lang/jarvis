@@ -87,7 +87,7 @@
   },
   {
    "p": "a real whole fuzzy brown kiwi fruit standing upright like a little character, two big googly eyes and a small painted mouth on the fuzzy kiwi skin, a thin black band around it with a small blank glowing green panel, tiny stubby brown stick arms and legs, the kiwi itself is the whole character, no hair, fruit toy photo, standing alone in a dark hallway, looking at a completely blank glowing green panel on its thin black band, no other characters present, empty background",
-   "konto": {},
+   "konto": {"Kalle": 1012, "Melli": 300},
    "lines": [
     {
      "s": "Erzähler",

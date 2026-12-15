@@ -85,7 +85,7 @@ def darf_laufen(bot):
 
 def ki(system, user, search=False, json_mode=False):
     """KI-Antwort über Groq (mit Websuche), bei Ausfall über die KI-Weiche (ki_router). Ohne jeden Schlüssel: leerer Text."""
-    msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    msgs = ki_router.komprimiere([{"role": "system", "content": system}, {"role": "user", "content": user}])
     if GROQ:
         # Websuche: 1) Compound-Systeme, 2) GPT-OSS mit eingebauter Browser-Suche (falls Compound fürs Konto gesperrt ist)
         versuche = ([("groq/compound", {}), ("groq/compound-mini", {}),

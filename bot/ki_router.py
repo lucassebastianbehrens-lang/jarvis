@@ -4,10 +4,52 @@ kostenlose KIs aus – kein Claude-Verbrauch. Reihenfolge (nur Anbieter mit Schl
   2. Google Gemini  GEMINI_KEY      kostenloser Schlüssel: https://aistudio.google.com/apikey
   3. OpenRouter     OPENROUTER_KEY  kostenlose Modelle:    https://openrouter.ai/keys
   4. Ollama         OLLAMA_URL      eigene KI auf Laptop/Server, z. B. http://localhost:11434
+Neu (15.12.2026, aus Lucas' OmniRoute-Video): Prompts werden verlustfrei komprimiert, Modelle mit Limit (429)
+pausieren kurz und die Kette springt zum nächsten, Nutzung pro Modell steht in statistik().
 Modelle lassen sich per GEMINI_MODEL / OPENROUTER_MODEL / OLLAMA_MODEL ändern (Komma-Liste)."""
-import json, os, urllib.error, urllib.request
+import json, os, re, time, urllib.error, urllib.request
 
 ZAEHLER = {}  # welcher Anbieter wie oft geantwortet hat (steht im Log)
+MODELLE = {}  # "Anbieter/Modell" -> Anzahl Antworten (Nutzung pro Modell)
+GESPART = [0]  # grob gesparte Zeichen durch Komprimierung
+_KUEHL = {}  # "Anbieter/Modell" -> Zeitpunkt, bis zu dem es nach einem Limit (429) pausiert (Abkühlzeit)
+
+
+def komprimiere(msgs):
+    """Verlustfreie Prompt-Komprimierung (Idee „komprimiert“ aus OmniRoute): überflüssige Leerzeichen und
+    Leerzeilen weg, direkt doppelte Zeilen nur einmal. Inhalt und Zahlen bleiben unverändert -> weniger Tokens."""
+    out = []
+    for m in msgs:
+        c = m.get("content")
+        if not isinstance(c, str):
+            out.append(m)
+            continue
+        zeilen, letzte = [], None
+        for z in c.replace("\r", "").split("\n"):
+            z = re.sub(r"[ \t]{2,}", " ", z).rstrip()
+            if z and z == letzte:
+                continue
+            zeilen.append(z)
+            letzte = z or letzte
+        neu = re.sub(r"\n{3,}", "\n\n", "\n".join(zeilen)).strip()
+        GESPART[0] += max(0, len(c) - len(neu))
+        out.append({**m, "content": neu})
+    return out
+
+
+def kuehl(name, modell, sekunden):
+    """Modell nach einem Limit für ein paar Sekunden aussetzen, statt es bei jeder Anfrage erneut zu belasten."""
+    _KUEHL[name + "/" + modell] = time.time() + sekunden
+
+
+def bereit(name, modell):
+    return _KUEHL.get(name + "/" + modell, 0) <= time.time()
+
+
+def statistik():
+    """Kurzer Nutzungsbericht für das Log: Antworten pro Anbieter/Modell und gesparte Zeichen."""
+    return {"anbieter": dict(ZAEHLER), "modelle": dict(MODELLE), "gespart_zeichen": GESPART[0],
+            "pausiert": sorted(k for k, t in _KUEHL.items() if t > time.time())}
 
 
 def _liste(env, standard):
@@ -39,8 +81,11 @@ def _post(url, key, body, timeout):
 
 def weiter(msgs, json_mode=False, temp=None, timeout=150):
     """Fragt der Reihe nach die Ausweich-Anbieter. Rückgabe: Antworttext oder "" wenn keiner kann."""
+    msgs = komprimiere(msgs)
     for name, url, key, modelle in anbieter():
         for m in modelle:
+            if not bereit(name, m):
+                continue  # pausiert wegen Limit -> nächstes Modell der Kette
             body = {"model": m, "messages": msgs}
             if temp is not None:
                 body["temperature"] = temp
@@ -51,10 +96,17 @@ def weiter(msgs, json_mode=False, temp=None, timeout=150):
                 txt = (j["choices"][0]["message"].get("content") or "").strip()
                 if txt:
                     ZAEHLER[name] = ZAEHLER.get(name, 0) + 1
+                    MODELLE[name + "/" + m] = MODELLE.get(name + "/" + m, 0) + 1
                     print(f"KI-Weiche: Antwort von {name} ({m})")
                     return txt
             except urllib.error.HTTPError as e:
                 print("KI-Weiche", name, m, e.code, e.read()[:160])
+                if e.code == 429:  # Limit erreicht -> dieses Modell pausieren, gleich das nächste nehmen
+                    try:
+                        warte = float(e.headers.get("retry-after") or 60)
+                    except ValueError:
+                        warte = 60
+                    kuehl(name, m, min(600, warte))
                 if e.code in (401, 403):
                     break  # Schlüssel ungültig -> nächster Anbieter
             except Exception as e:
