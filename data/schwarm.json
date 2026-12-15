@@ -12,23 +12,23 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "idee",
+   "phase": "bauen",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 3.79,
+   "verbrauch": 3.87,
    "abgegeben": 0.0,
    "idee": {
-    "titel": "Familien-Event-Planungs-Toolkit",
-    "zielgruppe": "Familien mit Kindern, die Geburtstage, Ferien und andere Familienfeiern organisieren",
-    "warum": "Ein ähnliches Etsy‑Produkt – ein 20‑Checklisten‑Paket für Haushalts‑ und Event‑Planung – hat 419 positive Bewertungen, was die hohe Nachfrage nach digitalen Planungs‑Vorlagen zeigt",
-    "wunsch": "Erstelle im Shop‑Baukasten ein Produkt „Familien‑Event‑Planungs‑Toolkit“ als sofortiger PDF‑Download mit 20 druckbaren Checklisten für Geburtstage, Ferien, Geschenke und Menüplanung; Kunden erhalten nach Zahlung einen Download‑Link.",
+    "titel": "Familien-Notfallplan-Set",
+    "zielgruppe": "Eltern mit Kindern, die ihre Familie für Notfälle vorbereiten wollen",
+    "warum": "Etsy‑Verkäufe zeigen bereits mehrere Notfallplan‑Vorlagen, z. B. ein 13‑Seiten‑PDF für 1,14 € mit 5‑Sterne‑Bewertung und zahlreiche ähnliche Listings",
+    "wunsch": "Erstelle ein sofortiger‑Download‑Produkt mit ausfüllbaren PDF‑Formularen: Notfallplan, Grab‑and‑Go‑Checkliste, Kommunikations‑ und Evakuierungs‑Vorlage, bereit für den Shop‑Baukasten.",
     "quellen": [
-     "https://www.etsy.com/market/bestseller_planners",
-     "https://www.etsy.com/market/best_seller_printable_planner",
-     "https://www.etsy.com/shop/HappyMondayPlannerCo"
+     "https://kuhn-arbeitssicherheit.de/wp-content/uploads/2026/09/alarm-und-notfallplan.pdf",
+     "https://de.vorlagen-recht.de/notfallplan-vorlage/",
+     "https://karrierebibel.de/notfallplan/"
     ]
    },
    "shop": {
@@ -38,6 +38,18 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1797343004,
+     "ep": "GET  /web/suche",
+     "eur": -0.03,
+     "info": "Nische suchen"
+    },
+    {
+     "t": 1797343004,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1797269167,
      "ep": "BEAT  /herz",
@@ -205,18 +217,6 @@
      "ep": "BEAT  /herz",
      "eur": -0.05,
      "info": ""
-    },
-    {
-     "t": 1796455912,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
-    },
-    {
-     "t": 1796426095,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
     }
    ],
    "puls": [
@@ -260,15 +260,21 @@
     6.66,
     6.61,
     6.26,
-    6.21
+    6.21,
+    6.13
    ],
    "kinder": [],
    "letztes_panel": 1797213305,
    "geschaeft_seit": 1796045285,
-   "wallet": 6.21
+   "wallet": 6.13
   }
  ],
  "feed": [
+  {
+   "t": 1797343013,
+   "a": "A-0001",
+   "text": "💡 Idee: Familien-Notfallplan-Set – Etsy‑Verkäufe zeigen bereits mehrere Notfallplan‑Vorlagen, z. B. ein 13‑Seiten‑PDF für 1,14 € mit 5‑Sterne‑Bewertung und zahl"
+  },
   {
    "t": 1797269167,
    "a": "A-0001",
@@ -348,12 +354,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 6.21,
+  "wallets": 6.13,
   "einnahmen": 0.0,
-  "verbrauch": 3.79,
+  "verbrauch": 3.87,
   "shops": 1,
-  "gewinn": -3.79
+  "gewinn": -3.87
  },
  "paypal": false,
- "updated": 1797269167
+ "updated": 1797343004
 }
