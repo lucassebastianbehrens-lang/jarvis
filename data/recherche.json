@@ -1,17 +1,59 @@
 {
  "v2": 1,
- "updated": 1797263701,
- "fazit": "Die ausgewählten Tools stärken Jarvis sowohl bei der kostenlosen, hochwertigen Content‑Erstellung als auch bei automatisierten, token‑sparenden Workflows für Lucas' Geschäftsmodelle.",
- "web": "Hier sind 8 der aktuell spannendsten KI-Tools, viralen Trends (u. a. auf TikTok) und neuen MCP-Servern:\n\n### 1. Wan 2.1 (Wan-Video)\n* **Was es kann:** Ein quelloffenes, extrem leistungsfähiges Video-Generierungsmodell von Alibaba, das aktuell auf TikTok und X viral geht, weil es cineastische Clips mit fotorealistischer Bewegung kostenlos und lokal generiert.\n* **Link:** [Wan-Video auf GitHub](https://github.com/Wan-Video/Wan2.1)\n\n### 2. Lovable.dev\n* **Was es kann:** Geht auf TikTok (#buildinpublic) viral, da man per Text-Prompt in Sekundenschnelle vollständige Web-Apps inklusive Backend und Supabase-Integration bauen und direkt deployen kann.\n* **Link:** [Lovable.dev](https://lovable.dev)\n\n### 3. Browser-Use (MCP Server)\n* **Was es kann:** Ermöglicht es KI-Agenten (z. B. via Claude Desktop), autonom wie ein Mensch im Webbrowser zu surfen, Formulare auszufüllen und Daten zu recherchieren.\n* **Link:** [Browser-Use auf GitHub](https://github.com/browser-use/browser-use)\n\n### 4. Hedra (Character-1)\n* **Was es kann:** Erzeugt virale Talking-Head-Videos auf TikTok aus einem einzigen Bild und einer Audiodatei mit bemerkenswert ausdrucksstarker Mimik und Lippensynchronität.\n* **Link:** [Hedra.com](https://www.hedra.com)\n\n### 5. Desktop-Commander MCP Server\n* **Was es kann:** Ein neuer Open-Source MCP-Server, mit dem LLMs lokale Befehle im Terminal ausführen, Systemdateien bearbeiten und die lokale Entwicklungsumgebung komplett steuern können.\n* **Link:** [Desktop-Commander MCP auf GitHub](https://github.com/wonderwhy-er/desktop-commander)\n\n### 6. n8n (mit DeepSeek R1 Integration)\n* **Was es kann:** Die Open-Source-Automatisierungsplattform trendet auf Social Media massiv für „Local AI Workflows“, da man Reasoning-Modelle wie DeepSeek R1 völlig kostenlos in automatisierte Agenten einbinden kann.\n* **Link:** [n8n.io](https://n8n.io)\n\n### 7. SQLite & Postgres MCP Server (Anthropic Reference)\n* **Was es kann:** Erlaubt Claude oder Cursor via MCP direkten Lese- und Schreibzugriff auf Datenbanken, um per Chat Schemas zu analysieren und Live-SQL-Queries auszuführen.\n* **Link:** [Model Context Protocol Servers auf GitHub](https://github.com/modelcontextprotocol/servers)\n\n### 8. Kling AI (Motion Brush & Video-Extensions)\n* **Was es kann:** Beliebt für virale TikTok-Surrealismus-Trends (z. B. Umarmungs-Memes oder physikalisch absurde Effekte), da man mit präzisen Bewegungspfaden bestimmte Bildbereiche gezielt animieren kann.\n* **Link:** [Kling AI](https://klingai.com)",
+ "updated": 1797366557,
+ "fazit": "Die ausgewählten Tools ermöglichen Lucas eine automatisierte, skalierbare Agenten‑Architektur, erleichtern die TikTok‑Videoerstellung, verbessern die Social‑Media‑Planung und liefern Echtzeit-Trend‑Insights – alles kostenfrei oder open‑source und nahtlos in Jarvis integrierbar.",
+ "web": "**Aktuelle virale KI‑Tools / Agenten auf TikTok (Dez. 2026)**  \n\n| # | Tool / Trend | Was es kann (Kurz) | Link |\n|---|--------------|---------------------|------|\n| 1 | **TrendTemplate** – AI Trend Video Generator | Erzeugt ein vertikales TikTok‑Video, indem du ein einziges Selfie in ein vorgefertigtes Trend‑Template einfügst【6†L4-L7】. | https://trendtemplate.com |\n| 2 | **AI Snow Globe** | Setzt dich, dein Partner oder dein Haustier in eine rotierende Schneekugel‑Szene – ein aktueller viraler TikTok‑Trend【5†L6-L9】. | https://stepintoscene.com/trends |\n| 3 | **Goodbye 2026 → Welcome 2027** | Lässt dich aus dem Regen‑2026‑Hintergrund auf einen leuchtenden 2027‑Gipfel steigen – perfekt für Jahreswechsel‑Posts【5†L22-L26】. | https://stepintoscene.com/trends |\n| 4 | **AI Polaroid Flash** | Verwandelt ein Foto in ein animiertes 90er‑Jahre‑Polaroid‑Video (Ugly‑Sweater‑ oder Vintage‑Santa‑Versionen)【5†L27-L33】. | https://stepintoscene.com/trends |\n| 5 | **AI Santa** | Lässt dich in einem kurzen Clip mit Santa‑Sleigh und Geschenk‑Übergabe auftreten – weihnachtlicher TikTok‑Hit【5†L70-L73】. | https://stepintoscene.com/trends |\n| 6 | **Unforgettable Car (24 Car Trend)** | Zeigt dich, wie du hinter einer 2‑4‑Karte ein Traum‑Supercar enthüllst – beliebter Auto‑Meme‑Trend【5†L33-L38】. | https://stepintoscene.com/trends |\n| 7 | **AI Polaroid Flash** (ebenfalls gelistet) – (siehe 4). | – | – |\n| 8 | **AI Santa** (siehe 5). | – | – |\n\n**Neue kostenlose KI‑Tools / Skills / MCP‑Server (letzte 7 Tage)**  \n\n| # | Tool / Skill | Was es kann (Kurz) | Link |\n|---|--------------|---------------------|------|\n| 1 | **RePixel** – free open‑source AI‑Image‑Upscaler | Skaliert und restauriert Bilder bis zu 4× mit einem 4‑Mrd‑Parameter‑Modell, läuft lokal ohne Cloud‑Abonnements【9†L9-L16】. | https://wccftech.com/free-ai-image-upscaler-repixel-runs-a-powerful-4-billion-parameter-ai-model-on-just-8-gb-of-vram-no-subscriptions-required/ |\n| 2 | **Odysseus** – free Claude‑/Codex‑Skill | Wandelt einen einzelnen Satz in ein komplettes Video (Skript, Voice‑over, Animation, Thumbnail) mit über 5 000 Stil‑Optionen, läuft lokal kostenlos【13†L10-L14】. | https://tungf.com/odysseus-ai-video-skill-one-sentence-a-finished-video/ |\n| 3 | **Agent Valley MCP‑Server** – kostenloser Remote‑MCP‑Server | Bietet 26 Tools (Inbox, Timer, Chat‑Room, etc.) ohne Authentifizierung, ideal zum Testen von Claude, Cursor oder VS Code‑MCP‑Clients【11†L7-L13】【11†L18-L24】. | https://agentvalley.dev/guides/free-remote-mcp-server |\n| 4 | **Freebuff** – freemium KI‑Assistant & Code‑Agent (neu im Dezember 2026) | Bietet Chat, Code‑Assistent und Webseiten‑Builder mit einer werbefinanzierten Gratis‑Stufe. (Eintrag in Best AI Tool‑Verzeichnis)【8†L25-L31】. | https://www.bestaitool.co/new/2026-12 |\n| 5 | **Nimbra** – kostenloser, keyboard‑first E‑Mail‑Client (Open‑Source) | Lokaler E‑Mail‑Client für macOS/Windows/Linux, speichert Mails nur auf dem Gerät.【8†L34-L38】. | https://www.bestaitool.co/new/2026-12 |\n| 6 | **Auto Po",
  "neu": [
-  "0a540d4b96",
-  "2f48be63fe",
-  "9e7c4b48a4",
-  "3f00af3704",
-  "2fe9b140a4",
-  "ca2ec4f80e"
+  "32ef6ef289",
+  "6dac439a25",
+  "8c27ba5b53",
+  "84a06db3f6"
  ],
  "items": [
+  {
+   "titel": "freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "quelle": "GitHub",
+   "was": "Voice‑ und Screen‑Agent für macOS, kompatibel mit beliebigen Modellen",
+   "nutzen": "Ermöglicht Jarvis, Sprachbefehle und Bildschirminteraktion zu nutzen, ohne sich um Modell‑Kompatibilität kümmern zu müssen",
+   "vorschlag": "Integriere freefall als Service in Jarvis, sodass Benutzer per Stimme Aktionen auslösen können; nutze die API für Bildschirmaufzeichnungen in TikTok‑Videos",
+   "punkte": 90,
+   "id": "32ef6ef289",
+   "t": 1797366557
+  },
+  {
+   "titel": "geminidock",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "quelle": "GitHub",
+   "was": "CLI‑Wrapper für macOS Gemini, ohne Popup‑Fenster, mit MCP‑Subagenten",
+   "nutzen": "Stellt sicher, dass Jarvis nahtlos mit Gemini-Modellen kommunizieren kann, während es im Hintergrund läuft",
+   "vorschlag": "Binde geminidock als Backend‑Modul in Jarvis ein und nutze seine CLI für Aufgaben wie Texterstellung und Zusammenfassung",
+   "punkte": 80,
+   "id": "6dac439a25",
+   "t": 1797366557
+  },
+  {
+   "titel": "Odysseus",
+   "url": "https://tungf.com/odysseus-ai-video-skill-one-sentence-a-finished-video/",
+   "quelle": "Web",
+   "was": "Kostenloses Tool, das einen Satz in ein vollwertiges Video (Skript, Voice‑over, Animation, Thumbnail) umwandelt",
+   "nutzen": "Vereinfacht die Produktion von TikTok‑KI‑Videos, spart Zeit bei Skripterstellung und Voice‑Over",
+   "vorschlag": "Nutze Odysseus über eine GitHub‑Action, um automatisch Video‑Assets für jeden TikTok‑Post zu generieren und in Jarvis zu speichern",
+   "punkte": 88,
+   "id": "8c27ba5b53",
+   "t": 1797366557
+  },
+  {
+   "titel": "Auto Poster AI",
+   "url": "https://www.bestaitool.co/new/2026-12",
+   "quelle": "BestAI Tool Directory",
+   "was": "Kostenloser Social‑Media‑Planer, der automatisch Beiträge für Instagram, TikTok, Facebook und LinkedIn postet",
+   "nutzen": "Optimiert die Social‑Media-Präsenz von Lucas’ Handwerks‑ und Etsy‑Geschäft, ohne manuellen Aufwand",
+   "vorschlag": "Integriere Auto Poster AI als Scheduler in Jarvis, um automatisch generierte Inhalte (z. B. aus Odysseus‑Videos) zu veröffentlichen",
+   "punkte": 85,
+   "id": "84a06db3f6",
+   "t": 1797366557
+  },
   {
    "titel": "Wan 2.1 (Video‑Generator)",
    "url": "https://github.com/Wan-Video/Wan2.1",
@@ -627,50 +669,6 @@
    "punkte": null,
    "id": "4a34fa517d",
    "t": 1795856363
-  },
-  {
-   "titel": "fewchat",
-   "url": "https://github.com/jasonc00person/fewchat",
-   "quelle": "GitHub",
-   "was": "Selbstgehostete Instagram‑DM‑Automatisierung mit visueller Flow‑Builder",
-   "nutzen": "Optimiert Lucas’ TikTok‑Video‑Promotion und Etsy‑Marketing durch automatisierte DMs und Story‑Interaktion",
-   "vorschlag": "Jarvis‑Dashboard‑Widget zur Steuerung von Kampagnen und Reporting einbauen",
-   "punkte": 80,
-   "id": "1ded0b2fad",
-   "t": 1795772815
-  },
-  {
-   "titel": "central",
-   "url": "https://github.com/matheusmongarde/central",
-   "quelle": "GitHub",
-   "was": "Agenten‑gestütztes System für Social‑Media, Vertrieb, Strategie und Betrieb",
-   "nutzen": "Steigert Effizienz aller Online‑Geschäfte, bietet Sprachsteuerung und Analyse",
-   "vorschlag": "Integration als Plugin, Agenten‑Skills für TikTok‑Video‑Planung und Etsy‑Listing‑Erstellung",
-   "punkte": 88,
-   "id": "c421aa7d49",
-   "t": 1795772815
-  },
-  {
-   "titel": "swarmy",
-   "url": "https://github.com/koorchik/swarmy",
-   "quelle": "GitHub",
-   "was": "Terminal‑basierte Echtzeit‑Analytics für Coding‑Agenten",
-   "nutzen": "Ermöglicht Lucas die Performance‑Verfolgung und Kostenkontrolle der in Jarvis eingesetzten Agenten",
-   "vorschlag": "Automatisches Logging in Jarvis, Dashboard‑Integration und Warnungen",
-   "punkte": 70,
-   "id": "f3cf7034fc",
-   "t": 1795772815
-  },
-  {
-   "titel": "shrink‑anything",
-   "url": "https://github.com/EL4CTEO/shrink-anything",
-   "quelle": "GitHub, Project \"shrink-anything\"",
-   "was": "Entfernt ungenutzten Code, Dateien, Abhängigkeiten – Tests bleiben bestehen",
-   "nutzen": "Verringert Jarvis‑Deploy‑Größe und Sicherheits‑Risiken, spart Speicher",
-   "vorschlag": "Nutze shrink‑anything als Post‑Build‑Schritt in Jarvis‑Release‑Pipeline",
-   "punkte": 65,
-   "id": "965de15c34",
-   "t": 1795686113
   }
  ]
 }
