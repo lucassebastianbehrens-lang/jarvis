@@ -1,0 +1,66 @@
+{
+ "id": "zt-27-du-gehst-zur-bushalteste",
+ "series": "Stell dir vor",
+ "episode": 27,
+ "title": "Stille an der Haltestelle",
+ "caption": "Stell dir vor, die Anzeigetafel sagt dir, du bekommst gleich einen perfekten Moment der Stille … Welcher stille Augenblick wäre dein Lieblingsmoment? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#stille",
+  "#busstop",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du gehst zur Bushaltestelle und die Anzeigetafel blinkt plötzlich mit der Botschaft, dass du gleich einen kurzen, aber perfekten Moment der Stille erleben wirst",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "neutral",
+   "prop": "keins",
+   "zahl": 10,
+   "zahl_label": "Atemzüge",
+   "text": "Stell dir vor, die Anzeigetafel an der Bushaltestelle blinkt: 10 Atemzüge bis zum perfekten Moment der Stille.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du schaust nach rechts, das Schild flimmert und verspricht einen perfekten Moment der Stille.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 15,
+   "zahl_label": "Atemzüge",
+   "text": "Deine Gedanken beruhigen sich, du zählst weiter und erreichst 15 Atemzüge.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "pause": 1.0,
+   "text": "Ein kurzer Augenblick, die Welt hält den Atem an."
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 20,
+   "zahl_label": "Atemzüge",
+   "text": "Dann merkst du, die Stille ist da – ein tiefer, klarer Moment mit 20 Atemzügen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt du: Welchen kurzen Moment der Stille würdest du am liebsten erleben?",
+   "pause": 0.0
+  }
+ ]
+}
