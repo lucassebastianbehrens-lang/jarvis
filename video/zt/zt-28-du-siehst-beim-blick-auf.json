@@ -1,0 +1,57 @@
+{
+ "id": "zt-28-du-siehst-beim-blick-auf",
+ "series": "Stell dir vor",
+ "episode": 28,
+ "title": "Schritt für Schritt Belohnung",
+ "caption": "Stell dir vor, deine Smartwatch zeigt die Schrittzahl, die genau deiner Belohnung entspricht … Was würdest du dir gönnen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#smartwatch",
+  "#schritte",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du siehst beim Blick auf deine Smartwatch, dass die Schrittzahl heute genau dem Betrag entspricht, den du dir später in Gedanken als kleine Belohnung gönnst",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "keins",
+   "text": "Stell dir vor, du blickst auf deine Smartwatch und sie zeigt 2 900 Schritte – fast dein Ziel, und du spürst, wie das Herz ein bisschen schneller schlägt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du denkst an die kleine Belohnung, die du dir nach 3 000 Schritten versprochen hast: drei Euro für einen leckeren Smoothie.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 3000,
+   "zahl_label": "Schritte",
+   "pause": 1.0,
+   "text": "Plötzlich springt die Anzeige auf 3 000 Schritte. Der Moment, in dem die Zahl exakt zu deiner geplanten Belohnung passt."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "zahl": 3,
+   "zahl_label": "€",
+   "text": "Jetzt siehst du die 3 € neben deiner Schrittzahl – das ist dein Preis, den du dir gerade verdient hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Kann dir das auch passieren? Wie sieht dein Leben dann aus? Erzähl uns, welche kleine Belohnung du dir nach deinem Ziel gönnst.",
+   "pause": 0.0
+  }
+ ]
+}
