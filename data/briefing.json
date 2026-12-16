@@ -1,38 +1,61 @@
 {
- "t": 1797382981,
+ "t": 1797436501,
  "datum": "Mittwoch, 16.12.2026",
- "fazit": "Heute haben 14 Bots 21 Aufträge erledigt (einmal mit Fehler) und es gibt neue Aufträge und Tools, darunter ein Übersetzungsjob bis 1.000 Wörter. Wichtigste Sache: den neuen „Deutsch↔Englisch“-Übersetzungsauftrag sofort annehmen.",
+ "fazit": "Heute haben 14 Bots 32 Aufträge abgewickelt (2 mit Fehler) und der Wächter meldet ein Problem bei Meme‑Makler Max, der nach 15 h eigenständig neu gestartet wurde. Wichtig: Sorge dafür, dass Max stabil bleibt, sonst gibt’s weitere Ausfälle.",
  "zeilen": [
-  "🤖 14 Bots haben 21 Aufträge erledigt, 1 mit Fehler.",
+  "🤖 14 Bots haben 32 Aufträge erledigt, 2 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
   "📈 Memecoin-Bot: 752,48 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
-  "📚 4 neue Tools/Trends entdeckt – Top: freefall.",
-  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📚 9 neue Tools/Trends entdeckt – Top: springwall/mini-game-video-skill.",
+  "🛡️ Wächter: 2 Problem(e) – Meme-Makler Max: letzter Lauf vor 15 h (erwartet alle 3 h) → selbst gestartet",
+  "🔧 Selbst repariert: Meme-Makler Max, Postbote Paul."
  ],
  "bots": [
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
-   "ok": 2,
-   "fehler": 1
+   "ok": 3,
+   "fehler": 2
   },
   {
    "name": "Postbote Paul",
    "icon": "📮",
-   "ok": 3,
+   "ok": 4,
    "fehler": 0
   },
   {
    "name": "Meme-Makler Max",
    "icon": "🎰",
-   "ok": 2,
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 3,
    "fehler": 0
   },
   {
    "name": "Trader Toni",
    "icon": "📈",
+   "ok": 3,
+   "fehler": 0
+  },
+  {
+   "name": "Forscherin Frieda",
+   "icon": "📚",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Wächter Willi",
+   "icon": "🛡️",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 2,
    "fehler": 0
   },
@@ -43,9 +66,21 @@
    "fehler": 0
   },
   {
-   "name": "Automaton Ava",
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
    "icon": "🧬",
-   "ok": 2,
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Royale",
+   "icon": "🎰",
+   "ok": 1,
    "fehler": 0
   },
   {
@@ -58,42 +93,6 @@
    "name": "Prüferin Paula",
    "icon": "✅",
    "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Scout Sam",
-   "icon": "🔭",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Royale",
-   "icon": "🎰",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Butler Bruno",
-   "icon": "🎩",
-   "ok": 0,
    "fehler": 0
   }
  ],
@@ -115,27 +114,46 @@
  },
  "neu": [
   {
-   "titel": "freefall",
-   "nutzen": "Ermöglicht Jarvis, Sprachbefehle und Bildschirminteraktion zu nutzen, ohne sich um Modell‑Kompatibilität kümmern zu müssen",
-   "url": "https://github.com/walidboulanouar/freefall"
+   "titel": "springwall/mini-game-video-skill",
+   "nutzen": "Perfekt, um für Lucas' TikTok-KI-Videos und den Krypto-Spielgeld-Bot vollautomatisch virales Videomaterial zu generieren.",
+   "url": "https://github.com/springwall/mini-game-video-skill"
   },
   {
-   "titel": "geminidock",
-   "nutzen": "Stellt sicher, dass Jarvis nahtlos mit Gemini-Modellen kommunizieren kann, während es im Hintergrund läuft",
-   "url": "https://github.com/hejingzhouai/geminidock"
+   "titel": "maobao-ai/banana3-25d-parallax",
+   "nutzen": "Hilft Lucas dabei, statische Etsy-Vorlagen und TikTok-Bilder in dynamische 3D-Präsentationen zu verwandeln.",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax"
   },
   {
-   "titel": "Odysseus",
-   "nutzen": "Vereinfacht die Produktion von TikTok‑KI‑Videos, spart Zeit bei Skripterstellung und Voice‑Over",
-   "url": "https://tungf.com/odysseus-ai-video-skill-one-sentence-a-finished-video/"
+   "titel": "Intelfy-Co/virality-skills",
+   "nutzen": "Ideal, um die Klickraten für Lucas' TikTok-Inhalte und Etsy-Shop-Cover massiv zu steigern.",
+   "url": "https://github.com/Intelfy-Co/virality-skills"
   },
   {
-   "titel": "Auto Poster AI",
-   "nutzen": "Optimiert die Social‑Media-Präsenz von Lucas’ Handwerks‑ und Etsy‑Geschäft, ohne manuellen Aufwand",
-   "url": "https://www.bestaitool.co/new/2026-12"
+   "titel": "DeepSeek-R1 (lokal via Ollama)",
+   "nutzen": "Ermöglicht Lucas den Betrieb einer leistungsstarken, kostenlosen KI für komplexe Programmieraufgaben ohne Cloud-Kosten.",
+   "url": "https://ollama.com/library/deepseek-r1"
+  },
+  {
+   "titel": "Hugging Face 'Smolagents'",
+   "nutzen": "Passt perfekt zu Lucas' GitHub-Actions-Bots, da es ressourcenschonend und extrem flexibel ist.",
+   "url": "https://github.com/huggingface/smolagents"
   }
  ],
  "verlauf": [
+  {
+   "t": 1797382981,
+   "datum": "Mittwoch, 16.12.2026",
+   "fazit": "Heute haben 14 Bots 21 Aufträge erledigt (einmal mit Fehler) und es gibt neue Aufträge und Tools, darunter ein Übersetzungsjob bis 1.000 Wörter. Wichtigste Sache: den neuen „Deutsch↔Englisch“-Übersetzungsauftrag sofort annehmen.",
+   "zeilen": [
+    "🤖 14 Bots haben 21 Aufträge erledigt, 1 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 752,48 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
+    "📚 4 neue Tools/Trends entdeckt – Top: freefall.",
+    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1797286876,
    "datum": "Montag, 14.12.2026",
@@ -312,20 +330,6 @@
     "📚 4 neue Tools/Trends entdeckt – Top: Superserve.",
     "🛡️ Wächter: 5 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton-Schwarm, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1796057314,
-   "datum": "Montag, 30.11.2026",
-   "fazit": "Hey Lucas, nachts lief alles stabil und Max spinnt etwas, läuft aber wieder. Die wichtigste Sache heute: Schau dir das neue Toddler-Adventure-Bilderbuch an!",
-   "zeilen": [
-    "🤖 14 Bots haben 49 Aufträge erledigt, 2 mit Fehler.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 842,23 € (+3,31 € in 24 h), 2 Trades – Spielgeld",
-    "🔭 1 neue Aufträge gefunden, z. B. „Toddler-Adventure-Bilderbuch: Freundlichkeit und neue Freunde“.",
-    "📚 2 neue Tools/Trends entdeckt – Top: Captae – Local Media Downloader.",
-    "🛡️ Wächter: 3 Problem(e) – Meme-Makler Max: letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet",
-    "🔧 Selbst repariert: Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
