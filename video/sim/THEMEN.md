@@ -48,7 +48,7 @@
 - [x] Induktionskochfeld vs Gasherd – 1 l Suppe, Kochzeit & Energie (sim-27-induktionskochfeld-vs-gasherd)
 - [x] Laptop‑Normalmodus vs Stromsparmodus – 8 h Nutzung, Stromverbrauch (sim-28-laptop-normalmodus-vs-stromspa)
 - [x] Kaffeemaschine vs French Press – 250 ml Kaffee, Zeit & Strom? (sim-29-kaffeemaschine-vs-french-press)
-- [ ] Brot toasten vs Pfanne – 2 Scheiben, Energie & Zeit?
+- [x] Brot toasten vs Pfanne – 2 Scheiben, Energie & Zeit? (sim-30-brot-toasten-vs-pfanne)
 - [ ] Kartonverpackung vs Plastikverpackung – 1 kg Produkt, CO₂ & Kosten?
 - [ ] Handy‑Streaming vs Radio – 1 Stunde, Datenverbrauch & Strom?
 - [ ] Klimaanlage vs Ventilator – 4 Stunden Nutzung, Strom & Kühlleistung?

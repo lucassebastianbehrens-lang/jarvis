@@ -1,0 +1,113 @@
+{
+  "id": "sim-30-brot-toasten-vs-pfanne",
+  "titel": [
+    "TOASTER",
+    "PFANNE"
+  ],
+  "frage": [
+    "Zwei Scheiben Brot rösten –",
+    "WER ISST EFFIZIENTER?"
+  ],
+  "a": {
+    "name": "TOASTER",
+    "figur": "auto",
+    "dauer_s": 150.0,
+    "menge": 50.0,
+    "info": "1200 Watt Leistung"
+  },
+  "b": {
+    "name": "PFANNE",
+    "figur": "laeufer",
+    "dauer_s": 300.0,
+    "menge": 111.0,
+    "info": "800 Watt & 60%"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "Wh",
+    "zaehler": "Energie",
+    "besser": "weniger"
+  },
+  "skala": [
+    "0 Wh",
+    "50 Wh",
+    "111 Wh"
+  ],
+  "ergebnis": "etwa {p} % weniger Energie",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Toaster oder Pfanne: Wer frisst mehr Strom?"
+    },
+    {
+      "phase": "intro",
+      "t": "Wir rösten zwei Scheiben. Der Toaster zieht stark, die Pfanne braucht mehr Zeit."
+    },
+    {
+      "phase": "race",
+      "t": "Der Toaster arbeitet mit etwa eintausendzweihundert Watt und braucht zweieinhalb Minuten."
+    },
+    {
+      "phase": "race",
+      "t": "Das ergibt einen Verbrauch von fünfzig Wattstunden."
+    },
+    {
+      "phase": "race",
+      "t": "Die Pfanne läuft fünf Minuten auf achthundert Watt, aber nur sechzig Prozent wirken."
+    },
+    {
+      "phase": "race",
+      "t": "Das sind effektiv einhunderteinundelf Wattstunden – fast das Doppelte."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Toaster spart knapp fünfzig Prozent Energie. Günstiger ist er aber nicht."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Toaster oder Pfanne: Wer frisst mehr Strom?",
+    "Fünfzig Prozent Strom sparen beim Toasten?",
+    "Die Pfanne ist der heimliche Stromfresser."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Toaster vs. Pfanne: Wer verbraucht weniger Strom für 2 Scheiben? 🍞⚡ #simulation #wusstestdu #brot #energie #kochen Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wusstestdu",
+    "#brot",
+    "#energie",
+    "#kochen"
+  ],
+  "quelle": "Toaster: 1200 W, 150 s (Hersteller & Verbraucherzentrale) = 50 Wh. Pfanne: 800 W, 300 s, 60% Wirkungsgrad (Umweltbundesamt) = 111 Wh. Sparsamkeit: (111-50)/111 ≈ 55%.",
+  "fakten": [
+    {
+      "satz": "Leistungsaufnahme eines typischen 2‑Scheiben‑Toasters liegt bei etwa 1.200 W",
+      "wert": "≈1200 W",
+      "quelle": "Herstellerangaben (z. B. Bosch, Philips) und Verbraucherzentrale"
+    },
+    {
+      "satz": "Durchschnittliche Toastzeit für 2 Scheiben auf mittlerer Stufe beträgt ca. 150 s",
+      "wert": "≈150 s (2,5 min)",
+      "quelle": "Herstellerangaben + Nutzer‑Tests"
+    },
+    {
+      "satz": "Energieverbrauch pro Toastvorgang im Toaster: 0,05 kWh",
+      "wert": "≈0,05 kWh (1.200 W·150 s)",
+      "quelle": "Physikalische Berechnung basierend obigen Werten"
+    },
+    {
+      "satz": "Leistungsaufnahme eines typischen elektrischen Kochfeld‑Burners auf mittlerer Stufe ≈800 W",
+      "wert": "≈800 W",
+      "quelle": "Herstellerangaben (z. B. AEG, Siemens)"
+    },
+    {
+      "satz": "Energieverbrauch für das Toasten in der Pfanne: ca. 0,09 kWh (800 W·300 s bei ≈60 % Wirkungsgrad)",
+      "wert": "≈0,09 kWh",
+      "quelle": "Physikalische Berechnung + angenommener Wirkungsgrad laut Umweltbundesamt (≈60 % für Elektrokochfelder)"
+    }
+  ]
+}
