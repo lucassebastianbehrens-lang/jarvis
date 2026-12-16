@@ -1,30 +1,24 @@
 {
- "updated": 1797404372,
- "lagebild": "Weltweit dominiert die Energiepolitik, insbesondere die Diskussionen auf dem G20‑Gipfel über Energie und Innovation.  \nIn Europa plant das EU‑Parlament, den Ausstieg aus dem Verbrenner zu verzögern, was direkte Folgen für die Kraftstoffpreise in Deutschland hat.  \nDamit muss Lucas mit steigenden Spritpreisen und möglichen Schwankungen an der Börse rechnen.",
+ "updated": 1797447198,
+ "lagebild": "Der G20‑Gipfel in Florida hat Energie und Innovation in den Fokus gestellt. Das EU‑Parlament will den Ausstieg aus dem Verbrenner weiter diskutieren, was die Spritpreise in Deutschland beeinflussen könnte. Gleichzeitig planen die EU‑Außenminister ein neues Sanktionspaket, das potenziell die deutsche Börse bewegen dürfte.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 26,
-   "heiss": 23,
+   "anzahl": 24,
+   "heiss": 21,
    "meldungen": [
     {
-     "titel": "Die Lehren aus dem G20-Gipfel",
-     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhören, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S. ",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
+     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
+     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
     },
     {
@@ -40,9 +34,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "titel": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Lehren aus dem G20-Gipfel",
+     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,25 +51,31 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 23,
+   "anzahl": 22,
    "heiss": 19,
    "meldungen": [
     {
+     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
+     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Die Lehren aus dem G20-Gipfel",
-     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhören, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S. ",
+     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
      "quelle": "tagesschau"
     },
     {
@@ -83,57 +89,6 @@
      "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
      "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 27,
-   "heiss": 12,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
-     "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
-     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö",
-     "text": "In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram.",
-     "url": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-     "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,25 +96,19 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 28,
-   "heiss": 11,
+   "anzahl": 27,
+   "heiss": 9,
    "meldungen": [
-    {
-     "titel": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
-     "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntop",
-     "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
      "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
      "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Beamter nach tödlichen Schüssen auf Alex Pretti angeklagt",
+     "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde ein Grenzschutzbeamter angeklagt. Von C. Kü",
+     "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -179,6 +128,57 @@
      "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
      "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 23,
+   "heiss": 8,
+   "meldungen": [
+    {
+     "titel": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+     "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Hubertus Heil soll SPD Co-Vorsitzender werden - Moritz Rödle, ARD Berlin",
+     "text": "Hubertus Heil soll SPD Co-Vorsitzender werden - Moritz Rödle, ARD Berlin",
+     "url": "https://www.tagesschau.de/video/video-1702436.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,15 +186,9 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 15,
-   "heiss": 7,
+   "anzahl": 11,
+   "heiss": 4,
    "meldungen": [
-    {
-     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-     "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
      "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
@@ -214,16 +208,22 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Tempel in Bagan, Das Abendmahl, Weihnachten, Drachen in Peking",
-     "text": "Tempel in Bagan, Das Abendmahl, Weihnachten, Drachen in Peking",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10628.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
      "text": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "News kompakt: Trump empfängt Xi Jinping zum Abendessen",
+     "text": "Beim G20-Gipfel vereinbaren Trump und Xi Jinping eine engere Zusammenarbeit im Halbleitersektor. Kuba will zu Weihnachten mehr als 700 Häftlinge begnadigen, darunter politische Gefangene. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-trump-empfängt-xi-jinping-zum-abendessen/a-80235613?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
+     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
+     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -310,9 +310,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
-     "text": "Die EU ebnet den Weg für eine Genehmigung des Tesla-Assistenten für teilautonomes Fahren. Vertreter der 27 Mitgliedstaaten stimmten in Brüssel dafür. Doch es bleiben Fragen zur Sicherheit der Technologie.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+     "titel": "Ab heute gilt der digitale Führerschein",
+     "text": "Ab jetzt können Autofahrer bei der Verkehrskontrolle ihr Handy zücken: Der digitale Führerschein ist an den Start gegangen. Bisher gilt er nur innerhalb Deutschlands, an einer EU-weiten Lösung wird aber schon gearbeitet.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html",
      "quelle": "tagesschau"
     }
    ]
@@ -363,47 +363,47 @@
    ]
   },
   {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 6,
-   "heiss": 3,
+   "land": "Indien",
+   "lat": 21.0,
+   "lon": 78.0,
+   "anzahl": 9,
+   "heiss": 1,
    "meldungen": [
     {
-     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
-     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
+     "titel": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
+     "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
-     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
+     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
+     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
+     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
+     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+     "text": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
+     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
-     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
+     "titel": "Jahrelange Verhandlungen: EU und Indien unterzeichnen Freihandelsabkommen",
+     "text": "Jahrelange Verhandlungen: EU und Indien unterzeichnen Freihandelsabkommen",
+     "url": "https://www.tagesschau.de/video/video-1549394.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Cyberattacke kostet Woolworths in Australien 109 Millionen Euro",
-     "text": "Ein Hackerangriff legt den Online-Shop des größten australischen Handelskonzerns weiterhin lahm. Es ist die bislang schwerwiegendste Attacke auf die Wirtschaft des Landes. Die Regierung ist alarmiert.",
-     "url": "https://www.dw.com/de/cyberattacke-kostet-woolworths-in-australien-109-millionen-euro/a-80215904?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "EU und Indien unterzeichnen Handelsabkommen",
+     "text": "EU und Indien unterzeichnen Handelsabkommen",
+     "url": "https://www.tagesschau.de/video/video-1702416.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -447,47 +447,74 @@
    ]
   },
   {
-   "land": "Indien",
-   "lat": 21.0,
-   "lon": 78.0,
-   "anzahl": 6,
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
+   "anzahl": 5,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
+     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
+     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
+     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 4,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
-     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
+     "titel": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
+     "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
-     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
-     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
+     "titel": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung",
+     "text": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von M",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
-     "text": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde? Von F. Amler.",
-     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+     "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
+     "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Freihandel zwischen EU und Indien: Nicht alle sind zufrieden",
-     "text": "Premier Modi unterzeichnet am Mittwoch das Freihandelsabkommen mit der EU. In Indien herrschen jedoch große Ängste. Geschäftsleute beklagen nicht-tarifäre Hemmnisse.",
-     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Nach Grubenunglück in Indien: Noch etwa 50 Arbeiter vermisst",
-     "text": "Bei einer heftigen Explosion in einer Kohlemine im indischen Bundesstaat Westbengalen sind mindestens zwei Menschen getötet worden. Zahlreiche Bergleute wurden verschüttet.",
-     "url": "https://www.dw.com/de/nach-grubenunglück-in-indien-noch-etwa-50-arbeiter-vermisst/a-80218414?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
-     "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
-     "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -513,49 +540,82 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
+   "land": "Südafrika",
+   "lat": -30.6,
+   "lon": 22.9,
    "anzahl": 3,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung",
-     "text": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von M",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
+     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
+     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
+     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
-     "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
+     "titel": "\"Harbin Ice-Snow World\", \"Tag der Versöhnung\" in Südafrika, Totenwache für Raoni Metuktire",
+     "text": "\"Harbin Ice-Snow World\", \"Tag der Versöhnung\" in Südafrika, Totenwache für Raoni Metuktire",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10630.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
-     "quelle": "tagesschau"
+     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
+     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
+     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
+   "land": "Afghanistan",
+   "lat": 33.9,
+   "lon": 67.7,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
+     "text": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claudia Kornmeier.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Afghanistan: Wie Frauen sich eine Existenz aufbauen",
+     "text": "Während die Taliban Frauen aus weiten Teilen des öffentlichen Lebens verdrängen, versuchen viele Afghaninnen, durch kleine Unternehmen, Teppichknüpferei oder Kunsthandwerk ihre Familien zu ernähren.",
+     "url": "https://www.dw.com/de/afghanistan-wie-frauen-sich-eine-existenz-aufbauen/a-80156954?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
+     "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
+     "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
+     "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
+     "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
    "anzahl": 2,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Was Deutsche von Polen, Bulgaren und Rumänen lernen können",
-     "text": "Deutschland steckt in einer Zukunftskrise, findet der bulgarisch-deutsche Ökonom Stefan Kolev. Dabei könne das Land viel von Mittel- und Südosteuropa lernen - etwa Veränderungsbereitschaft und Resilienz.",
-     "url": "https://www.dw.com/de/was-deutsche-von-polen-bulgaren-und-rumänen-lernen-können/a-80196770?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Infantino erhält Unterstützung aus Zentralamerika",
+     "text": "Die Wiederwahl des FIFA-Präsidenten Infantino wird immer wahrscheinlicher. Sieben zentralamerikanische Fußballverbände sicherten dem Schweizer ihre Unterstützung zu.",
+     "url": "https://www.sportschau.de/fussball/infantino-erhaelt-unterstuetzung-aus-zentralamerika,fifa-wahl-infantino-zentralamerika-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "titel": "Wann kommt das Böllerverbot zu Silvester in Deutschland?",
+     "text": "Nach der Volksabstimmung für ein Böllerverbot in der Schweiz wächst der Druck, Feuerwerk zum Jahresausklang zu verbieten. Der Pyrotechnik-Verband ist dagegen, für Verletzte, Ärzte und die Polizei ist es höchste Zeit.",
+     "url": "https://www.dw.com/de/wann-kommt-das-böllerverbot-zu-silvester-in-deutschland/a-80240942?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -606,21 +666,6 @@
    ]
   },
   {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Infantino erhält Unterstützung aus Zentralamerika",
-     "text": "Die Wiederwahl des FIFA-Präsidenten Infantino wird immer wahrscheinlicher. Sieben zentralamerikanische Fußballverbände sicherten dem Schweizer ihre Unterstützung zu.",
-     "url": "https://www.sportschau.de/fussball/infantino-erhaelt-unterstuetzung-aus-zentralamerika,fifa-wahl-infantino-zentralamerika-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -636,33 +681,6 @@
    ]
   },
   {
-   "land": "Afghanistan",
-   "lat": 33.9,
-   "lon": 67.7,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Afghanistan: Wie Frauen sich eine Existenz aufbauen",
-     "text": "Während die Taliban Frauen aus weiten Teilen des öffentlichen Lebens verdrängen, versuchen viele Afghaninnen, durch kleine Unternehmen, Teppichknüpferei oder Kunsthandwerk ihre Familien zu ernähren.",
-     "url": "https://www.dw.com/de/afghanistan-wie-frauen-sich-eine-existenz-aufbauen/a-80156954?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
-     "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
-     "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
-     "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
-     "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
@@ -670,9 +688,9 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
-     "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
+     "titel": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
+     "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
+     "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -705,48 +723,6 @@
    ]
   },
   {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
-     "text": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
-     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Südafrika",
-   "lat": -30.6,
-   "lon": 22.9,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
-     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
-     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
-     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
-     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -760,12 +736,42 @@
      "quelle": "tagesschau"
     }
    ]
+  },
+  {
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Kuba will mehr als 700 Gefangene begnadigen",
-   "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+   "titel": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
+   "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -784,18 +790,18 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
-   "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
+   "titel": "Kuba will mehr als 700 Gefangene begnadigen",
+   "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
+   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
    "quelle": "tagesschau"
   },
   {
    "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
    "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
-   "url": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -807,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 41272,
+   "wert": 40571,
    "einheit": "€",
-   "pct": 1.36,
+   "pct": -3.48,
    "verlauf": [
     46304,
     43580,
@@ -818,44 +824,44 @@
     44115,
     42549,
     41128,
-    41211
+    40264
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1294.17,
+   "wert": 1252.09,
    "einheit": "€",
-   "pct": 2.41
+   "pct": -3.72
   },
   {
    "name": "Solana",
-   "wert": 51.48,
+   "wert": 50.39,
    "einheit": "€",
-   "pct": 0.81
+   "pct": -2.56
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9321,
+   "wert": 0.9326,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.05
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83685,
+   "wert": 0.83885,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.24
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0733,
+   "wert": 1.0704,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.27
   }
  ],
  "fx": {
-  "CHF": 0.9321,
-  "GBP": 0.83685,
-  "USD": 1.0733
+  "CHF": 0.9326,
+  "GBP": 0.83885,
+  "USD": 1.0704
  },
  "fehler": []
 }
