@@ -1,0 +1,57 @@
+{
+ "id": "zt-29-du-sitzt-im-park-und-ein",
+ "series": "Stell dir vor",
+ "episode": 29,
+ "title": "Der goldene Stein",
+ "caption": "Stell dir vor, du sitzt im Park und ein Vogel lässt dir einen goldenen Stein fallen. ✨ Was wäre dein erster Wunsch? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#zeichentrick",
+  "#glück",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du sitzt im Park und ein vorbeifliegender Vogel lässt einen winzigen, goldenen Stein fallen, der dir sofort ein spontanes Glücksgefühl gibt",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Stell dir vor, du sitzt in der Sonne. Ein Vogel fliegt vorbei.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "geld",
+   "zahl": 1,
+   "zahl_label": "Stein",
+   "text": "Plötzlich: ein winziger, goldener Stein fällt direkt vor dich.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "geld",
+   "zahl": 100,
+   "zahl_label": "% Glück",
+   "pause": 1.2,
+   "text": "Du hebst ihn auf. Etwas Warmes breitet sich in deiner Brust aus."
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Es ist nicht magisch. Es ist einfach ein Moment, der nur dir gehört.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Was ist das kleinste Ding, das dir heute schon ein Lächeln gebracht hat?",
+   "pause": 0.0
+  }
+ ]
+}

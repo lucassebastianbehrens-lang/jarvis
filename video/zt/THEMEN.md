@@ -30,7 +30,7 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du stehst in der Küche und bemerkst, dass die Menge an Kaffee, die du gerade einschenkst, exakt der Anzahl der Nachrichten entspricht, die dir heute ein Lächeln schenken werden (zt-26-du-stehst-in-der-kueche)
 - [x] Du gehst zur Bushaltestelle und die Anzeigetafel blinkt plötzlich mit der Botschaft, dass du gleich einen kurzen, aber perfekten Moment der Stille erleben wirst (zt-27-du-gehst-zur-bushalteste)
 - [x] Du siehst beim Blick auf deine Smartwatch, dass die Schrittzahl heute genau dem Betrag entspricht, den du dir später in Gedanken als kleine Belohnung gönnst (zt-28-du-siehst-beim-blick-auf)
-- [ ] Du sitzt im Park und ein vorbeifliegender Vogel lässt einen winzigen, goldenen Stein fallen, der dir sofort ein spontanes Glücksgefühl gibt
+- [x] Du sitzt im Park und ein vorbeifliegender Vogel lässt einen winzigen, goldenen Stein fallen, der dir sofort ein spontanes Glücksgefühl gibt (zt-29-du-sitzt-im-park-und-ein)
 - [ ] Du öffnest den Kühlschrank und merkst, dass genau die Menge an Snacks, die du heute brauchst, bereits bereitsteht, ohne dass du nachschauen musst
 - [ ] Du gehst ins Büro und das erste Klingeln deiner Telefonleitung meldet, dass du gleich ein unerwartetes Lob von deinem Chef erhalten wirst
 - [ ] Du legst deine Kopfhörer auf den Tisch und plötzlich summen alle um dich herum leise im Rhythmus deiner Lieblingsmelodie, sodass du dich sofort motivierter fühlst
