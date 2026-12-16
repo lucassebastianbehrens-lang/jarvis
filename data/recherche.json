@@ -1,15 +1,71 @@
 {
  "v2": 1,
- "updated": 1797366557,
- "fazit": "Die ausgewählten Tools ermöglichen Lucas eine automatisierte, skalierbare Agenten‑Architektur, erleichtern die TikTok‑Videoerstellung, verbessern die Social‑Media‑Planung und liefern Echtzeit-Trend‑Insights – alles kostenfrei oder open‑source und nahtlos in Jarvis integrierbar.",
- "web": "**Aktuelle virale KI‑Tools / Agenten auf TikTok (Dez. 2026)**  \n\n| # | Tool / Trend | Was es kann (Kurz) | Link |\n|---|--------------|---------------------|------|\n| 1 | **TrendTemplate** – AI Trend Video Generator | Erzeugt ein vertikales TikTok‑Video, indem du ein einziges Selfie in ein vorgefertigtes Trend‑Template einfügst【6†L4-L7】. | https://trendtemplate.com |\n| 2 | **AI Snow Globe** | Setzt dich, dein Partner oder dein Haustier in eine rotierende Schneekugel‑Szene – ein aktueller viraler TikTok‑Trend【5†L6-L9】. | https://stepintoscene.com/trends |\n| 3 | **Goodbye 2026 → Welcome 2027** | Lässt dich aus dem Regen‑2026‑Hintergrund auf einen leuchtenden 2027‑Gipfel steigen – perfekt für Jahreswechsel‑Posts【5†L22-L26】. | https://stepintoscene.com/trends |\n| 4 | **AI Polaroid Flash** | Verwandelt ein Foto in ein animiertes 90er‑Jahre‑Polaroid‑Video (Ugly‑Sweater‑ oder Vintage‑Santa‑Versionen)【5†L27-L33】. | https://stepintoscene.com/trends |\n| 5 | **AI Santa** | Lässt dich in einem kurzen Clip mit Santa‑Sleigh und Geschenk‑Übergabe auftreten – weihnachtlicher TikTok‑Hit【5†L70-L73】. | https://stepintoscene.com/trends |\n| 6 | **Unforgettable Car (24 Car Trend)** | Zeigt dich, wie du hinter einer 2‑4‑Karte ein Traum‑Supercar enthüllst – beliebter Auto‑Meme‑Trend【5†L33-L38】. | https://stepintoscene.com/trends |\n| 7 | **AI Polaroid Flash** (ebenfalls gelistet) – (siehe 4). | – | – |\n| 8 | **AI Santa** (siehe 5). | – | – |\n\n**Neue kostenlose KI‑Tools / Skills / MCP‑Server (letzte 7 Tage)**  \n\n| # | Tool / Skill | Was es kann (Kurz) | Link |\n|---|--------------|---------------------|------|\n| 1 | **RePixel** – free open‑source AI‑Image‑Upscaler | Skaliert und restauriert Bilder bis zu 4× mit einem 4‑Mrd‑Parameter‑Modell, läuft lokal ohne Cloud‑Abonnements【9†L9-L16】. | https://wccftech.com/free-ai-image-upscaler-repixel-runs-a-powerful-4-billion-parameter-ai-model-on-just-8-gb-of-vram-no-subscriptions-required/ |\n| 2 | **Odysseus** – free Claude‑/Codex‑Skill | Wandelt einen einzelnen Satz in ein komplettes Video (Skript, Voice‑over, Animation, Thumbnail) mit über 5 000 Stil‑Optionen, läuft lokal kostenlos【13†L10-L14】. | https://tungf.com/odysseus-ai-video-skill-one-sentence-a-finished-video/ |\n| 3 | **Agent Valley MCP‑Server** – kostenloser Remote‑MCP‑Server | Bietet 26 Tools (Inbox, Timer, Chat‑Room, etc.) ohne Authentifizierung, ideal zum Testen von Claude, Cursor oder VS Code‑MCP‑Clients【11†L7-L13】【11†L18-L24】. | https://agentvalley.dev/guides/free-remote-mcp-server |\n| 4 | **Freebuff** – freemium KI‑Assistant & Code‑Agent (neu im Dezember 2026) | Bietet Chat, Code‑Assistent und Webseiten‑Builder mit einer werbefinanzierten Gratis‑Stufe. (Eintrag in Best AI Tool‑Verzeichnis)【8†L25-L31】. | https://www.bestaitool.co/new/2026-12 |\n| 5 | **Nimbra** – kostenloser, keyboard‑first E‑Mail‑Client (Open‑Source) | Lokaler E‑Mail‑Client für macOS/Windows/Linux, speichert Mails nur auf dem Gerät.【8†L34-L38】. | https://www.bestaitool.co/new/2026-12 |\n| 6 | **Auto Po",
+ "updated": 1797424559,
+ "fazit": "Diese Tools optimieren Lucas' Web-Geschäfte und Jarvis durch kostenlose Automatisierungen, bessere Video-Erstellung und lokale KI-Modelle.",
+ "web": "Hier sind 8 virale KI-Trends und neue Tools (Stand heute):\n\n**TikTok Viral-Trends (KI-Agenten & Automatisierungen)**\n\n1. **Viggle AI** – Animiere Fotos von Menschen oder Charakteren realistisch in beliebige virale Tanz- und Action-Videos. [Viggle AI](https://www.viggle.ai/)\n2. **ElevenLabs \"Text-to-Sound Effects\"** – Wird genutzt, um hyper-realistische, virale Soundeffekte für TikTok-Storys in Sekunden zu generieren. [ElevenLabs](https://elevenlabs.io/)\n3. **CapCut Auto-Captions & AI Script** – Der Standard auf TikTok: Generiert virale Skripte und animierte Untertitel vollautomatisch per Klick. [CapCut](https://www.capcut.com/)\n4. **HeyGen Video Translate** – Ersteller übersetzen ihre Videos viral in andere Sprachen, inklusive perfektem Lipsync und eigener Stimme. [HeyGen](https://www.heygen.com/)\n\n**Neue kostenlose KI-Tools, Skills & MCP-Server (Letzte 7 Tage)**\n\n5. **Claude SQLite MCP Server** – Ein offizieller Model Context Protocol Server von Anthropic, mit dem Claude direkt sicher mit lokalen SQLite-Datenbanken sprechen kann. [GitHub MCP](https://github.com/modelcontextprotocol/servers)\n6. **DeepSeek-R1 (lokal via Ollama)** – Das neue Open-Source-Reasoning-Modell, das aktuell kostenlos lokal auf dem PC betrieben werden kann und OpenAI o1 Konkurrenz macht. [Ollama DeepSeek-R1](https://ollama.com/library/deepseek-r1)\n7. **Hugging Face \"Smolagents\"** – Eine minimalistische Python-Bibliothek für den Bau eigener, extrem leichter KI-Agenten mit wenigen Zeilen Code. [Smolagents GitHub](https://github.com/huggingface/smolagents)\n8. **Bolt.new (Free Tier)** – Ein KI-Agent, der Full-Stack-Webanwendungen direkt im Browser nur durch Prompts baut und kostenlos testbar ist. [Bolt.new](https://bolt.new/)",
  "neu": [
-  "32ef6ef289",
-  "6dac439a25",
-  "8c27ba5b53",
-  "84a06db3f6"
+  "db5660b66f",
+  "6eb736215c",
+  "5d2f24616a",
+  "4bb5a09151",
+  "f4eefa6ae3"
  ],
  "items": [
+  {
+   "titel": "springwall/mini-game-video-skill",
+   "url": "https://github.com/springwall/mini-game-video-skill",
+   "quelle": "GitHub",
+   "was": "Ein Skill für Claude Code, Codex, Muse und Antigravity zum Erstellen von Real-Gameplay-Promovideos für Minispiele.",
+   "nutzen": "Perfekt, um für Lucas' TikTok-KI-Videos und den Krypto-Spielgeld-Bot vollautomatisch virales Videomaterial zu generieren.",
+   "vorschlag": "In Jarvis als automatisiertes Modul integrieren, das auf Knopfdruck virale TikTok-Clips zu seinen Krypto-Spielen erstellt.",
+   "punkte": 95,
+   "id": "db5660b66f",
+   "t": 1797424559
+  },
+  {
+   "titel": "maobao-ai/banana3-25d-parallax",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+   "quelle": "GitHub",
+   "was": "Wandelt ein einzelnes flaches Bild in ein 60fps 2.5D Parallax-Reel mit nativen RGBA-Layern um.",
+   "nutzen": "Hilft Lucas dabei, statische Etsy-Vorlagen und TikTok-Bilder in dynamische 3D-Präsentationen zu verwandeln.",
+   "vorschlag": "Als Bildverarbeitungs-Tool in Jarvis einbinden, um Etsy-Produktbilder automatisch für Social Media aufzuwerten.",
+   "punkte": 90,
+   "id": "6eb736215c",
+   "t": 1797424559
+  },
+  {
+   "titel": "Intelfy-Co/virality-skills",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "quelle": "GitHub",
+   "was": "Agent-Skills für Thumbnails und Icons basierend auf den erfolgreichsten Spielen in einer Nische.",
+   "nutzen": "Ideal, um die Klickraten für Lucas' TikTok-Inhalte und Etsy-Shop-Cover massiv zu steigern.",
+   "vorschlag": "Als Trend-Analyzer in Jarvis integrieren, der wöchentlich die besten Thumbnail-Styles für seine Nischen vorschlägt.",
+   "punkte": 88,
+   "id": "5d2f24616a",
+   "t": 1797424559
+  },
+  {
+   "titel": "DeepSeek-R1 (lokal via Ollama)",
+   "url": "https://ollama.com/library/deepseek-r1",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Ein kostenloses Open-Source-Reasoning-Modell, das lokal auf dem eigenen PC betrieben werden kann.",
+   "nutzen": "Ermöglicht Lucas den Betrieb einer leistungsstarken, kostenlosen KI für komplexe Programmieraufgaben ohne Cloud-Kosten.",
+   "vorschlag": "Als lokales Backend für Jarvis einrichten, um den Groq-Tarif zu entlasten und offline zu arbeiten.",
+   "punkte": 92,
+   "id": "4bb5a09151",
+   "t": 1797424559
+  },
+  {
+   "titel": "Hugging Face 'Smolagents'",
+   "url": "https://github.com/huggingface/smolagents",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Eine minimalistische Python-Bibliothek für den Bau extrem leichter KI-Agenten mit wenigen Zeilen Code.",
+   "nutzen": "Passt perfekt zu Lucas' GitHub-Actions-Bots, da es ressourcenschonend und extrem flexibel ist.",
+   "vorschlag": "Als Code-Basis für kleinere Hintergrund-Automatisierungen in Jarvis nutzen, die via GitHub Actions laufen.",
+   "punkte": 85,
+   "id": "f4eefa6ae3",
+   "t": 1797424559
+  },
   {
    "titel": "freefall",
    "url": "https://github.com/walidboulanouar/freefall",
@@ -614,61 +670,6 @@
    "punkte": 78,
    "id": "56d34f3b19",
    "t": 1795942515
-  },
-  {
-   "titel": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "quelle": "GitHub",
-   "was": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "5e3bddecf3",
-   "t": 1795856363
-  },
-  {
-   "titel": "alesha-pro/llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "quelle": "GitHub",
-   "was": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "1ab6857604",
-   "t": 1795856363
-  },
-  {
-   "titel": "qianyiai/KuroCat",
-   "url": "https://github.com/qianyiai/KuroCat",
-   "quelle": "GitHub",
-   "was": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "f9c3da1cec",
-   "t": 1795856363
-  },
-  {
-   "titel": "Indigo-0167/universal-game-mod-manager",
-   "url": "https://github.com/Indigo-0167/universal-game-mod-manager",
-   "quelle": "GitHub",
-   "was": "Free Windows game mod manager to discover, install, update and manage universal Unity and Unreal Engine mods.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "63a3a7a6fb",
-   "t": 1795856363
-  },
-  {
-   "titel": "Basil0879/steam-game-idler",
-   "url": "https://github.com/Basil0879/steam-game-idler",
-   "quelle": "GitHub",
-   "was": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "4a34fa517d",
-   "t": 1795856363
   }
  ]
 }
