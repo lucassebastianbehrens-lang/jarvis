@@ -1,14 +1,14 @@
 {
- "t": 1797286876,
- "datum": "Montag, 14.12.2026",
- "fazit": "12 Bots erledigten 20 Aufträge (ein Fehlversuch), die Krypto‑/Memecoin‑Bots liegen im Spielgeldmodus, 3 neue Aufträge und 6 neue Tools (Top: Wan 2.1) wurden gefunden. Wichtig ist heute, das neue Angebot für klare, ansprechende Inhalte schnell zu prüfen und zu sichern.",
+ "t": 1797382981,
+ "datum": "Mittwoch, 16.12.2026",
+ "fazit": "Heute haben 14 Bots 21 Aufträge erledigt (einmal mit Fehler) und es gibt neue Aufträge und Tools, darunter ein Übersetzungsjob bis 1.000 Wörter. Wichtigste Sache: den neuen „Deutsch↔Englisch“-Übersetzungsauftrag sofort annehmen.",
  "zeilen": [
-  "🤖 12 Bots haben 20 Aufträge erledigt, 1 mit Fehler.",
+  "🤖 14 Bots haben 21 Aufträge erledigt, 1 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
   "📈 Memecoin-Bot: 752,48 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 3 neue Aufträge gefunden, z. B. „Angebot für klare, ansprechende Inhalte“.",
-  "📚 6 neue Tools/Trends entdeckt – Top: Wan 2.1 (Video‑Generator).",
-  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
+  "🔭 1 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
+  "📚 4 neue Tools/Trends entdeckt – Top: freefall.",
+  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
   "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
@@ -19,26 +19,14 @@
    "fehler": 1
   },
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
+   "name": "Postbote Paul",
+   "icon": "📮",
    "ok": 3,
    "fehler": 0
   },
   {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
    "ok": 2,
    "fehler": 0
   },
@@ -49,9 +37,27 @@
    "fehler": 0
   },
   {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
+   "name": "Agentin Ada",
+   "icon": "🛰️",
    "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Baumeister Bob",
+   "icon": "🏗️",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Prüferin Paula",
+   "icon": "✅",
+   "ok": 1,
    "fehler": 0
   },
   {
@@ -61,14 +67,20 @@
    "fehler": 0
   },
   {
-   "name": "Scout Sam",
-   "icon": "🔭",
+   "name": "Wächter Willi",
+   "icon": "🛡️",
    "ok": 1,
    "fehler": 0
   },
   {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 1,
    "fehler": 0
   },
@@ -103,32 +115,41 @@
  },
  "neu": [
   {
-   "titel": "Wan 2.1 (Video‑Generator)",
-   "nutzen": "Lucas kann damit kostenlos virale TikTok‑KI‑Videos produzieren, ohne teure Cloud‑Kosten.",
-   "url": "https://github.com/Wan-Video/Wan2.1"
+   "titel": "freefall",
+   "nutzen": "Ermöglicht Jarvis, Sprachbefehle und Bildschirminteraktion zu nutzen, ohne sich um Modell‑Kompatibilität kümmern zu müssen",
+   "url": "https://github.com/walidboulanouar/freefall"
   },
   {
-   "titel": "Browser‑Use (MCP‑Server)",
-   "nutzen": "Für die Recherche von Trend‑Keywords, Produkt‑Ideen und Krypto‑Daten, ohne manuelle Eingriffe.",
-   "url": "https://github.com/browser-use/browser-use"
+   "titel": "geminidock",
+   "nutzen": "Stellt sicher, dass Jarvis nahtlos mit Gemini-Modellen kommunizieren kann, während es im Hintergrund läuft",
+   "url": "https://github.com/hejingzhouai/geminidock"
   },
   {
-   "titel": "Desktop‑Commander MCP",
-   "nutzen": "Lucas kann automatisierte Builds, Bild‑Render‑Jobs und Skript‑Ausführungen für Etsy‑Vorlagen oder Krypto‑Bots ohne manuelles Eingreifen starten.",
-   "url": "https://github.com/wonderwhy-er/desktop-commander"
+   "titel": "Odysseus",
+   "nutzen": "Vereinfacht die Produktion von TikTok‑KI‑Videos, spart Zeit bei Skripterstellung und Voice‑Over",
+   "url": "https://tungf.com/odysseus-ai-video-skill-one-sentence-a-finished-video/"
   },
   {
-   "titel": "n8n mit DeepSeek‑R1 Integration",
-   "nutzen": "Ermöglicht komplexe, token‑freie Workflows (z. B. Content‑Erstellung → Upload → Social‑Media‑Post) komplett offline.",
-   "url": "https://n8n.io"
-  },
-  {
-   "titel": "Lumo – Lokale AI‑Arbeitsplattform",
-   "nutzen": "Bietet Lucas eine sichere, offline‑zentrale Umgebung für seine Agenten, wodurch Datenschutz‑ und Token‑Kosten reduziert werden.",
-   "url": "https://github.com/bubugx/lumo"
+   "titel": "Auto Poster AI",
+   "nutzen": "Optimiert die Social‑Media-Präsenz von Lucas’ Handwerks‑ und Etsy‑Geschäft, ohne manuellen Aufwand",
+   "url": "https://www.bestaitool.co/new/2026-12"
   }
  ],
  "verlauf": [
+  {
+   "t": 1797286876,
+   "datum": "Montag, 14.12.2026",
+   "fazit": "12 Bots erledigten 20 Aufträge (ein Fehlversuch), die Krypto‑/Memecoin‑Bots liegen im Spielgeldmodus, 3 neue Aufträge und 6 neue Tools (Top: Wan 2.1) wurden gefunden. Wichtig ist heute, das neue Angebot für klare, ansprechende Inhalte schnell zu prüfen und zu sichern.",
+   "zeilen": [
+    "🤖 12 Bots haben 20 Aufträge erledigt, 1 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 752,48 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 3 neue Aufträge gefunden, z. B. „Angebot für klare, ansprechende Inhalte“.",
+    "📚 6 neue Tools/Trends entdeckt – Top: Wan 2.1 (Video‑Generator).",
+    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1797191480,
    "datum": "Sonntag, 13.12.2026",
@@ -305,20 +326,6 @@
     "📚 2 neue Tools/Trends entdeckt – Top: Captae – Local Media Downloader.",
     "🛡️ Wächter: 3 Problem(e) – Meme-Makler Max: letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet",
     "🔧 Selbst repariert: Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1795961250,
-   "datum": "Sonntag, 29.11.2026",
-   "fazit": "12 Bots haben 46 Aufträge geschafft (2 mit Fehlern), die Krypto‑Bots liegen stabil bei 1 000 €, ein neuer Auftrag („Abenteuerbuch für Kleinkinder“) wurde gefunden und fünf System‑Probleme wurden teilweise selbst behoben. Die wichtigste Sache heute ist, den neuen Auftrag sofort zu prüfen und zu starten.",
-   "zeilen": [
-    "🤖 12 Bots haben 46 Aufträge erledigt, 2 mit Fehler.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 838,92 € (-7,67 € in 24 h), 2 Trades – Spielgeld",
-    "🔭 1 neue Aufträge gefunden, z. B. „Abenteuerbuch für Kleinkinder“.",
-    "📚 3 neue Tools/Trends entdeckt – Top: lumreels.",
-    "🛡️ Wächter: 5 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada."
    ]
   }
  ]
