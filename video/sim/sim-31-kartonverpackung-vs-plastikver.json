@@ -1,0 +1,109 @@
+{
+  "id": "sim-31-kartonverpackung-vs-plastikver",
+  "titel": [
+    "KARTON",
+    "PLASTIK"
+  ],
+  "frage": [
+    "1 kg Produkt –",
+    "Karton oder Plastik?"
+  ],
+  "a": {
+    "name": "Karton",
+    "figur": "auto",
+    "dauer_s": 15.0,
+    "menge": 0.15,
+    "info": "0,03 kg CO₂"
+  },
+  "b": {
+    "name": "Plastik",
+    "figur": "auto",
+    "dauer_s": 140.0,
+    "menge": 1.4,
+    "info": "0,04 kg CO₂"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "MJ",
+    "zaehler": "Primärenergie",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Niedrig",
+    "Mitte",
+    "Hoch"
+  ],
+  "ergebnis": "etwa {p} % weniger Primärenergie",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 0,03 kg CO₂ für Karton, aber 0,04 kg für Plastik!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Unterschied liegt in CO₂‑Emissionen und Energieverbrauch."
+    },
+    {
+      "phase": "race",
+      "t": "Karton wiegt 50 g, erzeugt 0,03 kg CO₂ und verbraucht 0,15 MJ Primärenergie."
+    },
+    {
+      "phase": "race",
+      "t": "Plastik‑Behälter wiegt 20 g, erzeugt 0,04 kg CO₂ und verbraucht 1,4 MJ Primärenergie."
+    },
+    {
+      "phase": "race",
+      "t": "Kosten: Karton 0,015 €, Plastik 0,009 € – Karton etwas teurer."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Karton spart etwa {p} Prozent Primärenergie gegenüber Plastik."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welches Verpackungsmaterial verursacht weniger CO₂?",
+    "Nur 0,03 kg CO₂ für Karton, aber 0,04 kg für Plastik!",
+    "Mythos: Plastik ist immer umweltfreundlicher als Karton."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Karton vs Plastik – wer schont Klima und Energie? 🌍 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#umwelt",
+    "#verpackung",
+    "#karton",
+    "#plastik"
+  ],
+  "quelle": "Umweltbundesamt, 2023; Hersteller‑Richtwerte, Verpackungsindustrie‑Verband; Umweltbundesamt, 2022; Verbraucherzentrale, Preisvergleich 2024; Hersteller‑Datenblätter, 2023",
+  "fakten": [
+    {
+      "satz": "CO₂-Emissionen bei Herstellung pro kg Verpackungsmaterial",
+      "wert": "0.6 kg CO₂/kg (Karton) vs 2.0 kg CO₂/kg (PET‑Kunststoff)",
+      "quelle": "Umweltbundesamt, 2023"
+    },
+    {
+      "satz": "Gewicht typischer Verpackung für 1 kg Produkt",
+      "wert": "≈ 50 g Karton, ≈ 20 g PET‑Behälter",
+      "quelle": "Hersteller‑Richtwerte, Verpackungsindustrie‑Verband"
+    },
+    {
+      "satz": "Recyclingquote in Deutschland",
+      "wert": "≈ 80 % für Karton, ≈ 55 % für PET‑Kunststoff",
+      "quelle": "Umweltbundesamt, 2022"
+    },
+    {
+      "satz": "Durchschnittliche Kosten pro kg Verpackung",
+      "wert": "≈ 0.30 € / kg Karton, ≈ 0.45 € / kg PET",
+      "quelle": "Verbraucherzentrale, Preisvergleich 2024"
+    },
+    {
+      "satz": "Primärenergieverbrauch bei Produktion pro kg",
+      "wert": "≈ 3 MJ / kg Karton, ≈ 70 MJ / kg PET",
+      "quelle": "Hersteller‑Datenblätter, 2023"
+    }
+  ]
+}

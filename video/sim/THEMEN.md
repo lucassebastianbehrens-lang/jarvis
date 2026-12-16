@@ -49,7 +49,7 @@
 - [x] Laptop‑Normalmodus vs Stromsparmodus – 8 h Nutzung, Stromverbrauch (sim-28-laptop-normalmodus-vs-stromspa)
 - [x] Kaffeemaschine vs French Press – 250 ml Kaffee, Zeit & Strom? (sim-29-kaffeemaschine-vs-french-press)
 - [x] Brot toasten vs Pfanne – 2 Scheiben, Energie & Zeit? (sim-30-brot-toasten-vs-pfanne)
-- [ ] Kartonverpackung vs Plastikverpackung – 1 kg Produkt, CO₂ & Kosten?
+- [x] Kartonverpackung vs Plastikverpackung – 1 kg Produkt, CO₂ & Kosten? (sim-31-kartonverpackung-vs-plastikver)
 - [ ] Handy‑Streaming vs Radio – 1 Stunde, Datenverbrauch & Strom?
 - [ ] Klimaanlage vs Ventilator – 4 Stunden Nutzung, Strom & Kühlleistung?
 - [ ] Batterie‑Handy vs Solarladegerät – 1 Tag Nutzung, Strombedarf?
