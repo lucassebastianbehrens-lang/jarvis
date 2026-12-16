@@ -1,18 +1,30 @@
 {
- "updated": 1797352996,
- "lagebild": "Der G20‑Gipfel in Florida und Miami, bei dem Energie und Innovation im Mittelpunkt standen, ist derzeit das wichtigste globale Ereignis. Gleichzeitig diskutiert das EU‑Parlament, den geplanten Ausstieg aus dem Verbrenner zu lockern, was die Debatte über Spritpreise in Deutschland neu entfacht. Für Lucas bedeutet das mögliche Aufschieben des Verbrenner‑Verbots höhere Kraftstoffkosten und damit steigende Lebenshaltungskosten.",
+ "updated": 1797404372,
+ "lagebild": "Weltweit dominiert die Energiepolitik, insbesondere die Diskussionen auf dem G20‑Gipfel über Energie und Innovation.  \nIn Europa plant das EU‑Parlament, den Ausstieg aus dem Verbrenner zu verzögern, was direkte Folgen für die Kraftstoffpreise in Deutschland hat.  \nDamit muss Lucas mit steigenden Spritpreisen und möglichen Schwankungen an der Börse rechnen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 24,
-   "heiss": 21,
+   "anzahl": 26,
+   "heiss": 23,
    "meldungen": [
     {
-     "titel": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
+     "titel": "Die Lehren aus dem G20-Gipfel",
+     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhören, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S. ",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
+     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
      "quelle": "tagesschau"
     },
     {
@@ -32,17 +44,50 @@
      "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
      "quelle": "tagesschau"
-    },
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 23,
+   "heiss": 19,
+   "meldungen": [
     {
-     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-     "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+     "titel": "Die Lehren aus dem G20-Gipfel",
+     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhören, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S. ",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-     "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
+     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+     "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+     "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,13 +96,19 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 29,
-   "heiss": 11,
+   "anzahl": 27,
+   "heiss": 12,
    "meldungen": [
     {
-     "titel": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
-     "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
-     "url": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html",
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+     "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
      "quelle": "tagesschau"
     },
     {
@@ -83,57 +134,6 @@
      "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 18,
-   "heiss": 16,
-   "meldungen": [
-    {
-     "titel": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-     "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-     "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
-     "text": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
-     "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,13 +141,31 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 24,
-   "heiss": 9,
+   "anzahl": 28,
+   "heiss": 11,
    "meldungen": [
+    {
+     "titel": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+     "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntop",
+     "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
      "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
      "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+     "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
      "quelle": "tagesschau"
     },
     {
@@ -161,24 +179,6 @@
      "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
      "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
-     "text": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-     "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -187,7 +187,7 @@
    "lat": 35.9,
    "lon": 104.2,
    "anzahl": 15,
-   "heiss": 6,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
@@ -214,60 +214,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
-     "text": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Tempel in Bagan, Das Abendmahl, Weihnachten, Drachen in Peking",
      "text": "Tempel in Bagan, Das Abendmahl, Weihnachten, Drachen in Peking",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10628.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 14,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-     "quelle": "tagesschau"
     },
     {
-     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
-     "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
-     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
-     "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
+     "titel": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
+     "text": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -363,6 +318,51 @@
    ]
   },
   {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 11,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
+     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+     "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
+     "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Australien",
    "lat": -25.3,
    "lon": 133.8,
@@ -411,8 +411,8 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 6,
-   "heiss": 3,
+   "anzahl": 5,
+   "heiss": 2,
    "meldungen": [
     {
      "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
@@ -433,12 +433,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "15 Minuten-Podcast: Gefährliche E-Scooter für Kinder, Israel, Euro-Scheine",
-     "text": "Gefährliches Weihnachtsgeschenk: Warum Experten vor E-Scootern für Kinder warnen. Weitere Themen im Podcast 15 Minuten: Israel untersucht Versäumnisse vor dem Hamas-Angriff. Und: die neuen Euro-Scheine.",
-     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15minuten-e-scooter-israel-euro-scheine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
      "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
      "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
@@ -456,7 +450,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 1,
    "meldungen": [
     {
@@ -478,10 +472,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
-     "text": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
-     "quelle": "tagesschau"
+     "titel": "Freihandel zwischen EU und Indien: Nicht alle sind zufrieden",
+     "text": "Premier Modi unterzeichnet am Mittwoch das Freihandelsabkommen mit der EU. In Indien herrschen jedoch große Ängste. Geschäftsleute beklagen nicht-tarifäre Hemmnisse.",
+     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "Nach Grubenunglück in Indien: Noch etwa 50 Arbeiter vermisst",
@@ -494,39 +488,6 @@
      "text": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass beide aus Asien kommen, ist kein Zufall.",
      "url": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 4,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung",
-     "text": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von M",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
-     "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-     "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -552,18 +513,39 @@
    ]
   },
   {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
    "anzahl": 3,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
-     "text": "\"Szlachetna Paczka\", das \"edle Paket\" ist eine der größten Spendenaktionen Polens. Dabei werden Bedürftigen vor Weihnachten Pakete überreicht - und viele Polen machen mit. An diesem Wochenende werden die Geschenke übergeben. Von P. Milling.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
+     "titel": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung",
+     "text": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von M",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
      "quelle": "tagesschau"
     },
+    {
+     "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
+     "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
     {
      "titel": "Was Deutsche von Polen, Bulgaren und Rumänen lernen können",
      "text": "Deutschland steckt in einer Zukunftskrise, findet der bulgarisch-deutsche Ökonom Stefan Kolev. Dabei könne das Land viel von Mittel- und Südosteuropa lernen - etwa Veränderungsbereitschaft und Resilienz.",
@@ -575,54 +557,6 @@
      "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
      "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
-     "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. M",
-     "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
-     "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"Es war geil\" - Deutschland selbst von Frankreich nicht zu stoppen",
-     "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -657,6 +591,51 @@
    ]
   },
   {
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Infantino erhält Unterstützung aus Zentralamerika",
+     "text": "Die Wiederwahl des FIFA-Präsidenten Infantino wird immer wahrscheinlicher. Sieben zentralamerikanische Fußballverbände sicherten dem Schweizer ihre Unterstützung zu.",
+     "url": "https://www.sportschau.de/fussball/infantino-erhaelt-unterstuetzung-aus-zentralamerika,fifa-wahl-infantino-zentralamerika-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Sudan",
+   "lat": 12.9,
+   "lon": 30.2,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Krieg im Sudan: Eine internationale und humanitäre Tragödie",
+     "text": "Der Krieg im Sudan verschärft die humanitäre Katastrophe im Land. Zugleich wächst der Einfluss ausländischer Akteure: Die Emirate, Äthiopien, Libyen und Russland verfolgen eigene Interessen.",
+     "url": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanitäre-tragödie/a-80230531?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
@@ -680,6 +659,27 @@
      "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
      "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
+     "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -747,27 +747,6 @@
    ]
   },
   {
-   "land": "Kanada",
-   "lat": 56.1,
-   "lon": -106.3,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
-     "text": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fed stemmt sich mit Zinserhöhung gegen Forderungen Trumps",
-     "text": "Während der US-Präsident gegen die Zentralbank austeilt, zeigen ihm die Entscheider der Fed nur die kalte Schulter. Auch in Kanada fürchten die Währungshüter eine sich verfestigende Inflation.",
-     "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -781,24 +760,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Ungarn",
-   "lat": 47.2,
-   "lon": 19.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Ungarn: Wie der Geheimdienst unter Viktor Orban Kritiker überwachte",
-     "text": "Ungarns Inlandsgeheimdienst überwachte Peter Magyar und zahlreiche andere Menschen offenbar ohne Rechtsgrundlage. Ein Untersuchungsbericht erhebt schwere Vorwürfe gegen den Machtapparat der früheren Orban-Regierung.",
-     "url": "https://www.dw.com/de/ungarn-wie-der-geheimdienst-unter-viktor-orban-kritiker-überwachte/a-80217875?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Kuba will mehr als 700 Gefangene begnadigen",
+   "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
@@ -815,18 +784,8 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
-   "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
    "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Ecuador ruft wegen El Niño Notstand aus",
-   "url": "https://www.tagesschau.de/ausland/ecuador-notstand-el-nino-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -838,54 +797,59 @@
    "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
    "url": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 41729,
+   "wert": 41272,
    "einheit": "€",
-   "pct": -4.31,
+   "pct": 1.36,
    "verlauf": [
-    43534,
     46304,
     43580,
     43528,
     44161,
     44115,
     42549,
-    41748
+    41128,
+    41211
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1283.94,
+   "wert": 1294.17,
    "einheit": "€",
-   "pct": -4.8
+   "pct": 2.41
   },
   {
    "name": "Solana",
-   "wert": 51.35,
+   "wert": 51.48,
    "einheit": "€",
-   "pct": -3.56
+   "pct": 0.81
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9321,
    "einheit": "",
-   "pct": 0.16
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83685,
    "einheit": "",
-   "pct": 0.18
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0733,
    "einheit": "",
-   "pct": -0.2
+   "pct": 0.0
   }
  ],
  "fx": {
