@@ -1,0 +1,227 @@
+{
+ "wunsch": "Erstelle ein sofortiger‑Download‑Produkt mit ausfüllbaren PDF‑Formularen: Notfallplan, Grab‑and‑Go‑Checkliste, Kommunikations‑ und Evakuierungs‑Vorlage, bereit für den Shop‑Baukasten.",
+ "shop": {
+  "name": "SicherPlan",
+  "slogan": "Deine Vorbereitetheit, digital & sofort",
+  "palette": "wald",
+  "hero_titel": "Sofortiger Zugriff auf ausfüllbare Notfall-Formulare",
+  "hero_text": "Alle wichtigen Vorlagen sofort nach dem Kauf bereit. Keine Wartezeit, kein Versand – nur klar strukturierte PDFs.",
+  "cta": "Jetzt downloaden",
+  "vorteile": [
+   {
+    "emoji": "🚀",
+    "titel": "Sofortiger Download",
+    "text": "Erhalte die PDFs sofort nach dem Kauf."
+   },
+   {
+    "emoji": "🛡️",
+    "titel": "Rechtlich geprüft",
+    "text": "Alle Vorlagen entsprechen deutschen Vorgaben."
+   },
+   {
+    "emoji": "📱",
+    "titel": "Überall editierbar",
+    "text": "Funktioniert auf PC, Tablet und Smartphone."
+   },
+   {
+    "emoji": "💰",
+    "titel": "Kosten sparen",
+    "text": "Kein teurer Berater nötig."
+   }
+  ],
+  "produkte": [
+   {
+    "emoji": "📄",
+    "name": "Notfallplan – Familien-Edition",
+    "preis": 19.9,
+    "alter_preis": null,
+    "kurz": "Erstelle einen klaren Handlungsplan für jede Krise.",
+    "details": [
+     "Format: Ausfüllbares PDF",
+     "Seiten: 12",
+     "Lieferumfang: PDF-Download"
+    ],
+    "badge": "Beliebt",
+    "vorschau": {
+     "titel": "Inhalt Notfallplan",
+     "zeilen": [
+      [
+       "Titel",
+       "Notfallplan – Familien-Edition"
+      ],
+      [
+       "Seiten",
+       "12"
+      ],
+      [
+       "Dateigröße",
+       "2 MB"
+      ],
+      [
+       "Kompatibel",
+       "Adobe Reader, iOS, Android"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "✅",
+    "name": "Grab‑and‑Go‑Checkliste",
+    "preis": 14.9,
+    "alter_preis": null,
+    "kurz": "Alle wichtigen Dinge für die Flucht auf einen Blick.",
+    "details": [
+     "Format: Ausfüllbares PDF",
+     "Seiten: 8",
+     "Lieferumfang: PDF-Download"
+    ],
+    "badge": "Neu",
+    "vorschau": {
+     "titel": "Inhalt Grab‑and‑Go‑Checkliste",
+     "zeilen": [
+      [
+       "Titel",
+       "Grab‑and‑Go‑Checkliste"
+      ],
+      [
+       "Seiten",
+       "8"
+      ],
+      [
+       "Dateigröße",
+       "1,5 MB"
+      ],
+      [
+       "Kompatibel",
+       "Adobe Reader, iOS, Android"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "📡",
+    "name": "Kommunikations‑ & Evakuierungs‑Vorlage",
+    "preis": 16.9,
+    "alter_preis": null,
+    "kurz": "Koordiniere Meldungen und Evakuierungsschritte effizient.",
+    "details": [
+     "Format: Ausfüllbares PDF",
+     "Seiten: 10",
+     "Lieferumfang: PDF-Download"
+    ],
+    "badge": "Tipp",
+    "vorschau": {
+     "titel": "Inhalt Kommunikations‑ & Evakuierungs‑Vorlage",
+     "zeilen": [
+      [
+       "Titel",
+       "Kommunikations‑ & Evakuierungs‑Vorlage"
+      ],
+      [
+       "Seiten",
+       "10"
+      ],
+      [
+       "Dateigröße",
+       "1,8 MB"
+      ],
+      [
+       "Kompatibel",
+       "Adobe Reader, iOS, Android"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "🏠",
+    "name": "Sicherheits‑Checkliste für Zuhause",
+    "preis": 12.9,
+    "alter_preis": null,
+    "kurz": "Prüfe schnell, ob dein Zuhause sicher ist.",
+    "details": [
+     "Format: Ausfüllbares PDF",
+     "Seiten: 6",
+     "Lieferumfang: PDF-Download"
+    ],
+    "badge": "",
+    "vorschau": {
+     "titel": "Inhalt Sicherheits‑Checkliste für Zuhause",
+     "zeilen": [
+      [
+       "Titel",
+       "Sicherheits‑Checkliste für Zuhause"
+      ],
+      [
+       "Seiten",
+       "6"
+      ],
+      [
+       "Dateigröße",
+       "1 MB"
+      ],
+      [
+       "Kompatibel",
+       "Adobe Reader, iOS, Android"
+      ]
+     ]
+    }
+   }
+  ],
+  "bundle": {
+   "name": "Komplett‑Sicher‑Paket",
+   "preis": 45.9,
+   "enthaelt": [
+    "Notfallplan – Familien-Edition",
+    "Grab‑and‑Go‑Checkliste",
+    "Kommunikations‑ & Evakuierungs‑Vorlage",
+    "Sicherheits‑Checkliste für Zuhause"
+   ],
+   "vorteil": "30 % günstiger als Einzelkauf"
+  },
+  "vertrauen": [
+   {
+    "emoji": "🔒",
+    "titel": "14 Tage Widerrufsrecht",
+    "text": "Kostenlose Rückerstattung innerhalb von 14 Tagen."
+   },
+   {
+    "emoji": "💳",
+    "titel": "PayPal Käuferschutz",
+    "text": "Sichere Zahlung mit Käuferschutz."
+   },
+   {
+    "emoji": "✉️",
+    "titel": "Persönlicher Kontakt",
+    "text": "Unterstützung per E‑Mail, schnell und freundlich."
+   },
+   {
+    "emoji": "📥",
+    "titel": "Sofortiger Download",
+    "text": "Dateien stehen sofort nach Zahlung bereit."
+   }
+  ],
+  "geschichte": "Lucas, ein engagierter Sicherheitsexperte aus Sachsen-Anhalt, gründete SicherPlan, weil er digitale Lösungen für Notfallsituationen wollte. Er kennt die Probleme von Menschen, die im Ernstfall schnell handeln müssen. Deshalb werden alle Vorlagen praktisch, rechtssicher und sofort verfügbar gemacht. Transparenz und Kundenservice stehen bei uns an erster Stelle.",
+  "angebot": "Erstkunden‑Vorteil: 10 % Rabatt bei Ihrer ersten Bestellung",
+  "faq": [
+   {
+    "f": "Wie lange dauert die Lieferung?",
+    "a": "Sofort nach Zahlungseingang – Downloadlink per E‑Mail."
+   },
+   {
+    "f": "Entstehen Versandkosten?",
+    "a": "Keine Versandkosten, da alles digital."
+   },
+   {
+    "f": "Kann ich das Produkt zurückgeben?",
+    "a": "14‑tägiges Widerrufsrecht, volle Rückerstattung bei Nicht‑Nutzung."
+   },
+   {
+    "f": "Welche Zahlungsmethoden gibt es?",
+    "a": "Zahlung per PayPal, Kreditkarte oder Sofortüberweisung."
+   }
+  ]
+ },
+ "panel": [],
+ "verlauf": [],
+ "beste_quote": 0.0
+}
