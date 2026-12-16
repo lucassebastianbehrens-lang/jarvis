@@ -1,6 +1,6 @@
 {
- "updated": 1797447198,
- "lagebild": "Der G20‑Gipfel in Florida hat Energie und Innovation in den Fokus gestellt. Das EU‑Parlament will den Ausstieg aus dem Verbrenner weiter diskutieren, was die Spritpreise in Deutschland beeinflussen könnte. Gleichzeitig planen die EU‑Außenminister ein neues Sanktionspaket, das potenziell die deutsche Börse bewegen dürfte.",
+ "updated": 1797447501,
+ "lagebild": "Weltweit steht das G20‑Gipfel im Fokus, das Energie, Innovation und den Ukraine‑Krieg thematisierte. Parallel dazu plant das EU‑Parlament, den geplanten Ausstieg aus Verbrennern zu lockern, was die Sprit‑ und Automobilpreise in Deutschland beeinflussen dürfte. Diese beiden Entwicklungen werden Lucas' Kosten für Kraftstoff und seine Börsenexposition in Deutschland unmittelbar berühren.",
  "orte": [
   {
    "land": "Russland",
@@ -813,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 40571,
+   "wert": 40611,
    "einheit": "€",
-   "pct": -3.48,
+   "pct": -3.34,
    "verlauf": [
     46304,
     43580,
@@ -824,38 +824,38 @@
     44115,
     42549,
     41128,
-    40264
+    40266
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1252.09,
+   "wert": 1256.29,
    "einheit": "€",
-   "pct": -3.72
+   "pct": -3.34
   },
   {
    "name": "Solana",
-   "wert": 50.39,
+   "wert": 50.57,
    "einheit": "€",
-   "pct": -2.56
+   "pct": -2.26
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9326,
    "einheit": "",
-   "pct": 0.05
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83885,
    "einheit": "",
-   "pct": 0.24
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0704,
    "einheit": "",
-   "pct": -0.27
+   "pct": 0.0
   }
  ],
  "fx": {
