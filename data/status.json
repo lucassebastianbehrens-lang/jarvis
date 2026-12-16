@@ -1,16 +1,16 @@
 {
- "updated": 1797407968,
+ "updated": 1797447160,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 4 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Automaton-Schwarm",
-   "ok": true,
-   "info": "ok · vor 1 h"
+   "ok": false,
+   "info": "letzter Lauf vor 12 h (erwartet alle 5 h) → selbst gestartet"
   },
   {
    "name": "Trader Toni",
@@ -20,52 +20,52 @@
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 59 Min"
   },
   {
    "name": "Meme-Makler Max",
    "ok": false,
-   "info": "letzter Lauf vor 15 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 11 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 12 h"
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Agentin Ada",
-   "ok": true,
-   "info": "ok · vor 1 h"
+   "ok": false,
+   "info": "letzter Lauf vor 12 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 7 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 31 Min"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Postbote Paul",
    "ok": false,
-   "info": "letzter Lauf vor 10 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 9 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 49 Min"
   },
   {
    "name": "Baumeister Bob",
    "ok": true,
-   "info": "ok · vor 10 h"
+   "info": "ok · vor 21 h"
   },
   {
    "name": "Prüferin Paula",
    "ok": true,
-   "info": "ok · vor 10 h"
+   "info": "ok · vor 21 h"
   },
   {
    "name": "Spielgeld-Daten",
@@ -80,19 +80,16 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.2 s"
+   "info": "antwortet in 0.4 s"
   }
  ],
  "repariert": [
+  "Automaton-Schwarm",
   "Meme-Makler Max",
+  "Agentin Ada",
   "Postbote Paul"
  ],
  "verlauf": [
-  {
-   "t": 1795468784,
-   "ok": 12,
-   "n": 12
-  },
   {
    "t": 1795499798,
    "ok": 11,
@@ -326,6 +323,11 @@
   {
    "t": 1797407968,
    "ok": 14,
+   "n": 16
+  },
+  {
+   "t": 1797447160,
+   "ok": 12,
    "n": 16
   }
  ]
