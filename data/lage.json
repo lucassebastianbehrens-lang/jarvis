@@ -1,6 +1,6 @@
 {
- "updated": 1797468860,
- "lagebild": "Weltweit hat der G20‑Gipfel in Florida die Schwerpunkte Energie und Innovation gesetzt. In der EU berät das Parlament derzeit die Lockerung des Verbrenner‑Ausstiegs, ein Schritt, der die Kraftstoffversorgung beeinflusst. Dadurch wird Lucas in Deutschland voraussichtlich Preis­änderungen beim Sprit sowie Schwankungen an den Börsen erleben.",
+ "updated": 1797470780,
+ "lagebild": "Das G20‑Gipfel in Florida hat den Schwerpunkt auf Energie und Innovation gelegt, wobei KI und Energie die Abschlussdiskussion dominierten. Gleichzeitig diskutiert das EU‑Parlament über eine mögliche Aufweichung des geplanten Verbrenner‑Aus, was die Kraftstoffpreise in Deutschland unmittelbar beeinflusst. Diese energiepolitischen Entscheidungen haben direkte Auswirkungen auf die deutschen Börsenkurse, da Investoren die Entwicklungen in den Bereichen Kraftstoff und erneuerbare Technologien genau beobachten.",
  "orte": [
   {
    "land": "Russland",
@@ -813,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 41533,
+   "wert": 41773,
    "einheit": "€",
-   "pct": 0.8,
+   "pct": 0.92,
    "verlauf": [
     43580,
     43528,
@@ -824,20 +824,20 @@
     42549,
     41128,
     41229,
-    41542
+    41779
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1282.35,
+   "wert": 1290.52,
    "einheit": "€",
-   "pct": -0.36
+   "pct": 0.01
   },
   {
    "name": "Solana",
-   "wert": 50.96,
+   "wert": 51.05,
    "einheit": "€",
-   "pct": -0.14
+   "pct": -0.23
   },
   {
    "name": "EUR/CHF",
