@@ -1,16 +1,59 @@
 {
  "v2": 1,
- "updated": 1797424559,
- "fazit": "Diese Tools optimieren Lucas' Web-Geschäfte und Jarvis durch kostenlose Automatisierungen, bessere Video-Erstellung und lokale KI-Modelle.",
- "web": "Hier sind 8 virale KI-Trends und neue Tools (Stand heute):\n\n**TikTok Viral-Trends (KI-Agenten & Automatisierungen)**\n\n1. **Viggle AI** – Animiere Fotos von Menschen oder Charakteren realistisch in beliebige virale Tanz- und Action-Videos. [Viggle AI](https://www.viggle.ai/)\n2. **ElevenLabs \"Text-to-Sound Effects\"** – Wird genutzt, um hyper-realistische, virale Soundeffekte für TikTok-Storys in Sekunden zu generieren. [ElevenLabs](https://elevenlabs.io/)\n3. **CapCut Auto-Captions & AI Script** – Der Standard auf TikTok: Generiert virale Skripte und animierte Untertitel vollautomatisch per Klick. [CapCut](https://www.capcut.com/)\n4. **HeyGen Video Translate** – Ersteller übersetzen ihre Videos viral in andere Sprachen, inklusive perfektem Lipsync und eigener Stimme. [HeyGen](https://www.heygen.com/)\n\n**Neue kostenlose KI-Tools, Skills & MCP-Server (Letzte 7 Tage)**\n\n5. **Claude SQLite MCP Server** – Ein offizieller Model Context Protocol Server von Anthropic, mit dem Claude direkt sicher mit lokalen SQLite-Datenbanken sprechen kann. [GitHub MCP](https://github.com/modelcontextprotocol/servers)\n6. **DeepSeek-R1 (lokal via Ollama)** – Das neue Open-Source-Reasoning-Modell, das aktuell kostenlos lokal auf dem PC betrieben werden kann und OpenAI o1 Konkurrenz macht. [Ollama DeepSeek-R1](https://ollama.com/library/deepseek-r1)\n7. **Hugging Face \"Smolagents\"** – Eine minimalistische Python-Bibliothek für den Bau eigener, extrem leichter KI-Agenten mit wenigen Zeilen Code. [Smolagents GitHub](https://github.com/huggingface/smolagents)\n8. **Bolt.new (Free Tier)** – Ein KI-Agent, der Full-Stack-Webanwendungen direkt im Browser nur durch Prompts baut und kostenlos testbar ist. [Bolt.new](https://bolt.new/)",
+ "updated": 1797492392,
+ "fazit": "Die sechs ausgewählten Tools stärken Jarvis technisch, automatisieren Content‑Erstellung und ermöglichen kostengünstige, skalierbare Geschäftsprozesse für Lucas.",
+ "web": "Als Trend-Scout liefere ich dir hier die 8 heißesten Funde der Woche zu viralen TikTok-KI-Trends und brandneuen, kostenlosen Developer-Tools/MCP-Servern.\n\n1. **Viggle AI** – Generiert extrem realistische 3D-Charakter-Animationen aus einfachen Fotos für virale TikTok-Tanz-Memes. [Viggle AI](https://www.viggle.ai)\n2. **Kling AI** – Ein virales Video-Tool für hyper-realistische Text-zu-Video-Clips, das TikTok derzeit mit filmreifen Fantasy-Szenen flutet. [Kling AI](https://klingai.com)\n3. **CapCut AI Script-to-Video** – Konvertiert virale Text-Ideen automatisch in komplett geschnittene TikToks mit Stock-Footage und KI-Stimme. [CapCut](https://www.capcut.com)\n4. **ElevenLabs Sound Effects** – Erzeugt kostenlos perfekt synchronisierte Soundeffekte und Geräusche für virale Kurzvideos per Prompt. [ElevenLabs](https://elevenlabs.io/sound-effects)\n5. **Claude Desktop MCP (Model Context Protocol)** – Ermöglicht Anthropic's KI den direkten, lokalen Zugriff auf Dateisysteme und Entwickler-Tools. [Model Context Protocol](https://modelcontextprotocol.io)\n6. **Supabase MCP Server** – Ein brandneuer Server, mit dem KI-Agenten direkt Datenbanken abfragen und verwalten können. [Supabase MCP](https://github.com/supabase/mcp-server-supabase)\n7. **Brave Search MCP Server** – Bietet KI-Modellen wie Claude kostenlosen, datenschutzfreundlichen Echtzeit-Webzugriff für aktuelle Recherchen. [Brave MCP](https://github.com/brave/mcp-server-brave-search)\n8. **LibreTranslate (Self-hosted MCP)** – Ein komplett kostenloses, lokal lauffähiges Übersetzungstool, das als Skill für lokale KI-Agenten dient. [LibreTranslate](https://libretranslate.com)",
  "neu": [
-  "db5660b66f",
-  "6eb736215c",
-  "5d2f24616a",
-  "4bb5a09151",
-  "f4eefa6ae3"
+  "db2d25fcda",
+  "d7473cab20",
+  "1b80b7c37b",
+  "e8b176c220"
  ],
  "items": [
+  {
+   "titel": "DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "quelle": "GitHub",
+   "was": "Eine 16 MB‑Rust‑Alternative zu OpenAI Skydive für Linux, Windows & macOS, unterstützt DeepSeek, Gemini Live, Ollama usw.",
+   "nutzen": "Bietet eine extrem leichte, plattformübergreifende Möglichkeit, lokale LLM‑Inference für Jarvis‑Aufgaben ohne Cloud‑Kosten zu betreiben.",
+   "vorschlag": "Jarvis‑Agenten über DeskDive‑MCP anbinden, um Offline‑Verarbeitung von Bild‑ und Text‑Prompts für Etsy‑Templates zu ermöglichen.",
+   "punkte": 80,
+   "id": "db2d25fcda",
+   "t": 1797492392
+  },
+  {
+   "titel": "Supabase MCP Server",
+   "url": "https://github.com/supabase/mcp-server-supabase",
+   "quelle": "GitHub",
+   "was": "Ein Server, der KI‑Agenten direkten Zugriff auf Supabase‑Datenbanken über das Model‑Context‑Protocol gibt.",
+   "nutzen": "Vereinfacht das Speichern und Abrufen von Nutzer‑Daten, Produkt‑Listings und Krypto‑Spielgeld‑Statistiken aus Lucas’ Web‑App.",
+   "vorschlag": "Jarvis‑Komponente \"DB‑Connector\" bauen, die über das Supabase‑MCP CRUD‑Operationen für die Geschäfts‑Backends ausführt.",
+   "punkte": 90,
+   "id": "d7473cab20",
+   "t": 1797492392
+  },
+  {
+   "titel": "Brave Search MCP Server",
+   "url": "https://github.com/brave/mcp-server-brave-search",
+   "quelle": "GitHub",
+   "was": "Ein MCP‑Server, der KI‑Modellen datenschutzfreundlichen Echtzeit‑Web‑Zugriff via Brave Search ermöglicht.",
+   "nutzen": "Versorgt Jarvis mit aktuellen Trends und Fakten für TikTok‑Skripte und Social‑Media‑Posts, ohne teure API‑Kosten.",
+   "vorschlag": "Integration als \"Web‑Research\"‑Skill in Jarvis, der bei Content‑Erstellung automatisch relevante Suchergebnisse einholt.",
+   "punkte": 88,
+   "id": "1b80b7c37b",
+   "t": 1797492392
+  },
+  {
+   "titel": "CapCut AI Script-to-Video",
+   "url": "https://www.capcut.com",
+   "quelle": "Web/TikTok‑Tool",
+   "was": "Automatisches Konvertieren von Text‑Ideen in vollständig geschnittene TikTok‑Videos mit KI‑Stimme und Stock‑Footage.",
+   "nutzen": "Reduziert Lucas’ Produktionszeit für virale TikTok‑Videos drastisch und ermöglicht skalierbare Content‑Erstellung.",
+   "vorschlag": "Jarvis‑Modul \"Video‑Generator\" nutzt CapCut‑API, füttert es mit Skripten aus den anderen Agenten und liefert fertige Clips zum Upload.",
+   "punkte": 92,
+   "id": "e8b176c220",
+   "t": 1797492392
+  },
   {
    "titel": "springwall/mini-game-video-skill",
    "url": "https://github.com/springwall/mini-game-video-skill",
@@ -626,50 +669,6 @@
    "punkte": 80,
    "id": "132f01e794",
    "t": 1796032837
-  },
-  {
-   "titel": "Agent‑Desktop‑Fleet",
-   "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
-   "quelle": "GitHub",
-   "was": "Leichtgewichtige, sandboxed Linux‑Desktops für AI‑Agenten, betrieben mit MicroVMs",
-   "nutzen": "Ermöglicht Lucas, lokale AI‑Agenten auszuführen, ohne Cloud‑Kosten zu tragen – ideal für den Betrieb von Luma, Gemini oder anderen Modellen",
-   "vorschlag": "Setze Agent‑Desktop‑Fleet als lokale Umgebung in Jarvis ein, um CPU‑intensive KI‑Aufgaben offline zu verarbeiten und Daten sicher zu halten",
-   "punkte": 83,
-   "id": "54bab88b18",
-   "t": 1796032837
-  },
-  {
-   "titel": "lumreels",
-   "url": "https://github.com/lumtekvn/lumreels",
-   "quelle": "GitHub",
-   "was": "Open-Source-Werkzeug zur Erzeugung von vertikalen KI-Videos (9:16) mit HTML/SVG/CSS-Rendering und Audio.",
-   "nutzen": "Ermöglicht Lucas, ohne teure Render-Farmen oder APIs kostenlose, individuelle TikTok/KI-Videos für seine Agenten-App zu generieren.",
-   "vorschlag": "Als Backend-Render-Engine in die Video-Generierungs-Pipeline der App integrieren, um Groq-Text-Eingaben direkt in MP4s umzuwandeln.",
-   "punkte": 95,
-   "id": "22c342f6f3",
-   "t": 1795942515
-  },
-  {
-   "titel": "Sandscale MCP",
-   "url": "https://mcp.sandscale.dev/mcp",
-   "quelle": "Web-Recherche",
-   "was": "Cloud-Sandboxes mit eigenem MCP-Server für sichere Code-Ausführung durch KI-Agenten.",
-   "nutzen": "Stellt 100 kostenlose vCPU-Stunden monatlich bereit, um skalierte KI-Coding-Aufgaben sicher und kostengünstig auszuführen.",
-   "vorschlag": "Als Execution-Backend für komplexe Coding-Aufgaben in die Agenten-Orchestrierung einbinden, um lokale Ressourcen zu schonen.",
-   "punkte": 82,
-   "id": "505cb7513c",
-   "t": 1795942515
-  },
-  {
-   "titel": "PopAgent",
-   "url": "https://github.com/duzhenxun/pop-agent",
-   "quelle": "GitHub",
-   "was": "Lokale Web-UI zum Monitorieren und Steuern von Coding-Agenten-Streams in Echtzeit.",
-   "nutzen": "Bietet Lucas volle Überwachung und Eingriffsmöglichkeit in die laufenden Hintergrund-Prozesse seiner Automatisierungen.",
-   "vorschlag": "Als zentrales Dashboard in der Jarvis-Web-App einbetten, um aktive Agenten-Sessionen visuell zu überwachen und zu kommentieren.",
-   "punkte": 78,
-   "id": "56d34f3b19",
-   "t": 1795942515
   }
  ]
 }
