@@ -1,13 +1,13 @@
 {
- "updated": 1797496295,
- "lagebild": "Das G20‑Gipfel in Florida hat Energie und Innovation in den Mittelpunkt gestellt. Gleichzeitig diskutiert das EU‑Parlament, den Ausstieg aus Verbrenner‑Fahrzeugen zu verlängern, was die europäische Energie‑ und Automobilpolitik prägt. Für Lucas in Deutschland führt das zu höheren Spritpreisen und schwankenden Börsenkursen, weil beide Bereiche stark von diesen Entscheidungen abhängen.",
+ "updated": 1797517034,
+ "lagebild": "Weltweit steht die Energiefrage im Mittelpunkt, wie der G20‑Gipfel in Florida mit Fokus auf Energie und Innovation zeigte.  \nIn der EU wird derzeit über den Ausstieg aus dem Verbrenner debattiert, wobei das Europaparlament den Zeitplan dafür lockern will.  \nDiese Entscheidungen betreffen Lucas in Deutschland unmittelbar, weil sie die Spritpreise und damit seine laufenden Kosten beeinflussen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 23,
-   "heiss": 19,
+   "anzahl": 21,
+   "heiss": 18,
    "meldungen": [
     {
      "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
@@ -40,9 +40,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -97,8 +97,14 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 31,
-   "heiss": 9,
+   "heiss": 8,
    "meldungen": [
+    {
+     "titel": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress",
+     "text": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
      "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
@@ -128,12 +134,6 @@
      "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
      "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
-     "text": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,19 +141,13 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 24,
-   "heiss": 8,
+   "anzahl": 31,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
      "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
      "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -175,9 +169,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
-     "text": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit mehr als zehn Jahren hier leben. Von I. Schayani und ",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
+     "titel": "Iris Sayram, ARD Berlin, zum Urteil gegen Ex-Verkehrsminister Scheuer",
+     "text": "Iris Sayram, ARD Berlin, zum Urteil gegen Ex-Verkehrsminister Scheuer",
+     "url": "https://www.tagesschau.de/video/video-1703002.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundestag verabschiedet Gesetzentwurf zur Verschärfung des Mietrechts",
+     "text": "Bundestag verabschiedet Gesetzentwurf zur Verschärfung des Mietrechts",
+     "url": "https://www.tagesschau.de/video/video-1703006.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,7 +186,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 10,
+   "anzahl": 11,
    "heiss": 4,
    "meldungen": [
     {
@@ -337,15 +337,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
-     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
-     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
+     "titel": "US-Senat billigt Verbot chinesischer Autos bis 2042",
+     "text": "Mit einem weitreichenden Verbot will der Kongress die Autobranche in den USA vor wachsender Konkurrenz aus China schützen. Eine Änderung am Gesetzentwurf ist auch für den deutschen Hersteller Mercedes-Benz von Bedeutung.",
+     "url": "https://www.dw.com/de/us-senat-billigt-verbot-chinesischer-autos-bis-2042/a-80248006?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Wie Chinas Eintritt in die WTO die Welt verändert hat",
-     "text": "Der Globalisierungsschock nach Pekings Beitritt zur Welthandelsorganisation (WTO) vor 25 Jahren ist immer noch zu spüren. Wer hat am meisten vom wachsenden Welthandel profitiert: China oder der Westen?",
-     "url": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-verändert-hat/a-80212953?maca=de-rss-de-all-1119-rdf",
+     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
+     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
+     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 11,
+   "anzahl": 8,
    "heiss": 1,
    "meldungen": [
     {
@@ -400,9 +400,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Jahrelange Verhandlungen: EU und Indien unterzeichnen Freihandelsabkommen",
-     "text": "Jahrelange Verhandlungen: EU und Indien unterzeichnen Freihandelsabkommen",
-     "url": "https://www.tagesschau.de/video/video-1549394.html",
+     "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
+     "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -540,6 +540,27 @@
    ]
   },
   {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Auswärtiges Amt: Lage in Syrien stabilisiert sich",
+     "text": "Der Lagebericht des Auswärtigen Amtes geht von einer verbesserten Sicherheitslage in Syrien aus. Doch das vertrauliche Papier, das dem NDR vorliegt, zeigt auch, wie fragil die Situation im Land ist. Von R. Pinkert.",
+     "url": "https://www.tagesschau.de/investigativ/ndr/syrien-lagebericht-auswaertiges-amt-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
@@ -569,42 +590,6 @@
      "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
      "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Infantino erhält Unterstützung aus Zentralamerika",
-     "text": "Die Wiederwahl des FIFA-Präsidenten Infantino wird immer wahrscheinlicher. Sieben zentralamerikanische Fußballverbände sicherten dem Schweizer ihre Unterstützung zu.",
-     "url": "https://www.sportschau.de/fussball/infantino-erhaelt-unterstuetzung-aus-zentralamerika,fifa-wahl-infantino-zentralamerika-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wann kommt das Böllerverbot zu Silvester in Deutschland?",
-     "text": "Nach der Volksabstimmung für ein Böllerverbot in der Schweiz wächst der Druck, Feuerwerk zum Jahresausklang zu verbieten. Der Pyrotechnik-Verband ist dagegen, für Verletzte, Ärzte und die Polizei ist es höchste Zeit.",
-     "url": "https://www.dw.com/de/wann-kommt-das-böllerverbot-zu-silvester-in-deutschland/a-80240942?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
-     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -690,27 +675,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-     "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
-     "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Südafrika",
    "lat": -30.6,
    "lon": 22.9,
@@ -747,6 +711,21 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Niederlande",
    "lat": 52.1,
    "lon": 5.3,
@@ -760,14 +739,24 @@
      "quelle": "tagesschau"
     }
    ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Wann kommt das Böllerverbot zu Silvester in Deutschland?",
+     "text": "Nach der Volksabstimmung für ein Böllerverbot in der Schweiz wächst der Druck, Feuerwerk zum Jahresausklang zu verbieten. Der Pyrotechnik-Verband ist dagegen, für Verletzte, Ärzte und die Polizei ist es höchste Zeit.",
+     "url": "https://www.dw.com/de/wann-kommt-das-böllerverbot-zu-silvester-in-deutschland/a-80240942?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
   }
  ],
  "ohne_land": [
-  {
-   "titel": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-   "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
-   "quelle": "tagesschau"
-  },
   {
    "titel": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
    "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
@@ -781,6 +770,11 @@
   {
    "titel": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+   "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
    "quelle": "tagesschau"
   },
   {
@@ -807,9 +801,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42207,
+   "wert": 42430,
    "einheit": "€",
-   "pct": 1.84,
+   "pct": 3.99,
    "verlauf": [
     43580,
     43528,
@@ -818,20 +812,20 @@
     42549,
     41128,
     41229,
-    42274
+    42500
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1315.12,
+   "wert": 1353.58,
    "einheit": "€",
-   "pct": 1.89
+   "pct": 6.08
   },
   {
    "name": "Solana",
-   "wert": 52.64,
+   "wert": 53.2,
    "einheit": "€",
-   "pct": 1.41
+   "pct": 3.65
   },
   {
    "name": "EUR/CHF",
