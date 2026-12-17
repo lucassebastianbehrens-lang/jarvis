@@ -1,0 +1,52 @@
+{
+ "id": "zt-30-du-oeffnest-den-kuehlsch",
+ "series": "Stell dir vor",
+ "episode": 30,
+ "title": "Snack Surprise",
+ "caption": "Stell dir vor, du öffnest den Kühlschrank und findest genau drei Chips – die Menge, die du gerade brauchst. Was war dein unerwartet perfekter Snack‑Moment heute? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#snacktime",
+  "#alltag",
+  "#kueche",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du öffnest den Kühlschrank und merkst, dass genau die Menge an Snacks, die du heute brauchst, bereits bereitsteht, ohne dass du nachschauen musst",
+ "scenes": [
+  {
+   "bg": "kueche",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 3,
+   "zahl_label": "Chips",
+   "text": "Stell dir vor, du öffnest den Kühlschrank und findest genau drei Chips – die Menge, die du gerade brauchst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 6,
+   "zahl_label": "Chips",
+   "text": "Du greifst nach einer weiteren Tüte und plötzlich sind sechs Chips schon da.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 12,
+   "zahl_label": "Chips",
+   "pause": 1.2,
+   "text": "Und wenn du noch einen draufsetzt, sind es schon zwölf – die perfekte Snack‑Kombination für den Tag."
+  },
+  {
+   "bg": "kueche",
+   "pose": "schock",
+   "prop": "keins",
+   "text": "Doch plötzlich fällt dir ein, dass du noch die restlichen Snacks für später hast, alles bereit.",
+   "pause": 0.0
+  }
+ ]
+}
