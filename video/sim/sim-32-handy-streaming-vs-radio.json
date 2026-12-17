@@ -1,0 +1,110 @@
+{
+  "id": "sim-32-handy-streaming-vs-radio",
+  "titel": [
+    "HANDY",
+    "RADIO"
+  ],
+  "frage": [
+    "1 STUNDE –",
+    "STREAMING ODER RADIO?"
+  ],
+  "a": {
+    "name": "STREAMING",
+    "figur": "auto",
+    "dauer_s": 30.0,
+    "menge": 4.8,
+    "info": "≈57 MB Daten"
+  },
+  "b": {
+    "name": "RADIO",
+    "figur": "auto",
+    "dauer_s": 30.0,
+    "menge": 0.08,
+    "info": "Nur FM‑Radio"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "g CO₂",
+    "zaehler": "CO₂‑Emission",
+    "besser": "weniger"
+  },
+  "skala": [
+    "0 g",
+    "2 g",
+    "5 g"
+  ],
+  "ergebnis": "etwa {p} % weniger CO₂",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 57 MB pro Stunde – das ist kaum Daten!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Unterschied: Datenübertragung kostet Energie und CO₂."
+    },
+    {
+      "phase": "race",
+      "t": "Streaming nutzt 57 MB Daten (0,011 kWh Netzenergie) plus 0,5 W Gerät."
+    },
+    {
+      "phase": "race",
+      "t": "Radio verbraucht nur 0,2 W Gerät und keine Datenübertragung."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: FM‑Radio erzeugt etwa 98 Prozent weniger CO₂."
+    },
+    {
+      "phase": "result",
+      "t": "Welcher Verbrauch überrascht dich? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Wie viel Strom verbraucht dein Handy beim Musikhören?",
+    "Nur 57 MB pro Stunde – das ist kaum Daten!",
+    "Mythos: Radio ist energiearm – stimmt das wirklich?"
+  ],
+  "kommentar_frage": "Welcher Verbrauch überrascht dich?",
+  "caption": "Handy‑Streaming vs. FM‑Radio: Daten & Strom im Vergleich – wer ist grüner? 🎧📻 Welcher Verbrauch überrascht dich? 👇",
+  "hashtags": [
+    "#simulation",
+    "#umwelt",
+    "#handy",
+    "#radio",
+    "#datenverbrauch"
+  ],
+  "quelle": "Verbraucherzentrale, Streaming‑Richtwerte; Umweltbundesamt, Messungen Mobilgeräte; Hersteller‑Richtwerte (z. B. Samsung); Umweltbundesamt, Studie Netzenergie; Umweltbundesamt, Emissionsfaktoren",
+  "fakten": [
+    {
+      "satz": "Durchschnittlicher Datenverbrauch beim Audio‑Streaming (z. B. Spotify) bei 128 kbit/s liegt bei ca. 57 MB pro Stunde",
+      "wert": "57 MB/h",
+      "quelle": "Verbraucherzentrale, Streaming‑Richtwerte"
+    },
+    {
+      "satz": "Bei 256 kbit/s verdoppelt sich der Verbrauch auf ca. 115 MB pro Stunde",
+      "wert": "115 MB/h",
+      "quelle": "Verbraucherzentrale"
+    },
+    {
+      "satz": "Ein durchschnittliches Smartphone verbraucht beim reinen Audio‑Streaming etwa 0,5 W",
+      "wert": "0,5 W",
+      "quelle": "Umweltbundesamt, Messungen Mobilgeräte"
+    },
+    {
+      "satz": "Ein FM‑Radio‑Empfänger im Smartphone verbraucht etwa 0,2 W",
+      "wert": "0,2 W",
+      "quelle": "Hersteller‑Richtwerte (z. B. Samsung)"
+    },
+    {
+      "satz": "Der Energieaufwand für die Übertragung von 1 GB Daten über ein 4G‑Mobilnetz beträgt rund 0,2 kWh",
+      "wert": "0,2 kWh/GB",
+      "quelle": "Umweltbundesamt, Studie Netzenergie"
+    },
+    {
+      "satz": "Der Strommix in Deutschland erzeugt im Schnitt 0,4 kg CO₂‑Äquivalent pro kWh (2023)",
+      "wert": "0,4 kg CO₂/kWh",
+      "quelle": "Umweltbundesamt, Emissionsfaktoren"
+    }
+  ]
+}

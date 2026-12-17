@@ -50,7 +50,7 @@
 - [x] Kaffeemaschine vs French Press – 250 ml Kaffee, Zeit & Strom? (sim-29-kaffeemaschine-vs-french-press)
 - [x] Brot toasten vs Pfanne – 2 Scheiben, Energie & Zeit? (sim-30-brot-toasten-vs-pfanne)
 - [x] Kartonverpackung vs Plastikverpackung – 1 kg Produkt, CO₂ & Kosten? (sim-31-kartonverpackung-vs-plastikver)
-- [ ] Handy‑Streaming vs Radio – 1 Stunde, Datenverbrauch & Strom?
+- [x] Handy‑Streaming vs Radio – 1 Stunde, Datenverbrauch & Strom? (sim-32-handy-streaming-vs-radio)
 - [ ] Klimaanlage vs Ventilator – 4 Stunden Nutzung, Strom & Kühlleistung?
 - [ ] Batterie‑Handy vs Solarladegerät – 1 Tag Nutzung, Strombedarf?
 - [ ] Glas‑Wasserflasche vs Plastikflasche – 1 Liter, Gewicht & Umweltimpact?
