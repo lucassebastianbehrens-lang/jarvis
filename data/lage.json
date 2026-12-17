@@ -1,24 +1,18 @@
 {
- "updated": 1797470780,
- "lagebild": "Das G20‑Gipfel in Florida hat den Schwerpunkt auf Energie und Innovation gelegt, wobei KI und Energie die Abschlussdiskussion dominierten. Gleichzeitig diskutiert das EU‑Parlament über eine mögliche Aufweichung des geplanten Verbrenner‑Aus, was die Kraftstoffpreise in Deutschland unmittelbar beeinflusst. Diese energiepolitischen Entscheidungen haben direkte Auswirkungen auf die deutschen Börsenkurse, da Investoren die Entwicklungen in den Bereichen Kraftstoff und erneuerbare Technologien genau beobachten.",
+ "updated": 1797491378,
+ "lagebild": "Das G20‑Gipfel in Florida ist abgeschlossen und stellte Energie und Innovation in den Mittelpunkt (USA, G20‑Gipfel in Florida endet – Energie und Innovation im Fokus). Das EU‑Parlament diskutiert und stimmt einer Aufweichung des Verbrenner‑Aus zu, um mehr Zeit für den Abschied von Verbrennungsmotoren zu erhalten (EU‑Parlament will „Verbrenner‑Aus“ aufweichen; EU‑Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?). Diese beiden Entscheidungen betreffen Lucas in Deutschland direkt, weil sie die Spritpreise beeinflussen und die Kurse von Energie‑ und Automobilwerten an der Börse bewegen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 25,
-   "heiss": 21,
+   "anzahl": 24,
+   "heiss": 20,
    "meldungen": [
     {
      "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
      "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
      "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -44,6 +38,12 @@
      "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,13 +51,19 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 20,
+   "anzahl": 21,
    "heiss": 18,
    "meldungen": [
     {
-     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -83,12 +89,6 @@
      "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
      "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,9 +96,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 30,
+   "anzahl": 31,
    "heiss": 10,
    "meldungen": [
+    {
+     "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+     "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
      "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
@@ -127,12 +133,6 @@
      "titel": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
      "text": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
      "url": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
-     "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
-     "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -175,9 +175,54 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
-     "text": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claudia Kornmeier.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
+     "titel": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
+     "text": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit mehr als zehn Jahren hier leben. Von I. Schayani und ",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 10,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
+     "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
+     "text": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
+     "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+     "text": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,7 +231,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 12,
+   "anzahl": 11,
    "heiss": 3,
    "meldungen": [
     {
@@ -318,57 +363,18 @@
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 9,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
-     "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
-     "text": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
-     "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
-     "text": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
-     "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-     "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 9,
+   "anzahl": 10,
    "heiss": 1,
    "meldungen": [
+    {
+     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
      "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
@@ -397,12 +403,6 @@
      "titel": "Jahrelange Verhandlungen: EU und Indien unterzeichnen Freihandelsabkommen",
      "text": "Jahrelange Verhandlungen: EU und Indien unterzeichnen Freihandelsabkommen",
      "url": "https://www.tagesschau.de/video/video-1549394.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
-     "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -696,27 +696,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-     "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
-     "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
-     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Venezuela",
    "lat": 6.4,
    "lon": -66.6,
@@ -734,6 +713,27 @@
      "text": "Kurz vor Weihnachten öffnen sich für zahlreiche politische Gefangene die Gefängnistore. Andere, die auf freiem Fuß sind, werden nicht weiter strafrechtlich verfolgt. Der US-Chefdiplomat applaudiert.",
      "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+     "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
+     "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
+     "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -813,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 41773,
+   "wert": 42238,
    "einheit": "€",
-   "pct": 0.92,
+   "pct": 3.08,
    "verlauf": [
     43580,
     43528,
@@ -824,20 +824,20 @@
     42549,
     41128,
     41229,
-    41779
+    42248
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1290.52,
+   "wert": 1316.19,
    "einheit": "€",
-   "pct": 0.01
+   "pct": 2.2
   },
   {
    "name": "Solana",
-   "wert": 51.05,
+   "wert": 52.44,
    "einheit": "€",
-   "pct": -0.23
+   "pct": 2.49
   },
   {
    "name": "EUR/CHF",
