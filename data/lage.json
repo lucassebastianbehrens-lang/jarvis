@@ -1,24 +1,24 @@
 {
- "updated": 1797447501,
- "lagebild": "Weltweit steht das G20‑Gipfel im Fokus, das Energie, Innovation und den Ukraine‑Krieg thematisierte. Parallel dazu plant das EU‑Parlament, den geplanten Ausstieg aus Verbrennern zu lockern, was die Sprit‑ und Automobilpreise in Deutschland beeinflussen dürfte. Diese beiden Entwicklungen werden Lucas' Kosten für Kraftstoff und seine Börsenexposition in Deutschland unmittelbar berühren.",
+ "updated": 1797468860,
+ "lagebild": "Weltweit hat der G20‑Gipfel in Florida die Schwerpunkte Energie und Innovation gesetzt. In der EU berät das Parlament derzeit die Lockerung des Verbrenner‑Ausstiegs, ein Schritt, der die Kraftstoffversorgung beeinflusst. Dadurch wird Lucas in Deutschland voraussichtlich Preis­änderungen beim Sprit sowie Schwankungen an den Börsen erleben.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 24,
+   "anzahl": 25,
    "heiss": 21,
    "meldungen": [
+    {
+     "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+     "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
+     "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
      "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
     },
     {
@@ -51,19 +51,13 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 22,
-   "heiss": 19,
+   "anzahl": 20,
+   "heiss": 18,
    "meldungen": [
     {
      "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
      "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
     },
     {
@@ -89,6 +83,12 @@
      "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
      "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,9 +96,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 27,
-   "heiss": 9,
+   "anzahl": 30,
+   "heiss": 10,
    "meldungen": [
+    {
+     "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+     "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
+     "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
      "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
@@ -127,12 +133,6 @@
      "titel": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
      "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
      "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-     "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -175,55 +175,55 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Hubertus Heil soll SPD Co-Vorsitzender werden - Moritz Rödle, ARD Berlin",
-     "text": "Hubertus Heil soll SPD Co-Vorsitzender werden - Moritz Rödle, ARD Berlin",
-     "url": "https://www.tagesschau.de/video/video-1702436.html",
+     "titel": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
+     "text": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claudia Kornmeier.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
      "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 11,
-   "heiss": 4,
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 12,
+   "heiss": 3,
    "meldungen": [
     {
-     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
-     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-     "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
-     "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
-     "text": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
+     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
+     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "News kompakt: Trump empfängt Xi Jinping zum Abendessen",
-     "text": "Beim G20-Gipfel vereinbaren Trump und Xi Jinping eine engere Zusammenarbeit im Halbleitersektor. Kuba will zu Weihnachten mehr als 700 Häftlinge begnadigen, darunter politische Gefangene. Der DW-Nachrichtenüberblick.",
-     "url": "https://www.dw.com/de/news-kompakt-trump-empfängt-xi-jinping-zum-abendessen/a-80235613?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+     "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
-     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
-     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -273,6 +273,51 @@
    ]
   },
   {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 8,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "News kompakt: Trump empfängt Xi Jinping zum Abendessen",
+     "text": "Beim G20-Gipfel vereinbaren Trump und Xi Jinping eine engere Zusammenarbeit im Halbleitersektor. Kuba will zu Weihnachten mehr als 700 Häftlinge begnadigen, darunter politische Gefangene. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-trump-empfängt-xi-jinping-zum-abendessen/a-80235613?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
+     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
+     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Wie Chinas Eintritt in die WTO die Welt verändert hat",
+     "text": "Der Globalisierungsschock nach Pekings Beitritt zur Welthandelsorganisation (WTO) vor 25 Jahren ist immer noch zu spüren. Wer hat am meisten vom wachsenden Welthandel profitiert: China oder der Westen?",
+     "url": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-verändert-hat/a-80212953?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Satelliten-Krieg? Was Waffen im Weltraum können",
+     "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
+     "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
@@ -310,54 +355,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Ab heute gilt der digitale Führerschein",
-     "text": "Ab jetzt können Autofahrer bei der Verkehrskontrolle ihr Handy zücken: Der digitale Führerschein ist an den Start gegangen. Bisher gilt er nur innerhalb Deutschlands, an einer EU-weiten Lösung wird aber schon gearbeitet.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 11,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
-     "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
-     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
-     "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
+     "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+     "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -400,9 +400,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "EU und Indien unterzeichnen Handelsabkommen",
-     "text": "EU und Indien unterzeichnen Handelsabkommen",
-     "url": "https://www.tagesschau.de/video/video-1702416.html",
+     "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
+     "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -621,6 +621,21 @@
    ]
   },
   {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
@@ -738,37 +753,27 @@
    ]
   },
   {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
-     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Polen",
+   "land": "Niederlande",
    "lat": 52.1,
-   "lon": 19.4,
+   "lon": 5.3,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Handball-EM: Deutschland schlägt Niederlande und holt Gruppensieg",
+     "text": "Sieben Spiele, sieben Siege: Deutschlands Handballerinnen bleiben bei der EM ungeschlagen. Gegen die Niederlande beweist das DHB-Team große Moral und zieht nach einem 31:29-Sieg als Gruppenerster ins Halbfinale ein.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html",
+     "quelle": "tagesschau"
     }
    ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+   "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
    "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
@@ -782,11 +787,6 @@
   {
    "titel": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
-   "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -813,31 +813,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 40611,
+   "wert": 41533,
    "einheit": "€",
-   "pct": -3.34,
+   "pct": 0.8,
    "verlauf": [
-    46304,
     43580,
     43528,
     44161,
     44115,
     42549,
     41128,
-    40266
+    41229,
+    41542
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1256.29,
+   "wert": 1282.35,
    "einheit": "€",
-   "pct": -3.34
+   "pct": -0.36
   },
   {
    "name": "Solana",
-   "wert": 50.57,
+   "wert": 50.96,
    "einheit": "€",
-   "pct": -2.26
+   "pct": -0.14
   },
   {
    "name": "EUR/CHF",
