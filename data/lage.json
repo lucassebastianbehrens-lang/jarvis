@@ -1,13 +1,13 @@
 {
- "updated": 1797491378,
- "lagebild": "Das G20‑Gipfel in Florida ist abgeschlossen und stellte Energie und Innovation in den Mittelpunkt (USA, G20‑Gipfel in Florida endet – Energie und Innovation im Fokus). Das EU‑Parlament diskutiert und stimmt einer Aufweichung des Verbrenner‑Aus zu, um mehr Zeit für den Abschied von Verbrennungsmotoren zu erhalten (EU‑Parlament will „Verbrenner‑Aus“ aufweichen; EU‑Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?). Diese beiden Entscheidungen betreffen Lucas in Deutschland direkt, weil sie die Spritpreise beeinflussen und die Kurse von Energie‑ und Automobilwerten an der Börse bewegen.",
+ "updated": 1797496295,
+ "lagebild": "Das G20‑Gipfel in Florida hat Energie und Innovation in den Mittelpunkt gestellt. Gleichzeitig diskutiert das EU‑Parlament, den Ausstieg aus Verbrenner‑Fahrzeugen zu verlängern, was die europäische Energie‑ und Automobilpolitik prägt. Für Lucas in Deutschland führt das zu höheren Spritpreisen und schwankenden Börsenkursen, weil beide Bereiche stark von diesen Entscheidungen abhängen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 24,
-   "heiss": 20,
+   "anzahl": 23,
+   "heiss": 19,
    "meldungen": [
     {
      "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
@@ -51,8 +51,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 21,
-   "heiss": 18,
+   "anzahl": 20,
+   "heiss": 17,
    "meldungen": [
     {
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
@@ -97,7 +97,7 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 31,
-   "heiss": 10,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 23,
+   "anzahl": 24,
    "heiss": 8,
    "meldungen": [
     {
@@ -321,7 +321,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 8,
+   "anzahl": 7,
    "heiss": 4,
    "meldungen": [
     {
@@ -335,12 +335,6 @@
      "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
      "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "News kompakt: Trump empfängt Xi Jinping zum Abendessen",
-     "text": "Beim G20-Gipfel vereinbaren Trump und Xi Jinping eine engere Zusammenarbeit im Halbleitersektor. Kuba will zu Weihnachten mehr als 700 Häftlinge begnadigen, darunter politische Gefangene. Der DW-Nachrichtenüberblick.",
-     "url": "https://www.dw.com/de/news-kompakt-trump-empfängt-xi-jinping-zum-abendessen/a-80235613?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     },
     {
      "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
@@ -359,6 +353,12 @@
      "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
      "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    },
+    {
+     "titel": "Trump rückt in Spionage-Affäre von Nvidia-Chef Huang ab",
+     "text": "Nach einer turbulenten Anhörung im US-Senat gerät der Chef des Chipkonzerns Nvidia unter Druck. Republikaner und Demokraten zweifeln an seinen Aussagen zu einer mutmaßlichen Spionin und zu Chip-Lieferungen nach China.",
+     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 10,
+   "anzahl": 11,
    "heiss": 1,
    "meldungen": [
     {
@@ -540,33 +540,6 @@
    ]
   },
   {
-   "land": "Südafrika",
-   "lat": -30.6,
-   "lon": 22.9,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
-     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
-     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"Harbin Ice-Snow World\", \"Tag der Versöhnung\" in Südafrika, Totenwache für Raoni Metuktire",
-     "text": "\"Harbin Ice-Snow World\", \"Tag der Versöhnung\" in Südafrika, Totenwache für Raoni Metuktire",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10630.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
-     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
-     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
@@ -731,9 +704,30 @@
     },
     {
      "titel": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-     "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
+     "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
      "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Südafrika",
+   "lat": -30.6,
+   "lon": 22.9,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
+     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
+     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
+     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
+     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -813,9 +807,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42238,
+   "wert": 42207,
    "einheit": "€",
-   "pct": 3.08,
+   "pct": 1.84,
    "verlauf": [
     43580,
     43528,
@@ -824,20 +818,20 @@
     42549,
     41128,
     41229,
-    42248
+    42274
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1316.19,
+   "wert": 1315.12,
    "einheit": "€",
-   "pct": 2.2
+   "pct": 1.89
   },
   {
    "name": "Solana",
-   "wert": 52.44,
+   "wert": 52.64,
    "einheit": "€",
-   "pct": 2.49
+   "pct": 1.41
   },
   {
    "name": "EUR/CHF",
