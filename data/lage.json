@@ -1,6 +1,6 @@
 {
- "updated": 1797536481,
- "lagebild": "Weltweit steht die Debatte im EU‑Parlament über den Ausstieg aus Verbrenner‑Fahrzeugen im Fokus, wobei über eine Aufweichung und eine Fristverlängerung abgestimmt wird. Diese Entscheidungen wirken sich unmittelbar auf die Spritpreise in Deutschland aus, die für Lucas von großer Bedeutung sind. Gleichzeitig sorgt die Anhörung zum Nvidia‑Skandal im US‑Kongress für Schwankungen an den globalen Börsen, die auch die deutsche Börse betreffen.",
+ "updated": 1797545409,
+ "lagebild": "Der anhaltende Krieg in der Ukraine, zu dem ein möglicher Rücktritt Selenskyjs für ein Kriegsende diskutiert wird, bleibt das wichtigste weltpolitische Thema. In der EU debattiert das Parlament über ein Abmildern des Verbrenner‑Ausstiegs, was direkte Auswirkungen auf die Sprit‑ und Kraftstoffpreise in Deutschland hat. Der Nvidia‑Skandal in den USA, den Handelsminister Lutnick vor dem Kongress abwehrt, beeinflusst die internationalen Börsen und damit Lucas’ Aktienanlagen.",
  "orte": [
   {
    "land": "Russland",
@@ -93,60 +93,21 @@
    ]
   },
   {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 31,
-   "heiss": 9,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundestag stärkt Schutz von Mietern",
-     "text": "Bundestag stärkt Schutz von Mietern",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703264.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-     "text": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundestag beschließt Investitionspflicht für Streamingdienste",
-     "text": "Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um Milliardeninvestitionen",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 31,
+   "anzahl": 32,
    "heiss": 8,
    "meldungen": [
     {
+     "titel": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
+     "text": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
+     "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Auch US-Senat überstimmt Trumps Epstein-Veto",
-     "text": "Nach dem US-Repräsentantenhaus und auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.",
+     "text": "Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.",
      "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
      "quelle": "tagesschau"
     },
@@ -173,11 +134,50 @@
      "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 28,
+   "heiss": 8,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-     "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
-     "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Bundestag stimmt für mehr Mieterschutz, Ex-Minister Scheuer wegen Falschaussage zur gescheiterten Pkw-Maut verurteilt, Schwesig will mit Heil an SPD-Spitze, EZB erhöht Leitzins und erwartet mehr Inflation, US-Repräsentantenhaus und US-Senat",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703286.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundestag stärkt Schutz von Mietern",
+     "text": "Bundestag stärkt Schutz von Mietern",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703264.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
+     "text": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
      "quelle": "tagesschau"
     }
    ]
@@ -767,11 +767,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
-   "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
    "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
    "quelle": "tagesschau"
@@ -790,14 +785,19 @@
    "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
    "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42818,
+   "wert": 42705,
    "einheit": "€",
-   "pct": 4.88,
+   "pct": 3.63,
    "verlauf": [
     43580,
     43528,
@@ -806,20 +806,20 @@
     42549,
     41128,
     41229,
-    43018
+    42897
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1386.13,
+   "wert": 1387.14,
    "einheit": "€",
-   "pct": 9.91
+   "pct": 9.61
   },
   {
    "name": "Solana",
-   "wert": 53.8,
+   "wert": 53.83,
    "einheit": "€",
-   "pct": 7.02
+   "pct": 6.04
   },
   {
    "name": "EUR/CHF",
