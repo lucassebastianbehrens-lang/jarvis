@@ -1,15 +1,23 @@
 {
  "v2": 1,
- "updated": 1797492392,
- "fazit": "Die sechs ausgewählten Tools stärken Jarvis technisch, automatisieren Content‑Erstellung und ermöglichen kostengünstige, skalierbare Geschäftsprozesse für Lucas.",
- "web": "Als Trend-Scout liefere ich dir hier die 8 heißesten Funde der Woche zu viralen TikTok-KI-Trends und brandneuen, kostenlosen Developer-Tools/MCP-Servern.\n\n1. **Viggle AI** – Generiert extrem realistische 3D-Charakter-Animationen aus einfachen Fotos für virale TikTok-Tanz-Memes. [Viggle AI](https://www.viggle.ai)\n2. **Kling AI** – Ein virales Video-Tool für hyper-realistische Text-zu-Video-Clips, das TikTok derzeit mit filmreifen Fantasy-Szenen flutet. [Kling AI](https://klingai.com)\n3. **CapCut AI Script-to-Video** – Konvertiert virale Text-Ideen automatisch in komplett geschnittene TikToks mit Stock-Footage und KI-Stimme. [CapCut](https://www.capcut.com)\n4. **ElevenLabs Sound Effects** – Erzeugt kostenlos perfekt synchronisierte Soundeffekte und Geräusche für virale Kurzvideos per Prompt. [ElevenLabs](https://elevenlabs.io/sound-effects)\n5. **Claude Desktop MCP (Model Context Protocol)** – Ermöglicht Anthropic's KI den direkten, lokalen Zugriff auf Dateisysteme und Entwickler-Tools. [Model Context Protocol](https://modelcontextprotocol.io)\n6. **Supabase MCP Server** – Ein brandneuer Server, mit dem KI-Agenten direkt Datenbanken abfragen und verwalten können. [Supabase MCP](https://github.com/supabase/mcp-server-supabase)\n7. **Brave Search MCP Server** – Bietet KI-Modellen wie Claude kostenlosen, datenschutzfreundlichen Echtzeit-Webzugriff für aktuelle Recherchen. [Brave MCP](https://github.com/brave/mcp-server-brave-search)\n8. **LibreTranslate (Self-hosted MCP)** – Ein komplett kostenloses, lokal lauffähiges Übersetzungstool, das als Skill für lokale KI-Agenten dient. [LibreTranslate](https://libretranslate.com)",
+ "updated": 1797576635,
+ "fazit": "",
+ "web": "**Kurzüberblick – aktuelle KI‑Tools & Agenten (Stand Dez 2026)**  \n\n| # | Tool / Agent | Was es kann (1 Satz) | Link |\n|---|--------------|----------------------|------|\n| 1 | **Seedance 2.6 (CapCut)** | 4K‑KI‑Videogeneration mit verbesserter Charakter‑Konsistenz, Motion‑Control und Kamera‑Steuerung, gerade stark in TikTok‑Videos zu sehen. | https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/【3†L16-L22】 |\n| 2 | **PixVerse V7** | OmniCore‑Modell, das Text‑/Bild‑/Video‑to‑Video in bis zu 60 s und 2 K‑Auflösung ermöglicht – neue GA‑Version seit 15. Dez 2026. | https://pixverse.blog/en/blog/pixverse-v7-release-status-features-preview/【15†L18-L23】 |\n| 3 | **Viggle AI** | KI‑Rotoscoping‑Tool, mit dem TikTok‑Creator*innen Figuren in Tanz‑Templates einbinden (z. B. „Dance If You’re Peak“). | https://knowyourmeme.com/memes/dance-if-youre-peak-can-i-join【19†L42-L49】 |\n| 4 | **Elyx** | Kostenlose, plattformübergreifende Design‑App, die AI‑Agenten (ChatGPT/Claude) direkt im Editor nutzt – seit 17. Dez 2026 out‑of‑beta. | https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/【7†L8-L11】【7†L34-L38】 |\n| 5 | **DeepSeek Harness v0.1** | Open‑Source‑Framework, das das schnelle Erstellen von eigenen KI‑Agenten ohne Code‑Kosten ermöglicht. | https://the-neuralfeed.com/article/deepseek-ships-its-first-public-first-party-agent-harness/【9†L13-L24】 |\n| 6 | **Google Pillowfort** | Kostenloser KI‑Spiel‑Builder, der Skizzen in sofort spielbare 2D‑/3D‑Games verwandelt (Gemini 4‑Basis). | https://ai.formortals.com/google-labs-pillowfort【10†L33-L38】 |\n| 7 | **Weaver AI** | Kostenloser E‑Mail‑Assistant (Beta) sortiert Gmail/Outlook in To‑Dos, generiert Antwort‑Entwürfe und schlägt Aktionen vor. | https://useandlike.com/news/weaver-ai-email-assistant-beta/【11†L6-L9】 |\n| 8 | **OrcaRouter Lite** | Freier, open‑source Desktop‑AI‑Gateway, das über 160 LLMs verbindet, Kosten‑ und Schlüssel‑Management visualisiert (seit 9. Dez 2026). | https://yoshi0731.com/site2/2026/12/09/news-ai-gateway-orcarouter-lite-released-for-free/【16†L12-L18】【16†L34-L40】 |\n\n*Die aufgeführten Tools sind alle innerhalb der letzten 7 Tage (bzw. seit kurzem) veröffentlicht bzw. viral geworden und stehen kostenfrei (oder mit freier Testphase) zur Verfügung.*",
  "neu": [
-  "db2d25fcda",
-  "d7473cab20",
-  "1b80b7c37b",
-  "e8b176c220"
+  "a5a7347897"
  ],
  "items": [
+  {
+   "titel": "opentv",
+   "url": "https://github.com/nexu-io/opentv",
+   "quelle": "GitHub",
+   "was": "Open‑source Plattform mit 200+ viralen Video‑Templates und 1‑Click‑Remix‑Workflows",
+   "nutzen": "Lieferung sofort einsetzbarer TikTok‑Video‑Vorlagen, die Lucas schnell remixen kann",
+   "vorschlag": "Integriere opentv‑API in Jarvis, sodass der Benutzer einen Template‑Remix auslöst und das Ergebnis direkt per API zu TikTok hochgeladen wird",
+   "punkte": 90,
+   "id": "a5a7347897",
+   "t": 1797576635
+  },
   {
    "titel": "DeskDive",
    "url": "https://github.com/lymvista/DeskDive",
@@ -658,17 +666,6 @@
    "punkte": 87,
    "id": "8b105190f9",
    "t": 1796146494
-  },
-  {
-   "titel": "Captae – Local Media Downloader",
-   "url": "https://github.com/sol1560/Captae",
-   "quelle": "GitHub",
-   "was": "Download‑Tool für Medien mit Browser‑Extension und MCP‑Server‑Unterstützung für KI‑Assistenten",
-   "nutzen": "Lucas kann Inhalte schnell von Plattformen herunterladen und in Jarvis zur Verarbeitung oder als Inspiration für neue TikTok‑Videos nutzen",
-   "vorschlag": "Implementiere einen Captae‑Befehl in Jarvis, der automatisch heruntergeladene Medien in einen gemeinsamen Ordner verschiebt, aus dem die Video‑Generatoren ziehen",
-   "punkte": 80,
-   "id": "132f01e794",
-   "t": 1796032837
   }
  ]
 }
