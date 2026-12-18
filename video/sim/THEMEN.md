@@ -51,7 +51,7 @@
 - [x] Brot toasten vs Pfanne – 2 Scheiben, Energie & Zeit? (sim-30-brot-toasten-vs-pfanne)
 - [x] Kartonverpackung vs Plastikverpackung – 1 kg Produkt, CO₂ & Kosten? (sim-31-kartonverpackung-vs-plastikver)
 - [x] Handy‑Streaming vs Radio – 1 Stunde, Datenverbrauch & Strom? (sim-32-handy-streaming-vs-radio)
-- [ ] Klimaanlage vs Ventilator – 4 Stunden Nutzung, Strom & Kühlleistung?
+- [x] Klimaanlage vs Ventilator – 4 Stunden Nutzung, Strom & Kühlleistung? (sim-33-klimaanlage-vs-ventilator)
 - [ ] Batterie‑Handy vs Solarladegerät – 1 Tag Nutzung, Strombedarf?
 - [ ] Glas‑Wasserflasche vs Plastikflasche – 1 Liter, Gewicht & Umweltimpact?
 - [ ] Bettwäsche aus Baumwolle vs Mikrofaser – 1 Woche Waschen, Wasser & Energie?

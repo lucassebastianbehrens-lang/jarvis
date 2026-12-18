@@ -1,0 +1,109 @@
+{
+  "id": "sim-33-klimaanlage-vs-ventilator",
+  "titel": [
+    "KLIMAANLAGE",
+    "VENTILATOR"
+  ],
+  "frage": [
+    "4 Stunden Nutzung –",
+    "WER VERBRAUCHT WENIGER?"
+  ],
+  "a": {
+    "name": "KLIMAANLAGE",
+    "figur": "auto",
+    "dauer_s": 10.0,
+    "menge": 1.8,
+    "info": "1,8 kWh in 4 h"
+  },
+  "b": {
+    "name": "VENTILATOR",
+    "figur": "rad",
+    "dauer_s": 10.0,
+    "menge": 0.18,
+    "info": "0,18 kWh in 4 h"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energie",
+    "besser": "weniger"
+  },
+  "skala": [
+    "1,8 kWh",
+    "0,9 kWh",
+    "0,18 kWh"
+  ],
+  "ergebnis": "etwa {p} % weniger",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Ventilator spart 90 Prozent Energie gegenüber Klimaanlage."
+    },
+    {
+      "phase": "intro",
+      "t": "Die Klimaanlage liefert 1,5 kW Kühlleistung und verbraucht 0,45 kW."
+    },
+    {
+      "phase": "race",
+      "t": "Bei 0,45 kW Leistung nutzt sie rund 1,8 kWh in vier Stunden."
+    },
+    {
+      "phase": "race",
+      "t": "Der Ventilator zieht nur 45 W und verbraucht etwa 0,18 kWh."
+    },
+    {
+      "phase": "race",
+      "t": "Damit spart er fast ein Zehntel des Stroms der Klimaanlage."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Ventilator verbraucht etwa 90 Prozent weniger Energie."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Wie viel Strom kostet ein kühler Raum?",
+    "Nur 0,18 kWh für frische Luft!",
+    "Ventilator spart 90 % Energie gegenüber Klimaanlage."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Klimaanlage vs Ventilator – wer spart nach 4 h mehr Strom? ⚡️ Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#klima",
+    "#ventilator",
+    "#energie",
+    "#nachhaltig"
+  ],
+  "quelle": "Hersteller‑Datenblatt Daikin, 2023; Berechnung aus Hersteller‑Datenblatt; Verbraucherzentrale, 2022; Berechnung aus Verbraucherzentrale‑Angaben; Physik‑Lehrbuch, Wärmeübertragung, 2021",
+  "fakten": [
+    {
+      "satz": "Eine typische Split‑Klimaanlage (1,5 kW Kühlleistung) hat einen elektrischen Verbrauch von ca. 0,45 kW bei einem COP von 3,3",
+      "wert": "0,45 kW",
+      "quelle": "Hersteller‑Datenblatt Daikin, 2023"
+    },
+    {
+      "satz": "Der Stromverbrauch einer solchen Klimaanlage über 4 Stunden beträgt rund 1,8 kWh",
+      "wert": "1,8 kWh",
+      "quelle": "Berechnung aus Hersteller‑Datenblatt"
+    },
+    {
+      "satz": "Ein handelsüblicher Decken‑ oder Stand‑Ventilator verbraucht etwa 45 W",
+      "wert": "45 W",
+      "quelle": "Verbraucherzentrale, 2022"
+    },
+    {
+      "satz": "Der Stromverbrauch eines Ventilators über 4 Stunden liegt bei ca. 0,18 kWh",
+      "wert": "0,18 kWh",
+      "quelle": "Berechnung aus Verbraucherzentrale‑Angaben"
+    },
+    {
+      "satz": "Der effektive Kühl‑ bzw. Komfort‑Gewinn eines Ventilators entspricht etwa 0,1 kW Kühlleistung (≈ 100 W Wärmetransport durch erhöhte Konvektion)",
+      "wert": "0,1 kW",
+      "quelle": "Physik‑Lehrbuch, Wärmeübertragung, 2021"
+    }
+  ]
+}
