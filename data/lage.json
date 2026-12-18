@@ -1,6 +1,6 @@
 {
- "updated": 1797630771,
- "lagebild": "Weltweit bestimmen nach wie vor die Kämpfe zwischen Ukraine und Russland das Geschehen, etwa erneute Angriffe auf die Krim‑Brücke und der fortgesetzte Gefangenenaustausch. Gleichzeitig berät das EU‑Parlament die Lockerung des geplanten „Verbrenner‑Aus“, wie die Abstimmungen zu mehr Zeit für den Abschied vom Verbrenner zeigen. Für Lucas in Deutschland bedeutet das mögliche Aufschieben des Verbrenner‑Verbots steigende Spritpreise und Börsenunsicherheit, da Energie‑ und Automobilmärkte stark von dieser Entscheidung abhängen.",
+ "updated": 1797631513,
+ "lagebild": "Das jüngste Angriff auf die Krim‑Brücke zeigt, dass der Ukraine‑Russland‑Konflikt weiterhin die wichtigste weltpolitische Entwicklung ist. Gleichzeitig will das EU‑Parlament den geplanten Ausstieg aus Verbrennungsmotoren aufweichen und mehr Zeit für den Abschied vom Verbrenner gewähren. Für Lucas in Deutschland bedeutet das, dass die aktuelle Situation bei Kraftstoffpreisen und den Börsenkursen der Automobil‑ und Energiebranche vorerst unverändert bleibt.",
  "orte": [
   {
    "land": "Deutschland",
@@ -801,9 +801,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42790,
+   "wert": 43118,
    "einheit": "€",
-   "pct": -0.07,
+   "pct": 0.78,
    "verlauf": [
     43528,
     44161,
@@ -812,38 +812,38 @@
     41128,
     41229,
     41727,
-    42541
+    42894
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1407.29,
+   "wert": 1434.46,
    "einheit": "€",
-   "pct": 1.25
+   "pct": 3.34
   },
   {
    "name": "Solana",
-   "wert": 53.85,
+   "wert": 54.55,
    "einheit": "€",
-   "pct": -0.13
+   "pct": 1.18
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9293,
    "einheit": "",
-   "pct": -0.1
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83648,
    "einheit": "",
-   "pct": -0.24
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0704,
    "einheit": "",
-   "pct": -0.07
+   "pct": 0.0
   }
  ],
  "fx": {
