@@ -1,14 +1,65 @@
 {
- "updated": 1797610711,
- "lagebild": "Weltweit dominiert nach wie vor der Krieg in der Ukraine, wobei Russland erneut die Krim‑Brücke angriff und beide Seiten den Gefangenenaustausch fortsetzen. Gleichzeitig diskutiert das EU‑Parlament die Aufweichung des Verbrenner‑Ausstiegs, was die Spritpreise in Deutschland unmittelbar beeinflusst. Diese geopolitischen Spannungen belasten zudem die deutschen Börsen, da Investoren auf die Entwicklungen reagieren.",
+ "updated": 1797630771,
+ "lagebild": "Weltweit bestimmen nach wie vor die Kämpfe zwischen Ukraine und Russland das Geschehen, etwa erneute Angriffe auf die Krim‑Brücke und der fortgesetzte Gefangenenaustausch. Gleichzeitig berät das EU‑Parlament die Lockerung des geplanten „Verbrenner‑Aus“, wie die Abstimmungen zu mehr Zeit für den Abschied vom Verbrenner zeigen. Für Lucas in Deutschland bedeutet das mögliche Aufschieben des Verbrenner‑Verbots steigende Spritpreise und Börsenunsicherheit, da Energie‑ und Automobilmärkte stark von dieser Entscheidung abhängen.",
  "orte": [
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 33,
+   "heiss": 12,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+     "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bun",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703874.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
+     "text": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 20,
+   "anzahl": 21,
    "heiss": 17,
    "meldungen": [
+    {
+     "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
+     "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Krim-Brücke: Ukraine greift offenbar erneut an",
      "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
@@ -38,57 +89,6 @@
      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 32,
-   "heiss": 11,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"Betrübte Stimmung\", Dominic Hebestreit, ARD Berlin, zum Bundesratsvotum über Arbeitsgruppe zu AfD-Prüfverfahren",
-     "text": "\"Betrübte Stimmung\", Dominic Hebestreit, ARD Berlin, zum Bundesratsvotum über Arbeitsgruppe zu AfD-Prüfverfahren",
-     "url": "https://www.tagesschau.de/video/video-1703526.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
-     "text": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
-     "url": "https://www.tagesschau.de/video/video-1703360.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
-     "text": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -97,7 +97,7 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 33,
-   "heiss": 8,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
@@ -186,9 +186,15 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 14,
+   "anzahl": 15,
    "heiss": 6,
    "meldungen": [
+    {
+     "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
+     "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
      "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
@@ -218,12 +224,6 @@
      "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -231,8 +231,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 14,
-   "heiss": 5,
+   "anzahl": 13,
+   "heiss": 4,
    "meldungen": [
     {
      "titel": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
@@ -344,7 +344,7 @@
     },
     {
      "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-     "text": "Der Handelskonflikt zwischen den USA und China hat Südostasien und Indien neue Chancen eröffnet. Die wirtschaftliche Globalisierung gestaltet sich neu im Schatten rivalisierender Mächte.",
+     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
      "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 9,
+   "anzahl": 10,
    "heiss": 1,
    "meldungen": [
     {
@@ -400,10 +400,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-     "text": "Der Handelskonflikt zwischen den USA und China hat Südostasien und Indien neue Chancen eröffnet. Die wirtschaftliche Globalisierung gestaltet sich neu im Schatten rivalisierender Mächte.",
-     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Markus Gürne, HR, über das Freihandelsabkommen zwischen EU und Indien",
+     "text": "Markus Gürne, HR, über das Freihandelsabkommen zwischen EU und Indien",
+     "url": "https://www.tagesschau.de/video/video-1703692.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -696,6 +696,21 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+     "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
+     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Ungarn",
    "lat": 47.2,
    "lon": 19.5,
@@ -703,9 +718,9 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Handballerin Emily Vogel: Duell mit der zweiten Heimat Ungarn",
-     "text": "Seit sechs Jahren lebt und spielt Emily Vogel in Budapest. Heute Abend treffen die deutschen Handballerinnen im EM-Halbfinale auf Ungarn. Dann bekommt Vogel es nun mit \"ihren Mädels\" zu tun.",
-     "url": "https://www.sportschau.de/handball/nationalmannschaft/meine-maedels-emily-vogels-duell-mit-der-zweiten-heimat,halbfinale-em-ungarn-vogel-100.html",
+     "titel": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
+     "text": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn keine Chance.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -739,32 +754,12 @@
      "quelle": "DW"
     }
    ]
-  },
-  {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
-     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Mindestens 15 Tote bei Bootsunglück vor Lampedusa",
+   "titel": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
    "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Peru: Tote und Verletzte durch Erdrutsch",
-   "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -783,8 +778,8 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-   "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+   "titel": "Peru: Tote und Verletzte durch Erdrutsch",
+   "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -796,14 +791,19 @@
    "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
    "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42356,
+   "wert": 42790,
    "einheit": "€",
-   "pct": -0.31,
+   "pct": -0.07,
    "verlauf": [
     43528,
     44161,
@@ -812,44 +812,44 @@
     41128,
     41229,
     41727,
-    42137
+    42541
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1394.86,
+   "wert": 1407.29,
    "einheit": "€",
-   "pct": 1.8
+   "pct": 1.25
   },
   {
    "name": "Solana",
-   "wert": 52.62,
+   "wert": 53.85,
    "einheit": "€",
-   "pct": -1.56
+   "pct": -0.13
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9302,
+   "wert": 0.9293,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.1
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83848,
+   "wert": 0.83648,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.24
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0711,
+   "wert": 1.0704,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.07
   }
  ],
  "fx": {
-  "CHF": 0.9302,
-  "GBP": 0.83848,
-  "USD": 1.0711
+  "CHF": 0.9293,
+  "GBP": 0.83648,
+  "USD": 1.0704
  },
  "fehler": []
 }
