@@ -1,73 +1,74 @@
 {
- "t": 1797507374,
- "datum": "Donnerstag, 17.12.2026",
- "fazit": "Letzte Nacht haben 12 Bots 46 Aufträge erledigt (3 mit Fehlern), 9 neue Tools entdeckt – DeskDive ist top – und die Krypto‑/Memecoin‑Bots laufen noch im Spielgeld‑Modus. Heute solltest du den automatischen Schwarm‑Fehler im Blick behalten und rechtzeitig eingreifen.",
+ "t": 1797592253,
+ "datum": "Freitag, 18.12.2026",
+ "fazit": "Deine 12 Bots haben heute 56 Aufträge erledigt (4 mit Fehlern), ein neuer Social‑Media‑Post‑Auftrag kam rein und das Trend‑Tool opentv wurde entdeckt. Wichtig: Achte darauf, dass Wächter‑Bot Ava rechtzeitig neu startet.",
  "zeilen": [
-  "🤖 12 Bots haben 46 Aufträge erledigt, 3 mit Fehler.",
+  "🤖 12 Bots haben 56 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 749,18 € (-3,30 € in 24 h), 1 Trades – Spielgeld",
-  "📚 9 neue Tools/Trends entdeckt – Top: DeskDive.",
-  "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 755,42 € (+6,24 € in 24 h), 0 Trades – Spielgeld",
+  "🔭 1 neue Aufträge gefunden, z. B. „10 Social-Media-Posts für Ihr lokales Unternehmen“.",
+  "📚 1 neue Tools/Trends entdeckt – Top: opentv.",
+  "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
    "ok": 4,
-   "fehler": 3
+   "fehler": 4
+  },
+  {
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 8,
+   "fehler": 0
+  },
+  {
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 7,
+   "fehler": 0
   },
   {
    "name": "Agentin Ada",
    "icon": "🛰️",
+   "ok": 7,
+   "fehler": 0
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
    "ok": 6,
    "fehler": 0
   },
   {
    "name": "Automaton-Schwarm",
    "icon": "🧬",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
-   "ok": 3,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 3,
+   "ok": 5,
    "fehler": 0
   },
   {
    "name": "Automaton Ava",
    "icon": "🧬",
-   "ok": 3,
+   "ok": 5,
    "fehler": 0
   },
   {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
-   "ok": 2,
+   "name": "Wächter Willi",
+   "icon": "🛡️",
+   "ok": 4,
    "fehler": 0
   },
   {
    "name": "Scout Sam",
    "icon": "🔭",
+   "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Royale",
+   "icon": "🎰",
    "ok": 2,
    "fehler": 0
   },
@@ -78,8 +79,8 @@
    "fehler": 0
   },
   {
-   "name": "Royale",
-   "icon": "🎰",
+   "name": "Forscherin Frieda",
+   "icon": "📚",
    "ok": 1,
    "fehler": 0
   }
@@ -93,41 +94,34 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 749.18,
-   "diff": -3.3,
-   "trades": 1,
-   "gewinner": 1,
-   "pnl": 2.95
+   "wert": 755.42,
+   "diff": 6.24,
+   "trades": 0,
+   "gewinner": 0,
+   "pnl": 0
   }
  },
  "neu": [
   {
-   "titel": "DeskDive",
-   "nutzen": "Bietet eine extrem leichte, plattformübergreifende Möglichkeit, lokale LLM‑Inference für Jarvis‑Aufgaben ohne Cloud‑Kosten zu betreiben.",
-   "url": "https://github.com/lymvista/DeskDive"
-  },
-  {
-   "titel": "Supabase MCP Server",
-   "nutzen": "Vereinfacht das Speichern und Abrufen von Nutzer‑Daten, Produkt‑Listings und Krypto‑Spielgeld‑Statistiken aus Lucas’ Web‑App.",
-   "url": "https://github.com/supabase/mcp-server-supabase"
-  },
-  {
-   "titel": "Brave Search MCP Server",
-   "nutzen": "Versorgt Jarvis mit aktuellen Trends und Fakten für TikTok‑Skripte und Social‑Media‑Posts, ohne teure API‑Kosten.",
-   "url": "https://github.com/brave/mcp-server-brave-search"
-  },
-  {
-   "titel": "CapCut AI Script-to-Video",
-   "nutzen": "Reduziert Lucas’ Produktionszeit für virale TikTok‑Videos drastisch und ermöglicht skalierbare Content‑Erstellung.",
-   "url": "https://www.capcut.com"
-  },
-  {
-   "titel": "springwall/mini-game-video-skill",
-   "nutzen": "Perfekt, um für Lucas' TikTok-KI-Videos und den Krypto-Spielgeld-Bot vollautomatisch virales Videomaterial zu generieren.",
-   "url": "https://github.com/springwall/mini-game-video-skill"
+   "titel": "opentv",
+   "nutzen": "Lieferung sofort einsetzbarer TikTok‑Video‑Vorlagen, die Lucas schnell remixen kann",
+   "url": "https://github.com/nexu-io/opentv"
   }
  ],
  "verlauf": [
+  {
+   "t": 1797507374,
+   "datum": "Donnerstag, 17.12.2026",
+   "fazit": "Letzte Nacht haben 12 Bots 46 Aufträge erledigt (3 mit Fehlern), 9 neue Tools entdeckt – DeskDive ist top – und die Krypto‑/Memecoin‑Bots laufen noch im Spielgeld‑Modus. Heute solltest du den automatischen Schwarm‑Fehler im Blick behalten und rechtzeitig eingreifen.",
+   "zeilen": [
+    "🤖 12 Bots haben 46 Aufträge erledigt, 3 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 749,18 € (-3,30 € in 24 h), 1 Trades – Spielgeld",
+    "📚 9 neue Tools/Trends entdeckt – Top: DeskDive.",
+    "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1797436501,
    "datum": "Mittwoch, 16.12.2026",
@@ -303,19 +297,6 @@
     "📈 Memecoin-Bot: 821,99 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
     "📚 3 neue Tools/Trends entdeckt – Top: freellmapi-hub.",
     "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1796273470,
-   "datum": "Donnerstag, 03.12.2026",
-   "fazit": "Alle 11 Bots haben 14 Aufträge fehlerfrei erledigt, die Krypto‑Bots laufen weiter mit Spielgeld und das neue SEO‑Tool Caldrin‑Search wurde entdeckt. Heute ist es am wichtigsten, den selbst gestarteten Automaton‑Schwarm im Blick zu behalten.",
-   "zeilen": [
-    "🤖 11 Bots haben 14 Aufträge erledigt, alle fehlerfrei.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 821,99 € (-14,57 € in 24 h), 2 Trades – Spielgeld",
-    "📚 2 neue Tools/Trends entdeckt – Top: Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform.",
-    "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
