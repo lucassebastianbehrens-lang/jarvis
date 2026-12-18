@@ -1,0 +1,50 @@
+{
+ "id": "zt-31-du-gehst-ins-buero-und-d",
+ "series": "Stell dir vor",
+ "episode": 31,
+ "title": "Das Lob",
+ "caption": "Stell dir vor, dein Telefon klingelt im Büro. 📞 Was wäre dein erstes Lob, das du nie vergessen würdest? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#buro",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du gehst ins Büro und das erste Klingeln deiner Telefonleitung meldet, dass du gleich ein unerwartetes Lob von deinem Chef erhalten wirst",
+ "scenes": [
+  {
+   "bg": "schreibtisch",
+   "pose": "schock",
+   "prop": "handy",
+   "zahl": 120,
+   "zahl_label": "Mal",
+   "text": "Stell dir vor: Dein Handy vibriert. Fünfmal in einer Sekunde. Das passiert nie.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "denken",
+   "prop": "handy",
+   "zahl": 45,
+   "zahl_label": "Sekunden",
+   "pause": 0.8,
+   "text": "Du starrst auf das Display. Die Nachricht von deinem Chef: 'Komm kurz rein.'"
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Du sitzt in seinem Büro. Er lächelt. Er sagt, dein letztes Projekt war das Beste seit Jahren.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt ehrlich: Was ist das größte Lob, das du je bekommen hast? Und würdest du es nochmal hören?",
+   "pause": 0.0
+  }
+ ]
+}
