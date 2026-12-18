@@ -1,6 +1,6 @@
 {
- "updated": 1797570444,
- "lagebild": "Das weltweite Hauptthema ist der Nvidia‑Skandal, um den US‑Handelsminister Lutnick vor dem Kongress aussagt und die internationalen Aktienmärkte verunsichert. Gleichzeitig berät das EU‑Parlament die Aufweichung des geplanten Verbrenner‑Ausstiegs, was direkte Auswirkungen auf die Spritpreise in Deutschland hat. Beide Entwicklungen beeinflussen Lucas sowohl bei den Kraftstoffkosten als auch bei seinen Börsenanlagen im Inland.",
+ "updated": 1797582186,
+ "lagebild": "Der anhaltende Krieg in der Ukraine, mit erneuten russischen Raketenangriffen auf Kiew und fortgesetztem Gefangenenaustausch, bleibt das drängendste Weltereignis. Gleichzeitig diskutiert das EU‑Parlament die Ausweitung des Zeitrahmens für das Verbot von Verbrennern, was die Kraftstoffpreise in Deutschland unmittelbar nach oben treibt und Lucas direkt belastet. Die US‑Nvidia‑Affäre, die in Anhörungen und Handelsminister‑Aussagen thematisiert wird, erschüttert die internationalen Technologiebörsen und beeinflusst damit auch den deutschen Aktienmarkt, an dem Lucas beteiligt ist.",
  "orte": [
   {
    "land": "Russland",
@@ -48,56 +48,11 @@
    ]
   },
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 17,
-   "heiss": 16,
-   "meldungen": [
-    {
-     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Lehren aus dem G20-Gipfel",
-     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 32,
-   "heiss": 7,
+   "anzahl": 31,
+   "heiss": 8,
    "meldungen": [
     {
      "titel": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
@@ -142,7 +97,7 @@
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 27,
-   "heiss": 8,
+   "heiss": 10,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
@@ -163,66 +118,66 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "tagesschau 20:00 Uhr",
-     "text": "Bundestag stimmt für mehr Mieterschutz, Ex-Minister Scheuer wegen Falschaussage zur gescheiterten Pkw-Maut verurteilt, Schwesig will mit Heil an SPD-Spitze, EZB erhöht Leitzins und erwartet mehr Inflation, US-Repräsentantenhaus und US-Senat",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703286.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
      "text": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
      "url": "https://www.tagesschau.de/video/video-1703360.html",
      "quelle": "tagesschau"
     },
     {
+     "titel": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
+     "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-     "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
+     "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
      "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 12,
-   "heiss": 4,
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 16,
+   "heiss": 15,
    "meldungen": [
     {
-     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
-     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "titel": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+     "titel": "Die Lehren aus dem G20-Gipfel",
+     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
-     "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
-     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
+     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
+     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
     }
    ]
@@ -231,8 +186,8 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 11,
-   "heiss": 4,
+   "anzahl": 13,
+   "heiss": 5,
    "meldungen": [
     {
      "titel": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
@@ -268,6 +223,51 @@
      "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
      "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 13,
+   "heiss": 5,
+   "meldungen": [
+    {
+     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
+     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+     "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 7,
+   "anzahl": 8,
    "heiss": 1,
    "meldungen": [
     {
@@ -400,9 +400,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Indien und USA streben Handelsgleichgewicht an",
-     "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
-     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
+     "titel": "Indien: Hoher Preis in der Außenpolitik für Energiesicherheit",
+     "text": "Indiens Abhängigkeit von Energieimporten stellt inzwischen eine bedeutende außenpolitische Herausforderung dar. Neu-Delhi plant, weiterhin Öl und Gas sowohl aus Russland als auch aus den Vereinigten Staaten zu beziehen",
+     "url": "https://www.dw.com/de/indien-hoher-preis-in-der-außenpolitik-für-energiesicherheit/a-80260351?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -561,33 +561,6 @@
    ]
   },
   {
-   "land": "Südafrika",
-   "lat": -30.6,
-   "lon": 22.9,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
-     "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
-     "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
-     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
-     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
-     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
-     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
@@ -614,6 +587,33 @@
      "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Südafrika",
+   "lat": -30.6,
+   "lon": 22.9,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
+     "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
+     "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
+     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
+     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
+     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
+     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -752,6 +752,11 @@
  ],
  "ohne_land": [
   {
+   "titel": "Peru: Tote und Verletzte durch Erdrutsch",
+   "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
    "quelle": "tagesschau"
@@ -785,19 +790,14 @@
    "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
    "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
-   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 41536,
+   "wert": 41731,
    "einheit": "€",
-   "pct": -1.44,
+   "pct": -1.17,
    "verlauf": [
     43528,
     44161,
@@ -806,20 +806,20 @@
     41128,
     41229,
     41727,
-    41525
+    41687
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1328.74,
+   "wert": 1333.67,
    "einheit": "€",
-   "pct": 1.73
+   "pct": 1.39
   },
   {
    "name": "Solana",
-   "wert": 51.64,
+   "wert": 51.72,
    "einheit": "€",
-   "pct": -0.52
+   "pct": -1.8
   },
   {
    "name": "EUR/CHF",
