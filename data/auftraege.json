@@ -1,6 +1,31 @@
 {
  "auftraege": [
   {
+   "id": "eigen-20261218",
+   "t": 1797593179,
+   "datum": "18.12.2026",
+   "quelle": "Eigenes Tagesangebot",
+   "plattform": false,
+   "url": "",
+   "titel": "Etsy-Listing optimieren lassen",
+   "original": "Etsy-Listing-Optimierung (Titel, 13 Tags, Beschreibung)",
+   "auftrag": "Kein passender fremder Auftrag gefunden – eigenes Angebot zum Posten (Kleinanzeigen, Facebook-Gruppen, Instagram, WhatsApp-Status).",
+   "punkte": 0,
+   "warum": "",
+   "preis_eur": 19,
+   "lieferzeit": "Innerhalb von 2 Werktagen nach Erhalt der Produktinfos",
+   "angebot": "Mehr Klarheit und passende Suchbegriffe für dein Etsy-Produkt: Wir optimieren Titel, alle 13 Tags und die Beschreibung – verständlich und auf dein Produkt abgestimmt. Du erhältst den Entwurf digital innerhalb von 2 Werktagen. Preis: 19 € pro Listing. Keine Garantie für Verkäufe oder bessere Platzierungen; du prüfst und veröffentlichst die Änderungen selbst.\n\nBezahlen per PayPal: https://paypal.me/LucasBehrenski/19EUR",
+   "ergebnis": "Muster: Handgemachte Keramiktasse – personalisierte Tasse, Geschenk für Kaffeeliebhaber, Keramikbecher mit Namen",
+   "schritte": [
+    "Produktlink und wichtige Details senden",
+    "Titel, 13 Tags und Beschreibung erhalten",
+    "Entwurf prüfen und bei Gefallen selbst in Etsy einpflegen"
+   ],
+   "paypal": "https://paypal.me/LucasBehrenski/19EUR",
+   "zahlung": "Direkt per PayPal-Link.",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261217",
    "t": 1797507942,
    "datum": "17.12.2026",
@@ -1088,11 +1113,11 @@
    "status": "neu"
   }
  ],
- "stand": "17.12.2026 21:00",
+ "stand": "18.12.2026 12:26",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 222,
+  "gefunden": 228,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
