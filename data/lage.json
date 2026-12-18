@@ -1,24 +1,18 @@
 {
- "updated": 1797557411,
- "lagebild": "Weltweit dominiert der Ukraine‑Krieg, mit fortlaufenden russischen Raketenbeschüssen auf Kiew und anhaltenden Friedensbemühungen. Die EU‑Entscheidungen zum Verbrenner‑Ausstieg, die das „Verbrenner‑Aus“ aufweichen bzw. mehr Zeit gewähren, wirken sich direkt auf die Benzin‑ und Energiepreise in Deutschland aus. Gleichzeitig sorgt die Debatte um den Nvidia‑Skandal in den USA für Schwankungen an den Börsen, was Lucas‘ Geldanlage betrifft.",
+ "updated": 1797570444,
+ "lagebild": "Das weltweite Hauptthema ist der Nvidia‑Skandal, um den US‑Handelsminister Lutnick vor dem Kongress aussagt und die internationalen Aktienmärkte verunsichert. Gleichzeitig berät das EU‑Parlament die Aufweichung des geplanten Verbrenner‑Ausstiegs, was direkte Auswirkungen auf die Spritpreise in Deutschland hat. Beide Entwicklungen beeinflussen Lucas sowohl bei den Kraftstoffkosten als auch bei seinen Börsenanlagen im Inland.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 20,
-   "heiss": 18,
+   "anzahl": 19,
+   "heiss": 17,
    "meldungen": [
     {
      "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
      "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
-     "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
-     "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -43,6 +37,12 @@
      "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
      "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
+     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,9 +96,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 31,
-   "heiss": 8,
+   "anzahl": 32,
+   "heiss": 7,
    "meldungen": [
+    {
+     "titel": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
+     "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
      "text": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
@@ -115,12 +121,6 @@
      "titel": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
      "text": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
      "url": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
-     "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
-     "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 26,
+   "anzahl": 27,
    "heiss": 8,
    "meldungen": [
     {
@@ -169,9 +169,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundestag stärkt Schutz von Mietern",
-     "text": "Bundestag stärkt Schutz von Mietern",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703264.html",
+     "titel": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
+     "text": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
+     "url": "https://www.tagesschau.de/video/video-1703360.html",
      "quelle": "tagesschau"
     },
     {
@@ -795,9 +795,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42174,
+   "wert": 41536,
    "einheit": "€",
-   "pct": 0.87,
+   "pct": -1.44,
    "verlauf": [
     43528,
     44161,
@@ -806,20 +806,20 @@
     41128,
     41229,
     41727,
-    42201
+    41525
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1350.58,
+   "wert": 1328.74,
    "einheit": "€",
-   "pct": 4.48
+   "pct": 1.73
   },
   {
    "name": "Solana",
-   "wert": 52.42,
+   "wert": 51.64,
    "einheit": "€",
-   "pct": 2.56
+   "pct": -0.52
   },
   {
    "name": "EUR/CHF",
