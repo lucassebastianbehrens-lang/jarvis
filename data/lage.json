@@ -1,14 +1,20 @@
 {
- "updated": 1797582186,
- "lagebild": "Der anhaltende Krieg in der Ukraine, mit erneuten russischen Raketenangriffen auf Kiew und fortgesetztem Gefangenenaustausch, bleibt das drängendste Weltereignis. Gleichzeitig diskutiert das EU‑Parlament die Ausweitung des Zeitrahmens für das Verbot von Verbrennern, was die Kraftstoffpreise in Deutschland unmittelbar nach oben treibt und Lucas direkt belastet. Die US‑Nvidia‑Affäre, die in Anhörungen und Handelsminister‑Aussagen thematisiert wird, erschüttert die internationalen Technologiebörsen und beeinflusst damit auch den deutschen Aktienmarkt, an dem Lucas beteiligt ist.",
+ "updated": 1797610711,
+ "lagebild": "Weltweit dominiert nach wie vor der Krieg in der Ukraine, wobei Russland erneut die Krim‑Brücke angriff und beide Seiten den Gefangenenaustausch fortsetzen. Gleichzeitig diskutiert das EU‑Parlament die Aufweichung des Verbrenner‑Ausstiegs, was die Spritpreise in Deutschland unmittelbar beeinflusst. Diese geopolitischen Spannungen belasten zudem die deutschen Börsen, da Investoren auf die Entwicklungen reagieren.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
+   "anzahl": 20,
    "heiss": 17,
    "meldungen": [
+    {
+     "titel": "Krim-Brücke: Ukraine greift offenbar erneut an",
+     "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
      "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
@@ -22,18 +28,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Lehren aus dem G20-Gipfel",
-     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
      "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
@@ -44,6 +38,57 @@
      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 32,
+   "heiss": 11,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "\"Betrübte Stimmung\", Dominic Hebestreit, ARD Berlin, zum Bundesratsvotum über Arbeitsgruppe zu AfD-Prüfverfahren",
+     "text": "\"Betrübte Stimmung\", Dominic Hebestreit, ARD Berlin, zum Bundesratsvotum über Arbeitsgruppe zu AfD-Prüfverfahren",
+     "url": "https://www.tagesschau.de/video/video-1703526.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
+     "text": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
+     "url": "https://www.tagesschau.de/video/video-1703360.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
+     "text": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,9 +96,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 31,
+   "anzahl": 33,
    "heiss": 8,
    "meldungen": [
+    {
+     "titel": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+     "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
      "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C",
@@ -83,57 +134,6 @@
      "text": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider.",
      "url": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-     "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 27,
-   "heiss": 10,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-     "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
-     "text": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
-     "url": "https://www.tagesschau.de/video/video-1703360.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
-     "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-     "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -142,24 +142,18 @@
    "lat": 49.0,
    "lon": 31.3,
    "anzahl": 16,
-   "heiss": 15,
+   "heiss": 14,
    "meldungen": [
+    {
+     "titel": "Krim-Brücke: Ukraine greift offenbar erneut an",
+     "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
      "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
      "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Lehren aus dem G20-Gipfel",
-     "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
      "quelle": "tagesschau"
     },
     {
@@ -179,6 +173,12 @@
      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,8 +186,8 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 13,
-   "heiss": 5,
+   "anzahl": 14,
+   "heiss": 6,
    "meldungen": [
     {
      "titel": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
@@ -231,9 +231,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 13,
+   "anzahl": 14,
    "heiss": 5,
    "meldungen": [
+    {
+     "titel": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
+     "text": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "UN-Soldaten bei israelischem Beschuss getötet",
      "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
@@ -262,12 +268,6 @@
      "titel": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
      "text": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
      "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
-     "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -321,7 +321,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 7,
+   "anzahl": 9,
    "heiss": 4,
    "meldungen": [
     {
@@ -337,6 +337,18 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
+     "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+     "text": "Der Handelskonflikt zwischen den USA und China hat Südostasien und Indien neue Chancen eröffnet. Die wirtschaftliche Globalisierung gestaltet sich neu im Schatten rivalisierender Mächte.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
      "titel": "US-Senat billigt Verbot chinesischer Autos bis 2042",
      "text": "Mit einem weitreichenden Verbot will der Kongress die Autobranche in den USA vor wachsender Konkurrenz aus China schützen. Eine Änderung am Gesetzentwurf ist auch für den deutschen Hersteller Mercedes-Benz von Bedeutung.",
      "url": "https://www.dw.com/de/us-senat-billigt-verbot-chinesischer-autos-bis-2042/a-80248006?maca=de-rss-de-all-1119-rdf",
@@ -347,18 +359,6 @@
      "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
      "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Satelliten-Krieg? Was Waffen im Weltraum können",
-     "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
-     "url": "https://www.dw.com/de/satelliten-krieg-was-waffen-im-weltraum-können/a-80142489?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Trump rückt in Spionage-Affäre von Nvidia-Chef Huang ab",
-     "text": "Nach einer turbulenten Anhörung im US-Senat gerät der Chef des Chipkonzerns Nvidia unter Druck. Republikaner und Demokraten zweifeln an seinen Aussagen zu einer mutmaßlichen Spionin und zu Chip-Lieferungen nach China.",
-     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 8,
+   "anzahl": 9,
    "heiss": 1,
    "meldungen": [
     {
@@ -400,9 +400,54 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Indien: Hoher Preis in der Außenpolitik für Energiesicherheit",
-     "text": "Indiens Abhängigkeit von Energieimporten stellt inzwischen eine bedeutende außenpolitische Herausforderung dar. Neu-Delhi plant, weiterhin Öl und Gas sowohl aus Russland als auch aus den Vereinigten Staaten zu beziehen",
-     "url": "https://www.dw.com/de/indien-hoher-preis-in-der-außenpolitik-für-energiesicherheit/a-80260351?maca=de-rss-de-all-1119-rdf",
+     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+     "text": "Der Handelskonflikt zwischen den USA und China hat Südostasien und Indien neue Chancen eröffnet. Die wirtschaftliche Globalisierung gestaltet sich neu im Schatten rivalisierender Mächte.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
+   "anzahl": 6,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
+     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
+     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
+     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Juden in Australien \"fortbestehend\" in Gefahr",
+     "text": "Aus Judenhass erschossen zwei Attentäter Ende vergangenen Jahres zahlreiche Menschen am Bondi Beach in Sydney. Eine Untersuchungskommission nahm daraufhin den Antisemitismus in Australien unter die Lupe.",
+     "url": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -443,45 +488,6 @@
      "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
      "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
-     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
-     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
-     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -690,6 +696,21 @@
    ]
   },
   {
+   "land": "Ungarn",
+   "lat": 47.2,
+   "lon": 19.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Handballerin Emily Vogel: Duell mit der zweiten Heimat Ungarn",
+     "text": "Seit sechs Jahren lebt und spielt Emily Vogel in Budapest. Heute Abend treffen die deutschen Handballerinnen im EM-Halbfinale auf Ungarn. Dann bekommt Vogel es nun mit \"ihren Mädels\" zu tun.",
+     "url": "https://www.sportschau.de/handball/nationalmannschaft/meine-maedels-emily-vogels-duell-mit-der-zweiten-heimat,halbfinale-em-ungarn-vogel-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Niederlande",
    "lat": 52.1,
    "lon": 5.3,
@@ -705,21 +726,6 @@
    ]
   },
   {
-   "land": "Schweiz",
-   "lat": 46.8,
-   "lon": 8.2,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Wann kommt das Böllerverbot zu Silvester in Deutschland?",
-     "text": "Nach der Volksabstimmung für ein Böllerverbot in der Schweiz wächst der Druck, Feuerwerk zum Jahresausklang zu verbieten. Der Pyrotechnik-Verband ist dagegen, für Verletzte, Ärzte und die Polizei ist es höchste Zeit.",
-     "url": "https://www.dw.com/de/wann-kommt-das-böllerverbot-zu-silvester-in-deutschland/a-80240942?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Venezuela",
    "lat": 6.4,
    "lon": -66.6,
@@ -727,9 +733,9 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Venezuela verkündet \"größte Amnestie-Aktion\" der Geschichte",
-     "text": "Kurz vor Weihnachten öffnen sich für zahlreiche politische Gefangene die Gefängnistore. Andere, die auf freiem Fuß sind, werden nicht weiter strafrechtlich verfolgt. Der US-Chefdiplomat applaudiert.",
-     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf",
+     "titel": "Venezuelas Ex-Präsident Maduro will Ende des US-Verfahrens",
+     "text": "Die Anwälte des von den USA entmachteten und inhaftierten Staatschefs erklärten, Nicolás Maduro genieße Immunität. Gleiches gelte für seine Ehefrau Cilia Flores, die ebenfalls außer Landes gebracht worden war.",
+     "url": "https://www.dw.com/de/venezuelas-ex-präsident-maduro-will-ende-des-us-verfahrens/a-80261214?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -751,6 +757,11 @@
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Mindestens 15 Tote bei Bootsunglück vor Lampedusa",
+   "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Peru: Tote und Verletzte durch Erdrutsch",
    "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
@@ -777,11 +788,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Kuba will mehr als 700 Gefangene begnadigen",
-   "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
    "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
    "quelle": "tagesschau"
@@ -795,9 +801,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 41731,
+   "wert": 42356,
    "einheit": "€",
-   "pct": -1.17,
+   "pct": -0.31,
    "verlauf": [
     43528,
     44161,
@@ -806,20 +812,20 @@
     41128,
     41229,
     41727,
-    41687
+    42137
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1333.67,
+   "wert": 1394.86,
    "einheit": "€",
-   "pct": 1.39
+   "pct": 1.8
   },
   {
    "name": "Solana",
-   "wert": 51.72,
+   "wert": 52.62,
    "einheit": "€",
-   "pct": -1.8
+   "pct": -1.56
   },
   {
    "name": "EUR/CHF",
