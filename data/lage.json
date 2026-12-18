@@ -1,6 +1,6 @@
 {
- "updated": 1797545409,
- "lagebild": "Der anhaltende Krieg in der Ukraine, zu dem ein möglicher Rücktritt Selenskyjs für ein Kriegsende diskutiert wird, bleibt das wichtigste weltpolitische Thema. In der EU debattiert das Parlament über ein Abmildern des Verbrenner‑Ausstiegs, was direkte Auswirkungen auf die Sprit‑ und Kraftstoffpreise in Deutschland hat. Der Nvidia‑Skandal in den USA, den Handelsminister Lutnick vor dem Kongress abwehrt, beeinflusst die internationalen Börsen und damit Lucas’ Aktienanlagen.",
+ "updated": 1797557411,
+ "lagebild": "Weltweit dominiert der Ukraine‑Krieg, mit fortlaufenden russischen Raketenbeschüssen auf Kiew und anhaltenden Friedensbemühungen. Die EU‑Entscheidungen zum Verbrenner‑Ausstieg, die das „Verbrenner‑Aus“ aufweichen bzw. mehr Zeit gewähren, wirken sich direkt auf die Benzin‑ und Energiepreise in Deutschland aus. Gleichzeitig sorgt die Debatte um den Nvidia‑Skandal in den USA für Schwankungen an den Börsen, was Lucas‘ Geldanlage betrifft.",
  "orte": [
   {
    "land": "Russland",
@@ -96,7 +96,7 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 32,
+   "anzahl": 31,
    "heiss": 8,
    "meldungen": [
     {
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
+   "anzahl": 26,
    "heiss": 8,
    "meldungen": [
     {
@@ -175,9 +175,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-     "text": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
+     "titel": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+     "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 8,
+   "anzahl": 7,
    "heiss": 1,
    "meldungen": [
     {
@@ -400,10 +400,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
-     "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-     "quelle": "tagesschau"
+     "titel": "Indien und USA streben Handelsgleichgewicht an",
+     "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
+     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -795,31 +795,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42705,
+   "wert": 42174,
    "einheit": "€",
-   "pct": 3.63,
+   "pct": 0.87,
    "verlauf": [
-    43580,
     43528,
     44161,
     44115,
     42549,
     41128,
     41229,
-    42897
+    41727,
+    42201
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1387.14,
+   "wert": 1350.58,
    "einheit": "€",
-   "pct": 9.61
+   "pct": 4.48
   },
   {
    "name": "Solana",
-   "wert": 53.83,
+   "wert": 52.42,
    "einheit": "€",
-   "pct": 6.04
+   "pct": 2.56
   },
   {
    "name": "EUR/CHF",
