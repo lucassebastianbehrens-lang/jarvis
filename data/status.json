@@ -1,67 +1,67 @@
 {
- "updated": 1797550431,
+ "updated": 1797570423,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
-   "ok": true,
-   "info": "ok · vor 4 h"
+   "ok": false,
+   "info": "letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet"
   },
   {
    "name": "Automaton-Schwarm",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Trader Toni",
-   "ok": true,
-   "info": "ok · vor 59 Min"
+   "ok": false,
+   "info": "letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 4 h"
+   "info": "ok · vor 9 h"
   },
   {
    "name": "Meme-Makler Max",
    "ok": false,
-   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 5 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 16 h"
+   "info": "ok · vor 22 h"
   },
   {
    "name": "Agentin Ada",
-   "ok": true,
-   "info": "ok · vor 1 h"
+   "ok": false,
+   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 12 h"
+   "info": "ok · vor 18 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 4 h"
+   "info": "ok · vor 9 h"
   },
   {
    "name": "Postbote Paul",
-   "ok": true,
-   "info": "ok · vor 33 Min"
+   "ok": false,
+   "info": "letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
+   "info": "letzter Lauf fehlgeschlagen (failure)",
    "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/50143726047"
   },
   {
    "name": "Spielgeld-Daten",
-   "ok": true,
-   "info": "zuletzt vor 59 Min aktualisiert"
+   "ok": false,
+   "info": "zuletzt vor 203 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -71,19 +71,17 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.6 s"
+   "info": "antwortet in 0.5 s"
   }
  ],
  "repariert": [
+  "Automaton Ava",
+  "Trader Toni",
   "Meme-Makler Max",
-  "Regisseurin Rita"
+  "Agentin Ada",
+  "Postbote Paul"
  ],
  "verlauf": [
-  {
-   "t": 1795669034,
-   "ok": 12,
-   "n": 16
-  },
   {
    "t": 1795705346,
    "ok": 12,
@@ -317,6 +315,11 @@
   {
    "t": 1797550431,
    "ok": 12,
+   "n": 14
+  },
+  {
+   "t": 1797570423,
+   "ok": 7,
    "n": 14
   }
  ]
