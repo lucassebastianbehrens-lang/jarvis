@@ -1,13 +1,13 @@
 {
- "updated": 1797705317,
- "lagebild": "Weltweit steht die Debatte über den Ausstieg aus Verbrennungsmotoren im Fokus, da das EU‑Parlament das Verbrenner‑Aus weiter aufweicht. Die massiven Proteste in Frankreich gegen die hohen Lebenshaltungskosten verdeutlichen die steigenden Preise, die auch deutsche Verbraucher wie Lucas spüren. Der Nvidia‑Skandal, der im US‑Kongress und vom Handelsminister thematisiert wird, sorgt für Unsicherheit an den internationalen Börsen und wirkt sich auf den deutschen Markt aus.",
+ "updated": 1797717701,
+ "lagebild": "Weltweit dominiert nach wie vor der Krieg in der Ukraine, wobei Selenskyj einen Rücktritt anbietet, um ein Friedensende zu ermöglichen. Durch die dadurch entstehenden Unsicherheiten an den Energiemärkten steigen in Deutschland die Spritpreise – ein direkter Kostenfaktor für Lucas. Zudem diskutiert das EU‑Parlament die Aufweichung des geplanten Verbrenner‑Ausstiegs, was die deutschen Automobilaktien schwanken lässt und Lucas’ Börseninteresse beeinflusst.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
-   "heiss": 14,
+   "anzahl": 31,
+   "heiss": 16,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
@@ -28,21 +28,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Holger Schmidt, SWR, zu aktueller Gefährdungslage nach Anschlag auf Weihnachtsmarkt vor zehn Jahren in Berlin",
-     "text": "Holger Schmidt, SWR, zu aktueller Gefährdungslage nach Anschlag auf Weihnachtsmarkt vor zehn Jahren in Berlin",
-     "url": "https://www.tagesschau.de/video/video-1704062.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
-     "text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+     "titel": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+     "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-     "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+     "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am Breitscheidplatz in Berlin, Festnahme eines Mannes aus der islamistischen Szene wegen Verstoß gegen Auflagen, Ukrainische Angriffe auf Ziele in Russland, Luigi ",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704252.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,7 +96,7 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 33,
+   "anzahl": 32,
    "heiss": 7,
    "meldungen": [
     {
@@ -141,8 +141,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 15,
-   "heiss": 12,
+   "anzahl": 16,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
@@ -186,7 +186,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 12,
+   "anzahl": 11,
    "heiss": 4,
    "meldungen": [
     {
@@ -231,7 +231,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 13,
+   "anzahl": 12,
    "heiss": 3,
    "meldungen": [
     {
@@ -520,15 +520,15 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
-     "text": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+     "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+     "text": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Aufruf zu landesweiten Protesten in Frankreich",
-     "text": "Aufruf zu landesweiten Protesten in Frankreich",
-     "url": "https://www.tagesschau.de/video/video-1704110.html",
+     "titel": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+     "text": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
      "quelle": "tagesschau"
     },
     {
@@ -813,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43794,
+   "wert": 44233,
    "einheit": "€",
-   "pct": 2.05,
+   "pct": 2.51,
    "verlauf": [
     44161,
     44115,
@@ -824,20 +824,20 @@
     41229,
     41727,
     42831,
-    43770
+    44199
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1441.86,
+   "wert": 1462.8,
    "einheit": "€",
-   "pct": 2.44
+   "pct": 2.0
   },
   {
    "name": "Solana",
-   "wert": 55.83,
+   "wert": 56.59,
    "einheit": "€",
-   "pct": 3.39
+   "pct": 3.72
   },
   {
    "name": "EUR/CHF",
