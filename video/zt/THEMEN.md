@@ -33,4 +33,4 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du sitzt im Park und ein vorbeifliegender Vogel lässt einen winzigen, goldenen Stein fallen, der dir sofort ein spontanes Glücksgefühl gibt (zt-29-du-sitzt-im-park-und-ein)
 - [x] Du öffnest den Kühlschrank und merkst, dass genau die Menge an Snacks, die du heute brauchst, bereits bereitsteht, ohne dass du nachschauen musst (zt-30-du-oeffnest-den-kuehlsch)
 - [x] Du gehst ins Büro und das erste Klingeln deiner Telefonleitung meldet, dass du gleich ein unerwartetes Lob von deinem Chef erhalten wirst (zt-31-du-gehst-ins-buero-und-d)
-- [ ] Du legst deine Kopfhörer auf den Tisch und plötzlich summen alle um dich herum leise im Rhythmus deiner Lieblingsmelodie, sodass du dich sofort motivierter fühlst
+- [x] Du legst deine Kopfhörer auf den Tisch und plötzlich summen alle um dich herum leise im Rhythmus deiner Lieblingsmelodie, sodass du dich sofort motivierter fühlst (zt-32-du-legst-deine-kopfhoere)

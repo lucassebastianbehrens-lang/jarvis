@@ -1,0 +1,66 @@
+{
+ "id": "zt-32-du-legst-deine-kopfhoere",
+ "series": "Stell dir vor",
+ "episode": 32,
+ "title": "Das Summen",
+ "caption": "Stell dir vor, du legst deine Kopfhörer ab und plötzlich summen alle um dich herum deine Melodie. 🎶 Welcher Song ist das bei dir? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#musik",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du legst deine Kopfhörer auf den Tisch und plötzlich summen alle um dich herum leise im Rhythmus deiner Lieblingsmelodie, sodass du dich sofort motivierter fühlst",
+ "scenes": [
+  {
+   "bg": "schreibtisch",
+   "pose": "neutral",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Person",
+   "text": "Stell dir vor, du nimmst die Kopfhörer ab und lässt den Song leise weiterlaufen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 4,
+   "zahl_label": "Personen",
+   "text": "Am Nebentisch summt plötzlich jemand genau im selben Takt mit.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "denken",
+   "prop": "keins",
+   "zahl": 12,
+   "zahl_label": "Personen",
+   "text": "Du blickst auf. Noch einer stimmt ein. Und noch jemand.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "schock",
+   "prop": "keins",
+   "pause": 1.0,
+   "text": "Im ganzen Raum summen plötzlich alle dieselbe Melodie."
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Du fühlst dich sofort wach und unaufhaltsam. Niemand redet, alle klingen wie ein Chor.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Welcher Song würde bei dir alle zum Summen bringen?",
+   "pause": 0.0
+  }
+ ]
+}
