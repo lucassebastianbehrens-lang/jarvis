@@ -1,6 +1,6 @@
 {
- "updated": 1797704335,
- "lagebild": "Das EU‑Parlament diskutiert jetzt intensiv, den Ausstieg aus Verbrennerfahrzeugen zu verzögern, wie die aktuellen Beschlüsse zum „Verbrenner‑Aus“ zeigen. Diese Debatte sorgt für Unsicherheit über die künftige Kraftstoffnachfrage und die Preisentwicklung in Europa. Für Lucas in Deutschland bedeutet das mögliche Aufschieben des Verbrennerausstiegs steigende Spritpreise und schwankende Börsenkurse im Automobilsektor.",
+ "updated": 1797705317,
+ "lagebild": "Weltweit steht die Debatte über den Ausstieg aus Verbrennungsmotoren im Fokus, da das EU‑Parlament das Verbrenner‑Aus weiter aufweicht. Die massiven Proteste in Frankreich gegen die hohen Lebenshaltungskosten verdeutlichen die steigenden Preise, die auch deutsche Verbraucher wie Lucas spüren. Der Nvidia‑Skandal, der im US‑Kongress und vom Handelsminister thematisiert wird, sorgt für Unsicherheit an den internationalen Börsen und wirkt sich auf den deutschen Markt aus.",
  "orte": [
   {
    "land": "Deutschland",
@@ -34,7 +34,7 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest",
+     "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
      "text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
      "quelle": "tagesschau"
@@ -813,7 +813,7 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43793,
+   "wert": 43794,
    "einheit": "€",
    "pct": 2.05,
    "verlauf": [
@@ -824,20 +824,20 @@
     41229,
     41727,
     42831,
-    43773
+    43770
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1440.76,
+   "wert": 1441.86,
    "einheit": "€",
-   "pct": 2.42
+   "pct": 2.44
   },
   {
    "name": "Solana",
-   "wert": 55.79,
+   "wert": 55.83,
    "einheit": "€",
-   "pct": 3.59
+   "pct": 3.39
   },
   {
    "name": "EUR/CHF",
