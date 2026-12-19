@@ -1,13 +1,13 @@
 {
- "updated": 1797717701,
- "lagebild": "Weltweit dominiert nach wie vor der Krieg in der Ukraine, wobei Selenskyj einen Rücktritt anbietet, um ein Friedensende zu ermöglichen. Durch die dadurch entstehenden Unsicherheiten an den Energiemärkten steigen in Deutschland die Spritpreise – ein direkter Kostenfaktor für Lucas. Zudem diskutiert das EU‑Parlament die Aufweichung des geplanten Verbrenner‑Ausstiegs, was die deutschen Automobilaktien schwanken lässt und Lucas’ Börseninteresse beeinflusst.",
+ "updated": 1797721616,
+ "lagebild": "Weltweit stehen Proteste gegen steigende Lebenshaltungskosten im Fokus, wie die landesweiten Demonstrationen in Frankreich zeigen. In der EU wird derzeit über die Abschwächung des geplanten Ausstiegs aus Verbrennerfahrzeugen abgestimmt, was die Preise für Sprit und die Börsenkurse der Automobilindustrie beeinflusst. Für Lucas in Deutschland bedeutet das mögliche Aufschieben des Verbrenner‑Verbots höhere Kraftstoffpreise und volatile Aktienkurse bei deutschen Autoherstellern.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 31,
-   "heiss": 16,
+   "anzahl": 30,
+   "heiss": 15,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
@@ -813,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44233,
+   "wert": 44180,
    "einheit": "€",
-   "pct": 2.51,
+   "pct": 3.23,
    "verlauf": [
     44161,
     44115,
@@ -824,20 +824,20 @@
     41229,
     41727,
     42831,
-    44199
+    44159
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1462.8,
+   "wert": 1463.68,
    "einheit": "€",
-   "pct": 2.0
+   "pct": 2.95
   },
   {
    "name": "Solana",
-   "wert": 56.59,
+   "wert": 56.43,
    "einheit": "€",
-   "pct": 3.72
+   "pct": 4.55
   },
   {
    "name": "EUR/CHF",
