@@ -1,6 +1,6 @@
 {
- "updated": 1797666413,
- "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste Thema weltweit, mit anhaltenden russischen Raketenangriffen auf Kiew und dem Angebot von Präsident Selenskyj, zurückzutreten, um den Konflikt zu beenden. Gleichzeitig diskutiert das EU‑Parlament, den Ausstieg aus Verbrennungsmotoren zu verzögern, was direkte Folgen für den Spritverbrauch und die Kraftstoffpreise in Deutschland hat. Damit spürt Lucas in Deutschland steigende Benzinpreise und mögliche Schwankungen an der Börse, insbesondere bei Energie‑ und Automobilaktien.",
+ "updated": 1797667152,
+ "lagebild": "Das EU‑Parlament diskutiert derzeit, den geplanten „Verbrenner‑Aus“ zu lockern und mehr Zeit für den Abschied vom Verbrenner zu gewähren. Diese Entscheidungen sind weltweit relevant, weil sie die europäische Energie‑ und Automobilpolitik verändern. Für Lucas in Deutschland bedeuten sie unmittelbar Auswirkungen auf die Benzin‑ und Dieselpreise sowie auf die Kurse der deutschen Automobilaktien.",
  "orte": [
   {
    "land": "Deutschland",
@@ -29,7 +29,7 @@
     },
     {
      "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-     "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier, K. Moeck.",
+     "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
      "quelle": "tagesschau"
     },
@@ -813,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44112,
+   "wert": 44227,
    "einheit": "€",
-   "pct": 5.57,
+   "pct": 6.0,
    "verlauf": [
     44161,
     44115,
@@ -824,20 +824,20 @@
     41229,
     41727,
     42831,
-    44115
+    44233
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1470.28,
+   "wert": 1475.87,
    "einheit": "€",
-   "pct": 10.28
+   "pct": 10.77
   },
   {
    "name": "Solana",
-   "wert": 56.43,
+   "wert": 56.38,
    "einheit": "€",
-   "pct": 8.7
+   "pct": 8.77
   },
   {
    "name": "EUR/CHF",
