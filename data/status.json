@@ -1,67 +1,66 @@
 {
- "updated": 1797642734,
+ "updated": 1797666394,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Automaton-Schwarm",
-   "ok": true,
-   "info": "ok · vor 5 h"
+   "ok": false,
+   "info": "letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet"
   },
   {
    "name": "Trader Toni",
-   "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/50403779866"
+   "ok": true,
+   "info": "ok · vor 44 Min"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 6 h"
+   "info": "ok · vor 13 h"
   },
   {
    "name": "Meme-Makler Max",
    "ok": true,
-   "info": "ok · vor 3 h"
+   "info": "läuft gerade"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 18 h"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Agentin Ada",
    "ok": false,
-   "info": "letzter Lauf vor 3 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 14 h"
+   "info": "ok · vor 21 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 12 h"
   },
   {
    "name": "Postbote Paul",
-   "ok": true,
-   "info": "ok · vor 2 h"
+   "ok": false,
+   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 12 h"
   },
   {
    "name": "Spielgeld-Daten",
-   "ok": false,
-   "info": "zuletzt vor 199 Min aktualisiert"
+   "ok": true,
+   "info": "zuletzt vor 43 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -75,15 +74,11 @@
   }
  ],
  "repariert": [
-  "Trader Toni",
-  "Agentin Ada"
+  "Automaton-Schwarm",
+  "Agentin Ada",
+  "Postbote Paul"
  ],
  "verlauf": [
-  {
-   "t": 1795830868,
-   "ok": 8,
-   "n": 14
-  },
   {
    "t": 1795860925,
    "ok": 8,
@@ -316,6 +311,11 @@
   },
   {
    "t": 1797642734,
+   "ok": 11,
+   "n": 14
+  },
+  {
+   "t": 1797666394,
    "ok": 11,
    "n": 14
   }
