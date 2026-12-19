@@ -1,17 +1,23 @@
 {
- "t": 1797592253,
- "datum": "Freitag, 18.12.2026",
- "fazit": "Deine 12 Bots haben heute 56 Aufträge erledigt (4 mit Fehlern), ein neuer Social‑Media‑Post‑Auftrag kam rein und das Trend‑Tool opentv wurde entdeckt. Wichtig: Achte darauf, dass Wächter‑Bot Ava rechtzeitig neu startet.",
+ "t": 1797676799,
+ "datum": "Samstag, 19.12.2026",
+ "fazit": "Heute haben 12 Bots 62 Aufträge erledigt (davon 4 mit Fehlern) und ein neuer Auftrag („Etsy‑Listing optimieren“) ist eingetroffen; das Wichtigste ist, das Problem beim Automaton‑Schwarm sofort zu lösen, damit er nicht wieder ausfällt.",
  "zeilen": [
-  "🤖 12 Bots haben 56 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 62 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 755,42 € (+6,24 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „10 Social-Media-Posts für Ihr lokales Unternehmen“.",
-  "📚 1 neue Tools/Trends entdeckt – Top: opentv.",
-  "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 758,27 € (+2,85 € in 24 h), 2 Trades – Spielgeld",
+  "🔭 1 neue Aufträge gefunden, z. B. „Etsy-Listing optimieren lassen“.",
+  "📚 3 neue Tools/Trends entdeckt – Top: goldcage.",
+  "🛡️ Wächter: 3 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton-Schwarm, Agentin Ada, Postbote Paul."
  ],
  "bots": [
+  {
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 9,
+   "fehler": 0
+  },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
@@ -19,15 +25,15 @@
    "fehler": 4
   },
   {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
+   "name": "Trader Toni",
+   "icon": "📈",
    "ok": 8,
    "fehler": 0
   },
   {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 7,
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 8,
    "fehler": 0
   },
   {
@@ -37,14 +43,14 @@
    "fehler": 0
   },
   {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 6,
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 5,
    "fehler": 0
   },
   {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
+   "name": "Wächter Willi",
+   "icon": "🛡️",
    "ok": 5,
    "fehler": 0
   },
@@ -55,20 +61,14 @@
    "fehler": 0
   },
   {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
-   "ok": 4,
+   "name": "Royale",
+   "icon": "🎰",
+   "ok": 3,
    "fehler": 0
   },
   {
    "name": "Scout Sam",
    "icon": "🔭",
-   "ok": 2,
-   "fehler": 0
-  },
-  {
-   "name": "Royale",
-   "icon": "🎰",
    "ok": 2,
    "fehler": 0
   },
@@ -94,21 +94,45 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 755.42,
-   "diff": 6.24,
-   "trades": 0,
-   "gewinner": 0,
-   "pnl": 0
+   "wert": 758.27,
+   "diff": 2.85,
+   "trades": 2,
+   "gewinner": 2,
+   "pnl": 2.84
   }
  },
  "neu": [
   {
-   "titel": "opentv",
-   "nutzen": "Lieferung sofort einsetzbarer TikTok‑Video‑Vorlagen, die Lucas schnell remixen kann",
-   "url": "https://github.com/nexu-io/opentv"
+   "titel": "goldcage",
+   "nutzen": "Schafft sichere, isolierte Umgebung für empfindliche KI‑Aufgaben und schützt private Daten",
+   "url": "https://github.com/jidouqie/goldcage"
+  },
+  {
+   "titel": "AI‑IAM",
+   "nutzen": "Bietet Lucas eine zentrale Governance für Jarvis‑Bots, verhindert Missbrauch",
+   "url": "https://github.com/huizhi-ai/AI-IAM"
+  },
+  {
+   "titel": "rustyard",
+   "nutzen": "Erleichtert Lucas das Auffinden, Installieren und Aktualisieren von Rust‑Tools, die Jarvis nutzen kann",
+   "url": "https://github.com/rustyardorg/rustyard"
   }
  ],
  "verlauf": [
+  {
+   "t": 1797592253,
+   "datum": "Freitag, 18.12.2026",
+   "fazit": "Deine 12 Bots haben heute 56 Aufträge erledigt (4 mit Fehlern), ein neuer Social‑Media‑Post‑Auftrag kam rein und das Trend‑Tool opentv wurde entdeckt. Wichtig: Achte darauf, dass Wächter‑Bot Ava rechtzeitig neu startet.",
+   "zeilen": [
+    "🤖 12 Bots haben 56 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 755,42 € (+6,24 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „10 Social-Media-Posts für Ihr lokales Unternehmen“.",
+    "📚 1 neue Tools/Trends entdeckt – Top: opentv.",
+    "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1797507374,
    "datum": "Donnerstag, 17.12.2026",
@@ -285,19 +309,6 @@
     "📚 8 neue Tools/Trends entdeckt – Top: CleverUtils MCP-Server.",
     "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Meme-Makler Max, Forscherin Frieda, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1796363486,
-   "datum": "Freitag, 04.12.2026",
-   "fazit": "Nacht-Briefing: 12 Bots haben 17 Aufträge erledigt, 1 Fehler; Krypto‑ und Memecoin‑Bots bleiben im Spielgeld, 3 neue Tools entdeckt, 4 Probleme im Wächter. Wichtigstes Thema heute: Der Automaton‑Schwarm läuft nicht wie geplant – prüfe den Laufzeitplan und starte ihn bei Bedarf neu.",
-   "zeilen": [
-    "🤖 12 Bots haben 17 Aufträge erledigt, 1 mit Fehler.",
-    "📈 Krypto-Bot: 1.000,00 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 821,99 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📚 3 neue Tools/Trends entdeckt – Top: freellmapi-hub.",
-    "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
