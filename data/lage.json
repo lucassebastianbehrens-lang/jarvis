@@ -1,6 +1,6 @@
 {
- "updated": 1797688995,
- "lagebild": "Der Ukraine‑Krieg ist das wichtigste globale Thema, mit weiterem Raketenbeschuss auf Kiew und fortgesetztem Gefangenenaustausch zwischen Russland und der Ukraine. Gleichzeitig will das EU‑Parlament den geplanten Verbrenner‑Ausstieg aufweichen, was direkte Folgen für die Spritpreise in Deutschland hat. Die durch den Ukraine‑Krieg und den US‑Nvidia‑Skandal verursachte Unsicherheit belastet die Börsen, sodass Lucas' Geldanlagen in Deutschland stärker schwanken.",
+ "updated": 1797689802,
+ "lagebild": "Estland hat seine Schutzanlagen an der russischen Grenze fertiggestellt, während die Ukraine angesichts von Raketenangriffen auf Kiew weiter Gefangenenaustausche mit Russland durchführt. Das EU-Parlament will den Fahrplan für das „Verbrenner-Aus“ aufweichen, was Autohersteller in Deutschland vor neuen regulatorischen Unsicherheiten stellt. Zudem sorgt die Debatte um den EU-Haushalt beim Gipfel in Brüssel für Spannung, die sich indirekt auf Schulden und Inflation in Deutschland auswirken kann.",
  "orte": [
   {
    "land": "Deutschland",
@@ -819,9 +819,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44301,
+   "wert": 44280,
    "einheit": "€",
-   "pct": 7.58,
+   "pct": 7.55,
    "verlauf": [
     44161,
     44115,
@@ -830,18 +830,18 @@
     41229,
     41727,
     42831,
-    44318
+    44272
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1464.06,
+   "wert": 1463.71,
    "einheit": "€",
-   "pct": 9.89
+   "pct": 9.69
   },
   {
    "name": "Solana",
-   "wert": 56.46,
+   "wert": 56.47,
    "einheit": "€",
    "pct": 10.2
   },
