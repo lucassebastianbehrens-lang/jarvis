@@ -1,12 +1,12 @@
 {
- "updated": 1797631513,
- "lagebild": "Das jüngste Angriff auf die Krim‑Brücke zeigt, dass der Ukraine‑Russland‑Konflikt weiterhin die wichtigste weltpolitische Entwicklung ist. Gleichzeitig will das EU‑Parlament den geplanten Ausstieg aus Verbrennungsmotoren aufweichen und mehr Zeit für den Abschied vom Verbrenner gewähren. Für Lucas in Deutschland bedeutet das, dass die aktuelle Situation bei Kraftstoffpreisen und den Börsenkursen der Automobil‑ und Energiebranche vorerst unverändert bleibt.",
+ "updated": 1797642752,
+ "lagebild": "Der anhaltende Krieg in der Ukraine, mit weiterem Gefangenenaustausch und Diskussionen über Neuwahlen, dominiert derzeit die weltpolitische Lage. In Europa verhandelt das EU‑Parlament über eine Lockerung des Verbrenner‑Ausstiegs, wodurch Benzin‑ und Dieselpreise in Deutschland voraussichtlich länger hoch bleiben. Gleichzeitig sorgt der US‑Nvidia‑Skandal, den das US‑Handelsministerium vor dem Kongress verteidigt, für Unsicherheit an den Börsen, was auch deutsche Anleger wie Lucas spüren werden.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 33,
+   "anzahl": 32,
    "heiss": 12,
    "meldungen": [
     {
@@ -28,6 +28,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+     "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
      "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
@@ -37,12 +43,6 @@
      "titel": "tagesschau 20:00 Uhr",
      "text": "Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bun",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703874.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
-     "text": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -58,12 +58,6 @@
      "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
      "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krim-Brücke: Ukraine greift offenbar erneut an",
-     "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -89,6 +83,12 @@
      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,9 +96,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 33,
+   "anzahl": 34,
    "heiss": 9,
    "meldungen": [
+    {
+     "titel": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+     "text": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
+     "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
      "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
@@ -128,12 +134,6 @@
      "text": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
      "url": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress",
-     "text": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider.",
-     "url": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -144,12 +144,6 @@
    "anzahl": 16,
    "heiss": 14,
    "meldungen": [
-    {
-     "titel": "Krim-Brücke: Ukraine greift offenbar erneut an",
-     "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
      "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
@@ -178,6 +172,12 @@
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
      "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
+     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
      "quelle": "tagesschau"
     }
    ]
@@ -231,7 +231,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 13,
+   "anzahl": 14,
    "heiss": 4,
    "meldungen": [
     {
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 10,
+   "anzahl": 9,
    "heiss": 1,
    "meldungen": [
     {
@@ -400,10 +400,55 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Markus Gürne, HR, über das Freihandelsabkommen zwischen EU und Indien",
-     "text": "Markus Gürne, HR, über das Freihandelsabkommen zwischen EU und Indien",
-     "url": "https://www.tagesschau.de/video/video-1703692.html",
+     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 6,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
+     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
+     "text": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703928.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
+     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
+     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -448,45 +493,6 @@
      "titel": "Juden in Australien \"fortbestehend\" in Gefahr",
      "text": "Aus Judenhass erschossen zwei Attentäter Ende vergangenen Jahres zahlreiche Menschen am Bondi Beach in Sydney. Eine Untersuchungskommission nahm daraufhin den Antisemitismus in Australien unter die Lupe.",
      "url": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
-     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
-     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -801,31 +807,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43118,
+   "wert": 43366,
    "einheit": "€",
-   "pct": 0.78,
+   "pct": 3.14,
    "verlauf": [
-    43528,
     44161,
     44115,
     42549,
     41128,
     41229,
     41727,
-    42894
+    42831,
+    43362
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1434.46,
+   "wert": 1446.07,
    "einheit": "€",
-   "pct": 3.34
+   "pct": 7.27
   },
   {
    "name": "Solana",
-   "wert": 54.55,
+   "wert": 55.18,
    "einheit": "€",
-   "pct": 1.18
+   "pct": 5.24
   },
   {
    "name": "EUR/CHF",
