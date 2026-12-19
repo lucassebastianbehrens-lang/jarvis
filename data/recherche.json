@@ -1,12 +1,47 @@
 {
  "v2": 1,
- "updated": 1797576635,
- "fazit": "",
- "web": "**Kurzüberblick – aktuelle KI‑Tools & Agenten (Stand Dez 2026)**  \n\n| # | Tool / Agent | Was es kann (1 Satz) | Link |\n|---|--------------|----------------------|------|\n| 1 | **Seedance 2.6 (CapCut)** | 4K‑KI‑Videogeneration mit verbesserter Charakter‑Konsistenz, Motion‑Control und Kamera‑Steuerung, gerade stark in TikTok‑Videos zu sehen. | https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/【3†L16-L22】 |\n| 2 | **PixVerse V7** | OmniCore‑Modell, das Text‑/Bild‑/Video‑to‑Video in bis zu 60 s und 2 K‑Auflösung ermöglicht – neue GA‑Version seit 15. Dez 2026. | https://pixverse.blog/en/blog/pixverse-v7-release-status-features-preview/【15†L18-L23】 |\n| 3 | **Viggle AI** | KI‑Rotoscoping‑Tool, mit dem TikTok‑Creator*innen Figuren in Tanz‑Templates einbinden (z. B. „Dance If You’re Peak“). | https://knowyourmeme.com/memes/dance-if-youre-peak-can-i-join【19†L42-L49】 |\n| 4 | **Elyx** | Kostenlose, plattformübergreifende Design‑App, die AI‑Agenten (ChatGPT/Claude) direkt im Editor nutzt – seit 17. Dez 2026 out‑of‑beta. | https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/【7†L8-L11】【7†L34-L38】 |\n| 5 | **DeepSeek Harness v0.1** | Open‑Source‑Framework, das das schnelle Erstellen von eigenen KI‑Agenten ohne Code‑Kosten ermöglicht. | https://the-neuralfeed.com/article/deepseek-ships-its-first-public-first-party-agent-harness/【9†L13-L24】 |\n| 6 | **Google Pillowfort** | Kostenloser KI‑Spiel‑Builder, der Skizzen in sofort spielbare 2D‑/3D‑Games verwandelt (Gemini 4‑Basis). | https://ai.formortals.com/google-labs-pillowfort【10†L33-L38】 |\n| 7 | **Weaver AI** | Kostenloser E‑Mail‑Assistant (Beta) sortiert Gmail/Outlook in To‑Dos, generiert Antwort‑Entwürfe und schlägt Aktionen vor. | https://useandlike.com/news/weaver-ai-email-assistant-beta/【11†L6-L9】 |\n| 8 | **OrcaRouter Lite** | Freier, open‑source Desktop‑AI‑Gateway, das über 160 LLMs verbindet, Kosten‑ und Schlüssel‑Management visualisiert (seit 9. Dez 2026). | https://yoshi0731.com/site2/2026/12/09/news-ai-gateway-orcarouter-lite-released-for-free/【16†L12-L18】【16†L34-L40】 |\n\n*Die aufgeführten Tools sind alle innerhalb der letzten 7 Tage (bzw. seit kurzem) veröffentlicht bzw. viral geworden und stehen kostenfrei (oder mit freier Testphase) zur Verfügung.*",
+ "updated": 1797661994,
+ "fazit": "Mit diesen Tools kann Lucas Jarvis um robuste Desktop‑Kontrolle, KI‑gestützte Content‑Erstellung, sichere Agenten‑Isolation, Governance und eine modulare Paketbasis erweitern.",
+ "web": "**1. CloneAI** – Mobile‑App, mit der TikTok‑Trend “AI‑Hug” (virtuelles Umarmen von Fotos) ein‑Klick‑Videos erzeugt【3†L22-L23】  \n**Link:** https://m.dzplus.dzng.com/share/general/0/NEWS1726588LNLNFYQGSTUNX  \n\n**2. MausBot** – Open‑Source‑Agent, der auf deinem PC mehrere KI‑Bots mit eigenem Computer, Apps und Sprache steuert; über ein Telefon‑Interface steuerbar【8†L15-L19】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**3. Mika** – Open‑Source‑KI‑Assistent für Android, nimmt Sprachbefehle entgegen und erledigt Aufgaben in Apps und im Web im Hintergrund【8†L26-L30】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**4. Rerun** – Open‑Source‑Plattform für KI‑Coworker; du beschreibst die Aufgabe, das System baut ein Team von Agenten mit eigenem Speicher und Skills, die vor jedem riskanten Schritt nachfragen【8†L35-L40】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**5. Pinky** – Desktop‑App (Apache‑2.0), lässt Claude Code, Codex, Cursor oder andere MCP‑Agenten dein iPhone/Android steuern, während du die Aktionen prüfst und übernimmst【8†L47-L53】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**6. Poki** – Open‑Source‑MCP‑Server, der ein echtes Smartphone (iPhone) aus der Sicht eines KI‑Agents simuliert; nutzbar von Claude Code, Codex, Telegram usw.【8†L57-L61】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**7. Kea by Heard Labs** – KI‑Agenten, die sich in deine Telefon‑ oder Videokonferenz einschalten und Aufgaben für dich erledigen, während du sprichst【11†L11-L16】  \n**Link:** https://raunakpatil.com/ai-tools/new-ai-tools  \n\n**8. Freefall** – Open‑Source‑Alternative zu OpenAI Skydive (Voice + Screen‑Agent für macOS); funktioniert mit jedem Modell und bietet unbegrenzte lokale Nutzung【11†L22-L27】  \n**Link:** https://raunakpatil.com/ai-tools/new-ai-tools",
  "neu": [
-  "a5a7347897"
+  "c9a86de3b4",
+  "43914e33af",
+  "ff56f3a2da"
  ],
  "items": [
+  {
+   "titel": "goldcage",
+   "url": "https://github.com/jidouqie/goldcage",
+   "quelle": "GitHub",
+   "was": "Open‑source Docker‑basierter Claude‑Isolation‑Desktop",
+   "nutzen": "Schafft sichere, isolierte Umgebung für empfindliche KI‑Aufgaben und schützt private Daten",
+   "vorschlag": "Führe goldcage als Docker‑Container im Jarvis‑Server aus und leite alle Claude‑Aufgaben dorthin",
+   "punkte": 85,
+   "id": "c9a86de3b4",
+   "t": 1797661994
+  },
+  {
+   "titel": "AI‑IAM",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "quelle": "GitHub",
+   "was": "Open‑source Identity‑and‑Access‑Management für AI‑Agenten",
+   "nutzen": "Bietet Lucas eine zentrale Governance für Jarvis‑Bots, verhindert Missbrauch",
+   "vorschlag": "Implementiere AI‑IAM als Auth‑Proxy vor Jarvis‑API, um Token‑Austausch und RBAC zu regeln",
+   "punkte": 80,
+   "id": "43914e33af",
+   "t": 1797661994
+  },
+  {
+   "titel": "rustyard",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "quelle": "GitHub",
+   "was": "Open‑source Rust‑App‑Store und Package‑Manager mit MCP‑Server",
+   "nutzen": "Erleichtert Lucas das Auffinden, Installieren und Aktualisieren von Rust‑Tools, die Jarvis nutzen kann",
+   "vorschlag": "Nutze rustyard als Repository für Jarvis‑Plugins und lade regelmäßig neue Pakete per MCP",
+   "punkte": 78,
+   "id": "ff56f3a2da",
+   "t": 1797661994
+  },
   {
    "titel": "opentv",
    "url": "https://github.com/nexu-io/opentv",
@@ -632,39 +667,6 @@
    "vorschlag": "Nutze Superserve als MCP‑Server für Jarvis, um Agenten zu hosten und Workflows zu steuern",
    "punkte": 85,
    "id": "3b984c9488",
-   "t": 1796146494
-  },
-  {
-   "titel": "Clara",
-   "url": "https://github.com/sherwinvishesh/clara",
-   "quelle": "GitHub",
-   "was": "Projektmanagement‑Tool für Teams, die mit Coding‑Agents arbeiten, Markdown‑Board + CLI",
-   "nutzen": "Lucas kann Projekte für TikTok‑Videos, Etsy‑Templates und Handwerker‑Social‑Media planen und den Fortschritt verfolgen",
-   "vorschlag": "Setze Clara als Projektboard im Jarvis‑Dashboard ein und verknüpfe Agenten mit Board‑Tasks",
-   "punkte": 88,
-   "id": "7d0ccdbde4",
-   "t": 1796146494
-  },
-  {
-   "titel": "garimpo",
-   "url": "https://github.com/matheusmongarde/garimpo",
-   "quelle": "GitHub",
-   "was": "Open‑Source‑Prospektions‑Tool: findet Geschäfte in Google Maps, generiert Website‑Preview, WhatsApp‑Chat und akzeptiert Zahlung per Pix/Mercado Pago/Stripe",
-   "nutzen": "Automatisiert die Akquise und Zahlung für Handwerker‑Social‑Media‑Dienstleistungen und spart manuelle Arbeit",
-   "vorschlag": "Integriere garimpo als Jarvis‑Agent, der automatisch potenzielle Kunden identifiziert, kontaktiert und bezahlt",
-   "punkte": 92,
-   "id": "328a48a4a9",
-   "t": 1796146494
-  },
-  {
-   "titel": "Virlo",
-   "url": "https://virlo.ai/chatgpt",
-   "quelle": "Web",
-   "was": "ChatGPT‑Plugin, das TikTok‑Trends in Echtzeit analysiert und Hook‑ und Sound‑Vorschläge liefert",
-   "nutzen": "Lucas erhält datenbasierte Insights für virale TikTok‑Videos und kann Inhalte schneller und erfolgreicher erstellen",
-   "vorschlag": "Integriere Virlo als Jarvis‑Agent, um Trendanalysen in Content‑Plan‑Workflows zu verschieben",
-   "punkte": 87,
-   "id": "8b105190f9",
    "t": 1796146494
   }
  ]
