@@ -1,0 +1,109 @@
+{
+  "id": "sim-34-batterie-handy-vs-solarladeger",
+  "titel": [
+    "HANDY",
+    "SOLAR"
+  ],
+  "frage": [
+    "EINEN TAG HANDY NUTZEN:",
+    "SCHAFFT DAS EIN SOLARPANEL?"
+  ],
+  "a": {
+    "name": "HANDY",
+    "figur": "geher",
+    "dauer_s": 30.0,
+    "menge": 0.03,
+    "info": "Bedarf: 0,03 kWh"
+  },
+  "b": {
+    "name": "SOLAR",
+    "figur": "laeufer",
+    "dauer_s": 50.0,
+    "menge": 0.05,
+    "info": "Ertrag: 0,05 kWh"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energie",
+    "besser": "mehr"
+  },
+  "skala": [
+    "0 kWh",
+    "0,03 kWh",
+    "0,05 kWh"
+  ],
+  "ergebnis": "etwa {p} % mehr Ertrag als Bedarf",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Solar reicht angeblich nie für ein Smartphone!"
+    },
+    {
+      "phase": "race",
+      "t": "Bei normaler Nutzung verbraucht ein modernes Smartphone etwa null Komma null drei Kilowattstunden pro Tag."
+    },
+    {
+      "phase": "race",
+      "t": "Im reinen Standby-Betrieb sind es sogar nur null Komma null null ein bis null Komma null null fünf Kilowattstunden."
+    },
+    {
+      "phase": "race",
+      "t": "Ein kleines Zehn-Watt-Solarpanel liefert bei fünf Stunden voller Sonne rund null Komma null fünf Kilowattstunden Energie."
+    },
+    {
+      "phase": "race",
+      "t": "Selbst bei einem Wirkungsgrad von sechzig bis achtzig Prozent wird der Tagesbedarf voll gedeckt."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Das Panel liefert rechnerisch rund siebenundsechzig Prozent mehr Ertrag als für einen normalen Tag nötig ist."
+    },
+    {
+      "phase": "result",
+      "t": "Nutzt du schon Solar für dein Smartphone? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Reicht ein kleines Solarpanel für dein Handy?",
+    "Nur null Komma null drei Kilowattstunden täglich!",
+    "Solar reicht angeblich nie für ein Smartphone!"
+  ],
+  "kommentar_frage": "Nutzt du schon Solar für dein Smartphone?",
+  "caption": "Reicht ein kleines Solarladegerät für dein Handy am Tag? Die Rechnung überrascht! ☀️📱 Nutzt du schon Solar für dein Smartphone? 👇",
+  "hashtags": [
+    "#simulation",
+    "#solarenergie",
+    "#nachhaltigkeit",
+    "#smartphone",
+    "#technik"
+  ],
+  "quelle": "Messdaten von Verbraucherzentralen (Handy-Nutzung 0,01-0,03 kWh/Tag), Umweltbundesamt (Standby 0,001-0,005 kWh/Tag) sowie physikalische Berechnung für 10-W-Panel (5 h = 0,05 kWh) mit 60-80 % Controller-Wirkungsgrad.",
+  "fakten": [
+    {
+      "satz": "Ein typisches Smartphone mit 5.000 mAh Kapazität benötigt bei 100%iger Entladung und 100%iger Ladeeffizienz etwa 0,05 kWh (50 Wh) an Energie.",
+      "wert": "0,05 kWh",
+      "quelle": "Physikalische Berechnung (5.000 mAh * 3,7 V = 18,5 Wh; mit Ladeverlusten ca. 25-30 Wh, hier konservativ 50 Wh für den gesamten Zyklus inkl. Verluste angesetzt)"
+    },
+    {
+      "satz": "Die durchschnittliche tägliche Stromaufnahme eines modernen Smartphones bei normaler Nutzung (Display, Daten, Akku-Ladung) liegt zwischen 0,01 und 0,03 kWh.",
+      "wert": "0,01 - 0,03 kWh",
+      "quelle": "Hersteller-Richtwerte und Messdaten von Verbraucherzentralen"
+    },
+    {
+      "satz": "Ein kleines Solarpanel (z.B. 10 Watt) liefert unter idealen Bedingungen (Direktsonne, 5 Stunden) etwa 0,05 kWh an Energie.",
+      "wert": "0,05 kWh",
+      "quelle": "Physikalische Berechnung (10 W * 5 h = 50 Wh)"
+    },
+    {
+      "satz": "Der Wirkungsgrad von Solarladegeräten (inkl. Controller und Kabel) liegt typischerweise zwischen 60% und 80%.",
+      "wert": "60-80%",
+      "quelle": "Hersteller-Richtwerte für MPPT/PWM-Controller"
+    },
+    {
+      "satz": "Der Stromverbrauch eines Smartphones im Standby-Modus (Display aus, WLAN aktiv) liegt bei etwa 0,001 bis 0,005 kWh pro Tag.",
+      "wert": "0,001 - 0,005 kWh",
+      "quelle": "Umweltbundesamt / Hersteller-Datenblätter"
+    }
+  ]
+}
