@@ -1,13 +1,13 @@
 {
- "updated": 1797689802,
- "lagebild": "Estland hat seine Schutzanlagen an der russischen Grenze fertiggestellt, während die Ukraine angesichts von Raketenangriffen auf Kiew weiter Gefangenenaustausche mit Russland durchführt. Das EU-Parlament will den Fahrplan für das „Verbrenner-Aus“ aufweichen, was Autohersteller in Deutschland vor neuen regulatorischen Unsicherheiten stellt. Zudem sorgt die Debatte um den EU-Haushalt beim Gipfel in Brüssel für Spannung, die sich indirekt auf Schulden und Inflation in Deutschland auswirken kann.",
+ "updated": 1797704335,
+ "lagebild": "Das EU‑Parlament diskutiert jetzt intensiv, den Ausstieg aus Verbrennerfahrzeugen zu verzögern, wie die aktuellen Beschlüsse zum „Verbrenner‑Aus“ zeigen. Diese Debatte sorgt für Unsicherheit über die künftige Kraftstoffnachfrage und die Preisentwicklung in Europa. Für Lucas in Deutschland bedeutet das mögliche Aufschieben des Verbrennerausstiegs steigende Spritpreise und schwankende Börsenkurse im Automobilsektor.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 31,
-   "heiss": 13,
+   "anzahl": 28,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
@@ -34,15 +34,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-     "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
-     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+     "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest",
+     "text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
-     "text": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen. Der Mann soll gegen polizeiliche Auflagen verstoßen haben. Die Festnahme erfolgte in der Nacht zum zehnten Jahrestag des Terroranschlags am Breits",
-     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+     "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+     "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,8 +51,8 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 17,
+   "anzahl": 18,
+   "heiss": 15,
    "meldungen": [
     {
      "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
@@ -100,6 +100,12 @@
    "heiss": 7,
    "meldungen": [
     {
+     "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+     "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
+     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
      "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühnt",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
@@ -128,12 +134,6 @@
      "text": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
      "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Auch US-Senat überstimmt Trumps Epstein-Veto",
-     "text": "Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -142,7 +142,7 @@
    "lat": 49.0,
    "lon": 31.3,
    "anzahl": 15,
-   "heiss": 13,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
@@ -186,8 +186,8 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 14,
-   "heiss": 5,
+   "anzahl": 12,
+   "heiss": 4,
    "meldungen": [
     {
      "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
@@ -231,9 +231,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 14,
+   "anzahl": 13,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
      "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
@@ -263,57 +269,6 @@
      "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 10,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
-     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-     "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
-     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "US-Senat billigt Verbot chinesischer Autos bis 2042",
-     "text": "Mit einem weitreichenden Verbot will der Kongress die Autobranche in den USA vor wachsender Konkurrenz aus China schützen. Eine Änderung am Gesetzentwurf ist auch für den deutschen Hersteller Mercedes-Benz von Bedeutung.",
-     "url": "https://www.dw.com/de/us-senat-billigt-verbot-chinesischer-autos-bis-2042/a-80248006?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
-     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
-     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -358,6 +313,51 @@
      "titel": "Iran: Sepideh Gholian über staatliche Gewalt und Repression",
      "text": "Die Islamische Republik habe den Tod normalisiert und versuche, die Opfer auf bloße Zahlen zu reduzieren, sagt die Bürgerrechtsaktivistin Sepideh Gholian im Gespräch mit der Deutschen Welle.",
      "url": "https://www.dw.com/de/iran-sepideh-gholian-über-staatliche-gewalt-und-repression/a-80189760?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 9,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
+     "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "US-Senat billigt Verbot chinesischer Autos bis 2042",
+     "text": "Mit einem weitreichenden Verbot will der Kongress die Autobranche in den USA vor wachsender Konkurrenz aus China schützen. Eine Änderung am Gesetzentwurf ist auch für den deutschen Hersteller Mercedes-Benz von Bedeutung.",
+     "url": "https://www.dw.com/de/us-senat-billigt-verbot-chinesischer-autos-bis-2042/a-80248006?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
+     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
+     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -411,9 +411,15 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 2,
    "meldungen": [
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
      "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
@@ -433,21 +439,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
-     "text": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1703928.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
      "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
      "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
-     "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
-     "url": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-rdf",
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -513,6 +513,39 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+     "text": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Aufruf zu landesweiten Protesten in Frankreich",
+     "text": "Aufruf zu landesweiten Protesten in Frankreich",
+     "url": "https://www.tagesschau.de/video/video-1704110.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+     "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
+     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "News kompakt: Pariser Stadtrat billigt extreme Parkgebühren",
+     "text": "In Paris steigen die Parkgebühren für Besucher drastisch an. Ein US-Elitesoldat verdiente mit Wetten auf Maduros Sturz mehr als 400.000 Dollar und wurde nun wegen Betrugs schuldig gesprochen. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-pariser-stadtrat-billigt-extreme-parkgebühren/a-80265503?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Syrien",
    "lat": 35.0,
    "lon": 38.5,
@@ -529,33 +562,6 @@
      "titel": "Auswärtiges Amt: Lage in Syrien stabilisiert sich",
      "text": "Der Lagebericht des Auswärtigen Amtes geht von einer verbesserten Sicherheitslage in Syrien aus. Doch das vertrauliche Papier, das dem NDR vorliegt, zeigt auch, wie fragil die Situation im Land ist. Von R. Pinkert.",
      "url": "https://www.tagesschau.de/investigativ/ndr/syrien-lagebericht-auswaertiges-amt-102.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Premier Burnham will britisches Parlament reformieren",
-     "text": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-     "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung",
-     "text": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von M",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -633,33 +639,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-     "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
-     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
-     "text": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft - Gegner wird Frankreich. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn im Halbfinale keine Chance.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "News kompakt: Pariser Stadtrat billigt extreme Parkgebühren",
-     "text": "In Paris steigen die Parkgebühren für Besucher drastisch an. Ein US-Elitesoldat verdiente mit Wetten auf Maduros Sturz mehr als 400.000 Dollar und wurde nun wegen Betrugs schuldig gesprochen. Der DW-Nachrichtenüberblick.",
-     "url": "https://www.dw.com/de/news-kompakt-pariser-stadtrat-billigt-extreme-parkgebühren/a-80265503?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -702,6 +681,27 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Premier Burnham will britisches Parlament reformieren",
+     "text": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
+     "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Venezuela",
    "lat": 6.4,
    "lon": -66.6,
@@ -723,27 +723,6 @@
    ]
   },
   {
-   "land": "Nordkorea",
-   "lat": 40.3,
-   "lon": 127.5,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Merz hofft auf Wiedervereinigung von Süd- und Nordkorea",
-     "text": "Seit 73 Jahren ist Korea geteilt. Bei einem Besuch an der Grenze zwischen beiden Staaten verlieh Bundeskanzler Merz dem Wunsch nach einer Wiedervereinigung Ausdruck und erinnerte dabei auch an die deutsche Geschichte.",
-     "url": "https://www.dw.com/de/merz-hofft-auf-wiedervereinigung-von-süd-und-nordkorea/a-79805349?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Nordkoreas neue Brücken zu China und Russland",
-     "text": "Zwei neue Brücken sollen Handel und Verkehr zwischen Nordkorea und China und Russland erweitern. Pjöngjang hat seine strategischen Beziehungen zu den beiden mächtigen Nachbarn ausgebaut.",
-     "url": "https://www.dw.com/de/nordkoreas-neue-brücken-zu-china-und-russland/a-79487500?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -759,17 +738,32 @@
    ]
   },
   {
-   "land": "Ungarn",
-   "lat": 47.2,
-   "lon": 19.5,
+   "land": "Südkorea",
+   "lat": 36.5,
+   "lon": 127.9,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
-     "text": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft - Gegner wird Frankreich. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn im Halbfinale keine Chance.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
-     "quelle": "tagesschau"
+     "titel": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+     "text": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
+     "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   }
@@ -819,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44280,
+   "wert": 43793,
    "einheit": "€",
-   "pct": 7.55,
+   "pct": 2.05,
    "verlauf": [
     44161,
     44115,
@@ -830,20 +824,20 @@
     41229,
     41727,
     42831,
-    44272
+    43773
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1463.71,
+   "wert": 1440.76,
    "einheit": "€",
-   "pct": 9.69
+   "pct": 2.42
   },
   {
    "name": "Solana",
-   "wert": 56.47,
+   "wert": 55.79,
    "einheit": "€",
-   "pct": 10.2
+   "pct": 3.59
   },
   {
    "name": "EUR/CHF",
