@@ -1,13 +1,13 @@
 {
- "updated": 1797643369,
- "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste globale Thema, mit fortgesetztem Gefangenenaustausch und Selenskyjs Angebot, zurückzutreten, um ein Kriegsende zu ermöglichen. Gleichzeitig diskutiert das EU‑Parlament, den geplanten Verbrenner‑Aus zu lockern, was direkte Auswirkungen auf die Benzin‑ und Dieselpreise in Deutschland hat. Darüber hinaus sorgen die US‑Anhörungen zum Nvidia‑Skandal und die Überstimmungen von Trumps Veto im US‑Kongress für Turbulenzen an den internationalen Börsen, die Lucas’ Geldanlage betreffen.",
+ "updated": 1797666413,
+ "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste Thema weltweit, mit anhaltenden russischen Raketenangriffen auf Kiew und dem Angebot von Präsident Selenskyj, zurückzutreten, um den Konflikt zu beenden. Gleichzeitig diskutiert das EU‑Parlament, den Ausstieg aus Verbrennungsmotoren zu verzögern, was direkte Folgen für den Spritverbrauch und die Kraftstoffpreise in Deutschland hat. Damit spürt Lucas in Deutschland steigende Benzinpreise und mögliche Schwankungen an der Börse, insbesondere bei Energie‑ und Automobilaktien.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 32,
-   "heiss": 12,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
@@ -28,21 +28,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-     "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-     "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+     "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+     "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier, K. Moeck.",
+     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "tagesschau 20:00 Uhr",
      "text": "Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bun",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703874.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+     "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -687,6 +687,27 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+     "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
+     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
+     "text": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft - Gegner wird Frankreich. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn im Halbfinale keine Chance.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -702,21 +723,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-     "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
-     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Ungarn",
    "lat": 47.2,
    "lon": 19.5,
@@ -725,7 +731,7 @@
    "meldungen": [
     {
      "titel": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
-     "text": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn keine Chance.",
+     "text": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft - Gegner wird Frankreich. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn im Halbfinale keine Chance.",
      "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
      "quelle": "tagesschau"
     }
@@ -807,9 +813,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43333,
+   "wert": 44112,
    "einheit": "€",
-   "pct": 2.89,
+   "pct": 5.57,
    "verlauf": [
     44161,
     44115,
@@ -818,20 +824,20 @@
     41229,
     41727,
     42831,
-    43324
+    44115
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1447.31,
+   "wert": 1470.28,
    "einheit": "€",
-   "pct": 7.24
+   "pct": 10.28
   },
   {
    "name": "Solana",
-   "wert": 55.21,
+   "wert": 56.43,
    "einheit": "€",
-   "pct": 5.32
+   "pct": 8.7
   },
   {
    "name": "EUR/CHF",
