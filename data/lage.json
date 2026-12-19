@@ -1,6 +1,6 @@
 {
- "updated": 1797642752,
- "lagebild": "Der anhaltende Krieg in der Ukraine, mit weiterem Gefangenenaustausch und Diskussionen über Neuwahlen, dominiert derzeit die weltpolitische Lage. In Europa verhandelt das EU‑Parlament über eine Lockerung des Verbrenner‑Ausstiegs, wodurch Benzin‑ und Dieselpreise in Deutschland voraussichtlich länger hoch bleiben. Gleichzeitig sorgt der US‑Nvidia‑Skandal, den das US‑Handelsministerium vor dem Kongress verteidigt, für Unsicherheit an den Börsen, was auch deutsche Anleger wie Lucas spüren werden.",
+ "updated": 1797643369,
+ "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste globale Thema, mit fortgesetztem Gefangenenaustausch und Selenskyjs Angebot, zurückzutreten, um ein Kriegsende zu ermöglichen. Gleichzeitig diskutiert das EU‑Parlament, den geplanten Verbrenner‑Aus zu lockern, was direkte Auswirkungen auf die Benzin‑ und Dieselpreise in Deutschland hat. Darüber hinaus sorgen die US‑Anhörungen zum Nvidia‑Skandal und die Überstimmungen von Trumps Veto im US‑Kongress für Turbulenzen an den internationalen Börsen, die Lucas’ Geldanlage betreffen.",
  "orte": [
   {
    "land": "Deutschland",
@@ -807,9 +807,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43366,
+   "wert": 43333,
    "einheit": "€",
-   "pct": 3.14,
+   "pct": 2.89,
    "verlauf": [
     44161,
     44115,
@@ -818,20 +818,20 @@
     41229,
     41727,
     42831,
-    43362
+    43324
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1446.07,
+   "wert": 1447.31,
    "einheit": "€",
-   "pct": 7.27
+   "pct": 7.24
   },
   {
    "name": "Solana",
-   "wert": 55.18,
+   "wert": 55.21,
    "einheit": "€",
-   "pct": 5.24
+   "pct": 5.32
   },
   {
    "name": "EUR/CHF",
