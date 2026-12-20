@@ -1,6 +1,6 @@
 {
- "updated": 1797768144,
- "lagebild": "Ein neuer ukrainischer Angriff auf die Krim‑Brücke und die Fortsetzung des Gefangenenaustauschs zeigen, dass der Krieg in der Ukraine weiterhin das zentrale globale Geschehen ist. Der Konflikt belastet die internationale Sicherheit und bestimmt die geopolitische Agenda weltweit. Für Lucas in Deutschland könnte die vom EU‑Parlament erwogene Aufweichung des Verbrenner‑Ausstiegs direkte Auswirkungen auf die Spritpreise haben.",
+ "updated": 1797769664,
+ "lagebild": "Der anhaltende Krieg in der Ukraine bleibt das wichtigste globale Thema, wobei Selenskyj sogar einen Rücktritt anbietet, um Frieden zu erreichen.  \nIn Deutschland könnte die geplante Lockerung des Verbrenner‑Verbots im EU‑Parlament die Spritpreise direkt beeinflussen.  \nGleichzeitig belastet der Nvidia‑Skandal, den US‑Handelsminister Lutnick abstreitet, die internationalen Börsen und damit auch den deutschen Markt.",
  "orte": [
   {
    "land": "USA",
@@ -735,6 +735,21 @@
    ]
   },
   {
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Langenhan gewinnt in Tausendstel-Krimi",
+     "text": "Die deutschen Rennrodler haben sich beim Weltcup in Yanqing mal wieder einen packenden Schlagabtausch mit den österreichischen Schlitten geliefert.",
+     "url": "https://www.sportschau.de/wintersport/rodeln/langenhan-gewinnt-in-tausendstel-krimi,einsitzer-maenner-yanqing-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Südkorea",
    "lat": 36.5,
    "lon": 127.9,
@@ -760,21 +775,6 @@
      "titel": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
      "text": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten.",
      "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
-     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -825,9 +825,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43566,
+   "wert": 43622,
    "einheit": "€",
-   "pct": -1.33,
+   "pct": -1.18,
    "verlauf": [
     44115,
     42549,
@@ -836,20 +836,20 @@
     41727,
     42831,
     44095,
-    43562
+    43603
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1454.03,
+   "wert": 1455.81,
    "einheit": "€",
-   "pct": -0.56
+   "pct": -0.48
   },
   {
    "name": "Solana",
-   "wert": 56.09,
+   "wert": 56.2,
    "einheit": "€",
-   "pct": -0.9
+   "pct": -0.5
   },
   {
    "name": "EUR/CHF",
