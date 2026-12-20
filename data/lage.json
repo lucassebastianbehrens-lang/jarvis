@@ -1,24 +1,30 @@
 {
- "updated": 1797769664,
- "lagebild": "Der anhaltende Krieg in der Ukraine bleibt das wichtigste globale Thema, wobei Selenskyj sogar einen Rücktritt anbietet, um Frieden zu erreichen.  \nIn Deutschland könnte die geplante Lockerung des Verbrenner‑Verbots im EU‑Parlament die Spritpreise direkt beeinflussen.  \nGleichzeitig belastet der Nvidia‑Skandal, den US‑Handelsminister Lutnick abstreitet, die internationalen Börsen und damit auch den deutschen Markt.",
+ "updated": 1797786798,
+ "lagebild": "Der Krieg in der Ukraine ist das derzeit wichtigste globale Ereignis, weil Selenskyj ein Rücktrittsangebot für ein Kriegsende macht. Das EU‑Parlament will den geplanten Ausstieg aus Verbrennungsmotoren aufweichen, was die Spritpreise in Deutschland direkt beeinflusst. Der aktuelle Nvidia‑Skandal, den der US‑Handelsminister bestreitet, belastet die Börsen und damit auch Lucas’ Geldanlagen.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 33,
-   "heiss": 11,
+   "anzahl": 34,
+   "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA: Schule der Weihnachtsmänner",
+     "text": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Bör",
+     "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
      "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
-     "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -28,21 +34,15 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+     "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
      "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
      "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-     "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühnt",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Erschossener US-Krankenversicherungschef: Mehr als 35 Jahre Haft für Luigi Mangione",
-     "text": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
-     "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,12 +51,18 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 17,
+   "anzahl": 21,
+   "heiss": 18,
    "meldungen": [
     {
+     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-     "text": "Das Prestige-Projekt von Kremlchef Putin ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+     "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
      "quelle": "tagesschau"
     },
@@ -83,12 +89,6 @@
      "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
+   "anzahl": 30,
    "heiss": 12,
    "meldungen": [
     {
@@ -124,15 +124,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-     "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+     "titel": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+     "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-     "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+     "titel": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
+     "text": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,12 +141,12 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 15,
+   "anzahl": 16,
    "heiss": 13,
    "meldungen": [
     {
      "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-     "text": "Das Prestige-Projekt von Kremlchef Putin ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+     "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
      "quelle": "tagesschau"
     },
@@ -187,7 +187,7 @@
    "lat": 31.0,
    "lon": 34.9,
    "anzahl": 14,
-   "heiss": 5,
+   "heiss": 4,
    "meldungen": [
     {
      "titel": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
@@ -318,51 +318,6 @@
    ]
   },
   {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 7,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Neue Welle von Cyberangriffen in Australien",
-     "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
-     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
-     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australische Regierung verschärft Auflagen für \"Work and Travel\"",
-     "text": "Wer als Backpacker länger in Australien bleiben will, muss künftig mehr Zeit auf dem Land arbeiten. Die Regierung hat angekündigt, die Vorgaben für das sogenannte Working-Holiday-Visum zu verschärfen.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-backpaper-landwirtschaft-visa-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
@@ -408,6 +363,51 @@
    ]
   },
   {
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
+   "anzahl": 6,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Neue Welle von Cyberangriffen in Australien",
+     "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
+     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
+     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien meldet Hackerangriff auf Innenministerium",
+     "text": "In Australien wird ausgerechnet das Innenministerium Ziel einer Hackerattacke. Die Behörde ist federführend bei der nationalen Cybersicherheitspolitik.",
+     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
@@ -445,8 +445,8 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong, Trauer in Thailand",
-     "text": "Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong, Trauer in Thailand",
+     "titel": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
+     "text": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
      "quelle": "tagesschau"
     }
@@ -546,7 +546,7 @@
     {
      "titel": "Finale der Handball-EM: Deutschlands Stresstest gegen Frankreich",
      "text": "Deutschlands Handballerinnen trennt noch ein Sieg gegen Frankreich von EM-Gold. Im vierten Duell in kurzer Zeit erwartet die DHB-Frauen \"Stress ohne Ende\".",
-     "url": "https://www.sportschau.de/handball/nationalmannschaft/der-ultimative-stresstest-finale-gegen-frankreich,vorbericht-frankreich-deutschland-100.html",
+     "url": "https://www.sportschau.de/handball/frauen-em/der-ultimative-stresstest-finale-gegen-frankreich,vorbericht-frankreich-deutschland-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -750,6 +750,21 @@
    ]
   },
   {
+   "land": "Griechenland",
+   "lat": 39.1,
+   "lon": 21.8,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
+     "text": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Südkorea",
    "lat": 36.5,
    "lon": 127.9,
@@ -760,21 +775,6 @@
      "titel": "Präsident Trump droht Südkorea mit US-Truppenabzug",
      "text": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
      "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Venezuela",
-   "lat": 6.4,
-   "lon": -66.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
-     "text": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten.",
-     "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -825,9 +825,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43622,
+   "wert": 43831,
    "einheit": "€",
-   "pct": -1.18,
+   "pct": -0.51,
    "verlauf": [
     44115,
     42549,
@@ -836,20 +836,20 @@
     41727,
     42831,
     44095,
-    43603
+    43831
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1455.81,
+   "wert": 1447.52,
    "einheit": "€",
-   "pct": -0.48
+   "pct": -0.73
   },
   {
    "name": "Solana",
-   "wert": 56.2,
+   "wert": 56.39,
    "einheit": "€",
-   "pct": -0.5
+   "pct": 0.27
   },
   {
    "name": "EUR/CHF",
