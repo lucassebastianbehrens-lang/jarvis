@@ -1,13 +1,13 @@
 {
- "updated": 1797721616,
- "lagebild": "Weltweit stehen Proteste gegen steigende Lebenshaltungskosten im Fokus, wie die landesweiten Demonstrationen in Frankreich zeigen. In der EU wird derzeit über die Abschwächung des geplanten Ausstiegs aus Verbrennerfahrzeugen abgestimmt, was die Preise für Sprit und die Börsenkurse der Automobilindustrie beeinflusst. Für Lucas in Deutschland bedeutet das mögliche Aufschieben des Verbrenner‑Verbots höhere Kraftstoffpreise und volatile Aktienkurse bei deutschen Autoherstellern.",
+ "updated": 1797743471,
+ "lagebild": "Der anhaltende Krieg in der Ukraine bleibt das wichtigste globale Thema, wobei Präsident Selenskyj seinen Rücktritt anbietet, um ein Friedensabkommen zu ermöglichen. Gleichzeitig berät das EU‑Parlament, das Verbot von Verbrennerfahrzeugen abzuschwächen, was die Verfügbarkeit und Kosten von Kraftstoff in Deutschland beeinflusst. Diese Kombination aus geopolitischer Unsicherheit und regulatorischer Verzögerung führt zu höheren Sprit‑ und Lebenshaltungskosten, die Lucas direkt betreffen.",
  "orte": [
   {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 30,
-   "heiss": 15,
+   "anzahl": 29,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
@@ -28,21 +28,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-     "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-     "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
-     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "tagesschau 20:00 Uhr",
      "text": "Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am Breitscheidplatz in Berlin, Festnahme eines Mannes aus der islamistischen Szene wegen Verstoß gegen Auflagen, Ukrainische Angriffe auf Ziele in Russland, Luigi ",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704252.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Michael Götschenberg, ARD-Terrorismusexperte, zur Festnahme eines islamistischen Gefährders in Berlin",
+     "text": "Michael Götschenberg, ARD-Terrorismusexperte, zur Festnahme eines islamistischen Gefährders in Berlin",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704284.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+     "text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -51,9 +51,15 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 15,
+   "anzahl": 19,
+   "heiss": 16,
    "meldungen": [
+    {
+     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
      "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
@@ -83,12 +89,6 @@
      "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,9 +96,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 32,
+   "anzahl": 31,
    "heiss": 7,
    "meldungen": [
+    {
+     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
      "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
@@ -127,12 +133,6 @@
      "titel": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
      "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-     "text": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
-     "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
      "quelle": "tagesschau"
     }
    ]
@@ -183,10 +183,55 @@
    ]
   },
   {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 12,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+     "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+     "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
+     "text": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 11,
+   "anzahl": 10,
    "heiss": 4,
    "meldungen": [
     {
@@ -223,51 +268,6 @@
      "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
      "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 12,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-     "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
-     "text": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
-     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -770,11 +770,6 @@
  ],
  "ohne_land": [
   {
-   "titel": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-   "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
    "quelle": "tagesschau"
@@ -787,6 +782,11 @@
   {
    "titel": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
+   "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -813,31 +813,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44180,
+   "wert": 43478,
    "einheit": "€",
-   "pct": 3.23,
+   "pct": -1.0,
    "verlauf": [
-    44161,
     44115,
     42549,
     41128,
     41229,
     41727,
     42831,
-    44159
+    44095,
+    43468
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1463.68,
+   "wert": 1447.39,
    "einheit": "€",
-   "pct": 2.95
+   "pct": -0.69
   },
   {
    "name": "Solana",
-   "wert": 56.43,
+   "wert": 55.65,
    "einheit": "€",
-   "pct": 4.55
+   "pct": -0.39
   },
   {
    "name": "EUR/CHF",
