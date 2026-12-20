@@ -1,58 +1,13 @@
 {
- "updated": 1797791415,
- "lagebild": "Weltweit stehen die Proteste gegen hohe Lebenshaltungskosten in Frankreich im Fokus, da sie die anhaltende Inflation in Europa verdeutlichen. Für Lucas in Deutschland bedeutet das steigende Preisniveau unmittelbare Auswirkungen auf Konsumgüter und Spritpreise. Zudem könnte die Initiative des EU‑Parlaments, den Ausstieg aus Verbrennern zu lockern, die Börse und die Automobilbranche in Deutschland bewegen.",
+ "updated": 1797809965,
+ "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste weltweite Ereignis, wobei Selenskyj seinen Rücktritt anbietet, um den Konflikt zu beenden. Gleichzeitig plant das EU‑Parlament, das geplante Verbrenner‑Verbot abzumildern, was direkte Folgen für die Spritpreise in Deutschland haben wird. Diese beiden Entwicklungen prägen die wirtschaftliche Lage in Deutschland und damit die Kosten, die Lucas direkt betreffen.",
  "orte": [
-  {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 34,
-   "heiss": 12,
-   "meldungen": [
-    {
-     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA: Schule der Weihnachtsmänner",
-     "text": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Bör",
-     "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
-     "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
-     "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-     "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 18,
+   "anzahl": 23,
+   "heiss": 20,
    "meldungen": [
     {
      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
@@ -93,10 +48,55 @@
    ]
   },
   {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 34,
+   "heiss": 13,
+   "meldungen": [
+    {
+     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA: Schule der Weihnachtsmänner",
+     "text": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Bör",
+     "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+     "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+     "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+     "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
+     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 30,
+   "anzahl": 31,
    "heiss": 12,
    "meldungen": [
     {
@@ -118,12 +118,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Michael Götschenberg, ARD-Terrorismusexperte, zur Festnahme eines islamistischen Gefährders in Berlin",
-     "text": "Michael Götschenberg, ARD-Terrorismusexperte, zur Festnahme eines islamistischen Gefährders in Berlin",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704284.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
      "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
@@ -134,6 +128,12 @@
      "text": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
      "url": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
+     "text": "Tennisstar Alexander Zverev, Ski-Ass Emma Aicher und die deutschen Hockey-Männer sind Deutschlands Sportler des Jahres 2026. Sie wurden im festlich geschmückten Kurhaus in Baden-Baden geehrt.",
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,8 +141,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 13,
+   "anzahl": 17,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
@@ -231,9 +231,15 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 7,
-   "heiss": 5,
+   "anzahl": 8,
+   "heiss": 6,
    "meldungen": [
+    {
+     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
      "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
@@ -262,12 +268,6 @@
      "titel": "Terror-Gruppe HAYI: Die Spur führt zu Irans Schattennetzwerk",
      "text": "Brandanschläge, Sprengstoffpläne, jüdische Ziele: Die Terror-Gruppe HAYI wird mit einer Anschlagsserie in Europa in Verbindung gebracht. Neue Ermittlungen werfen Fragen nach Teherans Rolle auf.",
      "url": "https://www.dw.com/de/terror-gruppe-hayi-die-spur-führt-zu-irans-schattennetzwerk/a-80200278?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Iran: Sepideh Gholian über staatliche Gewalt und Repression",
-     "text": "Die Islamische Republik habe den Tod normalisiert und versuche, die Opfer auf bloße Zahlen zu reduzieren, sagt die Bürgerrechtsaktivistin Sepideh Gholian im Gespräch mit der Deutschen Welle.",
-     "url": "https://www.dw.com/de/iran-sepideh-gholian-über-staatliche-gewalt-und-repression/a-80189760?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -498,6 +498,27 @@
    ]
   },
   {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
+     "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -538,15 +559,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-     "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+     "titel": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
+     "text": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Finale der Handball-EM: Deutschlands Stresstest gegen Frankreich",
-     "text": "Deutschlands Handballerinnen trennt noch ein Sieg gegen Frankreich von EM-Gold. Im vierten Duell in kurzer Zeit erwartet die DHB-Frauen \"Stress ohne Ende\".",
-     "url": "https://www.sportschau.de/handball/frauen-em/der-ultimative-stresstest-finale-gegen-frankreich,vorbericht-frankreich-deutschland-100.html",
+     "titel": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+     "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -579,6 +600,48 @@
    ]
   },
   {
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
+     "text": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704620.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Langenhan gewinnt in Tausendstel-Krimi",
+     "text": "Die deutschen Rennrodler haben sich beim Weltcup in Yanqing mal wieder einen packenden Schlagabtausch mit den österreichischen Schlitten geliefert.",
+     "url": "https://www.sportschau.de/wintersport/rodeln/langenhan-gewinnt-in-tausendstel-krimi,einsitzer-maenner-yanqing-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
+     "text": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704622.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
@@ -601,21 +664,6 @@
      "titel": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
      "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
-     "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -748,36 +796,6 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Langenhan gewinnt in Tausendstel-Krimi",
-     "text": "Die deutschen Rennrodler haben sich beim Weltcup in Yanqing mal wieder einen packenden Schlagabtausch mit den österreichischen Schlitten geliefert.",
-     "url": "https://www.sportschau.de/wintersport/rodeln/langenhan-gewinnt-in-tausendstel-krimi,einsitzer-maenner-yanqing-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Griechenland",
-   "lat": 39.1,
-   "lon": 21.8,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
-     "text": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
@@ -825,9 +843,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43778,
+   "wert": 43383,
    "einheit": "€",
-   "pct": -0.03,
+   "pct": -1.68,
    "verlauf": [
     44115,
     42549,
@@ -836,20 +854,20 @@
     41727,
     42831,
     44095,
-    43812
+    43388
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1445.84,
+   "wert": 1439.59,
    "einheit": "€",
-   "pct": 0.27
+   "pct": -1.73
   },
   {
    "name": "Solana",
-   "wert": 56.2,
+   "wert": 55.54,
    "einheit": "€",
-   "pct": 0.65
+   "pct": -1.8
   },
   {
    "name": "EUR/CHF",
