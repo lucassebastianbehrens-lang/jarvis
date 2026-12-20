@@ -1,14 +1,47 @@
 {
  "v2": 1,
- "updated": 1797661994,
- "fazit": "Mit diesen Tools kann Lucas Jarvis um robuste Desktop‑Kontrolle, KI‑gestützte Content‑Erstellung, sichere Agenten‑Isolation, Governance und eine modulare Paketbasis erweitern.",
- "web": "**1. CloneAI** – Mobile‑App, mit der TikTok‑Trend “AI‑Hug” (virtuelles Umarmen von Fotos) ein‑Klick‑Videos erzeugt【3†L22-L23】  \n**Link:** https://m.dzplus.dzng.com/share/general/0/NEWS1726588LNLNFYQGSTUNX  \n\n**2. MausBot** – Open‑Source‑Agent, der auf deinem PC mehrere KI‑Bots mit eigenem Computer, Apps und Sprache steuert; über ein Telefon‑Interface steuerbar【8†L15-L19】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**3. Mika** – Open‑Source‑KI‑Assistent für Android, nimmt Sprachbefehle entgegen und erledigt Aufgaben in Apps und im Web im Hintergrund【8†L26-L30】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**4. Rerun** – Open‑Source‑Plattform für KI‑Coworker; du beschreibst die Aufgabe, das System baut ein Team von Agenten mit eigenem Speicher und Skills, die vor jedem riskanten Schritt nachfragen【8†L35-L40】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**5. Pinky** – Desktop‑App (Apache‑2.0), lässt Claude Code, Codex, Cursor oder andere MCP‑Agenten dein iPhone/Android steuern, während du die Aktionen prüfst und übernimmst【8†L47-L53】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**6. Poki** – Open‑Source‑MCP‑Server, der ein echtes Smartphone (iPhone) aus der Sicht eines KI‑Agents simuliert; nutzbar von Claude Code, Codex, Telegram usw.【8†L57-L61】  \n**Link:** https://findbetteralt.com/free-ai-tools  \n\n**7. Kea by Heard Labs** – KI‑Agenten, die sich in deine Telefon‑ oder Videokonferenz einschalten und Aufgaben für dich erledigen, während du sprichst【11†L11-L16】  \n**Link:** https://raunakpatil.com/ai-tools/new-ai-tools  \n\n**8. Freefall** – Open‑Source‑Alternative zu OpenAI Skydive (Voice + Screen‑Agent für macOS); funktioniert mit jedem Modell und bietet unbegrenzte lokale Nutzung【11†L22-L27】  \n**Link:** https://raunakpatil.com/ai-tools/new-ai-tools",
+ "updated": 1797748934,
+ "fazit": "",
+ "web": "**Trend‑Scout (Stand 20. Dezember 2026) – 8 spannende KI‑Tools, die gerade auf TikTok durchstarten oder in den letzten 7 Tagen kostenlos veröffentlicht wurden**\n\n| # | Tool / Agent | 1 Satz‑Beschreibung | Link | Quelle |\n|---|--------------|---------------------|------|--------|\n| 1 | **Viggle** | AI‑Video‑Generator, der aus einem statischen Bild mit Text‑Prompts animierte TikTok‑Tanz‑ und „Mix“‑Videos erzeugt und derzeit viral für virale Kurzvideos genutzt wird. | https://viggle.ai | 【1†L33-L38】 |\n| 2 | **Runway AI** | Leistungsstarke Video‑ und VFX‑Plattform, die im „Minion‑AI‑Gore‑Trend“ auf TikTok eingesetzt wird, um Personen durch Minion‑Avatare zu ersetzen. | https://runwayml.com | 【10†L56-L58】 |\n| 3 | **Lensa AI** | Mit dem „Magic Avatar“ verwandelt Lensa AI Selfies in kunstvolle Porträts – ein Dauerbrenner für TikTok‑Challenges. | https://lensai.com | 【4†L41-L45】 |\n| 4 | **CapCut** | TikToks Schwester‑App bietet KI‑gestützte Auto‑Sync, Untertitel‑Generierung und Video‑Verbesserungen, alles nahtlos in TikTok integriert. | https://www.capcut.com | 【4†L53-L57】 |\n| 5 | **Voicemod** | Echtzeit‑Voice‑Modulator, der Stimmen für Comedy‑ und Storytelling‑Clips auf TikTok umwandelt. | https://www.voicemod.net | 【4†L75-L79】 |\n| 6 | **Elyx** | Kostenlose, plattform‑übergreifende Design‑App, die AI‑Agenten (ChatGPT / Claude) direkt im Editor nutzt – ohne MCP‑Server‑Lock‑In. | https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/ | 【22†L4-L9】 |\n| 7 | **Sakana Code** | Open‑Source‑Coding‑Agent (Apache 2.0) für macOS/CLI, der natürlichsprachliche Aufgaben in geprüfte Code‑Diffs übersetzt. | https://github.com/sakana-ai/sakana-code | 【17†L46-L53】 |\n| 8 | **HeyGen HyperFrames** | Open‑Source‑Framework, das KI‑geschriebene HTML‑Szenen in MP4‑Videos rendert – ideal für automatisierte TikTok‑Clips. | https://heygen.com/hyperframes | 【17†L107-L112】 |\n\n*Alle genannten Tools sind entweder aktuell viral auf TikTok (Punkte 1‑5) oder innerhalb der letzten Woche (Punkte 6‑8) als kostenfreie Lösungen bzw. MCP‑Server veröffentlicht worden.*",
  "neu": [
-  "c9a86de3b4",
-  "43914e33af",
-  "ff56f3a2da"
+  "00dc9f10c9",
+  "25891e68e4",
+  "fa884ab193"
  ],
  "items": [
+  {
+   "titel": "openSkydive",
+   "url": "https://github.com/ThinkFlowLab/openSkydive",
+   "quelle": "GitHub",
+   "was": "Open‑source Alternative zu OpenAI Skydive für Desktop‑Steuerung über Sprache/Text",
+   "nutzen": "Ermöglicht Jarvis, Routineaufgaben auf jedem OS automatisch auszuführen und so die Produktivität zu steigern",
+   "vorschlag": "Als Hintergrundagent starten, der Jarvis‑Befehle über MCP empfängt und Klicks, Tippen, Fenster­verwaltung ausführt",
+   "punkte": 95,
+   "id": "00dc9f10c9",
+   "t": 1797748934
+  },
+  {
+   "titel": "lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "quelle": "GitHub",
+   "was": "AI‑Abonnement‑ und API‑Relay‑Preisvergleichs‑Tool für 1 400+ Karten‑Sites und 170+ API‑Relays",
+   "nutzen": "Hilft Lucas, die billigsten KI‑Modelle und API‑Anbieter auszuwählen und damit Kosten für Jarvis und seine Geschäfte zu senken",
+   "vorschlag": "lowb in einem Docker‑Container laufen lassen, Jarvis lässt ihn vor jedem API‑Aufruf abfragen und wechselt automatisch zum günstigsten Provider",
+   "punkte": 88,
+   "id": "25891e68e4",
+   "t": 1797748934
+  },
+  {
+   "titel": "multi-model-cheat-codes",
+   "url": "https://github.com/51bodila/multi-model-cheat-codes",
+   "quelle": "GitHub",
+   "was": "Framework für Multi‑Model‑Agenten, bei dem günstige Modelle für Aufgaben und Top‑Modelle für Entscheidungen eingesetzt werden",
+   "nutzen": "Reduziert Token‑Kosten, während die Qualität der Antworten in Jarvis erhalten bleibt",
+   "vorschlag": "Cheat‑Code‑Strategie in Jarvis’ Agent‑Orchestrierung implementieren, Prompts je nach Komplexität auf die passenden Modelle verteilen",
+   "punkte": 92,
+   "id": "fa884ab193",
+   "t": 1797748934
+  },
   {
    "titel": "goldcage",
    "url": "https://github.com/jidouqie/goldcage",
@@ -635,39 +668,6 @@
    "punkte": 70,
    "id": "c78eb95d0d",
    "t": 1796350026
-  },
-  {
-   "titel": "Caldrin‑Search OSS – SEO‑ und AI‑Visibility‑Plattform",
-   "url": "https://github.com/ankurmans/caldrin-search-oss",
-   "quelle": "GitHub",
-   "was": "Selbst‑hostbare SEO‑Engine mit MCP‑Server für bessere Auffindbarkeit",
-   "nutzen": "Verbessert die Sichtbarkeit von Lucas’ Etsy‑Vorlagen und Social‑Media‑Posts",
-   "vorschlag": "Jarvis nutzt Caldrin, um Keywords zu generieren und Metadaten für Listings zu optimieren",
-   "punkte": 88,
-   "id": "80fab5dc48",
-   "t": 1796252025
-  },
-  {
-   "titel": "Oobabooga WebUI – Open‑Source LLM‑Interface",
-   "url": "https://github.com/mays69426/oobabooga-webui",
-   "quelle": "GitHub",
-   "was": "Lokale Web‑UI für verschiedene LLM‑Modelle, inkl. GPU‑Unterstützung",
-   "nutzen": "Ermöglicht Lucas, eigene KI‑Modelle kostengünstig zu hosten für Content‑Generierung",
-   "vorschlag": "Jarvis startet Oobabooga im Hintergrund und verwendet lokale Modelle für Text‑ und Prompt‑Erstellung",
-   "punkte": 80,
-   "id": "8505846f87",
-   "t": 1796252025
-  },
-  {
-   "titel": "Superserve",
-   "url": "https://superserve.ai",
-   "quelle": "Web",
-   "was": "Agent‑Sandbox mit Pause/Resume‑Funktion und eigenem MCP‑Server, kostenlos",
-   "nutzen": "Lucas kann eigene Agenten für Etsy‑Vorlagen, Social‑Media‑Posts und Krypto‑Bot in einer isolierten Umgebung ausführen",
-   "vorschlag": "Nutze Superserve als MCP‑Server für Jarvis, um Agenten zu hosten und Workflows zu steuern",
-   "punkte": 85,
-   "id": "3b984c9488",
-   "t": 1796146494
   }
  ]
 }
