@@ -1,0 +1,66 @@
+{
+ "id": "zt-33-du-oeffnest-deine-schubl",
+ "series": "Stell dir vor",
+ "episode": 33,
+ "title": "Drei Euro",
+ "caption": "Stell dir vor, du suchst nur nach dem Ladegerät und findest 3 Euro. 💸 Was würdest du SOFORT damit machen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#finanzvibes",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du öffnest deine Schublade und findest exakt 3 Euro, die du vor einer Woche dort vergessen hast.",
+ "scenes": [
+  {
+   "bg": "schreibtisch",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 3,
+   "zahl_label": "€",
+   "text": "Stell dir vor, du kramst in deiner Schublade und greifst nach etwas Hartem.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Es ist eine Münze. Und drei weitere. Genau die, die du vergessen hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 3,
+   "zahl_label": "€",
+   "text": "Du hältst sie in der Hand. Es ist ein winziges Stück Freiheit.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 3,
+   "zahl_label": "€",
+   "pause": 1.2,
+   "text": "Du kaufst dir keinen Kaffee. Aber du lächelst, während du die Treppe runtergehst."
+  },
+  {
+   "bg": "strasse",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Der Tag fühlt sich plötzlich leichter an. Nicht wegen des Geldes.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Wo hast du zuletzt etwas gefunden, das dich kurz hat grinsen lassen?",
+   "pause": 0.0
+  }
+ ]
+}
