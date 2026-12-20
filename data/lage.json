@@ -1,6 +1,6 @@
 {
- "updated": 1797786798,
- "lagebild": "Der Krieg in der Ukraine ist das derzeit wichtigste globale Ereignis, weil Selenskyj ein Rücktrittsangebot für ein Kriegsende macht. Das EU‑Parlament will den geplanten Ausstieg aus Verbrennungsmotoren aufweichen, was die Spritpreise in Deutschland direkt beeinflusst. Der aktuelle Nvidia‑Skandal, den der US‑Handelsminister bestreitet, belastet die Börsen und damit auch Lucas’ Geldanlagen.",
+ "updated": 1797791415,
+ "lagebild": "Weltweit stehen die Proteste gegen hohe Lebenshaltungskosten in Frankreich im Fokus, da sie die anhaltende Inflation in Europa verdeutlichen. Für Lucas in Deutschland bedeutet das steigende Preisniveau unmittelbare Auswirkungen auf Konsumgüter und Spritpreise. Zudem könnte die Initiative des EU‑Parlaments, den Ausstieg aus Verbrennern zu lockern, die Börse und die Automobilbranche in Deutschland bewegen.",
  "orte": [
   {
    "land": "USA",
@@ -735,6 +735,21 @@
    ]
   },
   {
+   "land": "Ungarn",
+   "lat": 47.2,
+   "lon": 19.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Handball-EM: Ungarn holt Bronze nach 79-Tore-Krimi gegen Norwegen",
+     "text": "Ungarns Handballerinnen haben bei der EM Bronze geholt. Der Außenseiter gewann das kleine Finale nach einem 79-Tore-Krimi nach Verlängerung gegen Norwegen.",
+     "url": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Österreich",
    "lat": 47.5,
    "lon": 14.6,
@@ -761,21 +776,6 @@
      "text": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Südkorea",
-   "lat": 36.5,
-   "lon": 127.9,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Präsident Trump droht Südkorea mit US-Truppenabzug",
-     "text": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
-     "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   }
@@ -825,9 +825,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43831,
+   "wert": 43778,
    "einheit": "€",
-   "pct": -0.51,
+   "pct": -0.03,
    "verlauf": [
     44115,
     42549,
@@ -836,20 +836,20 @@
     41727,
     42831,
     44095,
-    43831
+    43812
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1447.52,
+   "wert": 1445.84,
    "einheit": "€",
-   "pct": -0.73
+   "pct": 0.27
   },
   {
    "name": "Solana",
-   "wert": 56.39,
+   "wert": 56.2,
    "einheit": "€",
-   "pct": 0.27
+   "pct": 0.65
   },
   {
    "name": "EUR/CHF",
