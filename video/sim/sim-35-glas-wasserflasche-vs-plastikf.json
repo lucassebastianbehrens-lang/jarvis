@@ -1,0 +1,105 @@
+{
+  "id": "sim-35-glas-wasserflasche-vs-plastikf",
+  "titel": [
+    "GLAS",
+    "PLASTIK"
+  ],
+  "frage": [
+    "Ein‑Liter‑Flasche –",
+    "WER IST ÖKO‑BETRIEBLICHER?"
+  ],
+  "a": {
+    "name": "GLASFLASCHE",
+    "figur": "auto",
+    "dauer_s": 10.0,
+    "menge": 0.13,
+    "info": "0,13 kg CO₂"
+  },
+  "b": {
+    "name": "PET‑FLASCHE",
+    "figur": "rad",
+    "dauer_s": 8.0,
+    "menge": 0.03,
+    "info": "0,03 kg CO₂"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kg CO₂",
+    "zaehler": "Emission",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Glas",
+    "Mitte",
+    "PET"
+  ],
+  "ergebnis": "etwa {p} % weniger CO₂",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 0,03 kg PET statt 0,5 kg Glas – wow!"
+    },
+    {
+      "phase": "intro",
+      "t": "Die Zahlen: Gewicht und CO₂‑Emissionen."
+    },
+    {
+      "phase": "race",
+      "t": "Glasflasche wiegt ca. 0,5 kg und verursacht 0,45 kg CO₂ bei Herstellung."
+    },
+    {
+      "phase": "race",
+      "t": "PET‑Flasche wiegt ca. 0,03 kg und verursacht 0,075 kg CO₂ bei Herstellung."
+    },
+    {
+      "phase": "result",
+      "t": "Nach Recycling‑Quoten bleibt PET‑Flasche etwa 80 Prozent weniger CO₂ übrig."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welche Flasche belastet die Umwelt weniger?",
+    "Nur 0,03 kg PET statt 0,5 kg Glas – wow!",
+    "Mythos: Glas ist immer nachhaltiger."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Glas‑ oder PET‑Flasche? 🌍 Wer hat den kleineren CO₂‑Fußabdruck? #simulation Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#umwelt",
+    "#nachhaltigkeit",
+    "#wasserflasche",
+    "#wissen"
+  ],
+  "quelle": "Leeres 1‑Liter‑Glasflasche ≈0,5 kg (Herstellerangaben); Leere 1‑Liter‑PET‑Flasche ≈0,03 kg (PET‑Flaschenhersteller); CO₂‑Emissionen Glas ≈0,9 kg CO₂/kg (Umweltbundesamt 2022); CO₂‑Emissionen PET ≈2,5 kg CO₂/kg (Umweltbundesamt 2022); Recyclingquote Deutschland 2022: Glas 71 %, PET 66 % (Umweltbundesamt & Verbraucherzentrale 2023).",
+  "fakten": [
+    {
+      "satz": "Leeres 1‑Liter‑Glasflasche wiegt etwa 0,5 kg",
+      "wert": "≈0,5 kg",
+      "quelle": "Herstellerangaben (z. B. Bormioli Rocco)"
+    },
+    {
+      "satz": "Leere 1‑Liter‑PET‑Flasche wiegt etwa 0,03 kg",
+      "wert": "≈0,03 kg",
+      "quelle": "PET‑Flaschenhersteller (z. B. Coca‑Cola GmbH)"
+    },
+    {
+      "satz": "CO₂‑Emissionen für die Herstellung von 1 kg Glas betragen rund 0,9 kg CO₂‑Äquivalente",
+      "wert": "≈0,9 kg CO₂/kg Glas",
+      "quelle": "Umweltbundesamt, Lebenszyklus‑Analyse 2022"
+    },
+    {
+      "satz": "CO₂‑Emissionen für die Herstellung von 1 kg PET betragen rund 2,5 kg CO₂‑Äquivalente",
+      "wert": "≈2,5 kg CO₂/kg PET",
+      "quelle": "Umweltbundesamt, Lebenszyklus‑Analyse 2022"
+    },
+    {
+      "satz": "Recyclingquote in Deutschland 2022: Glas 71 %, PET‑Flaschen 66 %",
+      "wert": "Glas 71 %, PET 66 %",
+      "quelle": "Umweltbundesamt & Verbraucherzentrale 2023"
+    }
+  ]
+}

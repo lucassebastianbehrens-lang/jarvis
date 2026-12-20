@@ -53,5 +53,5 @@
 - [x] Handy‑Streaming vs Radio – 1 Stunde, Datenverbrauch & Strom? (sim-32-handy-streaming-vs-radio)
 - [x] Klimaanlage vs Ventilator – 4 Stunden Nutzung, Strom & Kühlleistung? (sim-33-klimaanlage-vs-ventilator)
 - [x] Batterie‑Handy vs Solarladegerät – 1 Tag Nutzung, Strombedarf? (sim-34-batterie-handy-vs-solarladeger)
-- [ ] Glas‑Wasserflasche vs Plastikflasche – 1 Liter, Gewicht & Umweltimpact?
+- [x] Glas‑Wasserflasche vs Plastikflasche – 1 Liter, Gewicht & Umweltimpact? (sim-35-glas-wasserflasche-vs-plastikf)
 - [ ] Bettwäsche aus Baumwolle vs Mikrofaser – 1 Woche Waschen, Wasser & Energie?
