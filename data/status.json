@@ -1,67 +1,67 @@
 {
- "updated": 1797768104,
+ "updated": 1797786778,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
-   "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Automaton-Schwarm",
-   "ok": false,
-   "info": "letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet"
-  },
-  {
-   "name": "Trader Toni",
-   "ok": false,
-   "info": "letzter Lauf vor 4 h (erwartet alle 2 h) → selbst gestartet"
-  },
-  {
-   "name": "Royale",
-   "ok": false,
-   "info": "letzter Lauf vor 18 h (erwartet alle 14 h) → selbst gestartet"
-  },
-  {
-   "name": "Meme-Makler Max",
-   "ok": true,
-   "info": "ok · vor 56 Min"
-  },
-  {
-   "name": "Forscherin Frieda",
    "ok": true,
    "info": "ok · vor 5 h"
   },
   {
+   "name": "Trader Toni",
+   "ok": false,
+   "info": "letzter Lauf vor 2 h (erwartet alle 2 h) → selbst gestartet"
+  },
+  {
+   "name": "Royale",
+   "ok": true,
+   "info": "ok · vor 4 h"
+  },
+  {
+   "name": "Meme-Makler Max",
+   "ok": true,
+   "info": "läuft gerade"
+  },
+  {
+   "name": "Forscherin Frieda",
+   "ok": true,
+   "info": "ok · vor 11 h"
+  },
+  {
    "name": "Agentin Ada",
    "ok": false,
-   "info": "letzter Lauf vor 7 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 5 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Postbote Paul",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": false,
    "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/50616878360"
+   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/50649179518"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": false,
-   "info": "zuletzt vor 216 Min aktualisiert"
+   "info": "zuletzt vor 146 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -75,20 +75,12 @@
   }
  ],
  "repariert": [
-  "Automaton Ava",
-  "Automaton-Schwarm",
   "Trader Toni",
-  "Royale",
   "Agentin Ada",
   "Postbote Paul",
   "Regisseurin Rita"
  ],
  "verlauf": [
-  {
-   "t": 1796025596,
-   "ok": 14,
-   "n": 17
-  },
   {
    "t": 1796073478,
    "ok": 11,
@@ -322,6 +314,11 @@
   {
    "t": 1797768104,
    "ok": 6,
+   "n": 14
+  },
+  {
+   "t": 1797786778,
+   "ok": 9,
    "n": 14
   }
  ]
