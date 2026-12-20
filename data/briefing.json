@@ -1,23 +1,17 @@
 {
- "t": 1797676799,
- "datum": "Samstag, 19.12.2026",
- "fazit": "Heute haben 12 Bots 62 Aufträge erledigt (davon 4 mit Fehlern) und ein neuer Auftrag („Etsy‑Listing optimieren“) ist eingetroffen; das Wichtigste ist, das Problem beim Automaton‑Schwarm sofort zu lösen, damit er nicht wieder ausfällt.",
+ "t": 1797763434,
+ "datum": "Sonntag, 20.12.2026",
+ "fazit": "Die Bots haben 54 Aufträge erledigt (davon 4 fehlerhaft), ein neuer Auftrag steht bereit und ein neues Tool – openSkydive – ist entdeckt worden. Heute solltest du das Problem mit Trader Toni sofort prüfen, damit er wieder planmäßig alle 2 Stunden läuft.",
  "zeilen": [
-  "🤖 12 Bots haben 62 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 54 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 758,27 € (+2,85 € in 24 h), 2 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Etsy-Listing optimieren lassen“.",
-  "📚 3 neue Tools/Trends entdeckt – Top: goldcage.",
-  "🛡️ Wächter: 3 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton-Schwarm, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 761,68 € (+3,41 € in 24 h), 1 Trades – Spielgeld",
+  "🔭 1 neue Aufträge gefunden, z. B. „Bewerbung und Lebenslauf überarbeiten lassen“.",
+  "📚 3 neue Tools/Trends entdeckt – Top: openSkydive.",
+  "🛡️ Wächter: 2 Problem(e) – Trader Toni: letzter Lauf vor 4 h (erwartet alle 2 h) → selbst gestartet",
+  "🔧 Selbst repariert: Trader Toni."
  ],
  "bots": [
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 9,
-   "fehler": 0
-  },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
@@ -27,25 +21,19 @@
   {
    "name": "Trader Toni",
    "icon": "📈",
-   "ok": 8,
+   "ok": 7,
    "fehler": 0
   },
   {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 8,
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 7,
    "fehler": 0
   },
   {
    "name": "Agentin Ada",
    "icon": "🛰️",
    "ok": 7,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 5,
    "fehler": 0
   },
   {
@@ -61,9 +49,15 @@
    "fehler": 0
   },
   {
-   "name": "Royale",
+   "name": "Meme-Makler Max",
    "icon": "🎰",
-   "ok": 3,
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 5,
    "fehler": 0
   },
   {
@@ -73,15 +67,21 @@
    "fehler": 0
   },
   {
-   "name": "Butler Bruno",
-   "icon": "🎩",
-   "ok": 1,
+   "name": "Royale",
+   "icon": "🎰",
+   "ok": 2,
    "fehler": 0
   },
   {
    "name": "Forscherin Frieda",
    "icon": "📚",
    "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 0,
    "fehler": 0
   }
  ],
@@ -94,31 +94,45 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 758.27,
-   "diff": 2.85,
-   "trades": 2,
-   "gewinner": 2,
-   "pnl": 2.84
+   "wert": 761.68,
+   "diff": 3.41,
+   "trades": 1,
+   "gewinner": 1,
+   "pnl": 3.41
   }
  },
  "neu": [
   {
-   "titel": "goldcage",
-   "nutzen": "Schafft sichere, isolierte Umgebung für empfindliche KI‑Aufgaben und schützt private Daten",
-   "url": "https://github.com/jidouqie/goldcage"
+   "titel": "openSkydive",
+   "nutzen": "Ermöglicht Jarvis, Routineaufgaben auf jedem OS automatisch auszuführen und so die Produktivität zu steigern",
+   "url": "https://github.com/ThinkFlowLab/openSkydive"
   },
   {
-   "titel": "AI‑IAM",
-   "nutzen": "Bietet Lucas eine zentrale Governance für Jarvis‑Bots, verhindert Missbrauch",
-   "url": "https://github.com/huizhi-ai/AI-IAM"
+   "titel": "lowb",
+   "nutzen": "Hilft Lucas, die billigsten KI‑Modelle und API‑Anbieter auszuwählen und damit Kosten für Jarvis und seine Geschäfte zu senken",
+   "url": "https://github.com/xuliang2024/lowb"
   },
   {
-   "titel": "rustyard",
-   "nutzen": "Erleichtert Lucas das Auffinden, Installieren und Aktualisieren von Rust‑Tools, die Jarvis nutzen kann",
-   "url": "https://github.com/rustyardorg/rustyard"
+   "titel": "multi-model-cheat-codes",
+   "nutzen": "Reduziert Token‑Kosten, während die Qualität der Antworten in Jarvis erhalten bleibt",
+   "url": "https://github.com/51bodila/multi-model-cheat-codes"
   }
  ],
  "verlauf": [
+  {
+   "t": 1797676799,
+   "datum": "Samstag, 19.12.2026",
+   "fazit": "Heute haben 12 Bots 62 Aufträge erledigt (davon 4 mit Fehlern) und ein neuer Auftrag („Etsy‑Listing optimieren“) ist eingetroffen; das Wichtigste ist, das Problem beim Automaton‑Schwarm sofort zu lösen, damit er nicht wieder ausfällt.",
+   "zeilen": [
+    "🤖 12 Bots haben 62 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 758,27 € (+2,85 € in 24 h), 2 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Etsy-Listing optimieren lassen“.",
+    "📚 3 neue Tools/Trends entdeckt – Top: goldcage.",
+    "🛡️ Wächter: 3 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton-Schwarm, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1797592253,
    "datum": "Freitag, 18.12.2026",
@@ -296,19 +310,6 @@
     "📚 4 neue Tools/Trends entdeckt – Top: Offlane AI.",
     "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 10 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1796480005,
-   "datum": "Samstag, 05.12.2026",
-   "fazit": "Deine Bots haben 46 Aufträge erledigt, nur einer hatte einen Fehler, und Ava hat sich selbst neu gestartet. Wichtig: den fehlerhaften Bot sofort analysieren und beheben.",
-   "zeilen": [
-    "🤖 12 Bots haben 46 Aufträge erledigt, 1 mit Fehler.",
-    "📈 Krypto-Bot: 933,32 € (-66,68 € in 24 h), 5 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 762,31 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📚 8 neue Tools/Trends entdeckt – Top: CleverUtils MCP-Server.",
-    "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Meme-Makler Max, Forscherin Frieda, Agentin Ada, Postbote Paul."
    ]
   }
  ]
