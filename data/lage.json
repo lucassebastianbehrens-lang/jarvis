@@ -1,14 +1,26 @@
 {
- "updated": 1797832076,
- "lagebild": "Das EU‑Parlament will den geplanten Verbrenner‑Ausstieg abmildern, was die Benzin‑ und Dieselpreise in Deutschland unmittelbar beeinflusst.  \nProteste gegen die hohen Lebenshaltungskosten in Frankreich zeigen, dass die Preissteigerungen auch in Deutschland spürbar werden.  \nDie laufenden Ukraine‑Beitrittsverhandlungen auf dem EU‑Gipfel treiben die Börsenvolatilität an, was Lucas’ Investments betrifft.",
+ "updated": 1797867378,
+ "lagebild": "Der anhaltende Russland‑Ukraine‑Konflikt, inklusive des fortgesetzten Gefangenenaustauschs, bleibt das wichtigste weltweite Ereignis. Gleichzeitig lösen Proteste in Frankreich gegen hohe Lebenshaltungskosten Spannungen an den europäischen Finanzmärkten aus. Für Lucas in Deutschland können diese Entwicklungen die Preise, die Spritkosten und die Börsenkurse beeinflussen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 24,
-   "heiss": 21,
+   "anzahl": 25,
+   "heiss": 22,
    "meldungen": [
+    {
+     "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+     "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
      "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
@@ -32,18 +44,6 @@
      "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,9 +51,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 34,
-   "heiss": 14,
+   "anzahl": 35,
+   "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+     "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
      "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
@@ -83,12 +89,6 @@
      "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-     "text": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
+   "anzahl": 29,
    "heiss": 11,
    "meldungen": [
     {
@@ -118,21 +118,21 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Iris Sayram, ARD Berlin, zur Diskussion über AfD-Verbotsprüfung",
+     "text": "Iris Sayram, ARD Berlin, zur Diskussion über AfD-Verbotsprüfung",
+     "url": "https://www.tagesschau.de/video/video-1704786.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
      "text": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
      "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
-     "text": "Tennisstar Alexander Zverev, Ski-Ass Emma Aicher und die deutschen Hockey-Männer sind Deutschlands Sportler des Jahres 2026. Sie wurden im festlich geschmückten Kurhaus in Baden-Baden geehrt.",
-     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
-     "text": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
+     "titel": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+     "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,9 +141,15 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 17,
-   "heiss": 14,
+   "anzahl": 16,
+   "heiss": 13,
    "meldungen": [
+    {
+     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
      "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
@@ -173,12 +179,6 @@
      "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,8 +186,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 15,
-   "heiss": 5,
+   "anzahl": 14,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
@@ -231,19 +231,13 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 8,
-   "heiss": 6,
+   "anzahl": 7,
+   "heiss": 5,
    "meldungen": [
     {
      "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
      "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
-     "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -269,6 +263,12 @@
      "text": "Brandanschläge, Sprengstoffpläne, jüdische Ziele: Die Terror-Gruppe HAYI wird mit einer Anschlagsserie in Europa in Verbindung gebracht. Neue Ermittlungen werfen Fragen nach Teherans Rolle auf.",
      "url": "https://www.dw.com/de/terror-gruppe-hayi-die-spur-führt-zu-irans-schattennetzwerk/a-80200278?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    },
+    {
+     "titel": "Iran: Sepideh Gholian über staatliche Gewalt und Repression",
+     "text": "Die Islamische Republik habe den Tod normalisiert und versuche, die Opfer auf bloße Zahlen zu reduzieren, sagt die Bürgerrechtsaktivistin Sepideh Gholian im Gespräch mit der Deutschen Welle.",
+     "url": "https://www.dw.com/de/iran-sepideh-gholian-über-staatliche-gewalt-und-repression/a-80189760?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -276,7 +276,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
+   "anzahl": 8,
    "heiss": 4,
    "meldungen": [
     {
@@ -298,21 +298,21 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "China sagt \"Dune\"-Premiere wegen Dalai-Lama-Bezugs ab",
+     "text": "Ein vom tibetischen Oberhaupt inspiriertes Filmkostüm sorgt in China für Aufregung. Mehrere Vorpremieren des neuen Science-Fiction-Films wurden abgesagt. Peking erneuert unterdessen seine Vorwürfe gegen den Dalai Lama.",
+     "url": "https://www.dw.com/de/china-sagt-dune-premiere-wegen-dalai-lama-bezugs-ab/a-80269351?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "News kompakt: Papst hofft auf längeren Frieden in der Ukraine",
+     "text": "Papst Leo XIV. begrüßt die ausgehandelte Waffenruhe zwischen Russland und der Ukraine. Ein Toter bei Massendemonstration im Libanon. China meldet erste MERS-Fälle seit 2015. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-papst-hofft-auf-längeren-frieden-in-der-ukraine/a-80268795?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
      "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
      "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
      "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "US-Senat billigt Verbot chinesischer Autos bis 2042",
-     "text": "Mit einem weitreichenden Verbot will der Kongress die Autobranche in den USA vor wachsender Konkurrenz aus China schützen. Eine Änderung am Gesetzentwurf ist auch für den deutschen Hersteller Mercedes-Benz von Bedeutung.",
-     "url": "https://www.dw.com/de/us-senat-billigt-verbot-chinesischer-autos-bis-2042/a-80248006?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
-     "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
-     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -321,19 +321,13 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 4,
    "meldungen": [
     {
      "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
      "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
-     "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
      "quelle": "tagesschau"
     },
     {
@@ -359,50 +353,11 @@
      "text": "Das EU-Parlament würdigt den Internationalen Strafgerichtshof mit dem Sacharow-Preis. Die Auszeichnung für Menschenrechte erfolgt zu einer Zeit, in der US-Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.",
      "url": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 6,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Neue Welle von Cyberangriffen in Australien",
-     "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
-     "quelle": "tagesschau"
     },
     {
-     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
-     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
-     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien meldet Hackerangriff auf Innenministerium",
-     "text": "In Australien wird ausgerechnet das Innenministerium Ziel einer Hackerattacke. Die Behörde ist federführend bei der nationalen Cybersicherheitspolitik.",
-     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf",
+     "titel": "EU-Sanktionen gefährden Münchens Olympiabewerbung",
+     "text": "Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.",
+     "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -411,7 +366,7 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
     {
@@ -439,15 +394,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
      "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
      "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -456,7 +411,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 10,
+   "anzahl": 9,
    "heiss": 1,
    "meldungen": [
     {
@@ -490,10 +445,82 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
-     "text": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
+     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
+   "anzahl": 5,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Neue Welle von Cyberangriffen in Australien",
+     "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
+     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
+     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 4,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Paul Jens, ARD Kairo, zur Lage in Beirut nach Protesten von Hisbollah-Anhängern",
+     "text": "Paul Jens, ARD Kairo, zur Lage in Beirut nach Protesten von Hisbollah-Anhängern",
+     "url": "https://www.tagesschau.de/video/video-1704756.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+     "text": "Die proiranische Hisbollah soll laut einer Vereinbarung zwischen libanesischer und israelischer Regierung entwaffnet werden. Dagegen demonstrierten in Beirut zehntausende Anhänger der Miliz. Ein Mensch wurde getötet.",
+     "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "News kompakt: Papst hofft auf längeren Frieden in der Ukraine",
+     "text": "Papst Leo XIV. begrüßt die ausgehandelte Waffenruhe zwischen Russland und der Ukraine. Ein Toter bei Massendemonstration im Libanon. China meldet erste MERS-Fälle seit 2015. Der DW-Nachrichtenüberblick.",
+     "url": "https://www.dw.com/de/news-kompakt-papst-hofft-auf-längeren-frieden-in-der-ukraine/a-80268795?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -505,15 +532,15 @@
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
-     "text": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
-     "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
+     "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+     "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
-     "text": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704622.html",
+     "titel": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+     "text": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
+     "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -525,31 +552,10 @@
    ]
   },
   {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
-     "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
-   "anzahl": 2,
+   "anzahl": 3,
    "heiss": 2,
    "meldungen": [
     {
@@ -562,6 +568,12 @@
      "titel": "Ägypten: Mindestens 30 Tote bei Großbrand auf Autobahn in Gizeh",
      "text": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
      "url": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Paul Jens, ARD Kairo, zur Lage in Beirut nach Protesten von Hisbollah-Anhängern",
+     "text": "Paul Jens, ARD Kairo, zur Lage in Beirut nach Protesten von Hisbollah-Anhängern",
+     "url": "https://www.tagesschau.de/video/video-1704756.html",
      "quelle": "tagesschau"
     }
    ]
@@ -592,9 +604,57 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-     "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
+     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
+     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Südafrika",
+   "lat": -30.6,
+   "lon": 22.9,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
+     "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
+     "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
+     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
+     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Südafrikanische Flüchtlinge in den USA zwischen Hoffen und Bedauern",
+     "text": "Tausende weiße Südafrikaner sind als Flüchtlinge in die USA gekommen. Doch für manche hat sich die Einladung von US-Präsident Trump als Albtraum entpuppt.",
+     "url": "https://www.dw.com/de/südafrikanische-flüchtlinge-in-den-usa-zwischen-hoffen-und-bedauern/a-80265042?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
+     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
+     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+     "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -619,9 +679,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-     "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+     "titel": "Darts-WM: Beau Greaves schickt Gabriel Clemens heim",
+     "text": "Der deutsche Dartsprofi Gabriel Clemens ist bei der WM in London an der Engländerin Beau Greaves gescheitert.",
+     "url": "https://www.sportschau.de/darts/neun-legs-in-serie-beau-greaves-schickt-gabriel-clemens-heim,darts-wm-beau-greaves-gabriel-clemens-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -657,33 +717,6 @@
    ]
   },
   {
-   "land": "Südafrika",
-   "lat": -30.6,
-   "lon": 22.9,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
-     "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
-     "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
-     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
-     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
-     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
-     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
@@ -694,21 +727,6 @@
      "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
      "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
      "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
-     "text": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704620.html",
      "quelle": "tagesschau"
     }
    ]
@@ -756,37 +774,37 @@
    ]
   },
   {
-   "land": "Griechenland",
-   "lat": 39.1,
-   "lon": 21.8,
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
    "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Brisante Wende im griechischen Abhörskandal",
-     "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Max Pompl.",
-     "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+     "titel": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
+     "text": "Vor fast 20 Jahren wurde der türkisch-armenische Journalist Dink in Istanbul erschossen. Ein damals minderjähriger Nationalist wurde dafür verurteilt. Doch nun sieht die türkische Justiz Anlass für neue Ermittlungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
-     "text": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
-     "quelle": "tagesschau"
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
+   "land": "Griechenland",
+   "lat": 39.1,
+   "lon": 21.8,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
-     "text": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
-     "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
+     "titel": "Brisante Wende im griechischen Abhörskandal",
+     "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Moritz Pompl.",
+     "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -794,13 +812,13 @@
  ],
  "ohne_land": [
   {
-   "titel": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
-   "url": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
+   "titel": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
-   "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
+   "titel": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -837,9 +855,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42652,
+   "wert": 42018,
    "einheit": "€",
-   "pct": -1.9,
+   "pct": -3.31,
    "verlauf": [
     42549,
     41128,
@@ -848,20 +866,20 @@
     42831,
     44095,
     43460,
-    42676
+    42107
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1411.2,
+   "wert": 1379.61,
    "einheit": "€",
-   "pct": -2.42
+   "pct": -3.97
   },
   {
    "name": "Solana",
-   "wert": 55.27,
+   "wert": 53.77,
    "einheit": "€",
-   "pct": -0.41
+   "pct": -4.34
   },
   {
    "name": "EUR/CHF",
