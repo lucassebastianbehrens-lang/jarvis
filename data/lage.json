@@ -1,24 +1,18 @@
 {
- "updated": 1797809965,
- "lagebild": "Der Krieg in der Ukraine bleibt das wichtigste weltweite Ereignis, wobei Selenskyj seinen Rücktritt anbietet, um den Konflikt zu beenden. Gleichzeitig plant das EU‑Parlament, das geplante Verbrenner‑Verbot abzumildern, was direkte Folgen für die Spritpreise in Deutschland haben wird. Diese beiden Entwicklungen prägen die wirtschaftliche Lage in Deutschland und damit die Kosten, die Lucas direkt betreffen.",
+ "updated": 1797832076,
+ "lagebild": "Das EU‑Parlament will den geplanten Verbrenner‑Ausstieg abmildern, was die Benzin‑ und Dieselpreise in Deutschland unmittelbar beeinflusst.  \nProteste gegen die hohen Lebenshaltungskosten in Frankreich zeigen, dass die Preissteigerungen auch in Deutschland spürbar werden.  \nDie laufenden Ukraine‑Beitrittsverhandlungen auf dem EU‑Gipfel treiben die Börsenvolatilität an, was Lucas’ Investments betrifft.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 23,
-   "heiss": 20,
+   "anzahl": 24,
+   "heiss": 21,
    "meldungen": [
     {
      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
      "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-     "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -44,6 +38,12 @@
      "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
+     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -52,7 +52,7 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 34,
-   "heiss": 13,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
@@ -61,15 +61,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "USA: Schule der Weihnachtsmänner",
-     "text": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Bör",
-     "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
      "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA: Schule der Weihnachtsmänner",
+     "text": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Bör",
+     "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,8 +96,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 31,
-   "heiss": 12,
+   "anzahl": 28,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
@@ -118,21 +118,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
-     "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
-     "text": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+     "titel": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+     "text": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
+     "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
      "text": "Tennisstar Alexander Zverev, Ski-Ass Emma Aicher und die deutschen Hockey-Männer sind Deutschlands Sportler des Jahres 2026. Sie wurden im festlich geschmückten Kurhaus in Baden-Baden geehrt.",
      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
+     "text": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
      "quelle": "tagesschau"
     }
    ]
@@ -144,12 +144,6 @@
    "anzahl": 17,
    "heiss": 14,
    "meldungen": [
-    {
-     "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-     "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
      "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
@@ -179,6 +173,12 @@
      "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
+     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,13 +186,13 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 14,
-   "heiss": 4,
+   "anzahl": 15,
+   "heiss": 5,
    "meldungen": [
     {
-     "titel": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
-     "text": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes.",
-     "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -292,9 +292,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-     "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+     "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+     "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
+     "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -408,6 +408,51 @@
    ]
   },
   {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 7,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
+     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
@@ -453,41 +498,23 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 6,
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 3,
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "titel": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+     "text": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
+     "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "titel": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
+     "text": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704622.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     },
     {
      "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
@@ -543,7 +570,7 @@
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 5,
+   "anzahl": 4,
    "heiss": 0,
    "meldungen": [
     {
@@ -569,75 +596,6 @@
      "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-     "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
-     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
-     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Auswärtiges Amt: Lage in Syrien stabilisiert sich",
-     "text": "Der Lagebericht des Auswärtigen Amtes geht von einer verbesserten Sicherheitslage in Syrien aus. Doch das vertrauliche Papier, das dem NDR vorliegt, zeigt auch, wie fragil die Situation im Land ist. Von R. Pinkert.",
-     "url": "https://www.tagesschau.de/investigativ/ndr/syrien-lagebericht-auswaertiges-amt-102.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
-     "text": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704620.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Langenhan gewinnt in Tausendstel-Krimi",
-     "text": "Die deutschen Rennrodler haben sich beim Weltcup in Yanqing mal wieder einen packenden Schlagabtausch mit den österreichischen Schlitten geliefert.",
-     "url": "https://www.sportschau.de/wintersport/rodeln/langenhan-gewinnt-in-tausendstel-krimi,einsitzer-maenner-yanqing-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
-     "text": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704622.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -664,6 +622,21 @@
      "titel": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
      "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -726,6 +699,21 @@
    ]
   },
   {
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
+     "text": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704620.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -768,6 +756,27 @@
    ]
   },
   {
+   "land": "Griechenland",
+   "lat": 39.1,
+   "lon": 21.8,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Brisante Wende im griechischen Abhörskandal",
+     "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Max Pompl.",
+     "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
+     "text": "\"Athens Santa Run\", Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -778,21 +787,6 @@
      "titel": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
      "text": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
      "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Ungarn",
-   "lat": 47.2,
-   "lon": 19.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Handball-EM: Ungarn holt Bronze nach 79-Tore-Krimi gegen Norwegen",
-     "text": "Ungarns Handballerinnen haben bei der EM Bronze geholt. Der Außenseiter gewann das kleine Finale nach einem 79-Tore-Krimi nach Verlängerung gegen Norwegen.",
-     "url": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -843,31 +837,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43383,
+   "wert": 42652,
    "einheit": "€",
-   "pct": -1.68,
+   "pct": -1.9,
    "verlauf": [
-    44115,
     42549,
     41128,
     41229,
     41727,
     42831,
     44095,
-    43388
+    43460,
+    42676
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1439.59,
+   "wert": 1411.2,
    "einheit": "€",
-   "pct": -1.73
+   "pct": -2.42
   },
   {
    "name": "Solana",
-   "wert": 55.54,
+   "wert": 55.27,
    "einheit": "€",
-   "pct": -1.8
+   "pct": -0.41
   },
   {
    "name": "EUR/CHF",
