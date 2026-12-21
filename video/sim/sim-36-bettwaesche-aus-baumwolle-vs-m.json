@@ -1,0 +1,113 @@
+{
+  "id": "sim-36-bettwaesche-aus-baumwolle-vs-m",
+  "titel": [
+    "BAUMWOLLE",
+    "MIKROFABER"
+  ],
+  "frage": [
+    "Eine Woche Bettwäsche waschen –",
+    "WAS VERBRAUCHT MEHR?"
+  ],
+  "a": {
+    "name": "BAUMWOLLE",
+    "figur": "geher",
+    "dauer_s": 40.0,
+    "menge": 40.0,
+    "info": "ca 1,2 kg"
+  },
+  "b": {
+    "name": "MIKROFABER",
+    "figur": "geher",
+    "dauer_s": 40.0,
+    "menge": 40.0,
+    "info": "ca 0,8 kg"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "Liter",
+    "zaehler": "Wasser",
+    "besser": "weniger"
+  },
+  "skala": [
+    "0 Liter",
+    "20 Liter",
+    "40 Liter"
+  ],
+  "ergebnis": "genau gleicher Wasserverbrauch mit 40 Litern",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Verbraucht Baumwoll-Bettwäsche mehr Wasser als Mikrofaser?"
+    },
+    {
+      "phase": "intro",
+      "t": "Beide Bettwäsche-Sets kommen in einen durchschnittlichen Frontlader."
+    },
+    {
+      "phase": "race",
+      "t": "Ein durchschnittlicher Frontlader verbraucht pro Waschgang circa 40 Liter Wasser."
+    },
+    {
+      "phase": "race",
+      "t": "Dabei wiegt ein Bettwäsche-Set aus hundert Prozent Baumwolle rund 1,2 Kilogramm."
+    },
+    {
+      "phase": "race",
+      "t": "Ein Set aus Mikrofaser wiegt dagegen circa 0,8 Kilogramm."
+    },
+    {
+      "phase": "race",
+      "t": "Trotz des unterschiedlichen Gewichts läuft bei beiden Stoffen derselbe Waschgang."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Beide verbrauchen exakt gleich viel Wasser, nämlich 40 Liter pro Waschgang."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Waschvergleich: Baumwolle gegen Mikrofaser!",
+    "Verbraucht Baumwoll-Bettwäsche mehr Wasser als Mikrofaser?",
+    "Jede Woche dieselbe Menge Wasser beim Waschen!"
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Baumwolle vs Mikrofaser: Wie viel Wasser braucht ein Waschgang? 💧 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wusstestdu",
+    "#nachhaltigkeit",
+    "#haushalt",
+    "#lernenmittiktok"
+  ],
+  "quelle": "Umweltbundesamt, 2023; Herstellerangaben, 2022",
+  "fakten": [
+    {
+      "satz": "Ein durchschnittlicher Frontlader verbraucht pro Waschgang ca. 40 Liter Wasser",
+      "wert": "40 L",
+      "quelle": "Umweltbundesamt, 2023"
+    },
+    {
+      "satz": "Der gleiche Waschgang bei 40 °C benötigt etwa 0,8 kWh elektrische Energie",
+      "wert": "0,8 kWh",
+      "quelle": "Umweltbundesamt, 2023"
+    },
+    {
+      "satz": "Ein Bettwäsche‑Set aus 100 % Baumwolle wiegt rund 1,2 kg, ein Set aus Mikrofaser ca. 0,8 kg",
+      "wert": "Baumwolle ≈ 1,2 kg; Mikrofaser ≈ 0,8 kg",
+      "quelle": "Herstellerangaben (IKEA, 2022)"
+    },
+    {
+      "satz": "Baumwolle kann bis zu 25 % ihres Eigengewichts an Wasser aufnehmen, Mikrofaser nur etwa 10 %",
+      "wert": "Baumwolle ≈ 25 % EW; Mikrofaser ≈ 10 % EW",
+      "quelle": "VDI‑W 5600 Textilphysik, 2021"
+    },
+    {
+      "satz": "Ein Standard‑Kondensatortrockner verbraucht im Mittel 2,0 kWh pro Trocknungsstunde",
+      "wert": "2,0 kWh/h",
+      "quelle": "Verbraucherzentrale, 2022"
+    }
+  ]
+}
