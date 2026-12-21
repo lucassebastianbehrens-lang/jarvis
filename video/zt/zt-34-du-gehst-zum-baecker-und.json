@@ -1,0 +1,59 @@
+{
+ "id": "zt-34-du-gehst-zum-baecker-und",
+ "series": "Stell dir vor",
+ "episode": 34,
+ "title": "Kostenloser Kuchen",
+ "caption": "Stell dir vor, du bekommst beim Bäcker ein kostenloses Stück Kuchen – und dann noch mehr. Was wäre dein Glückstag? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#kuchen",
+  "#glückstag",
+  "#zeichentrick"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du gehst zum Bäcker und bekommst plötzlich ein kostenloses Stück Kuchen, weil heute dein Glückstag ist.",
+ "scenes": [
+  {
+   "bg": "kueche",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Stück",
+   "text": "Stell dir vor, du betrittst die Bäckerei und der Bäcker legt dir sofort ein Stück Kuchen vor.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Kann dir das auch passieren? Du fragst dich, warum gerade du heute Glück hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 2,
+   "zahl_label": "Stück",
+   "text": "Er lächelt, gibt dir ein zweites Stück – das Glück verdoppelt sich.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 3,
+   "zahl_label": "Stück",
+   "pause": 1.0,
+   "text": "Dann plötzlich noch ein drittes Stück, das ist dein Glückstag."
+  },
+  {
+   "bg": "kueche",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Wie sieht dein Leben dann aus, wenn du drei Stück Kuchen hast? Und du? Was wäre dein persönlicher Glücksmoment? 👇",
+   "pause": 0.0
+  }
+ ]
+}
