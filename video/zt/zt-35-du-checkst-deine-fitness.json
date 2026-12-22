@@ -1,0 +1,62 @@
+{
+ "id": "zt-35-du-checkst-deine-fitness",
+ "series": "Stell dir vor",
+ "episode": 35,
+ "title": "Laufstrecke",
+ "caption": "Stell dir vor, deine Fitness‑App zeigt dir mehr Kilometer als du gelaufen bist. Was würdest du tun? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#fitness",
+  "#alltag",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du checkst deine Fitness‑App und sie zeigt dir 12 km Laufstrecke an, obwohl du nur 3 km gelaufen bist – jeder Schritt fühlte sich leicht an.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 12,
+   "zahl_label": "km",
+   "pause": 0.9,
+   "text": "Stell dir vor, deine Fitness‑App zeigt dir zwölf Kilometer Laufstrecke an, obwohl du nur drei Kilometer gelaufen bist."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "handy",
+   "text": "Du schaust auf die Karte, jeder Schritt fühlte sich leicht an, fast wie Schweben.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Plötzlich blinkt die App: „Super! Du hast dein Ziel erreicht.“",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Du fühlst dich stolz, obwohl die Zahlen nicht passen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt ehrlich: Hast du schon mal eine App über deine Leistung schummeln sehen? 👇",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "handy",
+   "text": "Vielleicht willst du das nächste Mal die Distanz selbst messen, um zu sehen, wie leicht du wirklich bist.",
+   "pause": 0.0
+  }
+ ]
+}
