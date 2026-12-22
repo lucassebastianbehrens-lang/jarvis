@@ -1,6 +1,6 @@
 {
- "updated": 1797974693,
- "lagebild": "Das wichtigste globale Ereignis ist die Verschärfung der Chip‑Exportkontrollen des US‑Kongresses gegenüber China, die die internationale Wirtschaft stark belastet. In Deutschland spürt Lucas die direkten Folgen: die Börse reagiert mit deutlichen Kursverlusten, die Kraftstoffpreise an den Tankstellen steigen, und die Preise für Konsumgüter erhöhen sich. Diese Entwicklungen zeigen, wie geopolitische Entscheidungen sofort die heimische Wirtschaft beeinflussen.",
+ "updated": 1797975024,
+ "lagebild": "Der EU‑Gipfel, auf dem die Beitrittsverhandlungen mit der Ukraine weiter vorangetrieben werden, dominiert derzeit die internationale Agenda. Gleichzeitig verschärft der US‑Kongress die Chip‑Exportkontrollen, was die globale Technologiewirtschaft und die Börsen stark beeinflusst. Keine der aufgeführten Meldungen betrifft jedoch direkt Preise, Sprit oder die Börse für Lucas in Deutschland.",
  "orte": [
   {
    "land": "Russland",
@@ -867,9 +867,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44285,
+   "wert": 44629,
    "einheit": "€",
-   "pct": 5.56,
+   "pct": 6.55,
    "verlauf": [
     41128,
     41229,
@@ -878,20 +878,20 @@
     44095,
     43460,
     42036,
-    44405
+    44559
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1428.63,
+   "wert": 1434.21,
    "einheit": "€",
-   "pct": 3.59
+   "pct": 4.14
   },
   {
    "name": "Solana",
-   "wert": 56.41,
+   "wert": 56.59,
    "einheit": "€",
-   "pct": 5.12
+   "pct": 5.57
   },
   {
    "name": "EUR/CHF",
