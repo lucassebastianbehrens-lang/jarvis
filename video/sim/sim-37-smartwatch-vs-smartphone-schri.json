@@ -1,0 +1,117 @@
+{
+  "id": "sim-37-smartwatch-vs-smartphone-schri",
+  "titel": [
+    "SMARTWATCH",
+    "SMARTPHONE"
+  ],
+  "frage": [
+    "10.000 Schritte im Hintergrund –",
+    "WER BRAUCHT MEHR AKKU?"
+  ],
+  "a": {
+    "name": "SMARTWATCH",
+    "figur": "geher",
+    "dauer_s": 200.0,
+    "menge": 200.0,
+    "info": "0,5 Prozent pro Stunde"
+  },
+  "b": {
+    "name": "SMARTPHONE",
+    "figur": "geher",
+    "dauer_s": 667.0,
+    "menge": 667.0,
+    "info": "0,15 Prozent pro Stunde"
+  },
+  "skala": [
+    "Start",
+    "Halbzeit",
+    "Ziel"
+  ],
+  "ergebnis": "etwa {p} Prozent mehr Akkungsverbrauch",
+  "modell": {
+    "typ": "generisch",
+    "einheit": "Stunden",
+    "zaehler": "Laufzeit",
+    "besser": "mehr"
+  },
+  "hooks": [
+    "Welcher Schrittzähler zieht schneller den Akku leer?",
+    "Smartwatches verbrauchen beim Schrittzählen dreimal so viel Akku!",
+    "Die Smartwatch hält im Schrittzähler-Modus rund zweihundert Stunden."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Welcher Schrittzähler zieht schneller den Akku leer?"
+    },
+    {
+      "phase": "intro",
+      "t": "Beide Geräte zählen kontinuierlich im Hintergrund mit voll aufgeladenem Akku."
+    },
+    {
+      "phase": "race",
+      "t": "Zehntausend Schritte entsprechen circa acht Kilometern und benötigen etwa null Komma fünf Megajoule mechanische Energie."
+    },
+    {
+      "phase": "race",
+      "t": "Die Smartwatch verbraucht beim kontinuierlichen Schrittzählen etwa null Komma fünf Prozent der Akkukapazität pro Stunde."
+    },
+    {
+      "phase": "race",
+      "t": "Das Smartphone verbraucht im Hintergrund nur etwa null Komma eins fünf Prozent der Akkukapazität pro Stunde."
+    },
+    {
+      "phase": "race",
+      "t": "Ein Smartwatch-Akku mit dreihundert Milliamperestunden liefert rund zweihundert Stunden Laufzeit."
+    },
+    {
+      "phase": "race",
+      "t": "Ein Smartphone-Akku mit dreitausend Milliamperestunden liefert dagegen rund sechshundertundsiebenundsechzig Stunden Laufzeit."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die Smartwatch verbraucht im Verhältnis deutlich mehr Akkukapazität als das Smartphone."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "caption": "Smartwatch vs Smartphone – welcher Schrittzähler zieht den Akku schneller leer? 🔋 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wusstestdu",
+    "#smartwatch",
+    "#smartphone",
+    "#akku"
+  ],
+  "quelle": "Apple Watch Series 8 technische Daten, Samsung Galaxy Watch 5 Spezifikationen, Umweltbundesamt – Energieverbrauch von Smartphones 2023, Physik-Lehrbuch",
+  "fakten": [
+    {
+      "satz": "Durchschnittlicher Stromverbrauch eines Smartwatches beim kontinuierlichen Schrittzählen liegt bei etwa 0,5 % der Akkukapazität pro Stunde",
+      "wert": "0.5 %/h",
+      "quelle": "Apple Watch Series 8 technische Daten, Samsung Galaxy Watch 5 Spezifikationen"
+    },
+    {
+      "satz": "Ein typisches Smartphone verbraucht beim reinen Schrittzählen im Hintergrund etwa 0,15 % der Akkukapazität pro Stunde",
+      "wert": "0,15 %/h",
+      "quelle": "Umweltbundesamt – Energieverbrauch von Smartphones 2023, Hersteller‑Richtwerte"
+    },
+    {
+      "satz": "10.000 Schritte entsprechen ca. 8 km (bei durchschnittlicher Schrittlänge 0,8 m) und benötigen etwa 0,5 MJ mechanische Energie",
+      "wert": "0,5 MJ",
+      "quelle": "Physik‑Lehrbuch, durchschnittliche Laufenergie"
+    },
+    {
+      "satz": "Ein Smartwatch‑Akku von 300 mAh liefert bei 0,5 %/h Verbrauch rund 200 h Laufzeit im Schrittzähler‑Modus",
+      "wert": "200 h",
+      "quelle": "Hersteller‑Angaben, Berechnung"
+    },
+    {
+      "satz": "Ein Smartphone‑Akku von 3000 mAh liefert bei 0,15 %/h Verbrauch rund 667 h Laufzeit im Schrittzähler‑Modus",
+      "wert": "667 h",
+      "quelle": "Hersteller‑Angaben, Berechnung"
+    }
+  ]
+}

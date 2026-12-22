@@ -55,3 +55,11 @@
 - [x] Batterie‑Handy vs Solarladegerät – 1 Tag Nutzung, Strombedarf? (sim-34-batterie-handy-vs-solarladeger)
 - [x] Glas‑Wasserflasche vs Plastikflasche – 1 Liter, Gewicht & Umweltimpact? (sim-35-glas-wasserflasche-vs-plastikf)
 - [x] Bettwäsche aus Baumwolle vs Mikrofaser – 1 Woche Waschen, Wasser & Energie? (sim-36-bettwaesche-aus-baumwolle-vs-m)
+- [x] Smartwatch vs Smartphone-Schrittzähler – 10.000 Schritte, Akkuverbrauch (sim-37-smartwatch-vs-smartphone-schri)
+- [ ] Pizzakarton im Ofen vs Pizzastein – 1 Pizza, Backzeit & Knusprigkeit
+- [ ] Gebraucht-Smartphone vs Neu-Kauf – 2 Jahre Nutzung, CO₂-Bilanz
+- [ ] Wassermelone schneiden: Messer vs Fadentechnik – 1 ganzer Kopf, Zeitaufwand
+- [ ] E-Scooter vs Inlineskates – 3 km Pendelstrecke, Fahrzeit
+- [ ] Brotdose aus Edelstahl vs Alufolie – 1 Monat Pausenbrot, Kosten & Müll
+- [ ] Seifenstück vs Flüssigseife im Pumpdispenser – 1 Monat Händewaschen, Plastikmüll
+- [ ] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit
