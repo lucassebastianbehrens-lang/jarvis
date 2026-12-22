@@ -1,12 +1,12 @@
 {
- "updated": 1797954927,
- "lagebild": "Weltweit steht die Verschärfung der US‑Chip‑Exportkontrollen gegenüber China im Fokus. Diese Entscheidung sorgt für erhebliche Turbulenzen an den Finanzmärkten, insbesondere an der deutschen Börse. Für Lucas bedeutet das potenzielle Kursrückgänge bei Technologieaktien und damit verbundene Sorgen um sein Vermögen.",
+ "updated": 1797974693,
+ "lagebild": "Das wichtigste globale Ereignis ist die Verschärfung der Chip‑Exportkontrollen des US‑Kongresses gegenüber China, die die internationale Wirtschaft stark belastet. In Deutschland spürt Lucas die direkten Folgen: die Börse reagiert mit deutlichen Kursverlusten, die Kraftstoffpreise an den Tankstellen steigen, und die Preise für Konsumgüter erhöhen sich. Diese Entwicklungen zeigen, wie geopolitische Entscheidungen sofort die heimische Wirtschaft beeinflussen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 25,
+   "anzahl": 24,
    "heiss": 21,
    "meldungen": [
     {
@@ -51,8 +51,8 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 35,
-   "heiss": 11,
+   "anzahl": 37,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
@@ -96,8 +96,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
-   "heiss": 7,
+   "anzahl": 31,
+   "heiss": 8,
    "meldungen": [
     {
      "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
@@ -124,15 +124,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-     "text": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
+     "titel": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
+     "text": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kommentar: Merz sagt das Falsche zur falschen Zeit am falschen Ort",
-     "text": "Statt mit anderen Demokraten hinter verschlossenen Türen über den richtigen Weg zu streiten, erteilt Merz per Podcast eine Absage an die Bund-Länder-Gruppe. Es ist das Falsche zur falschen Zeit am falschen Ort, meint Georg Schwarte.",
-     "url": "https://www.tagesschau.de/kommentar/merz-bund-laender-gruppe-100.html",
+     "titel": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
+     "text": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,8 +141,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 15,
-   "heiss": 11,
+   "anzahl": 13,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
@@ -231,7 +231,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 10,
+   "anzahl": 11,
    "heiss": 3,
    "meldungen": [
     {
@@ -276,7 +276,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
+   "anzahl": 10,
    "heiss": 3,
    "meldungen": [
     {
@@ -298,6 +298,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
+     "text": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? V",
+     "url": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "US-Kongress verschärft Chip-Exportkontrollen",
      "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
@@ -308,12 +314,6 @@
      "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Kongress schiebt Chip-Exporten nach China Riegel vor",
-     "text": "Die nationale Sicherheit der Vereinigten Staaten stehe nicht zum Verkauf, sagt ein führender Demokrat des Repräsentantenhauses. Doch außenpolitisch sorgt die Novelle sofort für Verdruss.",
-     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -358,6 +358,51 @@
      "titel": "Australien: Keine staatlichen Akteure hinter Cyberangriffen",
      "text": "In Australien waren zuletzt zahlreiche Behörden, Unternehmen und Organisationen von Cyberangriffen betroffen. Nun steht offenbar fest, dass die Attacken von Kriminellen ausgeführt wurden.",
      "url": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 6,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Anschlag auf Rüstungsfirma in Südbaden vereitelt, Verfassungsgericht weist Beschwerde zu Pflegeheimkosten ab, Kanzler Merz spricht sich gegen Bund-Länder-Gruppe zur AfD-Prüfung aus, Lage der Menschen in Gaza, UNICEF Foto des Jahres, Diploma",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705758.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -447,45 +492,6 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
@@ -494,7 +500,7 @@
    "meldungen": [
     {
      "titel": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-     "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nichts ungewöhnliches.",
+     "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
      "quelle": "tagesschau"
     },
@@ -594,6 +600,45 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 5,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+     "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+     "text": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Unicef Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+     "text": "Unicef Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
+     "text": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
+     "url": "https://www.tagesschau.de/video/video-1705382.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
+     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
+     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -610,6 +655,27 @@
      "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
      "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+     "text": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -638,48 +704,6 @@
      "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
      "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-     "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
-     "text": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
-     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
-     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
-     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -843,9 +867,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42509,
+   "wert": 44285,
    "einheit": "€",
-   "pct": 0.83,
+   "pct": 5.56,
    "verlauf": [
     41128,
     41229,
@@ -854,20 +878,20 @@
     44095,
     43460,
     42036,
-    42519
+    44405
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1378.53,
+   "wert": 1428.63,
    "einheit": "€",
-   "pct": -0.15
+   "pct": 3.59
   },
   {
    "name": "Solana",
-   "wert": 53.88,
+   "wert": 56.41,
    "einheit": "€",
-   "pct": 0.03
+   "pct": 5.12
   },
   {
    "name": "EUR/CHF",
