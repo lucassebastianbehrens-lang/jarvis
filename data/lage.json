@@ -1,17 +1,23 @@
 {
- "updated": 1797894269,
- "lagebild": "Das UN‑Sicherheitsrat hat Pollard als vorläufige Generalsekretärin nominiert – das ist das wichtigste Ereignis weltweit.  \nIn Frankreich führen Proteste gegen die hohen Lebenshaltungskosten zu Hunderten Festnahmen, ein deutliches Zeichen für die Preisbelastung in Europa.  \nFür Lucas in Deutschland bedeutet das vor allem steigende Preise, während konkrete Angaben zu Spritpreisen oder Börsenentwicklungen in der vorliegenden Liste fehlen.",
+ "updated": 1797922103,
+ "lagebild": "Die jüngste Verschärfung der US‑Chip‑Exportkontrollen durch den US‑Kongress steht derzeit im Mittelpunkt der globalen Wirtschaftsdiskussion.  \nGleichzeitig zeigen die Proteste gegen hohe Lebenshaltungskosten in Frankreich, dass Preissteigerungen in Europa spürbar werden und auch deutsche Verbraucher betreffen.  \nDiese geopolitischen Spannungen und die steigenden Preise belasten die deutschen Finanzmärkte, führen zu Unsicherheit an der Börse und treiben die Spritpreise weiter nach oben.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 26,
-   "heiss": 23,
+   "anzahl": 27,
+   "heiss": 24,
    "meldungen": [
     {
+     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-     "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos.",
+     "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
      "quelle": "tagesschau"
     },
@@ -38,12 +44,6 @@
      "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
-     "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
-     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -54,6 +54,12 @@
    "anzahl": 32,
    "heiss": 11,
    "meldungen": [
+    {
+     "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+     "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
      "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
@@ -83,12 +89,6 @@
      "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
-     "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
-     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,19 +96,25 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 26,
+   "anzahl": 27,
    "heiss": 8,
    "meldungen": [
     {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
      "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -121,12 +127,6 @@
      "titel": "Stand der Reformen: Die Aufgaben der Bundesregierung für 2027",
      "text": "Stand der Reformen: Die Aufgaben der Bundesregierung für 2027",
      "url": "https://www.tagesschau.de/tagesthemen/video-1705216.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Polizei nimmt Dutzende Vermummte an Rigaer Straße 94 fest",
-     "text": "In Berlin gilt die Rigaer Straße 94 als eines der bekanntesten Häuser der linksextremen Szene. Nachdem dort vergangene Woche mehrere Wohnungen geräumt worden waren, gab es nun erneut einen Polizeieinsatz.",
-     "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-polizei-nimmt-dutzende-vermummte-an-rigaer-strasse-94-fest-102.html",
      "quelle": "tagesschau"
     },
     {
@@ -186,8 +186,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 12,
-   "heiss": 7,
+   "anzahl": 11,
+   "heiss": 6,
    "meldungen": [
     {
      "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
@@ -276,9 +276,15 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 8,
+   "anzahl": 9,
    "heiss": 4,
    "meldungen": [
+    {
+     "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+     "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
      "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
@@ -308,57 +314,6 @@
      "text": "Papst Leo XIV. begrüßt die ausgehandelte Waffenruhe zwischen Russland und der Ukraine. Ein Toter bei Massendemonstration im Libanon. China meldet erste MERS-Fälle seit 2015. Der DW-Nachrichtenüberblick.",
      "url": "https://www.dw.com/de/news-kompakt-papst-hofft-auf-längeren-frieden-in-der-ukraine/a-80268795?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
-     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 7,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-     "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -366,9 +321,15 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 5,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
      "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
@@ -397,6 +358,51 @@
      "titel": "EU-Sanktionen gefährden Münchens Olympiabewerbung",
      "text": "Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.",
      "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 6,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -561,72 +567,18 @@
    ]
   },
   {
-   "land": "Südafrika",
-   "lat": -30.6,
-   "lon": 22.9,
-   "anzahl": 4,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
-     "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
-     "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
-     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
-     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Südafrikanische Flüchtlinge in den USA zwischen Hoffen und Bedauern",
-     "text": "Tausende weiße Südafrikaner sind als Flüchtlinge in die USA gekommen. Doch für manche hat sich die Einladung von US-Präsident Trump als Albtraum entpuppt.",
-     "url": "https://www.dw.com/de/südafrikanische-flüchtlinge-in-den-usa-zwischen-hoffen-und-bedauern/a-80265042?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
-     "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
-     "url": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
-     "text": "Vor fast 20 Jahren wurde der türkisch-armenische Journalist Dink in Istanbul erschossen. Ein damals minderjähriger Nationalist wurde dafür verurteilt. Doch nun sieht die türkische Justiz Anlass für neue Ermittlungen.",
-     "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
-     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
-   "anzahl": 1,
+   "anzahl": 2,
    "heiss": 1,
    "meldungen": [
+    {
+     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
      "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
@@ -678,6 +630,33 @@
    ]
   },
   {
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
+     "text": "Vor fast 20 Jahren wurde der türkisch-armenische Journalist Dink in Istanbul erschossen. Ein damals minderjähriger Nationalist wurde dafür verurteilt. Doch nun sieht die türkische Justiz Anlass für neue Ermittlungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Saudi-Arabien",
    "lat": 23.9,
    "lon": 45.1,
@@ -689,6 +668,33 @@
      "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Südafrika",
+   "lat": -30.6,
+   "lon": 22.9,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
+     "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
+     "url": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
+     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
+     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Südafrikanische Flüchtlinge in den USA zwischen Hoffen und Bedauern",
+     "text": "Tausende weiße Südafrikaner sind als Flüchtlinge in die USA gekommen. Doch für manche hat sich die Einladung von US-Präsident Trump als Albtraum entpuppt.",
+     "url": "https://www.dw.com/de/südafrikanische-flüchtlinge-in-den-usa-zwischen-hoffen-und-bedauern/a-80265042?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -802,11 +808,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
-   "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
    "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
    "quelle": "tagesschau"
@@ -820,54 +821,59 @@
    "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
+   "url": "https://www.tagesschau.de/korrespondenten",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42078,
+   "wert": 41872,
    "einheit": "€",
-   "pct": -2.69,
+   "pct": -2.45,
    "verlauf": [
-    42549,
     41128,
     41229,
     41727,
     42831,
     44095,
     43460,
-    42165
+    42036,
+    41792
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1383.89,
+   "wert": 1358.88,
    "einheit": "€",
-   "pct": -3.54
+   "pct": -4.43
   },
   {
    "name": "Solana",
-   "wert": 54.05,
+   "wert": 53.08,
    "einheit": "€",
-   "pct": -2.04
+   "pct": -4.23
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9277,
    "einheit": "",
-   "pct": -0.17
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83743,
    "einheit": "",
-   "pct": 0.11
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0707,
    "einheit": "",
-   "pct": 0.03
+   "pct": 0.0
   }
  ],
  "fx": {
