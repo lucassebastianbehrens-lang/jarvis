@@ -1,66 +1,67 @@
 {
- "updated": 1797875456,
+ "updated": 1797899131,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Automaton-Schwarm",
-   "ok": false,
-   "info": "letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 42 Min"
+   "info": "ok · vor 46 Min"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 56 Min"
   },
   {
    "name": "Meme-Makler Max",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 10 h"
+   "info": "ok · vor 17 h"
   },
   {
    "name": "Agentin Ada",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 12 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Postbote Paul",
    "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
-   "ok": true,
-   "info": "ok · vor 55 Min"
+   "ok": false,
+   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
+   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/50929054513"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 42 Min aktualisiert"
+   "info": "zuletzt vor 46 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -70,19 +71,14 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.4 s"
+   "info": "antwortet in 0.3 s"
   }
  ],
  "repariert": [
-  "Automaton-Schwarm",
-  "Postbote Paul"
+  "Postbote Paul",
+  "Regisseurin Rita"
  ],
  "verlauf": [
-  {
-   "t": 1796370617,
-   "ok": 12,
-   "n": 14
-  },
   {
    "t": 1796403306,
    "ok": 10,
@@ -315,6 +311,11 @@
   },
   {
    "t": 1797875456,
+   "ok": 12,
+   "n": 14
+  },
+  {
+   "t": 1797899131,
    "ok": 12,
    "n": 14
   }
