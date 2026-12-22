@@ -1,15 +1,47 @@
 {
  "v2": 1,
- "updated": 1797838020,
- "fazit": "Mit diesen Open‑Source‑Tools kann Lucas Jarvis kostengünstig erweitern, Prozesse automatisieren und gleichzeitig die Abhängigkeit von kostenpflichtigen APIs reduzieren.",
- "web": "**1. Viggle AI** – Erstellt mit nur einem Foto animierte TikTok‑Tanz‑Clips (z. B. „Rock Your Hips“) und lässt Nutzer viral gehen【1†L9-L16】.  \n[https://de.dataconomy.com/2024/06/10/so-gelingt-der-viggle-ai-trend-rock-your-hips-auf-tiktok/](https://de.dataconomy.com/2024/06/10/so-gelingt-der-viggle-ai-trend-rock-your-hips-auf-tiktok/)\n\n**2. Raycast Agents** – Kostenlose Mac‑App, die KI‑Agenten für Coding‑Aufgaben nutzt und über vorhandene Claude‑ bzw. ChatGPT‑Abos läuft【7†L8-L13】.  \n[https://chipdispatch.com/articles/raycast-agents-launches-free-on-mac-runs-on-claude-or-chatgpt-plans](https://chipdispatch.com/articles/raycast-agents-launches-free-on-mac-runs-on-claude-or-chatgpt-plans)\n\n**3. Meta Muse Glimmer 1.5** – Open‑Source‑Coding‑Modell (30 B Parameter) – läuft offline auf einem Consumer‑PC oder Mac und ist komplett kostenlos【3†L14-L18】.  \n[https://timesofindia.indiatimes.com/technology/tech-news/meta-releases-muse-glimmer-1-5-free-open-source-ai-model-that-runs-offline-on-a-gaming-pc-or-mac/articleshow/136898080.cms](https://timesofindia.indiatimes.com/technology/tech-news/meta-releases-muse-glimmer-1-5-free-open-source-ai-model-that-runs-offline-on-a-gaming-pc-or-mac/articleshow/136898080.cms)\n\n**4. Freepi CLI** – Gratis‑Terminal‑Tool, das Code liest, bearbeitet, Tests ausführt, Bilder‑/Video‑Generierung und MCP‑Anbindung bietet【10†L4-L12】【10†L388-L393】.  \n[https://freepi.ai/](https://freepi.ai/)\n\n**5. Immersive Translate Free Plan** – Unbegrenzte zweisprachige Webseiten‑/PDF‑ und Video‑Untertitel‑Übersetzung, täglich höhere Kontingente nach Registrierung【6†L19-L20】.  \n[https://aifree.dev/changes](https://aifree.dev/changes)\n\n**6. Apex Vision AI Free Answer Key Finder** – KI‑Tool, das automatisiert Lösungsschlüssel zu Lernmaterialien erzeugt【6†L21-L22】.  \n[https://aifree.dev/changes](https://aifree.dev/changes)\n\n**7. Viral Video AI Free Daily Credits** – KI‑Generator für kurze, TikTok‑taugliche Videos; tägliche Gratis‑Credits ermöglichen unbegrenzte Tests【6†L190-L192】.  \n[https://aifree.dev/changes](https://aifree.dev/changes)\n\n**8. Decagon MCP** – Neuer “Multi‑Component Platform”‑Server (seit 16. Dez 2026) zum direkten Bauen, Testen und Deployen von KI‑Agenten in Codex, Claude Code u. anderen Entwicklungsumgebungen【15†L6-L9】.  \n[https://decagon.ai/blog/decagon-mcp](https://decagon.ai/blog/decagon-mcp)",
+ "updated": 1797925178,
+ "fazit": "Die ausgewählten Tools stärken Jarvis technisch, senken laufende KI‑Kosten und ermöglichen schnellere 3D‑ und Sprach‑Content‑Erstellung für Lucas' Online‑Geschäfte.",
+ "web": "**1. Pika** – KI‑gestützte Plattform, die Videos, Bilder und Audio in einem Browser‑Workspace erstellt und bearbeitet. 【10†L1-L7】\n\n**2. Genmoji** – Apple Intelligence‑Tool für generative Emoji‑Pakete, das sich schnell auf TikTok viral verbreitet hat. 【12†L6-L13】\n\n**3. Viggle** – KI‑Motion‑Engine mit Meme‑Maker, die 3‑D‑Charaktere und Videos aus Textbeschreibungen erzeugt und aktuell im TikTok‑Trend ist. 【12†L1-L7】\n\n**4. Future Baby (See Future Baby)** – KI‑Baby‑Generator, der aus Elternfotos realistische Baby‑Portraits erstellt und auf TikTok viral geht. 【13†L1-L7】\n\n**5. ReelMuse** – KI‑Video‑Creator, der Kiss‑, Lip‑Sync‑, Tanz‑ und Figurinen‑Videos aus Fotos generiert und bei TikTok‑Erstellern beliebt ist. 【14†L5-L8】\n\n**6. Home AI Studio** – KI‑Render‑Engine, die Skizzen, Fotos oder 3‑D‑Modelle in fotorealistische Architektur‑, Innen‑ und Landschafts‑Renderings verwandelt. 【4†L48-L53】\n\n**7. MapMC AI Texture Generator** – KI‑Textur‑Generator für Minecraft, der aus Textbeschreibungen neue Block‑ oder Item‑Texturen generiert (erste Generation kostenlos). 【11†L4-L7】\n\n**8. Pawkap** – Kostenloser KI‑Portrait‑Generator, der Handy‑Fotos von Katzen oder Hunden in zahlreiche Kunststile verwandelt. 【4†L121-L127】",
  "neu": [
-  "eb01579eab",
-  "511f649895",
-  "30667dc449",
-  "e0124650a9"
+  "151081d55c",
+  "63b3c780d0",
+  "44fc6b0227"
  ],
  "items": [
+  {
+   "titel": "bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "quelle": "GitHub",
+   "was": "Extrem schneller 3D‑Modellierer und Renderer, 1 MB Größe",
+   "nutzen": "Erzeugt in Sekunden 3D‑Modelle für TikTok‑KI‑Videos, spart teure Blender‑Renderzeiten",
+   "vorschlag": "Jarvis ein Plugin anbieten, das Bild‑zu‑3D‑Umwandlung über bob automatisiert und Ergebnisse in den Video‑Workflow einspeist",
+   "punkte": 80,
+   "id": "151081d55c",
+   "t": 1797925178
+  },
+  {
+   "titel": "Chotu‑TTS",
+   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+   "quelle": "GitHub",
+   "was": "1 MB Streaming‑Text‑to‑Speech, offline, CPU‑leicht",
+   "nutzen": "Ermöglicht kostengünstige Sprachausgabe für Jarvis‑Benachrichtigungen ohne Cloud‑Kosten",
+   "vorschlag": "Als lokales Service‑Daemon starten, das über MCP Text in Audio umwandelt und an die Jarvis‑Frontend‑App sendet",
+   "punkte": 87,
+   "id": "63b3c780d0",
+   "t": 1797925178
+  },
+  {
+   "titel": "fcode",
+   "url": "https://github.com/ftooling/fcode",
+   "quelle": "GitHub",
+   "was": "Rust‑basiertes Coding‑Agent‑Framework mit CLI, TUI und Tauri‑Desktop‑App",
+   "nutzen": "Automatisiert Code‑Generierung für Etsy‑Templates und GitHub‑Actions, erhöht Produktivität",
+   "vorschlag": "Jarvis ein Kommando‑Modul hinzufügen, das fcode‑Skripte ausführt, um neue Shop‑Artikel zu erstellen oder zu aktualisieren",
+   "punkte": 84,
+   "id": "44fc6b0227",
+   "t": 1797925178
+  },
   {
    "titel": "Freepi CLI",
    "url": "https://freepi.ai/",
@@ -635,39 +667,6 @@
    "vorschlag": "In Jarvis' Backend als Fallback-Provider einbauen, um bei API-Limits oder Kostensteigen automatisch auf diesen kostenlosen Cluster umzuleiten.",
    "punkte": 95,
    "id": "7a1a0d0889",
-   "t": 1796455915
-  },
-  {
-   "titel": "ora-community",
-   "url": "https://github.com/CityChampionBoutique/orca-community",
-   "quelle": "GitHub",
-   "was": "Eine Community-Fork von Orca, die eine Flotte von Coding-Agenten (Claude, Codex, Grok) auf verschiedenen Runzeiten kontrolliert.",
-   "nutzen": "Ermöglicht Lucas, parallele, kostenintensive KI-Aufgaben sicher auf derselben Subscription zu verteilen, was den Reifungsprozess für TikTok-Skripte beschleunigt.",
-   "vorschlag": "Als Orchestrierungs-Ebene in Jarvis einbauen, um mehrere 'Worker'-Agenten hintereinander oder parallel für die Video-Generierung einzusetzen.",
-   "punkte": 90,
-   "id": "e0a547067b",
-   "t": 1796455915
-  },
-  {
-   "titel": "ClipRemake",
-   "url": "https://clipremake.com",
-   "quelle": "Web",
-   "was": "Ein kostenloser AI-Video-Generator mit über 70 vorinstallierten TikTok-Trend-Templates.",
-   "nutzen": "Beschleunigt Lucas' TikTok-KI-Video-Produktion drastisch, indem er aktuelle Trends als Basis für die KI-Generierung nutzt.",
-   "vorschlag": "API (falls vorhanden) oder Scraping von Trend-Templates in Jarvis einbinden, um neue Video-Ideen automatisch auf Basis der Top-70-Trends zu generieren.",
-   "punkte": 88,
-   "id": "7411f27df3",
-   "t": 1796455915
-  },
-  {
-   "titel": "Viggle AI",
-   "url": "https://viggle.ai",
-   "quelle": "Web",
-   "was": "Eine Plattform zur Erstellung animierter und tanzender KI-Videos, die gerade auf TikTok viral ist.",
-   "nutzen": "Stellt ein neues, virales Content-Format für Lucas' TikTok-Kanal zur Verfügung, das von Jarvis automatisch produzieren kann.",
-   "vorschlag": "Jarvis mit einem Adapter für die Viggle-API (falls verfügbar) oder einen Browser-Automatisierungs-Workflow ausstatten, um tägliche 'Rock-Your-Hips'-Variationen zu erzeugen.",
-   "punkte": 85,
-   "id": "f045f87909",
    "t": 1796455915
   }
  ]
