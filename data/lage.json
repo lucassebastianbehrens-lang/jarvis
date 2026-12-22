@@ -1,6 +1,6 @@
 {
- "updated": 1797954521,
- "lagebild": "Entschuldigung, aber in der bereitgestellten Liste gibt es keine Fakten zu Preis‑, Sprit‑ oder Börsenentwicklungen, die Lucas in Deutschland unmittelbar betreffen. Deshalb kann ich kein korrektes Lagebild zu diesen Aspekten erstellen, das ausschließlich auf den genannten Informationen basiert.",
+ "updated": 1797954927,
+ "lagebild": "Weltweit steht die Verschärfung der US‑Chip‑Exportkontrollen gegenüber China im Fokus. Diese Entscheidung sorgt für erhebliche Turbulenzen an den Finanzmärkten, insbesondere an der deutschen Börse. Für Lucas bedeutet das potenzielle Kursrückgänge bei Technologieaktien und damit verbundene Sorgen um sein Vermögen.",
  "orte": [
   {
    "land": "Russland",
@@ -843,9 +843,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 42540,
+   "wert": 42509,
    "einheit": "€",
-   "pct": 0.93,
+   "pct": 0.83,
    "verlauf": [
     41128,
     41229,
@@ -854,38 +854,38 @@
     44095,
     43460,
     42036,
-    42536
+    42519
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1378.22,
+   "wert": 1378.53,
    "einheit": "€",
-   "pct": -0.12
+   "pct": -0.15
   },
   {
    "name": "Solana",
-   "wert": 53.83,
+   "wert": 53.88,
    "einheit": "€",
-   "pct": -0.05
+   "pct": 0.03
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9247,
    "einheit": "",
-   "pct": -0.32
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83609,
    "einheit": "",
-   "pct": -0.16
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.069,
    "einheit": "",
-   "pct": -0.16
+   "pct": 0.0
   }
  ],
  "fx": {
