@@ -1,14 +1,23 @@
 {
  "v2": 1,
- "updated": 1797925178,
- "fazit": "Die ausgewählten Tools stärken Jarvis technisch, senken laufende KI‑Kosten und ermöglichen schnellere 3D‑ und Sprach‑Content‑Erstellung für Lucas' Online‑Geschäfte.",
- "web": "**1. Pika** – KI‑gestützte Plattform, die Videos, Bilder und Audio in einem Browser‑Workspace erstellt und bearbeitet. 【10†L1-L7】\n\n**2. Genmoji** – Apple Intelligence‑Tool für generative Emoji‑Pakete, das sich schnell auf TikTok viral verbreitet hat. 【12†L6-L13】\n\n**3. Viggle** – KI‑Motion‑Engine mit Meme‑Maker, die 3‑D‑Charaktere und Videos aus Textbeschreibungen erzeugt und aktuell im TikTok‑Trend ist. 【12†L1-L7】\n\n**4. Future Baby (See Future Baby)** – KI‑Baby‑Generator, der aus Elternfotos realistische Baby‑Portraits erstellt und auf TikTok viral geht. 【13†L1-L7】\n\n**5. ReelMuse** – KI‑Video‑Creator, der Kiss‑, Lip‑Sync‑, Tanz‑ und Figurinen‑Videos aus Fotos generiert und bei TikTok‑Erstellern beliebt ist. 【14†L5-L8】\n\n**6. Home AI Studio** – KI‑Render‑Engine, die Skizzen, Fotos oder 3‑D‑Modelle in fotorealistische Architektur‑, Innen‑ und Landschafts‑Renderings verwandelt. 【4†L48-L53】\n\n**7. MapMC AI Texture Generator** – KI‑Textur‑Generator für Minecraft, der aus Textbeschreibungen neue Block‑ oder Item‑Texturen generiert (erste Generation kostenlos). 【11†L4-L7】\n\n**8. Pawkap** – Kostenloser KI‑Portrait‑Generator, der Handy‑Fotos von Katzen oder Hunden in zahlreiche Kunststile verwandelt. 【4†L121-L127】",
+ "updated": 1798010800,
+ "fazit": "",
+ "web": "",
  "neu": [
-  "151081d55c",
-  "63b3c780d0",
-  "44fc6b0227"
+  "b56b7363eb"
  ],
  "items": [
+  {
+   "titel": "pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "quelle": "GitHub",
+   "was": "Markdown‑first pre‑training knowledge base mit REST‑API",
+   "nutzen": "Verbessert Jarvis’ Wissensbasis und senkt Abhängigkeit von externen LLM‑Calls",
+   "vorschlag": "Importiere den Index als lokales Wissensgraph‑Backend in Jarvis und verwende ihn als Fallback für Nutzeranfragen",
+   "punkte": 92,
+   "id": "b56b7363eb",
+   "t": 1798010800
+  },
   {
    "titel": "bob",
    "url": "https://github.com/Bndrwe/bob",
@@ -656,17 +665,6 @@
    "vorschlag": "Als Pre-Commit-Hook oder MCP-Tool in Jarvis integrieren, um jede generierte UI-Komponente vor dem Deployment automatisch zu chocken und zu korrigieren.",
    "punkte": 92,
    "id": "d3897455e3",
-   "t": 1796455915
-  },
-  {
-   "titel": "mist-institute-free-ai-api",
-   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-   "quelle": "GitHub",
-   "was": "Ein Proxy-Server, der kostenlose Top-Modelle (Claude, GPT, GLM) über einen einzigen OpenAI-kompatiblen Endpunkt bereitstellt.",
-   "nutzen": "Reduziert die Infrastrukturkosten für Lucas' KI-Botschaften und -Videos auf null, indem er als kostenloser Backend soll zum Groq-API funktioniert.",
-   "vorschlag": "In Jarvis' Backend als Fallback-Provider einbauen, um bei API-Limits oder Kostensteigen automatisch auf diesen kostenlosen Cluster umzuleiten.",
-   "punkte": 95,
-   "id": "7a1a0d0889",
    "t": 1796455915
   }
  ]
