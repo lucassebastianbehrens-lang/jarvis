@@ -18,7 +18,7 @@
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 6.74,
+   "verbrauch": 6.79,
    "abgegeben": 0.0,
    "idee": {
     "titel": "Familien-Notfallplan-Set",
@@ -38,6 +38,12 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1798005599,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1797980783,
      "ep": "BEAT  /herz",
@@ -211,16 +217,9 @@
      "ep": "BEAT  /herz",
      "eur": -0.05,
      "info": ""
-    },
-    {
-     "t": 1797545102,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
     }
    ],
    "puls": [
-    7.26,
     7.21,
     7.16,
     6.81,
@@ -267,12 +266,13 @@
     3.41,
     3.36,
     3.31,
-    3.26
+    3.26,
+    3.21
    ],
    "kinder": [],
    "letztes_panel": 1797929636,
    "geschaeft_seit": 1797404335,
-   "wallet": 3.26
+   "wallet": 3.21
   }
  ],
  "feed": [
@@ -380,12 +380,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 3.26,
+  "wallets": 3.21,
   "einnahmen": 0.0,
-  "verbrauch": 6.74,
+  "verbrauch": 6.79,
   "shops": 1,
-  "gewinn": -6.74
+  "gewinn": -6.79
  },
  "paypal": false,
- "updated": 1797980783
+ "updated": 1798005599
 }
