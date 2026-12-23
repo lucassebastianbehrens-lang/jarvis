@@ -1,6 +1,6 @@
 {
- "updated": 1797991877,
- "lagebild": "Weltweit dominieren die anhaltenden Kämpfe zwischen Russland und der Ukraine, zuletzt mit zahlreichen Raketeneinschlägen in Kiew und Opfern in Saporischschja. Diese geopolitische Spannung treibt die globalen Energie‑ und Rohstoffpreise nach oben, was in Deutschland zu höheren Spritkosten führt. Zudem belasten die verschärften US‑Chip‑Exportkontrollen gegenüber China die deutschen Börsenkurse.",
+ "updated": 1797992952,
+ "lagebild": "Der anhaltende Ukraine‑Russland‑Konflikt dominiert die weltpolitische Lage, wobei zahlreiche Raketeneinschläge in Kiew gemeldet wurden und die Ukraine die Krim‑Brücke erneut angegriffen hat. Gleichzeitig hat der US‑Kongress die Chip‑Exportkontrollen gegenüber China verschärft, was die globalen Finanzmärkte verunsichert. Diese Unsicherheit schlägt für Lucas in Deutschland direkt auf die Börse durch, wo die Kurse stark schwanken.",
  "orte": [
   {
    "land": "Russland",
@@ -855,9 +855,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43788,
+   "wert": 43794,
    "einheit": "€",
-   "pct": 3.97,
+   "pct": 3.3,
    "verlauf": [
     41229,
     41727,
@@ -866,20 +866,20 @@
     43460,
     42036,
     44870,
-    43758
+    43784
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1412.37,
+   "wert": 1410.8,
    "einheit": "€",
-   "pct": 1.61
+   "pct": 0.9
   },
   {
    "name": "Solana",
-   "wert": 54.58,
+   "wert": 54.49,
    "einheit": "€",
-   "pct": 1.42
+   "pct": 0.89
   },
   {
    "name": "EUR/CHF",
