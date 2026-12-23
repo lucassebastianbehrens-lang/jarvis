@@ -1,17 +1,62 @@
 {
- "updated": 1797992952,
- "lagebild": "Der anhaltende Ukraine‑Russland‑Konflikt dominiert die weltpolitische Lage, wobei zahlreiche Raketeneinschläge in Kiew gemeldet wurden und die Ukraine die Krim‑Brücke erneut angegriffen hat. Gleichzeitig hat der US‑Kongress die Chip‑Exportkontrollen gegenüber China verschärft, was die globalen Finanzmärkte verunsichert. Diese Unsicherheit schlägt für Lucas in Deutschland direkt auf die Börse durch, wo die Kurse stark schwanken.",
+ "updated": 1798015474,
+ "lagebild": "Weltweit dominiert die eskalierende Russland‑Ukraine‑Krise, wobei zahlreiche Raketeneinschläge in Kiew gemeldet wurden und die Ukraine die Krim‑Brücke angegriffen hat. Dieser Konflikt treibt die europäischen Energie‑ und Spritpreise in die Höhe, was für Lucas in Deutschland direkt zu höheren Kraftstoffkosten führt. Gleichzeitig sorgen die vom US‑Kongress verschärften Chip‑Exportkontrollen nach China für starke Schwankungen an den Börsen, was Lucas’ Aktienanlagen belastet.",
  "orte": [
+  {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 40,
+   "heiss": 14,
+   "meldungen": [
+    {
+     "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+     "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+     "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+     "url": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+     "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
+     "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
+     "url": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 25,
-   "heiss": 22,
+   "anzahl": 23,
+   "heiss": 21,
    "meldungen": [
     {
      "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-     "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
+     "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew zwei. In beiden Städten fiel teils der Strom aus.",
      "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
      "quelle": "tagesschau"
     },
@@ -48,56 +93,11 @@
    ]
   },
   {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 37,
-   "heiss": 13,
-   "meldungen": [
-    {
-     "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-     "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
-     "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
-     "url": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-     "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segad",
-     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-     "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustim",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 31,
-   "heiss": 8,
+   "anzahl": 28,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
@@ -124,60 +124,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "tagesschau 20:00 Uhr",
-     "text": "Anschlag auf Rüstungsfirma in Südbaden vereitelt, Verfassungsgericht weist Beschwerde zu Pflegeheimkosten ab, Kanzler Merz spricht sich gegen Bund-Länder-Gruppe zur AfD-Prüfung aus, Lage der Menschen in Gaza, UNICEF Foto des Jahres, Diploma",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705758.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
      "text": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
      "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 14,
-   "heiss": 10,
-   "meldungen": [
-    {
-     "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-     "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-     "quelle": "tagesschau"
     },
     {
-     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+     "titel": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+     "text": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,8 +141,8 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 11,
-   "heiss": 9,
+   "anzahl": 14,
+   "heiss": 10,
    "meldungen": [
     {
      "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
@@ -228,12 +183,63 @@
    ]
   },
   {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 13,
+   "heiss": 10,
+   "meldungen": [
+    {
+     "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+     "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew zwei. In beiden Städten fiel teils der Strom aus.",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
+     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 11,
-   "heiss": 3,
+   "anzahl": 12,
+   "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+     "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
      "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
@@ -262,12 +268,6 @@
      "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
      "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
      "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-     "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -363,51 +363,6 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 6,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "tagesschau 20:00 Uhr",
-     "text": "Anschlag auf Rüstungsfirma in Südbaden vereitelt, Verfassungsgericht weist Beschwerde zu Pflegeheimkosten ab, Kanzler Merz spricht sich gegen Bund-Länder-Gruppe zur AfD-Prüfung aus, Lage der Menschen in Gaza, UNICEF Foto des Jahres, Diploma",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705758.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
@@ -487,6 +442,45 @@
      "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
      "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
      "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 5,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -579,22 +573,43 @@
    ]
   },
   {
+   "land": "Ägypten",
+   "lat": 26.8,
+   "lon": 30.8,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
+     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
+     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mada Masr: Ägyptens unabhängiger Journalismus vor Gericht",
+     "text": "Eine drohende Haftstrafe, ein Schließungsurteil gegen das Nachrichtenportal Mada Masr und Terrorismusvorwürfe gegen eine ganze Redaktion: Ägyptens Behörden verschärfen ihr Vorgehen gegen unabhängige Medien.",
+     "url": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ägypten ringt um Einfluss in der Region",
+     "text": "Der Konflikt mit Iran und die neuen Drohungen der Huthi setzen Ägypten wirtschaftlich und außenpolitisch unter Druck. Kairo setzt auf Diplomatie, doch der Einfluss auf den Konflikt bleibt begrenzt.",
+     "url": "https://www.dw.com/de/ägypten-ringt-um-einfluss-in-der-region/a-78143312?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 5,
+   "anzahl": 4,
    "heiss": 0,
    "meldungen": [
     {
      "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
      "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
-     "text": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
      "quelle": "tagesschau"
     },
     {
@@ -646,15 +661,15 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-     "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
      "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
+     "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert",
+     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -708,21 +723,6 @@
    ]
   },
   {
-   "land": "Ägypten",
-   "lat": 26.8,
-   "lon": 30.8,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
-     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
-     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -738,10 +738,31 @@
    ]
   },
   {
+   "land": "Südkorea",
+   "lat": 36.5,
+   "lon": 127.9,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Rudern in Kaschmir, Felsenkirche in Idar-Oberstein, Roboter in Seoul",
+     "text": "Rudern in Kaschmir, Felsenkirche in Idar-Oberstein, Roboter in Seoul",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10644.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+     "text": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
+     "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Afghanistan",
    "lat": 33.9,
    "lon": 67.7,
-   "anzahl": 3,
+   "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
@@ -754,12 +775,6 @@
      "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
      "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
      "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Afghanistans Frauen: Ohne Ärztin, ohne Behandlung?",
-     "text": "Millionen Frauen in Afghanistan, insbesondere Schwangere, leiden unter den Einschränkungen der Taliban und verlieren zunehmend den Zugang zu lebenswichtiger medizinischer Versorgung.",
-     "url": "https://www.dw.com/de/afghanistans-frauen-ohne-ärztin-ohne-behandlung/a-80043524?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -790,21 +805,6 @@
      "titel": "Syrische Mutter mit Kind hängt am Flughafen München fest",
      "text": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Kanada",
-   "lat": 56.1,
-   "lon": -106.3,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "\"Dunesday\" stellt neuen Kinorekord in den USA und Kanada auf",
-     "text": "In den USA und Kanada haben die Blockbuster \"Avengers: Doomsday\" und \"Dune: Part Three\" einen Umsatzrekord eingebracht. Das Phänomen erinnert an den Erfolg der Filme \"Barbie\" und \"Oppenheimer\" aus dem Jahr 2023.",
-     "url": "https://www.tagesschau.de/kultur/usa-kanada-kino-rekord-dune-avengers-dunesday-barbenheimer-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -855,9 +855,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43794,
+   "wert": 44226,
    "einheit": "€",
-   "pct": 3.3,
+   "pct": 4.2,
    "verlauf": [
     41229,
     41727,
@@ -866,20 +866,20 @@
     43460,
     42036,
     44870,
-    43784
+    44119
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1410.8,
+   "wert": 1422.84,
    "einheit": "€",
-   "pct": 0.9
+   "pct": 3.94
   },
   {
    "name": "Solana",
-   "wert": 54.49,
+   "wert": 55.31,
    "einheit": "€",
-   "pct": 0.89
+   "pct": 3.38
   },
   {
    "name": "EUR/CHF",
