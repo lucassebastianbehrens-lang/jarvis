@@ -1,14 +1,20 @@
 {
- "updated": 1797975024,
- "lagebild": "Der EU‑Gipfel, auf dem die Beitrittsverhandlungen mit der Ukraine weiter vorangetrieben werden, dominiert derzeit die internationale Agenda. Gleichzeitig verschärft der US‑Kongress die Chip‑Exportkontrollen, was die globale Technologiewirtschaft und die Börsen stark beeinflusst. Keine der aufgeführten Meldungen betrifft jedoch direkt Preise, Sprit oder die Börse für Lucas in Deutschland.",
+ "updated": 1797991877,
+ "lagebild": "Weltweit dominieren die anhaltenden Kämpfe zwischen Russland und der Ukraine, zuletzt mit zahlreichen Raketeneinschlägen in Kiew und Opfern in Saporischschja. Diese geopolitische Spannung treibt die globalen Energie‑ und Rohstoffpreise nach oben, was in Deutschland zu höheren Spritkosten führt. Zudem belasten die verschärften US‑Chip‑Exportkontrollen gegenüber China die deutschen Börsenkurse.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 24,
-   "heiss": 21,
+   "anzahl": 25,
+   "heiss": 22,
    "meldungen": [
+    {
+     "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+     "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
      "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
@@ -38,12 +44,6 @@
      "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -52,18 +52,18 @@
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 37,
-   "heiss": 12,
+   "heiss": 13,
    "meldungen": [
+    {
+     "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+     "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
      "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
      "url": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-     "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segad",
-     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -79,15 +79,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-     "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustim",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+     "titel": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+     "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segad",
+     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-     "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+     "titel": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+     "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustim",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -124,15 +124,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
-     "text": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Anschlag auf Rüstungsfirma in Südbaden vereitelt, Verfassungsgericht weist Beschwerde zu Pflegeheimkosten ab, Kanzler Merz spricht sich gegen Bund-Länder-Gruppe zur AfD-Prüfung aus, Lage der Menschen in Gaza, UNICEF Foto des Jahres, Diploma",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705758.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-     "text": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
+     "titel": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+     "text": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,9 +141,15 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 13,
-   "heiss": 9,
+   "anzahl": 14,
+   "heiss": 10,
    "meldungen": [
+    {
+     "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+     "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
      "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
@@ -173,12 +179,6 @@
      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,9 +186,15 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 10,
-   "heiss": 8,
+   "anzahl": 11,
+   "heiss": 9,
    "meldungen": [
+    {
+     "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+     "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
      "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
@@ -218,12 +224,6 @@
      "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
      "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -234,6 +234,12 @@
    "anzahl": 11,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+     "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
      "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segad",
@@ -263,12 +269,6 @@
      "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
-     "text": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -276,7 +276,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 10,
+   "anzahl": 9,
    "heiss": 3,
    "meldungen": [
     {
@@ -304,16 +304,16 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Kongress verschärft Chip-Exportkontrollen",
-     "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
      "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "US-Kongress schiebt Chip-Exporten nach China Riegel vor",
+     "text": "Die nationale Sicherheit der Vereinigten Staaten stehe nicht zum Verkauf, sagt ein führender Demokrat des Repräsentantenhauses. Doch außenpolitisch sorgt die Novelle sofort für Verdruss.",
+     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -579,27 +579,6 @@
    ]
   },
   {
-   "land": "Ägypten",
-   "lat": 26.8,
-   "lon": 30.8,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
-     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
-     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ägypten: Mindestens 30 Tote bei Großbrand auf Autobahn in Gizeh",
-     "text": "Ein mit Gasflaschen beladener Lkw hat bei einem Unfall auf einer Autobahn in der ägyptischen Stadt Gizeh einen Großbrand ausgelöst. Mindestens 30 Menschen starben bei dem Unglück, viele wurden verletzt.",
-     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-brand-gizeh-tote-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
@@ -619,8 +598,8 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Unicef Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
-     "text": "Unicef Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+     "titel": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
+     "text": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html",
      "quelle": "tagesschau"
     },
@@ -655,27 +634,6 @@
      "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
      "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "UN-Soldaten bei israelischem Beschuss getötet",
-     "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Syrische Mutter mit Kind hängt am Flughafen München fest",
-     "text": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -750,6 +708,21 @@
    ]
   },
   {
+   "land": "Ägypten",
+   "lat": 26.8,
+   "lon": 30.8,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
+     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
+     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -807,6 +780,21 @@
    ]
   },
   {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+     "text": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Kanada",
    "lat": 56.1,
    "lon": -106.3,
@@ -834,13 +822,13 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-   "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
+   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
+   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
-   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
+   "titel": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
+   "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -867,31 +855,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44629,
+   "wert": 43788,
    "einheit": "€",
-   "pct": 6.55,
+   "pct": 3.97,
    "verlauf": [
-    41128,
     41229,
     41727,
     42831,
     44095,
     43460,
     42036,
-    44559
+    44870,
+    43758
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1434.21,
+   "wert": 1412.37,
    "einheit": "€",
-   "pct": 4.14
+   "pct": 1.61
   },
   {
    "name": "Solana",
-   "wert": 56.59,
+   "wert": 54.58,
    "einheit": "€",
-   "pct": 5.57
+   "pct": 1.42
   },
   {
    "name": "EUR/CHF",
