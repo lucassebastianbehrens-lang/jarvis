@@ -1,18 +1,30 @@
 {
- "updated": 1798025599,
- "lagebild": "Die vom US‑Kongress verschärften Chip‑Exportkontrollen nach China versetzen weltweit die Technologiebranche und die Börsen in Aufruhr. Der erneute Angriff der Ukraine auf die Krim‑Brücke und die anschließende Wiederaufnahme des Zugverkehrs halten die Energie‑ und Transportmärkte weiterhin instabil. Für Lucas in Deutschland bedeutet das ein erhöhtes Risiko für Technologiewerte an der Börse sowie eine Unsicherheit auf den Energiemärkten, die die Sprit‑ und Warenpreise direkt beeinflusst.",
+ "updated": 1798043406,
+ "lagebild": "Das wichtigste globale Ereignis ist die Verschärfung der US‑Chip‑Exportkontrollen, zu der EU und China protestieren. Sie beeinflusst die weltweiten Technologie‑Lieferketten und damit die Finanzmärkte. Für Lucas in Deutschland sind deshalb die Börsenentwicklung sowie mögliche Preis‑ und Sprit‑Veränderungen besonders relevant.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 43,
-   "heiss": 14,
+   "anzahl": 40,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
      "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -32,18 +44,6 @@
      "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-     "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -52,8 +52,14 @@
    "lat": 61.5,
    "lon": 90.0,
    "anzahl": 22,
-   "heiss": 20,
+   "heiss": 19,
    "meldungen": [
+    {
+     "titel": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
      "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
@@ -83,12 +89,6 @@
      "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 26,
+   "anzahl": 25,
    "heiss": 7,
    "meldungen": [
     {
@@ -124,9 +124,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Laut Hilfsorganisationen ist Spendenbereitschaft in Deutschland weiterhin hoch",
-     "text": "Laut Hilfsorganisationen ist Spendenbereitschaft in Deutschland weiterhin hoch",
-     "url": "https://www.tagesschau.de/video/video-1706058.html",
+     "titel": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
+     "text": "Mit dem nassen Wetter und den kälteren Temperaturen nehmen in Deutschland auch die Infektionen mit Grippeviren und die Corona-Fälle zu. Laut Robert Koch-Institut ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -141,7 +141,7 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 14,
+   "anzahl": 15,
    "heiss": 11,
    "meldungen": [
     {
@@ -231,8 +231,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 14,
-   "heiss": 4,
+   "anzahl": 12,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
@@ -318,90 +318,6 @@
    ]
   },
   {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 6,
-   "heiss": 4,
-   "meldungen": [
-    {
-     "titel": "Neue Welle von Cyberangriffen in Australien",
-     "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
-     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
-     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
-     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
-     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Australien: Keine staatlichen Akteure hinter Cyberangriffen",
-     "text": "In Australien waren zuletzt zahlreiche Behörden, Unternehmen und Organisationen von Cyberangriffen betroffen. Nun steht offenbar fest, dass die Attacken von Kriminellen ausgeführt wurden.",
-     "url": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 5,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Der Internationale Strafgerichtshof bekommt den Sacharow-Preis",
-     "text": "Das EU-Parlament würdigt den Internationalen Strafgerichtshof mit dem Sacharow-Preis. Die Auszeichnung für Menschenrechte erfolgt zu einer Zeit, in der US-Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.",
-     "url": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "EU-Sanktionen gefährden Münchens Olympiabewerbung",
-     "text": "Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.",
-     "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
@@ -442,6 +358,84 @@
      "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
      "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
      "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
+   "anzahl": 5,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Neue Welle von Cyberangriffen in Australien",
+     "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
+     "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
+     "url": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+     "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+     "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Australien: Social-Media-Verbot mit Lücken und Mängeln",
+     "text": "Jugendliche vor den Folgen von Social Media zu schützen, das war die Idee hinter dem Social-Media-Verbot in Australien. Ein Jahr danach zeigt sich, wo es bei der Umsetzung hakt. Von C. Justus und P. Nöhr.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/australien-social-media-108.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 5,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
+     "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Der Internationale Strafgerichtshof bekommt den Sacharow-Preis",
+     "text": "Das EU-Parlament würdigt den Internationalen Strafgerichtshof mit dem Sacharow-Preis. Die Auszeichnung für Menschenrechte erfolgt zu einer Zeit, in der US-Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.",
+     "url": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -715,8 +709,8 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Rudern in Kaschmir, Felsenkirche in Idar-Oberstein, Roboter in Seoul",
-     "text": "Rudern in Kaschmir, Felsenkirche in Idar-Oberstein, Roboter in Seoul",
+     "titel": "Paddeln in Kaschmir, Felsenkirche in Idar-Oberstein, Roboter in Seoul",
+     "text": "Paddeln in Kaschmir, Felsenkirche in Idar-Oberstein, Roboter in Seoul",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10644.html",
      "quelle": "tagesschau"
     },
@@ -750,6 +744,21 @@
    ]
   },
   {
+   "land": "Ungarn",
+   "lat": 47.2,
+   "lon": 19.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
+     "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Griechenland",
    "lat": 39.1,
    "lon": 21.8,
@@ -763,24 +772,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Syrische Mutter mit Kind hängt am Flughafen München fest",
-     "text": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
+   "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
@@ -815,19 +814,14 @@
    "titel": "Kinostart vor 25 Jahren: Hobbingen begeistert Touristen noch immer",
    "url": "https://www.tagesschau.de/ausland/ozeanien/herr-der-ringe-neuseeland-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
-   "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44087,
+   "wert": 43833,
    "einheit": "€",
-   "pct": 3.65,
+   "pct": 3.5,
    "verlauf": [
     41229,
     41727,
@@ -836,44 +830,44 @@
     43460,
     42036,
     44870,
-    43999
+    43713
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1416.75,
+   "wert": 1406.04,
    "einheit": "€",
-   "pct": 2.78
+   "pct": 2.3
   },
   {
    "name": "Solana",
-   "wert": 55.01,
+   "wert": 54.92,
    "einheit": "€",
-   "pct": 1.94
+   "pct": 2.4
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9247,
+   "wert": 0.9249,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.02
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83609,
+   "wert": 0.8367,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.07
   },
   {
    "name": "EUR/USD",
-   "wert": 1.069,
+   "wert": 1.0678,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.11
   }
  ],
  "fx": {
-  "CHF": 0.9247,
-  "GBP": 0.83609,
-  "USD": 1.069
+  "CHF": 0.9249,
+  "GBP": 0.8367,
+  "USD": 1.0678
  },
  "fehler": []
 }
