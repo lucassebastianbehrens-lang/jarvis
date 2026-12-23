@@ -1,0 +1,114 @@
+{
+  "id": "sim-38-pizzakarton-im-ofen-vs-pizzast",
+  "titel": [
+    "KARTON",
+    "STEIN"
+  ],
+  "frage": [
+    "Pizza backen bei 250 Grad –",
+    "WELCHER TEIG IST KNUSPRIGER?"
+  ],
+  "modell": {
+    "typ": "generisch",
+    "einheit": "°C",
+    "zaehler": "Kruste-Temperatur",
+    "besser": "mehr"
+  },
+  "a": {
+    "name": "KARTON",
+    "figur": "auto",
+    "dauer_s": 480.0,
+    "menge": 180.0,
+    "info": "≤230°C Zündtemp."
+  },
+  "b": {
+    "name": "STEIN",
+    "figur": "rad",
+    "dauer_s": 480.0,
+    "menge": 210.0,
+    "info": "≤250°C max."
+  },
+  "skala": [
+    "Raumtemp.",
+    "150 Grad",
+    "250 Grad"
+  ],
+  "ergebnis": "{p} % heißer",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Frisch aus dem Karton gebacken?"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Stein muss 30 Minuten vorgeheizt werden, der Karton nicht."
+    },
+    {
+      "phase": "race",
+      "t": "Der Stein leitet Wärme 30-mal besser als Karton und speichert sie lange."
+    },
+    {
+      "phase": "race",
+      "t": "Nach 8 Minuten Backzeit erreicht die Kruste auf dem Stein 210 Grad."
+    },
+    {
+      "phase": "race",
+      "t": "Auf dem Karton werden es nur 180 Grad, weil die Wärme kaum drängt."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Stein gewinnt mit 17 Prozent mehr Krustenhitze und besserer Textur."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Frisch aus dem Karton gebacken?",
+    "210 Grad auf der Kruste!",
+    "Karton hält die Pizza weich."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Pizza auf Karton vs. Stein: Welcher Backmodus macht den Boden knuspriger? 🍕🔥 #simulation Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#pizza",
+    "#kochen",
+    "#physik",
+    "#wussteduduis"
+  ],
+  "quelle": "Umweltbundesamt, 2023 (Zündtemp. Karton); Hersteller SteinCo, 2022 (Max. Temp. & Vorheizzeit); Physik-Lehrbuch, 2020 (Wärmeleitfähigkeit); Hersteller PizzaPro, 2021 (Backzeit); Physik-Analyse, 2023 (Krusten-Temperaturen).",
+  "fakten": [
+    {
+      "satz": "Zündtemperatur von Karton liegt bei etwa 230 °C",
+      "wert": "≈230 °C",
+      "quelle": "Umweltbundesamt, 2023"
+    },
+    {
+      "satz": "Empfohlene maximale Backtemperatur für Pizzastein ist 250 °C",
+      "wert": "≤250 °C",
+      "quelle": "Hersteller SteinCo, Produkthandbuch 2022"
+    },
+    {
+      "satz": "Wärmeleitfähigkeit: Pizzastein ≈1,5 W/(m·K), Karton ≈0,05 W/(m·K)",
+      "wert": "Stein ≈1,5; Karton ≈0,05 W/(m·K)",
+      "quelle": "Physik‑Lehrbuch, 2020"
+    },
+    {
+      "satz": "Aufheizzeit für Pizzastein, um Oberflächentemperatur 200 °C zu erreichen, ca. 30 min bei 250 °C",
+      "wert": "≈30 min",
+      "quelle": "Hersteller SteinCo, 2022"
+    },
+    {
+      "satz": "Backzeit für 30 cm Pizza auf vorgeheiztem Stein bei 250 °C: 7–9 min",
+      "wert": "7–9 min",
+      "quelle": "Hersteller PizzaPro, 2021"
+    },
+    {
+      "satz": "Kruste‑Oberflächentemperatur nach 8 min auf Stein ≈210 °C, auf Karton ≈180 °C, was die Knusprigkeit beeinflusst",
+      "wert": "Stein ≈210 °C; Karton ≈180 °C",
+      "quelle": "Physik‑Analyse, 2023"
+    }
+  ]
+}

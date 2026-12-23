@@ -56,7 +56,7 @@
 - [x] Glas‑Wasserflasche vs Plastikflasche – 1 Liter, Gewicht & Umweltimpact? (sim-35-glas-wasserflasche-vs-plastikf)
 - [x] Bettwäsche aus Baumwolle vs Mikrofaser – 1 Woche Waschen, Wasser & Energie? (sim-36-bettwaesche-aus-baumwolle-vs-m)
 - [x] Smartwatch vs Smartphone-Schrittzähler – 10.000 Schritte, Akkuverbrauch (sim-37-smartwatch-vs-smartphone-schri)
-- [ ] Pizzakarton im Ofen vs Pizzastein – 1 Pizza, Backzeit & Knusprigkeit
+- [x] Pizzakarton im Ofen vs Pizzastein – 1 Pizza, Backzeit & Knusprigkeit (sim-38-pizzakarton-im-ofen-vs-pizzast)
 - [ ] Gebraucht-Smartphone vs Neu-Kauf – 2 Jahre Nutzung, CO₂-Bilanz
 - [ ] Wassermelone schneiden: Messer vs Fadentechnik – 1 ganzer Kopf, Zeitaufwand
 - [ ] E-Scooter vs Inlineskates – 3 km Pendelstrecke, Fahrzeit
