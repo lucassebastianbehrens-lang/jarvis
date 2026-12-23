@@ -1,16 +1,16 @@
 {
- "updated": 1797974668,
+ "updated": 1797991855,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
-   "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Automaton-Schwarm",
    "ok": true,
-   "info": "ok · vor 4 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Trader Toni",
@@ -20,7 +20,7 @@
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 38 Min"
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,7 +30,7 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 14 h"
+   "info": "ok · vor 19 h"
   },
   {
    "name": "Agentin Ada",
@@ -40,12 +40,12 @@
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 9 h"
+   "info": "ok · vor 14 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 22 Min"
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Postbote Paul",
@@ -54,13 +54,14 @@
   },
   {
    "name": "Regisseurin Rita",
-   "ok": true,
-   "info": "läuft gerade"
+   "ok": false,
+   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
+   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/51168427669"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": false,
-   "info": "zuletzt vor 133 Min aktualisiert"
+   "info": "zuletzt vor 137 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -70,21 +71,16 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.4 s"
+   "info": "antwortet in 0.3 s"
   }
  ],
  "repariert": [
-  "Automaton Ava",
   "Trader Toni",
   "Agentin Ada",
-  "Postbote Paul"
+  "Postbote Paul",
+  "Regisseurin Rita"
  ],
  "verlauf": [
-  {
-   "t": 1796490362,
-   "ok": 7,
-   "n": 14
-  },
   {
    "t": 1796512146,
    "ok": 10,
@@ -317,6 +313,11 @@
   },
   {
    "t": 1797974668,
+   "ok": 9,
+   "n": 14
+  },
+  {
+   "t": 1797991855,
    "ok": 9,
    "n": 14
   }
