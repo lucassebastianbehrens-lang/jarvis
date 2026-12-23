@@ -1,14 +1,20 @@
 {
- "updated": 1798015474,
- "lagebild": "Weltweit dominiert die eskalierende Russland‑Ukraine‑Krise, wobei zahlreiche Raketeneinschläge in Kiew gemeldet wurden und die Ukraine die Krim‑Brücke angegriffen hat. Dieser Konflikt treibt die europäischen Energie‑ und Spritpreise in die Höhe, was für Lucas in Deutschland direkt zu höheren Kraftstoffkosten führt. Gleichzeitig sorgen die vom US‑Kongress verschärften Chip‑Exportkontrollen nach China für starke Schwankungen an den Börsen, was Lucas’ Aktienanlagen belastet.",
+ "updated": 1798025599,
+ "lagebild": "Die vom US‑Kongress verschärften Chip‑Exportkontrollen nach China versetzen weltweit die Technologiebranche und die Börsen in Aufruhr. Der erneute Angriff der Ukraine auf die Krim‑Brücke und die anschließende Wiederaufnahme des Zugverkehrs halten die Energie‑ und Transportmärkte weiterhin instabil. Für Lucas in Deutschland bedeutet das ein erhöhtes Risiko für Technologiewerte an der Börse sowie eine Unsicherheit auf den Energiemärkten, die die Sprit‑ und Warenpreise direkt beeinflusst.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 40,
+   "anzahl": 43,
    "heiss": 14,
    "meldungen": [
+    {
+     "titel": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+     "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
      "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
@@ -25,12 +31,6 @@
      "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
      "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
-     "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
-     "url": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -51,15 +51,9 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 23,
-   "heiss": 21,
+   "anzahl": 22,
+   "heiss": 20,
    "meldungen": [
-    {
-     "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-     "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew zwei. In beiden Städten fiel teils der Strom aus.",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
      "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
@@ -89,6 +83,12 @@
      "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
+   "anzahl": 26,
    "heiss": 7,
    "meldungen": [
     {
@@ -124,15 +124,60 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-     "text": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html",
+     "titel": "Laut Hilfsorganisationen ist Spendenbereitschaft in Deutschland weiterhin hoch",
+     "text": "Laut Hilfsorganisationen ist Spendenbereitschaft in Deutschland weiterhin hoch",
+     "url": "https://www.tagesschau.de/video/video-1706058.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
-     "text": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html",
+     "titel": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+     "text": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
+     "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 14,
+   "heiss": 11,
+   "meldungen": [
+    {
+     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
+     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -183,55 +228,10 @@
    ]
   },
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 13,
-   "heiss": 10,
-   "meldungen": [
-    {
-     "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-     "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew zwei. In beiden Städten fiel teils der Strom aus.",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-     "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
-     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-     "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 12,
+   "anzahl": 14,
    "heiss": 4,
    "meldungen": [
     {
@@ -310,9 +310,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Kongress schiebt Chip-Exporten nach China Riegel vor",
-     "text": "Die nationale Sicherheit der Vereinigten Staaten stehe nicht zum Verkauf, sagt ein führender Demokrat des Repräsentantenhauses. Doch außenpolitisch sorgt die Novelle sofort für Verdruss.",
-     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf",
+     "titel": "Ausblick: US-China-Rivalität 2027",
+     "text": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
+     "url": "https://www.dw.com/de/ausblick-us-china-rivalität-2027/a-80277840?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -486,45 +486,6 @@
    ]
   },
   {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 5,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-     "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-     "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Spanische Weihnachtslotterie: 2,9 Milliarden Euro bei \"El Gordo\" verlost",
-     "text": "Spanische Weihnachtslotterie: 2,9 Milliarden Euro bei \"El Gordo\" verlost",
-     "url": "https://www.tagesschau.de/video/video-1705466.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "\"UNICEF Deutschland Foto des Jahres 2026\", Weihnachtsmann in Spanien, Kunstinstallation in Indonesien",
-     "text": "\"UNICEF Deutschland Foto des Jahres 2026\", Weihnachtsmann in Spanien, Kunstinstallation in Indonesien",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10642.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Polen",
    "lat": 52.1,
    "lon": 19.4,
@@ -552,60 +513,18 @@
    ]
   },
   {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
-     "text": "Die proiranische Hisbollah soll laut einer Vereinbarung zwischen libanesischer und israelischer Regierung entwaffnet werden. Dagegen demonstrierten in Beirut zehntausende Anhänger der Miliz. Ein Mensch wurde getötet.",
-     "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Ägypten",
-   "lat": 26.8,
-   "lon": 30.8,
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
    "anzahl": 3,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
-     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
-     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
+     "titel": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
+     "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
      "quelle": "tagesschau"
     },
-    {
-     "titel": "Mada Masr: Ägyptens unabhängiger Journalismus vor Gericht",
-     "text": "Eine drohende Haftstrafe, ein Schließungsurteil gegen das Nachrichtenportal Mada Masr und Terrorismusvorwürfe gegen eine ganze Redaktion: Ägyptens Behörden verschärfen ihr Vorgehen gegen unabhängige Medien.",
-     "url": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ägypten ringt um Einfluss in der Region",
-     "text": "Der Konflikt mit Iran und die neuen Drohungen der Huthi setzen Ägypten wirtschaftlich und außenpolitisch unter Druck. Kairo setzt auf Diplomatie, doch der Einfluss auf den Konflikt bleibt begrenzt.",
-     "url": "https://www.dw.com/de/ägypten-ringt-um-einfluss-in-der-region/a-78143312?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 0,
-   "meldungen": [
     {
      "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
      "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
@@ -613,22 +532,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
-     "text": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html",
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
-     "text": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
-     "url": "https://www.tagesschau.de/video/video-1705382.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
-     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
-     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -649,6 +556,69 @@
      "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
      "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ägypten",
+   "lat": 26.8,
+   "lon": 30.8,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
+     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
+     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mada Masr: Ägyptens unabhängiger Journalismus vor Gericht",
+     "text": "Eine drohende Haftstrafe, ein Schließungsurteil gegen das Nachrichtenportal Mada Masr und Terrorismusvorwürfe gegen eine ganze Redaktion: Ägyptens Behörden verschärfen ihr Vorgehen gegen unabhängige Medien.",
+     "url": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+     "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
+     "text": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
+     "url": "https://www.tagesschau.de/video/video-1705382.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
+     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
+     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -812,6 +782,11 @@
  ],
  "ohne_land": [
   {
+   "titel": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
    "quelle": "tagesschau"
@@ -845,19 +820,14 @@
    "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
    "url": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Berichterstattung weltweit: Die Korrespondentinnen und Korrespondenten der ARD",
-   "url": "https://www.tagesschau.de/korrespondenten",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44226,
+   "wert": 44087,
    "einheit": "€",
-   "pct": 4.2,
+   "pct": 3.65,
    "verlauf": [
     41229,
     41727,
@@ -866,20 +836,20 @@
     43460,
     42036,
     44870,
-    44119
+    43999
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1422.84,
+   "wert": 1416.75,
    "einheit": "€",
-   "pct": 3.94
+   "pct": 2.78
   },
   {
    "name": "Solana",
-   "wert": 55.31,
+   "wert": 55.01,
    "einheit": "€",
-   "pct": 3.38
+   "pct": 1.94
   },
   {
    "name": "EUR/CHF",
