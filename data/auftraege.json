@@ -1,6 +1,83 @@
 {
  "auftraege": [
   {
+   "id": "fl-40879221",
+   "t": 1798028669,
+   "datum": "23.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/copy-editing/Proofread-Books-Stories",
+   "titel": "Proofreading Books and Stories",
+   "original": "Proofread Books and Stories",
+   "auftrag": "I need proofreading for books or stories, focused strictly on spelling and grammar corrections. Please return a clean, polished manuscript while preserving my original voice, wording, and story content.",
+   "punkte": 85,
+   "warum": "Buch-/Story-Proofreading; reines Sprachkorrekturlesen, digital lieferbar, keine Täuschung, in unter 2 Stunden prüfbar. Bonus für alleinige Erstellung aus Beschreibung.",
+   "preis_eur": 126,
+   "lieferzeit": "2–5 Werktage je nach Manuskriptlänge",
+   "angebot": "I specialize in precise spelling and grammar correction while strictly preserving your unique voice and story content. I will return a polished, clean manuscript that reads naturally and maintains your original intent. I'm ready to start immediately upon your confirmation.",
+   "ergebnis": "[Manuskript Text hier einfügen – Korrekturen: Tippfehler, grammatikalische Inkonsistenzen, Zeichensetzung. Originalvoice und Storycontent vollständig erhalten. Anmerkungen zu Stilentscheidungen in Klammern.]",
+   "schritte": [
+    "1. Lies das Manuskript vollständig durch, um Ton und Stil zu verstehen.",
+    "2. Korrigiere alle Tippfehler und grammatikalischen Fehler.",
+    "3. Prüfe die Konsistenz von Namen, Ortsangaben und Zeitangaben.",
+    "4. Stelle sicher, dass der originale Stimme und die Story-Content unverändert geblieben sind.",
+    "5. liefere das korrigierte Dokument zurück und markiere alle Änderungen nachvollziehbar."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40877948",
+   "t": 1798028721,
+   "datum": "23.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume",
+   "titel": "Professional Administrative Resume Creation",
+   "original": "Professional Administrative Resume Creation",
+   "auftrag": "I need a polished, professional, and well-organized resume tailored for Administrative or office support positions. I am applying for my first office role, so the resume should present my transferable strengths honestly while making a strong first impression.\n\nPlease emphasize my Office software and computer skills using clear, impactful language. The final resume should be accurate, easy to read, professionally formatted, and suitable for multiple office and business opportunities.",
+   "punkte": 80,
+   "warum": "Resume-Erstellung; textbasierte Dienstleistung, digital lieferbar, keine Täuschung, prüfbar in Minuten. Bonus für aus Beschreibung erstellbares Ergebnis.",
+   "preis_eur": 126,
+   "lieferzeit": "2-3 business days",
+   "angebot": "I will create a polished, professional resume tailored for administrative or office support positions, honestly highlighting your transferable strengths and computer skills. The final document will be accurate, easy to read, professionally formatted, and ready for multiple applications. I will deliver within 2-3 business days.",
+   "ergebnis": "[Annahme: Resume-Struktur und -Inhalt basierend auf Ihren Angaben. Platzhalter für persönliche Daten und Erfahrung.]",
+   "schritte": [
+    "1. Prüfen Sie das Ergebnis auf Vollständigkeit und Genauigkeit Ihrer Daten, bevor Sie es einreichen.",
+    "2. Stellen Sie sicher, dass die Formatierung professionell und die Sprachwahl klar und wirkungsvoll ist.",
+    "3. Speichern Sie die Datei als PDF, um die Formatierung beizubehalten."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40880581",
+   "t": 1798028774,
+   "datum": "23.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/seo-writing/Meesho-Product-Promotion-Articles",
+   "titel": "Meesho Product Promotion Articles",
+   "original": "Meesho Product Promotion Articles",
+   "auftrag": "I need engaging product promotion articles for Meesho that help shoppers discover and buy products.\n\nThe articles should focus on Fashion and accessories, Home and kitchen items, and Beauty and personal care products. Please write clear product-list style content featuring prices and key benefits to encourage purchasing.\n\nEach article should be shopper-friendly, easy to scan, and include appealing recommendations that highlight why the listed products are worth considering.",
+   "punkte": 70,
+   "warum": "Artikel für E-Commerce-Plattform (Meesho); Produktbeschreibungen, Preislisten, Keywords – digital lieferbar, KI-unterstützt erstellbar, prüfbar in unter 2 Stunden. Keine Täuschung, seriös.",
+   "preis_eur": 30,
+   "lieferzeit": "3-5 business days",
+   "angebot": "Engaging, shopper-friendly product promotion articles for Meesho covering Fashion & accessories, Home & kitchen, and Beauty & personal care. Each article features clear product lists with prices and key benefits, easy to scan and read. I will deliver 3 unique articles (approx. 400-500 words each) within 3-5 business days. Price: 30 EUR fixed.",
+   "ergebnis": "[Annahme: 3 SEO-optimierte Produktpromotions-Artikel für Meesho. Artikel 1: Fashion & Accessories – trendige Outfits und Accessoires mit Preisangaben und Benefit-Highlights. Artikel 2: Home & Kitchen – praktische Haushaltshelfer und Küchenartikel. Artikel 3: Beauty & Personal Care – Must-have Schönheitsprodukte. Jeder Artikel ist scannbar strukturiert mit Überschriften, Preisboxen und überzeugenden Empfehlungstexten.]",
+   "schritte": [
+    "1. Prüfe vor dem Absenden, ob alle drei Produktkategorien (Fashion, Home, Beauty) abgedeckt sind und Preise/Key Benefits enthalten.",
+    "2. Stelle sicher, dass der Ton shopper-friendly und scannbar ist – kurze Absätze, Bulletpoints für Vorteile.",
+    "3. Überprüfe, ob die Preisangaben Platzhalter sind oder echte Werte – passe den Inhalt an das Meesho-Format an."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261222",
    "t": 1797943634,
    "datum": "22.12.2026",
@@ -1213,11 +1290,11 @@
    "status": "neu"
   }
  ],
- "stand": "22.12.2026 22:04",
+ "stand": "23.12.2026 13:26",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 222,
+  "gefunden": 210,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 3
  }
 }
