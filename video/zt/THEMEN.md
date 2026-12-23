@@ -37,7 +37,7 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du öffnest deine Schublade und findest exakt 3 Euro, die du vor einer Woche dort vergessen hast. (zt-33-du-oeffnest-deine-schubl)
 - [x] Du gehst zum Bäcker und bekommst plötzlich ein kostenloses Stück Kuchen, weil heute dein Glückstag ist. (zt-34-du-gehst-zum-baecker-und)
 - [x] Du checkst deine Fitness‑App und sie zeigt dir 12 km Laufstrecke an, obwohl du nur 3 km gelaufen bist – jeder Schritt fühlte sich leicht an. (zt-35-du-checkst-deine-fitness)
-- [ ] Du sitzt im Zug und das Display zeigt an, dass deine nächste Haltestelle 2 Stationen früher liegt, sodass du plötzlich früher zu Hause bist.
+- [x] Du sitzt im Zug und das Display zeigt an, dass deine nächste Haltestelle 2 Stationen früher liegt, sodass du plötzlich früher zu Hause bist. (zt-36-du-sitzt-im-zug-und-das)
 - [ ] Du schaust in den Spiegel und dein Spiegelbild lächelt zurück, obwohl du gerade gestresst bist.
 - [ ] Du gehst zum Lieblingscafé und die Barista ruft deinen Namen, weil du gerade denselben Song im Kopf hast.
 - [ ] Du bekommst eine Nachricht, dass deine Lieblingsserie heute eine Sonderfolge hat, die exakt 15 Minuten länger ist als üblich.

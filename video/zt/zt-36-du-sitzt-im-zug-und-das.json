@@ -1,0 +1,57 @@
+{
+ "id": "zt-36-du-sitzt-im-zug-und-das",
+ "series": "Stell dir vor",
+ "episode": 36,
+ "title": "Früher zu Hause",
+ "caption": "Stell dir vor, dein Zug bringt dich 12 Minuten früher nach Hause … Was würdest du jetzt tun? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#zug",
+  "#alltag",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du sitzt im Zug und das Display zeigt an, dass deine nächste Haltestelle 2 Stationen früher liegt, sodass du plötzlich früher zu Hause bist.",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "schock",
+   "prop": "handy",
+   "zahl": 12,
+   "zahl_label": "Minuten",
+   "text": "Stell dir vor, dein Zug zeigt plötzlich, du bist 12 Minuten früher zu Hause.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du schaust auf die Uhr – du hast eigentlich noch drei Haltestellen vor dir.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 20,
+   "zahl_label": "%",
+   "pause": 1.0,
+   "text": "Das bedeutet, du sparst 20 Prozent deiner Fahrzeit."
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "handy",
+   "text": "Du läufst schneller nach Hause und hast mehr Zeit für dein Lieblingsbuch. Vielleicht kochst du gleich etwas Leckeres.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Was würdest du jetzt sofort tun? Und wie sieht dein restlichen Tag dann aus?",
+   "pause": 0.0
+  }
+ ]
+}
