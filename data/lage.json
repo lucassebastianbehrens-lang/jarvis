@@ -1,6 +1,6 @@
 {
- "updated": 1798152388,
- "lagebild": "Weltweit steht die durch El Niño ausgelöste Starkregen‑ und Überschwemmungswelle in Südamerika im Fokus, da weitere Katastrophen befürchtet werden. Gleichzeitig hält die weitgehend stabile Waffenruhe im Ukraine‑Krieg, die von Russland, der Ukraine und der EU unterstützt wird, die geopolitische Lage im Zaum. Für Lucas in Deutschland bedeutet die verlängerte Handelspause zwischen den USA und China laut den Meldungen erhöhte Börsenvolatilität, die sich auf Preise auswirken kann, während die El Niño‑Folgen das Risiko steigender Spritpreise erhöhen.",
+ "updated": 1798153219,
+ "lagebild": "Die weltweit wichtigste Entwicklung ist die weitgehend haltende Waffenruhe im Ukraine‑Krieg, die von Russland, der Ukraine, Belgien und der EU bestätigt wird. Gleichzeitig haben die USA und China ihre Pause im Zollstreit verlängert, was die globale Handelsstabilität stärkt. Diese beiden Faktoren dämpfen die Unsicherheit an den Märkten, sodass Lucas in Deutschland von stabileren Börsenkursen und moderaten Sprit‑ und Warenpreisen profitiert.",
  "orte": [
   {
    "land": "Russland",
@@ -831,9 +831,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45695,
+   "wert": 45801,
    "einheit": "€",
-   "pct": 3.74,
+   "pct": 4.07,
    "verlauf": [
     41727,
     42831,
@@ -842,20 +842,20 @@
     42036,
     44870,
     44041,
-    45854
+    45959
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1451.38,
+   "wert": 1454.58,
    "einheit": "€",
-   "pct": 2.0
+   "pct": 2.36
   },
   {
    "name": "Solana",
-   "wert": 56.83,
+   "wert": 56.91,
    "einheit": "€",
-   "pct": 3.0
+   "pct": 3.3
   },
   {
    "name": "EUR/CHF",
