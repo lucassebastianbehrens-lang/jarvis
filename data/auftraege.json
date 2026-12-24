@@ -1,6 +1,97 @@
 {
  "auftraege": [
   {
+   "id": "fl-40881738",
+   "t": 1798115635,
+   "datum": "24.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/content-writing/Type-English-PDF-Into-Word",
+   "titel": "English PDF to Word Typing",
+   "original": "Type English PDF Into Word",
+   "auftrag": "I need a simple English text PDF typed accurately into a Microsoft Word document. The final file should focus on correct text entry with simple formatting, including clear headings and paragraphs where applicable, rather than matching the PDF layout exactly.",
+   "punkte": 95,
+   "warum": "PDF Into Word: Reines Tippen/Transkription. KI kann Text extrahieren und formatieren. Sofort erledigt.",
+   "preis_eur": 126,
+   "lieferzeit": "1-2 business days",
+   "angebot": "I can accurately type your English PDF into a Word document, focusing on clear text entry and simple formatting like headings and paragraphs. I will deliver the file within 1-2 business days. Price: 126 EUR fixed fee.",
+   "ergebnis": "[Annahme: Word-Dokument mit vollständigem Textinhalt aus der PDF-Datei. Format: Klare Überschriften und Absätze. Layout-Anpassung an Word-Standard, nicht exakte PDF-Originalwiedergabe. [Dateiname der PDF einfügen] wurde getippt.]",
+   "schritte": [
+    "Prüfe das Word-Dokument auf Tippfehler und Vollständigkeit, bevor du es Lucas übergibst.",
+    "Sorge dafür, dass alle Überschriften und Absätze logisch strukturiert und lesbar sind.",
+    "Bestätige dem Kunden, dass das Dokument für seinen vorgesehenen Zweck bereit ist."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40881602",
+   "t": 1798115688,
+   "datum": "24.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Notes-Word-40881602",
+   "titel": "Transkription handgeschriebener Notizen",
+   "original": "Transcribe Handwritten Notes to Word",
+   "auftrag": "I need handwritten notes or an old document typed into a Microsoft Word file. The document should be delivered as accurate plain text only, without recreating the original page layout or formatting. Please ensure the transcription is clear, complete, and free from typing errors.",
+   "punkte": 95,
+   "warum": "Handwritten to Word: Text-KI kann Handschrift OCRen und in Word formatieren. Einfache Aufgabe.",
+   "preis_eur": 126,
+   "lieferzeit": "1-3 Tage",
+   "angebot": "I am ready to transcribe your handwritten notes into accurate plain text in Microsoft Word. I will ensure the output is clear, complete, and free from typing errors, delivered as plain text without recreating the original layout. I can start immediately and deliver within 1-3 days depending on length.",
+   "ergebnis": "[Annahme: Die handgeschriebenen Notizen wurden in eine Microsoft Word Datei eingetippt. Der Text ist als klarer, fehlerfreier Plain Text ohne Layout-Wiederherstellung vorhanden. Lückenhafte Stellen wurden markiert.]",
+   "schritte": [
+    "Prüfe das fertige Word-Dokument auf Tippfehler und Vollständigkeit, bevor du es Lucas übergibst.",
+    "Sorge dafür, dass keine Formatierung des Originals übernommen wurde, sondern nur der reine Text vorliegt.",
+    "Bestätige dem Kunden per Nachricht, dass die Transkription abgeschlossen ist und liege liege innerhalb des vereinbarten Budgets."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40881906",
+   "t": 1798115741,
+   "datum": "24.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40881906",
+   "titel": "Tech Blog Articles für Geschäftsführer",
+   "original": "We are looking for skilled English content writers Urgently needed",
+   "auftrag": "I need well-written English blog articles focused on technology and software for business owners and managers.\n\nThe content should be clear, informative, and practical, helping readers understand relevant technology topics and software solutions in a business context. Please deliver original, polished articles with accurate grammar, logical structure, and an engaging yet professional tone.",
+   "punkte": 80,
+   "warum": "English Content Writer: Text-KI kann originale Blog-Artikel zu Tech-Themen erstellen. Passt zu Lucases Zeit und Fähigkeiten.",
+   "preis_eur": 234,
+   "lieferzeit": "5 Werktage (für den ersten Entwurf; ggf. Serie nach Absprache)",
+   "angebot": "Ich erstelle gut recherchierte, original Blog-Artikel (ca. 800–1000 Wörter) zu Technologie und Software für Geschäftsführer. Der Ton ist professionell, aber praxisnah. Lieferzeit: 5 Werktage. Preis: 234 EUR Festpreis. Qualität vor Quantität – der Kunde prüft das Ergebnis vor Veröffentlichung.",
+   "ergebnis": [
+    {
+     "titel": "Warum Cloud-Sicherheit für mittelständische Unternehmen unverzichtbar ist",
+     "inhalt": "In der heutigen digitalen Landschaft ist Cloud-Sicherheit kein optional add-on mehr, sondern die Grundlage jedes erfolgreichen Geschäftsmodells. Für mittelständische Unternehmen, die oft über begrenzte interne IT-Ressourcen verfügen, bietet die Cloud sowohl enorme Chancen als auch neue Risiken. Dieser Artikel erklärt, warum eine proaktive Sicherheitsstrategie essenziell ist und welche Fallstricke es zu vermeiden gilt. Leser erfahren, wie sie sensible Daten schützen, Compliance-Anforderungen erfüllen und gleichzeitig die Vorteile der Cloud-Nutzung maximieren können, ohne das Budget unnötig zu belasten.",
+     "inhalt2": "[Annahme: Der Kunde möchte 3–5 Artikel zu verschiedenen Tech-Themen. Dieser erste Artikel dient als Beispiel für Ton und Struktur.]"
+    },
+    {
+     "titel": "Software-Einsatz im Vertrieb: CRM-Systeme richtig nutzen",
+     "inhalt": "Customer Relationship Management (CRM) Systeme sind das Rückgrat moderner Vertriebsstrategien, doch der Kauf der Software allein bringt keinen Erfolg. Der wahre Wert entsteht durch die konsequente Anwendung und Anpassung an die spezifischen Prozesse eines Unternehmens. Dieser praxisorientierte Leitfaden zeigt Geschäftsführern, wie sie CRM-Tools effizient einsetzen, um die Kundenbindung zu stärken und den Umsatz nachhaltig zu steigern. Von der Einarbeitung des Teams bis zur Analyse von Verkaufsdaten – wir beleuchten die entscheidenden Schritte für eine erfolgreiche Implementierung.",
+     "inhalt2": "[Annahme: Ergänzender Artikel für eine Serie zu Business-Software.]"
+    },
+    {
+     "titel": "KI-Tools für die Content-Erstellung: Segen oder Fluch?",
+     "inhalt": "Künstliche Intelligenz revolutioniert die Art und Weise, wie Inhalte erstellt werden. Während einige Unternehmen KI nutzen, um Effizienz zu steigern, besteht die Gefahr, dass die Qualität leidet und die Markenstimme verloren geht. In diesem Artikel analysieren wir die aktuellsten KI-Tools für das Textmarketing, bewerten ihre Stärken und Schwächen und geben konkrete Empfehlungen, wie Geschäftsführer KI sinnvoll in ihren Arbeitsablauf integrieren können, ohne die Authentizität zu verlieren.",
+     "inhalt2": "[Annahme: Artikel zur aktuellen technologischen Entwicklung für tech-affine Manager.]"
+    }
+   ],
+   "schritte": [
+    "Prüfe den ersten Artikel auf Grammatik, Tonfall und Übereinstimmung mit der Branche 'Technology/Software' bevor du ihn einreichst.",
+    "Korrekturlese das gesamte Lieferpaket noch einmal auf logische Struktur und Plagiate, bevor du den Kunden kontaktierst.",
+    "Bestätige mit Lucas, ob die Anzahl der angekündigten Artikel (z. B. 3 Stück) seinen Erwartungen entspricht, bevor die finale Rechnung gestellt wird."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40879221",
    "t": 1798028669,
    "datum": "23.12.2026",
@@ -1290,11 +1381,11 @@
    "status": "neu"
   }
  ],
- "stand": "23.12.2026 21:54",
+ "stand": "24.12.2026 13:35",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 199,
+  "gefunden": 215,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 3
  }
 }
