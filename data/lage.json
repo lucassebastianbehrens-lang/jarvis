@@ -1,12 +1,57 @@
 {
- "updated": 1798052608,
- "lagebild": "Der US‑Kongress hat die Chip‑Exportkontrollen verschärft, was die globale Tech‑Lieferkette stark belastet. Die EU und China protestieren dagegen und warnen vor wirtschaftlichen Folgen. Für Lucas in Deutschland zeigt sich das in schwankenden Börsenkursen, besonders bei deutschen Technologie‑Aktien.",
+ "updated": 1798072016,
+ "lagebild": "Weltweit dominieren die Spannungen zwischen Russland und der Ukraine – insbesondere die gegenseitigen Warnungen vor einem Bruch der Waffenruhe – und die verheerenden Starkregen in Südamerika, die durch das El Niño ausgelöst wurden. Gleichzeitig beschäftigen die EU‑Staaten finanzielle Fragen, etwa die Einfrierung von neun Milliarden Euro für Ungarn und die aktuelle Asylpolitik, bei der Italien Asylbewerber zurücknimmt. Keine der genannten Meldungen betrifft unmittelbar Lucas in Deutschland hinsichtlich Preisen, Kraftstoffkosten oder der Börse.",
  "orte": [
+  {
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 24,
+   "heiss": 19,
+   "meldungen": [
+    {
+     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+     "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+     "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 39,
+   "anzahl": 37,
    "heiss": 10,
    "meldungen": [
     {
@@ -48,102 +93,18 @@
    ]
   },
   {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 18,
-   "meldungen": [
-    {
-     "titel": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-     "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-     "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 25,
-   "heiss": 7,
-   "meldungen": [
-    {
-     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum die Bundeswehr im Senegal trainiert",
-     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
-     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
-     "text": "Mit dem nassen Wetter und den kälteren Temperaturen nehmen in Deutschland auch die Infektionen mit Grippeviren und die Corona-Fälle zu. Laut Robert Koch-Institut ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
-     "text": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
-     "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 15,
+   "anzahl": 17,
    "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
      "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
@@ -173,11 +134,50 @@
      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 24,
+   "heiss": 7,
+   "meldungen": [
+    {
+     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+     "quelle": "tagesschau"
     },
     {
      "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
      "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Warum die Bundeswehr im Senegal trainiert",
+     "text": "Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner.",
+     "url": "https://www.tagesschau.de/ausland/afrika/senegal-uebung-bundeswehr-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
+     "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
+     "text": "Mit dem nassen Wetter und den kälteren Temperaturen nehmen in Deutschland auch die Infektionen mit Grippeviren und die Corona-Fälle zu. Laut Robert Koch-Institut ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -231,8 +231,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 13,
-   "heiss": 3,
+   "anzahl": 14,
+   "heiss": 4,
    "meldungen": [
     {
      "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
@@ -313,6 +313,51 @@
      "titel": "Ausblick: US-China-Rivalität 2027",
      "text": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
      "url": "https://www.dw.com/de/ausblick-us-china-rivalität-2027/a-80277840?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 7,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
+     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
+     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
+     "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
+     "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -441,78 +486,6 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 5,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 4,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-     "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
-     "text": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
-     "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-     "text": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
-     "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
@@ -573,6 +546,60 @@
    ]
   },
   {
+   "land": "Polen",
+   "lat": 52.1,
+   "lon": 19.4,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+     "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
+     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
+     "text": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
+     "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Ägypten",
+   "lat": 26.8,
+   "lon": 30.8,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
+     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
+     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
+     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
+     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Mada Masr: Ägyptens unabhängiger Journalismus vor Gericht",
+     "text": "Eine drohende Haftstrafe, ein Schließungsurteil gegen das Nachrichtenportal Mada Masr und Terrorismusvorwürfe gegen eine ganze Redaktion: Ägyptens Behörden verschärfen ihr Vorgehen gegen unabhängige Medien.",
+     "url": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -594,27 +621,6 @@
    ]
   },
   {
-   "land": "Ägypten",
-   "lat": 26.8,
-   "lon": 30.8,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Ägyptens Verkehrsunfälle werden zum Politikum",
-     "text": "Mehr als 30 Tote, viele Verletzte: Ein fürchterlicher Verkehrsunfall wühlt Ägypten weiterhin auf. Zur Trauer kommt Wut. Der Ärger zeigt sich selbst im Parlament und richtet sich gegen einen Minister - und den Premier. Von M. Behrendt.",
-     "url": "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mada Masr: Ägyptens unabhängiger Journalismus vor Gericht",
-     "text": "Eine drohende Haftstrafe, ein Schließungsurteil gegen das Nachrichtenportal Mada Masr und Terrorismusvorwürfe gegen eine ganze Redaktion: Ägyptens Behörden verschärfen ihr Vorgehen gegen unabhängige Medien.",
-     "url": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
@@ -626,33 +632,6 @@
      "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-     "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
-     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -714,23 +693,23 @@
    ]
   },
   {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
    "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Syrische Mutter mit Kind hängt am Flughafen München fest",
-     "text": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
-     "quelle": "tagesschau"
+     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
+     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
+     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -777,6 +756,21 @@
    ]
   },
   {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Ungarn",
    "lat": 47.2,
    "lon": 19.5,
@@ -793,6 +787,11 @@
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+   "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
    "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
@@ -827,41 +826,36 @@
    "titel": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
    "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
-   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 43948,
+   "wert": 44086,
    "einheit": "€",
-   "pct": 4.0,
+   "pct": -0.97,
    "verlauf": [
-    41229,
     41727,
     42831,
     44095,
     43460,
     42036,
     44870,
-    43831
+    44041,
+    44090
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1416.69,
+   "wert": 1433.02,
    "einheit": "€",
-   "pct": 2.94
+   "pct": -0.17
   },
   {
    "name": "Solana",
-   "wert": 55.72,
+   "wert": 55.47,
    "einheit": "€",
-   "pct": 3.87
+   "pct": -1.1
   },
   {
    "name": "EUR/CHF",
