@@ -1,12 +1,12 @@
 {
- "updated": 1798072016,
- "lagebild": "Weltweit dominieren die Spannungen zwischen Russland und der Ukraine – insbesondere die gegenseitigen Warnungen vor einem Bruch der Waffenruhe – und die verheerenden Starkregen in Südamerika, die durch das El Niño ausgelöst wurden. Gleichzeitig beschäftigen die EU‑Staaten finanzielle Fragen, etwa die Einfrierung von neun Milliarden Euro für Ungarn und die aktuelle Asylpolitik, bei der Italien Asylbewerber zurücknimmt. Keine der genannten Meldungen betrifft unmittelbar Lucas in Deutschland hinsichtlich Preisen, Kraftstoffkosten oder der Börse.",
+ "updated": 1798102578,
+ "lagebild": "Die USA und China haben die Pause im Zollstreit verlängert, was die weltweiten Handelsbedingungen stark beeinflusst. Durch diese anhaltenden Handelsbeschränkungen können in Deutschland die Preise für Konsumgüter – insbesondere für Sprit – für Lucas spürbar steigen. Gleichzeitig belastet die internationale Unsicherheit die deutschen Börsen, sodass Lucas mit volatilen Kursentwicklungen rechnen muss.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 24,
+   "anzahl": 23,
    "heiss": 19,
    "meldungen": [
     {
@@ -51,9 +51,15 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 37,
-   "heiss": 10,
+   "anzahl": 35,
+   "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+     "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
      "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
@@ -83,12 +89,6 @@
      "text": "Seit 1913 schon hat das Rote Kreuz in den USA seinen Sitz in der Nähe des Weißen Hauses. Der Kongress hatte es der Hilfsorganisation überlassen. Jetzt soll der Komplex verkauft werden - an eine Stiftung von Präsident Trump.",
      "url": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-     "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segad",
-     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -99,6 +99,12 @@
    "anzahl": 17,
    "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+     "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth .",
+     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
      "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
@@ -128,12 +134,6 @@
      "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland setzen Gefangenenaustausch fort",
-     "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 24,
+   "anzahl": 21,
    "heiss": 7,
    "meldungen": [
     {
@@ -169,15 +169,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
-     "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
      "text": "Mit dem nassen Wetter und den kälteren Temperaturen nehmen in Deutschland auch die Infektionen mit Grippeviren und die Corona-Fälle zu. Laut Robert Koch-Institut ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
      "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
+     "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -186,7 +186,7 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 14,
+   "anzahl": 13,
    "heiss": 10,
    "meldungen": [
     {
@@ -228,11 +228,56 @@
    ]
   },
   {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 11,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+     "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+     "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+     "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
+     "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
+     "text": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? V",
+     "url": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 14,
-   "heiss": 4,
+   "anzahl": 11,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
@@ -269,96 +314,6 @@
      "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
      "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 9,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-     "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wadephul in China - Putin, Handel und viel Schnee",
-     "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
-     "text": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? V",
-     "url": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
-     "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
-     "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ausblick: US-China-Rivalität 2027",
-     "text": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
-     "url": "https://www.dw.com/de/ausblick-us-china-rivalität-2027/a-80277840?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 7,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
-     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
-     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
-     "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
-     "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -447,6 +402,51 @@
    ]
   },
   {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 6,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
+     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
+     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
@@ -489,7 +489,7 @@
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 4,
+   "anzahl": 3,
    "heiss": 1,
    "meldungen": [
     {
@@ -502,12 +502,6 @@
      "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
      "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
-     "text": "Von Unicef Deutschland gekürtes Foto des Jahres stammt von französischer Fotografin Gaelle Girbes",
-     "url": "https://www.tagesschau.de/video/video-1705382.html",
      "quelle": "tagesschau"
     },
     {
@@ -756,21 +750,6 @@
    ]
   },
   {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Ungarn",
    "lat": 47.2,
    "lon": 19.5,
@@ -784,17 +763,32 @@
      "quelle": "tagesschau"
     }
    ]
+  },
+  {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-   "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+   "titel": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
+   "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
-   "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
+   "titel": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+   "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -808,13 +802,8 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
-   "url": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
-   "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+   "titel": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+   "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -826,14 +815,19 @@
    "titel": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
    "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44086,
+   "wert": 44963,
    "einheit": "€",
-   "pct": -0.97,
+   "pct": 1.68,
    "verlauf": [
     41727,
     42831,
@@ -842,20 +836,20 @@
     42036,
     44870,
     44041,
-    44090
+    44972
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1433.02,
+   "wert": 1466.23,
    "einheit": "€",
-   "pct": -0.17
+   "pct": 3.11
   },
   {
    "name": "Solana",
-   "wert": 55.47,
+   "wert": 56.31,
    "einheit": "€",
-   "pct": -1.1
+   "pct": 1.97
   },
   {
    "name": "EUR/CHF",
