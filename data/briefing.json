@@ -1,21 +1,21 @@
 {
- "t": 1798027879,
- "datum": "Mittwoch, 23.12.2026",
- "fazit": "Heute erledigten 12 Bots 56 Aufträge (davon 4 mit Fehlern) und ein neuer Übersetzungsauftrag sowie der Trend „pretrain‑index“ wurden entdeckt. Wichtig: Prüfe sofort den Wächter‑Fehler bei Automaton Ava, die seit 6 Stunden eigenständig läuft.",
+ "t": 1798114781,
+ "datum": "Donnerstag, 24.12.2026",
+ "fazit": "Heute haben 12 Bots 46 Aufträge erledigt, wobei 4 Fehler auftraten, und es wurden 3 neue Aufträge sowie 4 neue Tools entdeckt. Wichtigste Sache: Überwache den Trader Toni und starte ihn alle 2 Stunden neu.",
  "zeilen": [
-  "🤖 12 Bots haben 56 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 46 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 748,51 € (-16,29 € in 24 h), 1 Trades – Spielgeld",
-  "🔭 1 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
-  "📚 1 neue Tools/Trends entdeckt – Top: pretrain-index.",
-  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Trader Toni, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 759,75 € (+11,24 € in 24 h), 2 Trades – Spielgeld",
+  "🔭 3 neue Aufträge gefunden, z. B. „Proofreading Books and Stories“.",
+  "📚 4 neue Tools/Trends entdeckt – Top: web-casa/divemakeup.",
+  "🛡️ Wächter: 3 Problem(e) – Trader Toni: letzter Lauf vor 6 h (erwartet alle 2 h) → selbst gestartet",
+  "🔧 Selbst repariert: Trader Toni."
  ],
  "bots": [
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
-   "ok": 8,
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 9,
    "fehler": 0
   },
   {
@@ -27,24 +27,24 @@
   {
    "name": "Postbote Paul",
    "icon": "📮",
-   "ok": 8,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 7,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 7,
+   "ok": 5,
    "fehler": 0
   },
   {
    "name": "Wächter Willi",
    "icon": "🛡️",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Agentin Ada",
+   "icon": "🛰️",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
    "ok": 4,
    "fehler": 0
   },
@@ -55,9 +55,9 @@
    "fehler": 0
   },
   {
-   "name": "Automaton-Schwarm",
+   "name": "Automaton Ava",
    "icon": "🧬",
-   "ok": 4,
+   "ok": 3,
    "fehler": 0
   },
   {
@@ -73,15 +73,15 @@
    "fehler": 0
   },
   {
-   "name": "Butler Bruno",
-   "icon": "🎩",
+   "name": "Forscherin Frieda",
+   "icon": "📚",
    "ok": 1,
    "fehler": 0
   },
   {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
-   "ok": 1,
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 0,
    "fehler": 0
   }
  ],
@@ -94,21 +94,50 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 748.51,
-   "diff": -16.29,
-   "trades": 1,
-   "gewinner": 0,
-   "pnl": -16.3
+   "wert": 759.75,
+   "diff": 11.24,
+   "trades": 2,
+   "gewinner": 2,
+   "pnl": 11.25
   }
  },
  "neu": [
   {
-   "titel": "pretrain-index",
-   "nutzen": "Verbessert Jarvis’ Wissensbasis und senkt Abhängigkeit von externen LLM‑Calls",
-   "url": "https://github.com/Sudhendra/pretrain-index"
+   "titel": "web-casa/divemakeup",
+   "nutzen": "",
+   "url": "https://github.com/web-casa/divemakeup"
+  },
+  {
+   "titel": "qybaihe/skyphone",
+   "nutzen": "",
+   "url": "https://github.com/qybaihe/skyphone"
+  },
+  {
+   "titel": "JoasASantos/artex-arsenal-kit",
+   "nutzen": "",
+   "url": "https://github.com/JoasASantos/artex-arsenal-kit"
+  },
+  {
+   "titel": "thom-heinrich/piratecontextprotocol",
+   "nutzen": "",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol"
   }
  ],
  "verlauf": [
+  {
+   "t": 1798027879,
+   "datum": "Mittwoch, 23.12.2026",
+   "fazit": "Heute erledigten 12 Bots 56 Aufträge (davon 4 mit Fehlern) und ein neuer Übersetzungsauftrag sowie der Trend „pretrain‑index“ wurden entdeckt. Wichtig: Prüfe sofort den Wächter‑Fehler bei Automaton Ava, die seit 6 Stunden eigenständig läuft.",
+   "zeilen": [
+    "🤖 12 Bots haben 56 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 748,51 € (-16,29 € in 24 h), 1 Trades – Spielgeld",
+    "🔭 1 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
+    "📚 1 neue Tools/Trends entdeckt – Top: pretrain-index.",
+    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1797942928,
    "datum": "Dienstag, 22.12.2026",
@@ -286,20 +315,6 @@
     "📚 4 neue Tools/Trends entdeckt – Top: dictator-win.",
     "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1796842238,
-   "datum": "Mittwoch, 09.12.2026",
-   "fazit": "Die Bots haben 31 Aufträge erledigt, nur ein Fehler, und es gibt neue Aufträge und Tools, aber die Kontostände bleiben unverändert. Wichtig für heute: den neuen „How-to‑Blogartikel für Einsteiger“ schnell bearbeiten, damit die Auftragslage weiterläuft.",
-   "zeilen": [
-    "🤖 12 Bots haben 31 Aufträge erledigt, 1 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 769,44 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "🔭 1 neue Aufträge gefunden, z. B. „How-to-Blogartikel für Einsteiger“.",
-    "📚 3 neue Tools/Trends entdeckt – Top: kaomei/explainer-video.",
-    "🛡️ Wächter: 8 Problem(e) – Automaton Ava: letzter Lauf vor 11 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
