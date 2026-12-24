@@ -1,6 +1,6 @@
 {
- "updated": 1798132424,
- "lagebild": "Das weltweite Augenmerk liegt derzeit auf der weitgehenden Einhaltung der Waffenruhe im Ukraine‑Krieg. Für Lucas in Deutschland bedeutet diese geopolitische Stabilität, dass er die unmittelbaren Auswirkungen auf die heimischen Preise, die Spritkosten und die Börsenentwicklung genau verfolgt. Er beobachtet deshalb täglich, wie sich die internationale Lage auf sein Alltagsbudget auswirkt.",
+ "updated": 1798132718,
+ "lagebild": "Die weltweit wichtigste Entwicklung ist die weitgehend gehaltene Waffenruhe im Ukraine‑Krieg. Sie stabilisiert die europäische Energieversorgung und stärkt das Marktvertrauen, was sich unmittelbar auf Spritpreise und die Börse in Deutschland auswirkt. Lucas spürt diese Folgen in den aktuellen Preis‑ und Kursentwicklungen.",
  "orte": [
   {
    "land": "USA",
@@ -831,9 +831,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46446,
+   "wert": 46489,
    "einheit": "€",
-   "pct": 5.86,
+   "pct": 5.9,
    "verlauf": [
     41727,
     42831,
@@ -842,20 +842,20 @@
     42036,
     44870,
     44041,
-    46616
+    46646
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1476.61,
+   "wert": 1476.29,
    "einheit": "€",
-   "pct": 4.73
+   "pct": 4.66
   },
   {
    "name": "Solana",
-   "wert": 57.34,
+   "wert": 57.28,
    "einheit": "€",
-   "pct": 4.3
+   "pct": 4.18
   },
   {
    "name": "EUR/CHF",
@@ -867,13 +867,13 @@
    "name": "EUR/GBP",
    "wert": 0.83718,
    "einheit": "",
-   "pct": 0.06
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0695,
    "einheit": "",
-   "pct": 0.16
+   "pct": 0.0
   }
  ],
  "fx": {
