@@ -1,0 +1,71 @@
+{
+ "id": "zt-37-du-schaust-in-den-spiege",
+ "series": "Stell dir vor",
+ "episode": 37,
+ "title": "Spiegel Lächeln",
+ "caption": "Stell dir vor, dein Spiegel lächelt, obwohl du gestresst bist. Wie fühlst du dich? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#spiegel",
+  "#lachen",
+  "#stress",
+  "#zeichentrick"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du schaust in den Spiegel und dein Spiegelbild lächelt zurück, obwohl du gerade gestresst bist.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "keins",
+   "text": "Stell dir vor, du bist gestresst, aber dein Spiegelbild lächelt zurück.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "keins",
+   "text": "Kann dir das passieren? Und wie sieht dein Tag danach aus?",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du atmetst tief, die Anspannung löst sich, und ein Lächeln wächst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Dein Herz schlägt schneller, und du fühlst dich plötzlich leichter.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 100,
+   "zahl_label": "Lächeln",
+   "pause": 0.9,
+   "text": "Du zählst, wie oft dein Spiegel lächelt – hundertmal."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 200,
+   "zahl_label": "Lächeln",
+   "pause": 1.0,
+   "text": "Die Zahl steigt, und dein Tag wird heller."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Wie fühlst du dich, wenn dein Spiegelbild dich lächelt?",
+   "pause": 0.0
+  }
+ ]
+}
