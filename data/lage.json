@@ -1,52 +1,7 @@
 {
- "updated": 1798153219,
- "lagebild": "Die weltweit wichtigste Entwicklung ist die weitgehend haltende Waffenruhe im Ukraine‑Krieg, die von Russland, der Ukraine, Belgien und der EU bestätigt wird. Gleichzeitig haben die USA und China ihre Pause im Zollstreit verlängert, was die globale Handelsstabilität stärkt. Diese beiden Faktoren dämpfen die Unsicherheit an den Märkten, sodass Lucas in Deutschland von stabileren Börsenkursen und moderaten Sprit‑ und Warenpreisen profitiert.",
+ "updated": 1798167631,
+ "lagebild": "Das wichtigste globale Ereignis ist derzeit die Verlängerung der Pause im US‑China‑Zollstreit. Gleichzeitig fordern die EU‑Staatschefs die Fortsetzung der Waffenruhe im Ukraine‑Krieg. Für Lucas in Deutschland gibt es in den vorliegenden Meldungen keinen direkten Hinweis auf Preis‑, Sprit‑ oder Börsenentwicklungen.",
  "orte": [
-  {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 16,
-   "meldungen": [
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-     "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
   {
    "land": "USA",
    "lat": 39.8,
@@ -88,6 +43,51 @@
      "titel": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
      "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
      "url": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 18,
+   "heiss": 15,
+   "meldungen": [
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 23,
+   "anzahl": 20,
    "heiss": 7,
    "meldungen": [
     {
@@ -788,6 +788,11 @@
  ],
  "ohne_land": [
   {
+   "titel": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+   "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
    "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
    "quelle": "tagesschau"
@@ -821,41 +826,36 @@
    "titel": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
    "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45801,
+   "wert": 46083,
    "einheit": "€",
-   "pct": 4.07,
+   "pct": 4.52,
    "verlauf": [
-    41727,
     42831,
     44095,
     43460,
     42036,
     44870,
     44041,
-    45959
+    45939,
+    46075
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1454.58,
+   "wert": 1459.03,
    "einheit": "€",
-   "pct": 2.36
+   "pct": 1.74
   },
   {
    "name": "Solana",
-   "wert": 56.91,
+   "wert": 57.3,
    "einheit": "€",
-   "pct": 3.3
+   "pct": 3.69
   },
   {
    "name": "EUR/CHF",
