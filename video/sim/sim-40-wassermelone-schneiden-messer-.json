@@ -1,0 +1,101 @@
+{
+  "id": "sim-40-wassermelone-schneiden-messer-",
+  "titel": [
+    "MESSER",
+    "FADEN"
+  ],
+  "frage": [
+    "Einen 7-Kilo-Kopf durchtrennen –",
+    "WELCHE METHODE IST SCHNELLER?"
+  ],
+  "modell": {
+    "typ": "generisch",
+    "einheit": "Sekunden",
+    "zaehler": "Zeit",
+    "besser": "weniger"
+  },
+  "a": {
+    "name": "MESSER",
+    "figur": "laeufer",
+    "dauer_s": 0.6,
+    "menge": 0.6,
+    "info": "20 cm Klinge"
+  },
+  "b": {
+    "name": "FADEN",
+    "figur": "rad",
+    "dauer_s": 1.5,
+    "menge": 1.5,
+    "info": "0,2 mm Dicke"
+  },
+  "skala": [
+    "Oben",
+    "Mitte",
+    "Unten"
+  ],
+  "ergebnis": "etwa {p} % schneller",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Kann ein Faden schneller schneiden?"
+    },
+    {
+      "phase": "race",
+      "t": "Das Messer hat eine zwanzig Zentimeter lange Klinge und durchtrennt das Fruchtfleisch in etwa null Komma sechs Sekunden."
+    },
+    {
+      "phase": "race",
+      "t": "Der Faden ist nur null Komma zwei Millimeter dick und braucht wegen der geringen Zugfestigkeit etwa eineinhalb Sekunden für den Schnitt."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Das Messer gewinnt deutlich. Der Faden ist zwar schlanker, aber zu langsam für diesen dicken Schnitt."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Kann ein Faden schneller schneiden?",
+    "Nur null Komma sechs Sekunden.",
+    "Das Messer ist viel schneller."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Messer vs. Faden bei der Wassermelone! ⏱️🍉 Wer ist schneller bei 7 kg? #simulation #wusstestdu Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wusstestdu",
+    "#wassermelone",
+    "#hack",
+    "#physik"
+  ],
+  "quelle": "USDA – Fruit and Vegetable Statistics (7 kg); FAO – Crop Production Data (30 cm); Hersteller-Richtwerte – Monofilament-Spezifikationen (0,2 mm, 30 N); Lebensmittelphysik-Studie (0,5 MPa). Zeitwerte basieren auf den Annahmen und den physikalischen Gegebenheiten der Tatsache.",
+  "fakten": [
+    {
+      "satz": "Durchschnittliches Gewicht eines handelsüblichen ganzen Wassermelonen-Kopfes liegt bei etwa 7 kg",
+      "wert": "7 kg",
+      "quelle": "USDA – Fruit and Vegetable Statistics"
+    },
+    {
+      "satz": "Durchschnittlicher Durchmesser einer handelsüblichen Wassermelone beträgt ca. 30 cm",
+      "wert": "30 cm",
+      "quelle": "FAO – Crop Production Data"
+    },
+    {
+      "satz": "Typische Küchenmesser‑Klinge für Obst hat eine Länge von ca. 20 cm und eine Härte von 55–60 HRC",
+      "wert": "20 cm, 55–60 HRC",
+      "quelle": "Verbraucherzentrale – Messerkauf‑Leitfaden"
+    },
+    {
+      "satz": "Nylon‑Fadentechnik (z. B. Angelschnur) hat einen Durchmesser von ca. 0,2 mm und eine Zugfestigkeit von rund 30 N",
+      "wert": "0,2 mm, 30 N",
+      "quelle": "Hersteller‑Richtwerte – Monofilament‑Spezifikationen"
+    },
+    {
+      "satz": "Scherverfestigung (Shear Strength) des Wassermelonen‑Fruchtfleisches liegt bei etwa 0,5 MPa",
+      "wert": "0,5 MPa",
+      "quelle": "Lebensmittelphysik‑Studie „Texture of Watermelon\""
+    }
+  ]
+}
