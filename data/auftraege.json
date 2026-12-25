@@ -1,6 +1,32 @@
 {
  "auftraege": [
   {
+   "id": "fl-40883023",
+   "t": 1798201172,
+   "datum": "25.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40883023",
+   "titel": "Englische Produktbeschreibungen",
+   "original": "We are looking for skilled English content writers Urgently needed",
+   "auftrag": "I need clear, persuasive English product descriptions and sales copy for physical products sold online. Each description should communicate the product’s value while including accurate instructions on how to use the product and any relevant care instructions.\n\nThe copy should be engaging, easy to read, and written to help customers understand the product and make confident purchase decisions.",
+   "punkte": 65,
+   "warum": "Texterstellung rein digital. KI kann Produktbeschreibungen generieren. Keine Gefahr, keine Täuschung.",
+   "preis_eur": 234,
+   "lieferzeit": "5 Tage (nach Freigabe der Produktliste)",
+   "angebot": "I’m ready to write persuasive English product descriptions that clearly communicate value, usage instructions, and care details. I’ll deliver engaging, easy-to-read copy tailored for online sales within 5 days. You’ll review the drafts before final use—no hidden fees, just honest work at the agreed 234 EUR fixed price.",
+   "ergebnis": "[Annahme: Produktbeschreibungen für [ANZAHL] Produkte]\n\nProduct Name: UltraGrip Non-Stick Cookware Set\n\nKey Features:\n- Ceramic non-stick coating for healthy cooking\n- Oven-safe up to 250°C\n- Ergonomic, heat-resistant handles\n\nHow to Use:\n1. Wash before first use with warm soapy water.\n2. Use medium heat; avoid high temperatures to preserve the coating.\n3. Add a small amount of oil for best results.\n4. Clean with soft sponge; dishwasher safe.\n\nCare Instructions:\n- Avoid metal utensils to prevent scratching.\n- Do not use abrasive cleaners.\n- Store with protective pads between pieces.\n\nWhy Choose This Product?\nExperience effortless cooking and easy cleanup with a durable, non-stick surface designed for everyday use.\n\n---\n\nProduct Name: CloudMemory Foam Pillow\n\nKey Features:\n- Contouring memory foam for neck support\n- Breathable, hypoallergenic cover\n- Machine washable cover\n\nHow to Use:\n1. Unpack and allow 24 hours to fully expand.\n2. Place inside your pillowcase.\n3. Adjust filling for personalized comfort.\n\nCare Instructions:\n- Spot clean cover as needed.\n- Replace pillow every 2–3 years for optimal support.\n\nWhy Choose This Product?\nWake up refreshed with proper spinal alignment and a cool, comfortable night’s sleep.\n\n---\n\nProduct Name: SolarCharge Power Bank\n\nKey Features:\n- 20,000mAh capacity for multiple charges\n- Dual USB ports for simultaneous charging\n- Solar charging capability\n\nHow to Use:\n1. Fully charge via cable before first use.\n2. Connect device via USB cable.\n3. Solar: Place in direct sunlight for efficient charging.\n\nCare Instructions:\n- Keep dry; avoid extreme temperatures.\n- Clean exterior with dry cloth.\n- Store in cool, dry place when not in use.\n\nWhy Choose This Product?\nStay powered anywhere, anytime with reliable solar and cable charging options.\n\n\n[Ende der Beispieltexte]",
+   "schritte": [
+    "Prüfe, ob alle Produktnamen und -merkmale korrekt übernommen wurden.",
+    "Sorge dafür, dass Gebrauchsanweisungen und Pflegehinweise exakt den Produktangaben entsprechen.",
+    "Lies den fertigen Text durch, bevor du ihn dem Kunden zusendest.",
+    "Behalte das Budget von 234 EUR im Auge – bei mehrarbeit wird der Preis angepasst."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40881738",
    "t": 1798115635,
    "datum": "24.12.2026",
@@ -1381,11 +1407,11 @@
    "status": "neu"
   }
  ],
- "stand": "24.12.2026 21:54",
+ "stand": "25.12.2026 13:19",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 208,
+  "gefunden": 209,
   "gefiltert": 12,
-  "neu": 0
+  "neu": 1
  }
 }
