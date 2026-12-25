@@ -1,13 +1,13 @@
 {
- "updated": 1798207281,
- "lagebild": "Der Ukraine‑Konflikt bleibt das wichtigste weltweite Thema, da trotz Waffenruhe weiterhin Tote und Verletzte gemeldet werden.  \nEin weiteres entscheidendes Ereignis ist die Verlängerung der Pause im US‑China‑Zollstreit, die globale Lieferketten beeinflusst.  \nFür Lucas in Deutschland bedeuten diese Spannungen steigende Rohstoff‑ und Treibstoffpreise, die die Börsenkurse beeinflussen können.",
+ "updated": 1798220426,
+ "lagebild": "Die Waffenruhe im Ukraine-Krieg hält weitgehend stand, was die geopolitische Spannungen in Europa trotz gegenseitiger Warnungen kurzfristig dämpft. Der verlängerte Zollstreit-Pause zwischen den USA und China sowie angespannte Chipexportregeln belasten global die Märkte. In Deutschland sorgt die bevorstehende vorverlegte Präsidentschaftswahl in Frankreich für Unsicherheit, die indirekt die Stabilität der EU-Rahmenbedingungen und damit Währungs- und Börsenkurse beeinflusst.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 15,
+   "anzahl": 17,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
@@ -96,19 +96,19 @@
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 26,
-   "heiss": 8,
+   "anzahl": 23,
+   "heiss": 7,
    "meldungen": [
-    {
-     "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -124,15 +124,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
-     "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
      "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
      "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
+     "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
+     "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -573,33 +573,6 @@
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Italien: Das Krippenspiel in der Höhlenstadt",
-     "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Tilmann Kleinjung, ARD Rom, zum Weihnachtssegen \"Urbi et Orbi\" von Papst Leo XIV.",
-     "text": "Tilmann Kleinjung, ARD Rom, zum Weihnachtssegen \"Urbi et Orbi\" von Papst Leo XIV.",
-     "url": "https://www.tagesschau.de/video/video-1706738.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
@@ -672,6 +645,27 @@
    ]
   },
   {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Italien: Das Krippenspiel in der Höhlenstadt",
+     "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
@@ -679,8 +673,8 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Britische Königsfamilie, Weihnachtsmarkt in Tokio, Nebel Rheinland-Pfalz",
-     "text": "Britische Königsfamilie, Weihnachtsmarkt in Tokio, Nebel Rheinland-Pfalz",
+     "titel": "Britische Königsfamilie, Schwimmwettkampfs \"Copa Nadal\" Barcelona, Weihnachtsmarkt in Tokio",
+     "text": "Britische Königsfamilie, Schwimmwettkampfs \"Copa Nadal\" Barcelona, Weihnachtsmarkt in Tokio",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10648.html",
      "quelle": "tagesschau"
     },
@@ -776,6 +770,11 @@
  ],
  "ohne_land": [
   {
+   "titel": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+   "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
    "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
    "quelle": "tagesschau"
@@ -809,19 +808,14 @@
    "titel": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
    "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-   "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46439,
+   "wert": 46089,
    "einheit": "€",
-   "pct": 2.37,
+   "pct": -0.86,
    "verlauf": [
     42831,
     44095,
@@ -830,20 +824,20 @@
     44870,
     44041,
     45939,
-    46444
+    46086
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1482.87,
+   "wert": 1465.22,
    "einheit": "€",
-   "pct": 1.29
+   "pct": -0.84
   },
   {
    "name": "Solana",
-   "wert": 57.54,
+   "wert": 56.83,
    "einheit": "€",
-   "pct": 1.87
+   "pct": -0.88
   },
   {
    "name": "EUR/CHF",
