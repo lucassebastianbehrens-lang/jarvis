@@ -1,17 +1,62 @@
 {
- "updated": 1798179259,
- "lagebild": "Weltweit dominiert weiterhin der Ukraine‑Krieg, wobei die Waffenruhe größtenteils intakt bleibt.  \nIn Deutschland interessiert Lucas besonders die Finanzmärkte, weil die EU‑Staatschefs die Verlängerung der Waffenruhe fordern.  \nDie Entscheidung, Ungarn neun Milliarden Euro eingefrorene EU‑Gelder zu gewähren, zeigt, wie geopolitische Geldflüsse die Preise und die Börse in Deutschland beeinflussen können.",
+ "updated": 1798193890,
+ "lagebild": "Das Waffenstillstandsabkommen im Ukraine‑Krieg bleibt das wichtigste weltweite Ereignis, weil es die geopolitische Stabilität sichert.  \nDie USA und China verlängern ihre Pause im Zollstreit, wodurch die internationalen Finanzmärkte beruhigt werden und die Börse in Deutschland für Lucas stabiler bleibt.  \nDie EU‑Staatschefs fordern die Fortführung des Waffenstillstands, was das Vertrauen in die europäische Wirtschaft stärkt und damit die Preise in Deutschland für Lucas beeinflusst.",
  "orte": [
+  {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 28,
+   "heiss": 8,
+   "meldungen": [
+    {
+     "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
+     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+     "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+     "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+     "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+     "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 15,
+   "anzahl": 16,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "text": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.",
+     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
      "quelle": "tagesschau"
     },
@@ -51,25 +96,25 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 19,
-   "heiss": 13,
+   "anzahl": 17,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "text": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.",
+     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
      "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
      "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -93,56 +138,11 @@
    ]
   },
   {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 27,
-   "heiss": 8,
-   "meldungen": [
-    {
-     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-     "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-     "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
-     "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-     "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 19,
-   "heiss": 6,
+   "anzahl": 22,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
@@ -169,15 +169,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-     "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erforde",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+     "titel": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+     "text": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-     "text": "Am Freitag ist es fast überall bedeckt, vor allem im Osten regnet es hier und da, an den Alpen weiter ergiebiger Regen.",
-     "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+     "titel": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+     "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erforde",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -235,6 +235,12 @@
    "heiss": 4,
    "meldungen": [
     {
+     "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
      "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
@@ -256,12 +262,6 @@
      "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
      "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
-     "text": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? V",
-     "url": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -411,7 +411,7 @@
    "land": "Australien",
    "lat": -25.3,
    "lon": 133.8,
-   "anzahl": 5,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
     {
@@ -442,6 +442,12 @@
      "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
      "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachtsmarkt in Tokio, Coogee Strand Australien, Dong-Xuan-Markt Vietnam",
+     "text": "Weihnachtsmarkt in Tokio, Coogee Strand Australien, Dong-Xuan-Markt Vietnam",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10648.html",
      "quelle": "tagesschau"
     }
    ]
@@ -672,27 +678,6 @@
    ]
   },
   {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Libyens rivalisierende Regierungen suchen die Nähe zur Türkei",
-     "text": "Libyens Parallel-Regierungen rücken näher an die Türkei heran. Beide setzen auf ein Gasabkommen mit Ankara. Doch kann es auch die beiden Regierungen einander näherbringen?",
-     "url": "https://www.dw.com/de/libyens-rivalisierende-regierungen-suchen-die-nähe-zur-türkei/a-80148347?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
@@ -784,17 +769,32 @@
      "quelle": "tagesschau"
     }
    ]
+  },
+  {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-   "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+   "titel": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+   "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-   "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+   "titel": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+   "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
    "quelle": "tagesschau"
   },
   {
@@ -831,9 +831,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46438,
+   "wert": 47012,
    "einheit": "€",
-   "pct": 3.9,
+   "pct": 4.39,
    "verlauf": [
     42831,
     44095,
@@ -842,20 +842,20 @@
     44870,
     44041,
     45939,
-    46438
+    46999
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1469.85,
+   "wert": 1491.02,
    "einheit": "€",
-   "pct": 1.74
+   "pct": 1.8
   },
   {
    "name": "Solana",
-   "wert": 57.63,
+   "wert": 57.95,
    "einheit": "€",
-   "pct": 3.36
+   "pct": 2.6
   },
   {
    "name": "EUR/CHF",
