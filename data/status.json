@@ -1,11 +1,11 @@
 {
- "updated": 1798167612,
+ "updated": 1798193876,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 4 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Automaton-Schwarm",
@@ -15,22 +15,22 @@
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 21 Min"
+   "info": "ok · vor 44 Min"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 6 h"
+   "info": "ok · vor 14 h"
   },
   {
    "name": "Meme-Makler Max",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "läuft gerade"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 19 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Agentin Ada",
@@ -40,12 +40,12 @@
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 15 h"
+   "info": "ok · vor 22 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 6 h"
+   "info": "ok · vor 13 h"
   },
   {
    "name": "Postbote Paul",
@@ -61,7 +61,7 @@
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 21 Min aktualisiert"
+   "info": "zuletzt vor 43 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -71,18 +71,13 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.2 s"
+   "info": "antwortet in 0.5 s"
   }
  ],
  "repariert": [
   "Agentin Ada"
  ],
  "verlauf": [
-  {
-   "t": 1796783462,
-   "ok": 8,
-   "n": 14
-  },
   {
    "t": 1796833546,
    "ok": 6,
@@ -315,6 +310,11 @@
   },
   {
    "t": 1798167612,
+   "ok": 12,
+   "n": 14
+  },
+  {
+   "t": 1798193876,
    "ok": 12,
    "n": 14
   }
