@@ -1,11 +1,11 @@
 {
- "updated": 1798193876,
+ "updated": 1798220385,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 3 h"
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Automaton-Schwarm",
@@ -15,12 +15,12 @@
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 44 Min"
+   "info": "ok · vor 51 Min"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 14 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,7 +30,7 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 3 h"
+   "info": "ok · vor 10 h"
   },
   {
    "name": "Agentin Ada",
@@ -40,12 +40,12 @@
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 22 h"
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 13 h"
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Postbote Paul",
@@ -54,14 +54,13 @@
   },
   {
    "name": "Regisseurin Rita",
-   "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure)",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/51664570600"
+   "ok": true,
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 43 Min aktualisiert"
+   "info": "zuletzt vor 50 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -71,18 +70,13 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.5 s"
+   "info": "antwortet in 0.2 s"
   }
  ],
  "repariert": [
   "Agentin Ada"
  ],
  "verlauf": [
-  {
-   "t": 1796833546,
-   "ok": 6,
-   "n": 14
-  },
   {
    "t": 1796885230,
    "ok": 8,
@@ -316,6 +310,11 @@
   {
    "t": 1798193876,
    "ok": 12,
+   "n": 14
+  },
+  {
+   "t": 1798220385,
+   "ok": 13,
    "n": 14
   }
  ]
