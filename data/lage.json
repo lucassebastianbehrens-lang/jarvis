@@ -1,13 +1,103 @@
 {
- "updated": 1798167631,
- "lagebild": "Das wichtigste globale Ereignis ist derzeit die Verlängerung der Pause im US‑China‑Zollstreit. Gleichzeitig fordern die EU‑Staatschefs die Fortsetzung der Waffenruhe im Ukraine‑Krieg. Für Lucas in Deutschland gibt es in den vorliegenden Meldungen keinen direkten Hinweis auf Preis‑, Sprit‑ oder Börsenentwicklungen.",
+ "updated": 1798179259,
+ "lagebild": "Weltweit dominiert weiterhin der Ukraine‑Krieg, wobei die Waffenruhe größtenteils intakt bleibt.  \nIn Deutschland interessiert Lucas besonders die Finanzmärkte, weil die EU‑Staatschefs die Verlängerung der Waffenruhe fordern.  \nDie Entscheidung, Ungarn neun Milliarden Euro eingefrorene EU‑Gelder zu gewähren, zeigt, wie geopolitische Geldflüsse die Preise und die Börse in Deutschland beeinflussen können.",
  "orte": [
+  {
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 18,
+   "heiss": 15,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+     "text": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.",
+     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 19,
+   "heiss": 13,
+   "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+     "text": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.",
+     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+     "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
+     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+     "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 29,
-   "heiss": 10,
+   "anzahl": 27,
+   "heiss": 8,
    "meldungen": [
     {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
@@ -40,99 +130,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-     "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
-     "url": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 15,
-   "meldungen": [
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-     "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 19,
-   "heiss": 13,
-   "meldungen": [
-    {
-     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-     "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
-     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-     "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-     "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-     "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
-     "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,8 +141,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 20,
-   "heiss": 7,
+   "anzahl": 19,
+   "heiss": 6,
    "meldungen": [
     {
      "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
@@ -154,12 +154,6 @@
      "titel": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
      "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -178,6 +172,12 @@
      "titel": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
      "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erforde",
      "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+     "text": "Am Freitag ist es fast überall bedeckt, vor allem im Osten regnet es hier und da, an den Alpen weiter ergiebiger Regen.",
+     "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -276,9 +276,15 @@
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
-   "anzahl": 8,
-   "heiss": 3,
+   "anzahl": 9,
+   "heiss": 4,
    "meldungen": [
+    {
+     "titel": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+     "text": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
      "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
@@ -308,12 +314,6 @@
      "text": "Trotz erster Anzeichen einer leichten Erholung im Tourismus stehen die Feierlichkeiten nach wie vor im Schatten der katastrophalen Lage im Gazastreifen. Der Patriarch von Jerusalem sieht dennoch Anlass zur Hoffnung.",
      "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
-     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
-     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -325,12 +325,6 @@
    "heiss": 3,
    "meldungen": [
     {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
      "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
@@ -340,6 +334,12 @@
      "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
      "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
      "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
      "quelle": "tagesschau"
     },
     {
@@ -798,11 +798,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-   "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
    "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
    "quelle": "tagesschau"
@@ -810,6 +805,11 @@
   {
    "titel": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+   "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -831,9 +831,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46083,
+   "wert": 46438,
    "einheit": "€",
-   "pct": 4.52,
+   "pct": 3.9,
    "verlauf": [
     42831,
     44095,
@@ -842,20 +842,20 @@
     44870,
     44041,
     45939,
-    46075
+    46438
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1459.03,
+   "wert": 1469.85,
    "einheit": "€",
    "pct": 1.74
   },
   {
    "name": "Solana",
-   "wert": 57.3,
+   "wert": 57.63,
    "einheit": "€",
-   "pct": 3.69
+   "pct": 3.36
   },
   {
    "name": "EUR/CHF",
