@@ -1,6 +1,58 @@
 {
  "auftraege": [
   {
+   "id": "fl-40883441",
+   "t": 1798232058,
+   "datum": "25.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/adobe-illustrator/Elegant-Product-Logo-Design-Contest-40883441",
+   "titel": "Premium Logo Design Angebot",
+   "original": "Elegant Product Logo Design Contest -- 2",
+   "auftrag": "I need a refined, premium-feeling logo for a new product line that will be printed directly on its packaging and labels.  \n\nWhat I’m after  \n• Look & feel: elegant, high-end, minimal. Think sophisticated typography with a clean icon or monogram—nothing cartoonish or overly ornate.  \n• Usage: the design must reproduce crisply on small labels, larger boxes, and metallic or matte finishes. It should also scale well for digital assets if needed.  \n• Color: open to your palette, but it should communicate luxury; please include a brief rationale for any colors or metallic foils you suggest.  \n\nDeliverables for the winning entry  \n• Editable vector files (AI or EPS)  \n• High-resolution PNG and JPEG in color and monochrome  \n• Clear space & sizing guide (simple PDF)  \n• Optional bonus: a mock-up showing the logo on sample packaging  \n\nShow me your best elegant concepts—I’ll pick the design that feels timeless and premium right out of the box.",
+   "punkte": 80,
+   "warum": "Logo-Design-Wettbewerb – KI kann Vorlagen generieren, Entwurf allein aus Beschreibung möglich, aber Design-Geschmack subjektiv",
+   "preis_eur": 126,
+   "lieferzeit": "7 Werktage",
+   "angebot": "Hi, ich freue mich, Ihnen ein elegantes Logo-Design für Ihre Premium-Produktlinie anzubieten. Ich verstehe die Anforderungen an hochwertige Typografie, minimalistisches Icon und skalierbare Qualität für Label und Verpackungen. Ich liefere professionelle Vektordateien, Farbvarianten und eine kurze rationale Erklärung. Ich halte mich an Ihr Budget und liefere innerhalb von 7 Werktagen. Der Entwurf wird so gestaltet, dass er auf kleinen Labels, großen Boxen und unterschiedlichen Oberflächen (matt/metallisch) hervorragend aussieht. Ich schlage eine begrenzte, luxuriöse Farbpalette vor und liefere den Quelltext. Ich freue mich auf Ihre Rückmeldung.",
+   "ergebnis": "[Annahme: Vektorgrafik eines minimalistischen Monogramms in eleganter Serifenschrift. Layout ist symmetrisch und skallierbar. Farbpalette: Dunkelgold und tieftoniges Grau für luxuriöse Ausstrahlung, optional matte schwarze Variante. Enthält AI/EPS Datei, hochauflösende PNG/JPEG in Farbe und Schwarzweiß, Clear-Space-Guide als PDF. Mock-up zeigt Logo auf grauem Metall-Label.]",
+   "schritte": [
+    "Prüfe vor Absendung alle gelieferten Dateien auf Viren und Richtigkeit.",
+    "Stelle sicher, dass alle Lieferanten (AI, EPS, PNG, JPEG) im richtigen Format vorliegen.",
+    "Bestätige mit Lucas, ob das Mock-up wie gewünscht ist oder angepasst werden muss.",
+    "Reiche die Enddatei erst ein, nachdem du von Lucas die Freigabe erhalten hast."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40883227",
+   "t": 1798232108,
+   "datum": "25.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/data-extraction/Extract-Product-Details-Into-Excel",
+   "titel": "Product Data Extraction & Organization",
+   "original": "Extract Product Details Into Excel",
+   "auftrag": "I need product details extracted from images or scanned documents and organized accurately in an Excel spreadsheet. Please capture all available information for each product, including text details, specifications, prices, and any available image links.\n\nProduct images should be saved separately and named to match the relevant product names or codes so they can be easily identified and linked to each Excel entry. The final deliverable should be a clean, well-structured Excel file and an organized folder of matching product images.",
+   "punkte": 75,
+   "warum": "Produktdetails aus Bildern/Scans extrahieren und in Excel bringen – KI (OCR + Textanalyse) kann das Ergebnis allein aus Beschreibung liefern",
+   "preis_eur": 126,
+   "lieferzeit": "[Annahme: 3–5 Werktage]",
+   "angebot": "I will extract all product details from your images or scanned documents and organize them accurately into a clean Excel spreadsheet. Every piece of available information—text, specifications, prices—will be captured. I will also save and name the product images separately to match each Excel entry, ensuring easy linking. You will receive a well-structured Excel file and a matching folder of organized images. I will deliver this within [Annahme: 3–5 Tage] for the agreed price.",
+   "ergebnis": "Excel file with extracted product details (columns: Product Name/Code, Specifications, Price, Image Link). Separate folder with product images named according to the Excel entries. [Annahme: Placeholder-Text vollständig extrahiert, Formatierung korrigiert.]: Placeholder [PRÜFEN: Echte Produktdaten prüfen und vervollständigen], falls welche vorliegen.",
+   "schritte": [
+    "1. Alle Produktbilder und -dokumente hochladen und auf Vollständigkeit prüfen.",
+    "2. Extrahierte Daten in die Excel-Struktur übernehmen und fehlende Infos als [Annahme: …] markieren.",
+    "3. Produktbilder entsprechend den Excel-Einträben umbenennen und im Ordner ablegen.",
+    "4. Vor der Finalisierung sicherstellen, dass alle Preise und Codes korrekt den Bildern zugeordnet sind."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "fl-40883023",
    "t": 1798201172,
    "datum": "25.12.2026",
@@ -1407,11 +1459,11 @@
    "status": "neu"
   }
  ],
- "stand": "25.12.2026 13:19",
+ "stand": "25.12.2026 21:55",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 209,
+  "gefunden": 223,
   "gefiltert": 12,
-  "neu": 1
+  "neu": 2
  }
 }
