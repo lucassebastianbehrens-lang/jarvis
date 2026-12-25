@@ -1,0 +1,66 @@
+{
+ "id": "zt-38-du-gehst-zum-lieblingsca",
+ "series": "Stell dir vor",
+ "episode": 38,
+ "title": "Du hörst den gleichen Song",
+ "caption": "Stell dir vor, die Barista ruft deinen Namen, weil du denselben Song im Kopf hast. Wie viel Zeit verbringst du damit, wenn der Song in deinen Gedanken spielt? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#cafe",
+  "#melodie",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du gehst zum Lieblingscafé und die Barista ruft deinen Namen, weil du gerade denselben Song im Kopf hast.",
+ "scenes": [
+  {
+   "bg": "kueche",
+   "pose": "schock",
+   "prop": "keins",
+   "text": "Stell dir vor, du bist im Lieblingscafé und die Barista ruft deinen Namen, weil du denselben Song im Kopf hast.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Du lächelst, denkst, das ist ein Zeichen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 7,
+   "zahl_label": "Minuten",
+   "text": "Der Song ist plötzlich sieben Minuten lang in deinem Kopf.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 42,
+   "zahl_label": "Minuten",
+   "text": "Dann steigt die Zeit bis 42 Minuten – du spürst, wie die Melodie wächst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "schock",
+   "prop": "keins",
+   "pause": 1.2,
+   "zahl": 99,
+   "zahl_label": "Minuten",
+   "text": "Schließlich sind es 99 Minuten, und du weißt, du hast den ganzen Tag in einer Melodie verloren."
+  },
+  {
+   "bg": "kueche",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Wie viel Zeit verbringst du in Gedanken, wenn du denselben Song hörst? Erzähle es uns!",
+   "pause": 0.0
+  }
+ ]
+}
