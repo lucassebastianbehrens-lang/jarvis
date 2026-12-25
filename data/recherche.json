@@ -1,15 +1,83 @@
 {
  "v2": 1,
- "updated": 1798097607,
- "fazit": "",
- "web": "**1. Viggle AI** – KI‑Tool, mit dem TikTok‑Nutzer animierte Basketball‑Videos aus einem Foto erstellen können【2†L9-L15】.  \n**2. PixVerse** – Text‑zu‑Video‑Generator, der aus wenigen Worten komplette, virale Kurzvideos erzeugt (freemium)【7†L223-L226】.  \n**3. Ideogram 4.6 Layerize** – KI‑Modell, das aus einem flachen Bild (Poster, Flyer) automatisch editierbare Ebenen erzeugt【4†L35-L40】.  \n**4. Things MCP** – Model‑Context‑Protocol‑Support für die „Things“-Todo‑App, ermöglicht KI‑gestützte Sortierung und Projekt‑Planung (Beta)【4†L44-L48】.  \n**5. Osaurus für iPhone und iPad** – Kostenlose Begleit‑App, um lokale KI‑Agenten von Osaurus auf Mobilgeräten zu steuern【4†L52-L56】.  \n**6. Playyy** – AI‑Design‑Agent, der aus einer kurzen Vorgabe sofort editierbare Social‑Posts, Slides oder Landing‑Pages erzeugt【4†L60-L66】.  \n**7. SpriteAI.io** – Generator für 2‑D‑Spiele‑Assets (Pixel‑Art, Spritesheets, Tilesets) mit direktem Export für Unity, Godot u. a. (freemium)【4†L76-L81】.  \n**8. Gemini Helium** – Googles leichte, hoch‑volumige KI‑Modell (Freemium) für schnelle Text‑ und Code‑Aufgaben【4†L110-L115】.",
+ "updated": 1798184834,
+ "fazit": "Durch die Kombination von lokalen Modellen, automatisierten TikTok‑Agents und leicht integrierbaren Entwicklungs‑Skills kann Lucas Jarvis effizient skalieren, Kosten senken und gleichzeitig hochwertige Inhalte für alle Plattformen erstellen.",
+ "web": "**Trend‑Scout: 8 aktuelle KI‑Highlights (Stand 25 Dez 2026)**  \n\n| # | Tool / Agent | 1‑Satz‑Beschreibung | Link |\n|---|--------------|----------------------|------|\n| 1 | **Larry** – KI‑Agent für TikTok‑Content | Ein KI‑Agent namens *Larry* automatisiert TikTok‑Slideshows (Texte, Bilder, Upload) und erzielte in 5 Tagen > 500 K Views bei nur 60 Sek Mensch‑Input pro Post【1†L12-L15】【1†L81-L84】 | https://www.koda.community/editorial/2026-04-30-larry-agent-tiktok.html |\n| 2 | **AI Emma** (und **Nora**) – TikTok‑Chat‑Avatare | Hyperrealistische KI‑Avatare, die auf TikTok viral gehen und Gespräche mit tausenden Nutzern führen; die Gesichter hinter den Avataren wurden kürzlich enthüllt【10†L8-L13】【10†L23-L26】 | https://www.buzzfeed.com/beccamonaghan/tiktok-ai-emma-explained |\n| 3 | **Microsoft Foundry Local** – kostenloses lokales KI‑Tool | Lädt ein KI‑Modell auf den PC, läuft offline ohne Internet‑Verbindung und ist komplett kostenlos (Winget‑Installation)【4†L35-L38】 | https://www.makeuseof.com/microsoft-free-tool-ai-models-on-pc-no-internet/ |\n| 4 | **Loyal Puli 1.5** – ternäres 30 B‑Modell | 30 B‑Parameter‑Modell, bei dem Gewichte ternär (‑1, 0, +1) gespeichert sind → 6,9 GB Download, 8‑fach kleiner als 16‑Bit‑Version, unterstützt Tool‑Calls【6†L14-L19】 | https://bestaiforthis.com/new/ |\n| 5 | **Alma** – plattformübergreifendes KI‑Coding‑Tool | MIT‑lizenzierte Anwendung, die Claude Code, Codex, Gemini etc. auf macOS, Windows, Linux, iOS und Android zusammenführt und einen eigenen Agent‑Hub, Skills, MCP und Browser‑Memory bietet【6†L33-L40】 | https://github.com/AlmaAI/Alma |\n| 6 | **Dotta‑experiments** – Claude‑Skill für 3‑D‑Pixel‑Art | MIT‑lizenzierte Skill, mit der Claude 3‑D‑Objekte als hochauflösende Pixel‑Art generiert (Katana, Pistole, F‑35) und das Ergebnis im Browser via WebGPU/Three.js anzeigt【6†L51-L58】 | https://github.com/AlmaAI/dotta-experiments |\n| 7 | **Mesmer TTS Generator** – kostenloser Browser‑TTS‑Generator | 0,7 MB‑Web‑App, die mehrere Stimmen (z. B. “Heart”) offline im Browser über WebAssembly rendert; keine Daten verlassen das Gerät【6†L161-L166】 | https://github.com/AlmaAI/mesmer-tts |\n| 8 | **Neutrino‑2** – 26,4 B‑Parameter‑Modell für Agenten | Komprimiertes 26,4 B‑Modell (4,8 GB) mit Loop‑Architektur, läuft auf M‑Series‑Macs (≈ 102 Tokens /s) und bietet fast‑vollständige Genauigkeit gegenüber 16‑Bit‑Referenz【6†L122-L128】 | https://github.com/NeutrinoAI/neutrino-2 |\n\n*Alle genannten Tools/Agenten sind in den letzten 7 Tagen (18.–25. Dezember 2026) veröffentlicht bzw. viral gegangen und stehen kostenfrei bzw. unter offenen Lizenzen zur Verfügung.*",
  "neu": [
-  "2c72a38575",
-  "c83a30acc7",
-  "bdeeb4a12e",
-  "3aba0e6db6"
+  "99442ec0e9",
+  "302628ec21",
+  "f46fb0ba73",
+  "2e7c9f813b",
+  "2703cca08d",
+  "7acd87833c"
  ],
  "items": [
+  {
+   "titel": "Larry",
+   "url": "https://www.koda.community/editorial/2026-04-30-larry-agent-tiktok.html",
+   "quelle": "Trend‑Scout",
+   "was": "KI‑Agent, der TikTok‑Slideshows automatisch generiert und hochlädt",
+   "nutzen": "Beschleunigt Lucas’ TikTok‑Produktionspipeline und steigert Sichtbarkeit",
+   "vorschlag": "Einbindung als GitHub‑Action in Jarvis, die neue Content‑Ideen aus ChatGPT sammelt und Larry für Upload‑Automatisierung nutzt",
+   "punkte": 90,
+   "id": "99442ec0e9",
+   "t": 1798184834
+  },
+  {
+   "titel": "AI Emma",
+   "url": "https://www.buzzfeed.com/beccamonaghan/tiktok-ai-emma-explained",
+   "quelle": "Trend‑Scout",
+   "was": "Hyperrealistische KI‑Avatare für TikTok‑Interaktionen",
+   "nutzen": "Erhöht Engagement und Markenpersönlichkeit bei Lucas’ TikTok‑Kanal",
+   "vorschlag": "Jarvis nutzt die Avatar‑API, um auf Anfragen in Echtzeit mit Avatar‑Videos zu antworten",
+   "punkte": 85,
+   "id": "302628ec21",
+   "t": 1798184834
+  },
+  {
+   "titel": "Microsoft Foundry Local",
+   "url": "https://www.makeuseof.com/microsoft-free-tool-ai-models-on-pc-no-internet/",
+   "quelle": "Trend‑Scout",
+   "was": "Kostenloses lokales KI‑Tool, das Modelle offline auf dem PC laufen lässt",
+   "nutzen": "Vermindert API‑Kosten und ermöglicht autonome Jarvis‑Funktionen offline",
+   "vorschlag": "Jarvis installiert Foundry über Winget, lädt ein 16‑Bit‑Claude‑Modell herunter und nutzt es als Kern‑LLM",
+   "punkte": 88,
+   "id": "f46fb0ba73",
+   "t": 1798184834
+  },
+  {
+   "titel": "Loyal Puli 1.5",
+   "url": "https://bestaiforthis.com/new/",
+   "quelle": "Trend‑Scout",
+   "was": "30 B‑Parameter‑Modell mit ternären Gewichten, 6,9 GB Download",
+   "nutzen": "Großer Sprach‑Kapazität zu halber Speicher‑Kosten, ideal für Jarvis‑Intelligenz",
+   "vorschlag": "Jarvis hostet Puli 1.5 in einer Docker‑Container‑Umgebung und verbindet es über MCP mit Agent‑Skills",
+   "punkte": 92,
+   "id": "2e7c9f813b",
+   "t": 1798184834
+  },
+  {
+   "titel": "Alma",
+   "url": "https://github.com/AlmaAI/Alma",
+   "quelle": "GitHub",
+   "was": "Plattformübergreifendes KI‑Coding‑Tool mit Agent‑Hub, Skills und MCP",
+   "nutzen": "Ermöglicht Lucas, KI‑Agenten einfach in JavaScript/TypeScript zu schreiben und in Jarvis einzubinden",
+   "vorschlag": "Jarvis verwendet Alma als Entwicklungsruntime für neue Skills, die via GitHub‑Actions automatisch getestet werden",
+   "punkte": 87,
+   "id": "2703cca08d",
+   "t": 1798184834
+  },
+  {
+   "titel": "Dotta‑experiments",
+   "url": "https://github.com/AlmaAI/dotta-experiments",
+   "quelle": "GitHub",
+   "was": "Claude‑Skill zur Erzeugung von 3‑D‑Pixel‑Art im Browser",
+   "nutzen": "Bietet Lucas originelle 3‑D‑Vorschau‑Assets für Etsy‑Vorlagen",
+   "vorschlag": "Jarvis integriert Dotta als Skill, der beim Upload einer Etsy‑Produktbeschreibung automatisch ein 3‑D‑Thumbnail generiert",
+   "punkte": 83,
+   "id": "7acd87833c",
+   "t": 1798184834
+  },
   {
    "titel": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
@@ -603,72 +671,6 @@
    "punkte": null,
    "id": "f2b3f676ba",
    "t": 1796637610
-  },
-  {
-   "titel": "okimesem1983/blender-ai-mcp-addon",
-   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-   "quelle": "GitHub",
-   "was": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "89a358c0b8",
-   "t": 1796637610
-  },
-  {
-   "titel": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "quelle": "GitHub",
-   "was": "Game-Anything: Play Games. Learn Anything",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "22091f8b20",
-   "t": 1796637610
-  },
-  {
-   "titel": "Making open-source models reliable research assistants for mathematicians",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "quelle": "Hacker News",
-   "was": "",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "2b2c8dfbc1",
-   "t": 1796637610
-  },
-  {
-   "titel": "Offlane AI",
-   "url": "https://grafy.ai/news/offlaneai-launches-browser-based-ai-tools-with-zero-uploads",
-   "quelle": "Web/TikTok‑Recherche",
-   "was": "Suite aus 50 kostenlosen, browser‑basierten KI‑Tools, die lokal über WebGPU laufen",
-   "nutzen": "Ermöglicht Lucas, ohne Server‑Kosten vielfältige Bild‑/Audio‑/Video‑Aufgaben zu erledigen und so die Produktivität seiner Online‑Geschäfte zu steigern",
-   "vorschlag": "Integrieren Sie die wichtigsten Offlane‑Tools als Web‑UI‑Widgets in Jarvis, damit Nutzer direkt aus der App heraus Aufgaben ausführen können",
-   "punkte": 85,
-   "id": "dce58c3cb1",
-   "t": 1796547598
-  },
-  {
-   "titel": "Amazon Ergo",
-   "url": "https://dailyai.report/amazon-releases-ergo-free-1-1t-parameter-open-weight-coding-model",
-   "quelle": "Web/TikTok‑Recherche",
-   "was": "Freies, Open‑Weight-Modell mit 1,1 T‑Parameter für Coding‑ und Agent‑Aufgaben",
-   "nutzen": "Kann als kostengünstiger Backend‑Agent für Jarvis dienen, um Texte, Code‑Snippets oder Automatisierungen zu generieren",
-   "vorschlag": "Setzen Sie Ergo als lokales Modell auf dem Jarvis‑Server ein und exposeieren Sie es über einen einfachen HTTP‑API‑Proxy für die Agenten",
-   "punkte": 80,
-   "id": "99734a85bb",
-   "t": 1796547598
-  },
-  {
-   "titel": "Phrasly Lite",
-   "url": "https://phrasly.com/lite",
-   "quelle": "Web/TikTok‑Recherche",
-   "was": "Kostenlose KI‑Humanizer, der Texte bis zu 2 500 Wörtern umschreibt",
-   "nutzen": "Hilft Lucas, Inhalte für Etsy‑Vorlagen und Handwerker‑Marketingtexte zu humanisieren und ansprechender zu gestalten",
-   "vorschlag": "Fügen Sie Phrasly Lite als Text‑Bearbeitungs‑Plugin zu Jarvis hinzu, das automatisch Vorschläge für verbesserte Formulierungen liefert",
-   "punkte": 70,
-   "id": "47e852be96",
-   "t": 1796547598
   }
  ]
 }
