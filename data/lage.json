@@ -1,14 +1,26 @@
 {
- "updated": 1798243662,
- "lagebild": "Weltweit steht die weitgehend intakte Waffenruhe im Ukraine‑Krieg im Mittelpunkt, weil sie die Stabilität in der Region maßgeblich beeinflusst. In Europa rücken gleichzeitig die anstehenden Wahlen in mehreren Ländern sowie die EU‑Asylpolitik stark in den Fokus. Für Lucas in Deutschland gibt es laut den vorliegenden Meldungen keine konkreten Hinweise auf Preis‑, Sprit‑ oder Börsenentwicklungen.",
+ "updated": 1798264909,
+ "lagebild": "Der Krieg gegen die Ukraine bleibt trotz Waffenruhe größtenteils intakt.  \nDie Ukraine meldet weiterhin Tote und Verletzte, während die EU‑Staatschefs die Verlängerung der Waffenruhe fordern.  \nLucas in Deutschland beobachtet dabei besonders die Entwicklung von Preisen, Spritkosten und der Börse, die durch die anhaltende Unsicherheit im Konflikt beeinflusst werden.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 13,
+   "anzahl": 21,
+   "heiss": 14,
    "meldungen": [
+    {
+     "titel": "Finnland meldet Luftraumverletzung durch Russland",
+     "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+     "text": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
      "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
@@ -32,18 +44,6 @@
      "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-     "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,9 +51,15 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 19,
-   "heiss": 12,
+   "anzahl": 20,
+   "heiss": 13,
    "meldungen": [
+    {
+     "titel": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+     "text": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
      "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
@@ -82,12 +88,6 @@
      "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
      "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,15 +141,9 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 22,
+   "anzahl": 21,
    "heiss": 7,
    "meldungen": [
-    {
-     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
      "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
@@ -178,6 +172,12 @@
      "titel": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
      "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erforde",
      "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+     "text": "Am Samstag ist es tagsüber meist bedeckt oder neblig-trüb, dabei oft trocken. In der Mitte hier und da Sonne, im Süden häufige Sonne, im Nordwesten ist es windig.",
+     "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -276,7 +276,7 @@
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 8,
+   "anzahl": 7,
    "heiss": 4,
    "meldungen": [
     {
@@ -289,12 +289,6 @@
      "titel": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
      "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -313,6 +307,12 @@
      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
      "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
      "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -495,7 +495,7 @@
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 4,
+   "anzahl": 3,
    "heiss": 2,
    "meldungen": [
     {
@@ -511,70 +511,10 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-     "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
      "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
      "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Italien: Das Krippenspiel in der Höhlenstadt",
-     "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-     "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Spanien",
-   "lat": 40.4,
-   "lon": -3.7,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-     "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-     "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -606,6 +546,27 @@
    ]
   },
   {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Italien: Das Krippenspiel in der Höhlenstadt",
+     "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Polen",
    "lat": 52.1,
    "lon": 19.4,
@@ -627,6 +588,27 @@
    ]
   },
   {
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
+     "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+     "text": "Die Zahl der Migranten, die über die Westafrika-Route die spanischen Kanaren erreichen, stieg zuletzt stark an. Nun berichten Medien von einem Bootsunglück vor der Küste Mauretaniens. Mindestens 100 Tote werden befürchtet.",
+     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Saudi-Arabien",
    "lat": 23.9,
    "lon": 45.1,
@@ -643,6 +625,33 @@
      "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
      "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
      "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Chile schließt Kupfermine wegen Umweltzerstörung",
+     "text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+     "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Britische Königsfamilie, Schwimmwettkampfs \"Copa Nadal\" Barcelona, Weihnachtsmarkt in Tokio",
+     "text": "Britische Königsfamilie, Schwimmwettkampfs \"Copa Nadal\" Barcelona, Weihnachtsmarkt in Tokio",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10648.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -700,27 +709,6 @@
      "titel": "Sudan und Äthiopien: Droht am Horn von Afrika ein neuer Krieg?",
      "text": "Machtkämpfe am Horn von Afrika drohen, die Region zu erschüttern. Die Lage gleicht einem komplexen Schachspiel, bei dem der Krieg im Sudan den Nachbarstaat Äthiopien in einen größeren regionalen Konflikt hineinzieht.",
      "url": "https://www.dw.com/de/sudan-und-äthiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Britische Königsfamilie, Schwimmwettkampfs \"Copa Nadal\" Barcelona, Weihnachtsmarkt in Tokio",
-     "text": "Britische Königsfamilie, Schwimmwettkampfs \"Copa Nadal\" Barcelona, Weihnachtsmarkt in Tokio",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10648.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -794,11 +782,6 @@
  ],
  "ohne_land": [
   {
-   "titel": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
-   "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
    "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
    "quelle": "tagesschau"
@@ -832,36 +815,41 @@
    "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
    "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
+   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46425,
+   "wert": 45642,
    "einheit": "€",
-   "pct": 1.12,
+   "pct": -1.73,
    "verlauf": [
-    42831,
     44095,
     43460,
     42036,
     44870,
     44041,
     45939,
-    46420
+    46463,
+    45642
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1478.38,
+   "wert": 1453.83,
    "einheit": "€",
-   "pct": 1.6
+   "pct": -1.13
   },
   {
    "name": "Solana",
-   "wert": 57.08,
+   "wert": 55.79,
    "einheit": "€",
-   "pct": 0.02
+   "pct": -3.21
   },
   {
    "name": "EUR/CHF",
