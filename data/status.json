@@ -1,26 +1,26 @@
 {
- "updated": 1798253704,
+ "updated": 1798278302,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 18 Min"
+   "info": "ok · vor 42 Min"
   },
   {
    "name": "Automaton-Schwarm",
    "ok": true,
-   "info": "ok · vor 3 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 6 h"
+   "info": "ok · vor 13 h"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,27 +30,27 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 19 h"
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Agentin Ada",
-   "ok": true,
-   "info": "ok · vor 3 h"
+   "ok": false,
+   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 15 h"
+   "info": "ok · vor 22 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 6 h"
+   "info": "ok · vor 13 h"
   },
   {
    "name": "Postbote Paul",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 2 h"
   },
   {
    "name": "Regisseurin Rita",
@@ -61,7 +61,7 @@
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 64 Min aktualisiert"
+   "info": "zuletzt vor 113 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -71,16 +71,13 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.2 s"
+   "info": "antwortet in 0.4 s"
   }
  ],
- "repariert": [],
+ "repariert": [
+  "Agentin Ada"
+ ],
  "verlauf": [
-  {
-   "t": 1797000913,
-   "ok": 7,
-   "n": 14
-  },
   {
    "t": 1797061104,
    "ok": 8,
@@ -314,6 +311,11 @@
   {
    "t": 1798253704,
    "ok": 13,
+   "n": 14
+  },
+  {
+   "t": 1798278302,
+   "ok": 12,
    "n": 14
   }
  ]
