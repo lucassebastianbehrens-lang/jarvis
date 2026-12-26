@@ -40,5 +40,5 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du sitzt im Zug und das Display zeigt an, dass deine nächste Haltestelle 2 Stationen früher liegt, sodass du plötzlich früher zu Hause bist. (zt-36-du-sitzt-im-zug-und-das)
 - [x] Du schaust in den Spiegel und dein Spiegelbild lächelt zurück, obwohl du gerade gestresst bist. (zt-37-du-schaust-in-den-spiege)
 - [x] Du gehst zum Lieblingscafé und die Barista ruft deinen Namen, weil du gerade denselben Song im Kopf hast. (zt-38-du-gehst-zum-lieblingsca)
-- [ ] Du bekommst eine Nachricht, dass deine Lieblingsserie heute eine Sonderfolge hat, die exakt 15 Minuten länger ist als üblich.
+- [x] Du bekommst eine Nachricht, dass deine Lieblingsserie heute eine Sonderfolge hat, die exakt 15 Minuten länger ist als üblich. (zt-39-du-bekommst-eine-nachric)
 - [ ] Du gehst zum Park und ein Eichhörnchen legt eine Nuss genau vor deine Füße, genau in dem Moment, in dem du an etwas Wichtiges denkst.

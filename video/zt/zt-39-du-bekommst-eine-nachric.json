@@ -1,0 +1,71 @@
+{
+ "id": "zt-39-du-bekommst-eine-nachric",
+ "series": "Stell dir vor",
+ "episode": 39,
+ "title": "15 Minuten extra",
+ "caption": "Stell dir vor, deine Lieblingsserie hat heute eine Sonderfolge, die 15 Minuten länger ist – was würdest du mit der Extra‑Zeit machen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#serie",
+  "#animation",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du bekommst eine Nachricht, dass deine Lieblingsserie heute eine Sonderfolge hat, die exakt 15 Minuten länger ist als üblich.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Stell dir vor, du bekommst gerade eine Nachricht: Die neue Sonderfolge deiner Lieblingsserie dauert heute 15 Minuten länger als sonst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "handy",
+   "zahl": 30,
+   "zahl_label": "Minuten",
+   "text": "Normal dauert die Folge dreißig Minuten.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "keins",
+   "text": "Du fragst dich, wie das den Abend verändert.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 45,
+   "zahl_label": "Minuten",
+   "pause": 1.0,
+   "text": "Jetzt steht dort: 45 Minuten – das ist die Sonderfolge."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Stell dir vor, du hast plötzlich mehr Zeit für die Story und die Pausen, die du liebst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Wie würdest du die extra Minuten nutzen? Mehr Snacks, ein zweites Kapitel, oder einfach länger entspannen?",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Erzähl uns: Was würdest du mit den zusätzlichen fünfzehn Minuten machen?",
+   "pause": 0.0
+  }
+ ]
+}
