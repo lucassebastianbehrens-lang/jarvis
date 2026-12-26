@@ -1,11 +1,11 @@
 {
- "updated": 1798238745,
+ "updated": 1798253704,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 18 Min"
   },
   {
    "name": "Automaton-Schwarm",
@@ -20,7 +20,7 @@
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,7 +30,7 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 15 h"
+   "info": "ok · vor 19 h"
   },
   {
    "name": "Agentin Ada",
@@ -40,12 +40,12 @@
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 11 h"
+   "info": "ok · vor 15 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 2 h"
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Postbote Paul",
@@ -55,7 +55,7 @@
   {
    "name": "Regisseurin Rita",
    "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
+   "info": "letzter Lauf fehlgeschlagen (failure)",
    "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/51845948875"
   },
   {
@@ -71,18 +71,11 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.4 s"
+   "info": "antwortet in 0.2 s"
   }
  ],
- "repariert": [
-  "Regisseurin Rita"
- ],
+ "repariert": [],
  "verlauf": [
-  {
-   "t": 1796947168,
-   "ok": 7,
-   "n": 14
-  },
   {
    "t": 1797000913,
    "ok": 7,
@@ -315,6 +308,11 @@
   },
   {
    "t": 1798238745,
+   "ok": 13,
+   "n": 14
+  },
+  {
+   "t": 1798253704,
    "ok": 13,
    "n": 14
   }
