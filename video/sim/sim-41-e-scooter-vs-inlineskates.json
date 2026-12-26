@@ -1,0 +1,110 @@
+{
+  "id": "sim-41-e-scooter-vs-inlineskates",
+  "titel": [
+    "E‑SCOOTER",
+    "INLINE‑SKATES"
+  ],
+  "frage": [
+    "3 km Pendelstrecke –",
+    "WER IST SCHNELLER?"
+  ],
+  "a": {
+    "name": "E‑SCOOTER",
+    "figur": "rad",
+    "dauer_s": 720.0,
+    "menge": 720.0,
+    "info": "3 km, 15 km/h"
+  },
+  "b": {
+    "name": "INLINE‑SKATES",
+    "figur": "laeufer",
+    "dauer_s": 900.0,
+    "menge": 900.0,
+    "info": "3 km, 12 km/h"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "s",
+    "zaehler": "Zeit",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Start",
+    "Mitte",
+    "Ziel"
+  ],
+  "ergebnis": "etwa {p} % schneller",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 720 Sekunden – das ist 20 Prozent weniger!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der E‑Scooter braucht nur 720 Sekunden – das ist 20 Prozent weniger."
+    },
+    {
+      "phase": "race",
+      "t": "Mit 15 Kilometer pro Stunde legt der E‑Scooter die Strecke in 720 Sekunden zurück."
+    },
+    {
+      "phase": "race",
+      "t": "Die Inline‑Skates kommen bei 12 Kilometer pro Stunde in 900 Sekunden ans Ziel."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der E‑Scooter ist etwa 20 Prozent schneller."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Wer fährt 3 km schneller?",
+    "Nur 720 Sekunden – das ist 20 % weniger!",
+    "Mythos: Inline‑Skates sind immer schneller."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "E‑Scooter vs. Inline‑Skates – wer fährt 3 km schneller? ⚡️🚀 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#eScooter",
+    "#inlineskates",
+    "#pendeln",
+    "#zeit"
+  ],
+  "quelle": "Verbraucherzentrale 2023; Deutscher Skateverband 2022; Hersteller‑Richtwerte (Xiaomi M365) 2023; Umweltbundesamt 2023",
+  "fakten": [
+    {
+      "satz": "Durchschnittliche Reisegeschwindigkeit von E‑Scootern im Stadtverkehr liegt bei etwa 15 km/h",
+      "wert": "15 km/h",
+      "quelle": "Verbraucherzentrale, 2023"
+    },
+    {
+      "satz": "Durchschnittliche Reisegeschwindigkeit von Inlineskates bei erwachsenen Freizeit‑/Pendlern liegt bei etwa 12 km/h",
+      "wert": "12 km/h",
+      "quelle": "Deutscher Skateverband, 2022"
+    },
+    {
+      "satz": "Energieverbrauch von E‑Scootern beträgt ca. 0,025 kWh pro km (bei 250 W‑Motor, 20 km/h Max.)",
+      "wert": "0,025 kWh/km",
+      "quelle": "Hersteller‑Richtwerte (Xiaomi M365, 2023)"
+    },
+    {
+      "satz": "CO₂‑Emissionen für Strommix in Deutschland (Umweltbundesamt, 2023) betragen rund 0,4 kg CO₂ pro kWh",
+      "wert": "0,4 kg CO₂/kWh",
+      "quelle": "Umweltbundesamt"
+    },
+    {
+      "satz": "Durchschnittlicher Bremsweg von E‑Scootern aus 20 km/h beträgt ca. 4 m",
+      "wert": "4 m",
+      "quelle": "Verbraucherzentrale, 2023"
+    },
+    {
+      "satz": "Durchschnittlicher Bremsweg von Inlineskates aus 12 km/h beträgt ca. 6 m (abhängig von Technik)",
+      "wert": "6 m",
+      "quelle": "Deutscher Skateverband, 2022"
+    }
+  ]
+}
