@@ -1,17 +1,35 @@
 {
  "v2": 1,
- "updated": 1798184834,
- "fazit": "Durch die Kombination von lokalen Modellen, automatisierten TikTok‑Agents und leicht integrierbaren Entwicklungs‑Skills kann Lucas Jarvis effizient skalieren, Kosten senken und gleichzeitig hochwertige Inhalte für alle Plattformen erstellen.",
- "web": "**Trend‑Scout: 8 aktuelle KI‑Highlights (Stand 25 Dez 2026)**  \n\n| # | Tool / Agent | 1‑Satz‑Beschreibung | Link |\n|---|--------------|----------------------|------|\n| 1 | **Larry** – KI‑Agent für TikTok‑Content | Ein KI‑Agent namens *Larry* automatisiert TikTok‑Slideshows (Texte, Bilder, Upload) und erzielte in 5 Tagen > 500 K Views bei nur 60 Sek Mensch‑Input pro Post【1†L12-L15】【1†L81-L84】 | https://www.koda.community/editorial/2026-04-30-larry-agent-tiktok.html |\n| 2 | **AI Emma** (und **Nora**) – TikTok‑Chat‑Avatare | Hyperrealistische KI‑Avatare, die auf TikTok viral gehen und Gespräche mit tausenden Nutzern führen; die Gesichter hinter den Avataren wurden kürzlich enthüllt【10†L8-L13】【10†L23-L26】 | https://www.buzzfeed.com/beccamonaghan/tiktok-ai-emma-explained |\n| 3 | **Microsoft Foundry Local** – kostenloses lokales KI‑Tool | Lädt ein KI‑Modell auf den PC, läuft offline ohne Internet‑Verbindung und ist komplett kostenlos (Winget‑Installation)【4†L35-L38】 | https://www.makeuseof.com/microsoft-free-tool-ai-models-on-pc-no-internet/ |\n| 4 | **Loyal Puli 1.5** – ternäres 30 B‑Modell | 30 B‑Parameter‑Modell, bei dem Gewichte ternär (‑1, 0, +1) gespeichert sind → 6,9 GB Download, 8‑fach kleiner als 16‑Bit‑Version, unterstützt Tool‑Calls【6†L14-L19】 | https://bestaiforthis.com/new/ |\n| 5 | **Alma** – plattformübergreifendes KI‑Coding‑Tool | MIT‑lizenzierte Anwendung, die Claude Code, Codex, Gemini etc. auf macOS, Windows, Linux, iOS und Android zusammenführt und einen eigenen Agent‑Hub, Skills, MCP und Browser‑Memory bietet【6†L33-L40】 | https://github.com/AlmaAI/Alma |\n| 6 | **Dotta‑experiments** – Claude‑Skill für 3‑D‑Pixel‑Art | MIT‑lizenzierte Skill, mit der Claude 3‑D‑Objekte als hochauflösende Pixel‑Art generiert (Katana, Pistole, F‑35) und das Ergebnis im Browser via WebGPU/Three.js anzeigt【6†L51-L58】 | https://github.com/AlmaAI/dotta-experiments |\n| 7 | **Mesmer TTS Generator** – kostenloser Browser‑TTS‑Generator | 0,7 MB‑Web‑App, die mehrere Stimmen (z. B. “Heart”) offline im Browser über WebAssembly rendert; keine Daten verlassen das Gerät【6†L161-L166】 | https://github.com/AlmaAI/mesmer-tts |\n| 8 | **Neutrino‑2** – 26,4 B‑Parameter‑Modell für Agenten | Komprimiertes 26,4 B‑Modell (4,8 GB) mit Loop‑Architektur, läuft auf M‑Series‑Macs (≈ 102 Tokens /s) und bietet fast‑vollständige Genauigkeit gegenüber 16‑Bit‑Referenz【6†L122-L128】 | https://github.com/NeutrinoAI/neutrino-2 |\n\n*Alle genannten Tools/Agenten sind in den letzten 7 Tagen (18.–25. Dezember 2026) veröffentlicht bzw. viral gegangen und stehen kostenfrei bzw. unter offenen Lizenzen zur Verfügung.*",
+ "updated": 1798270060,
+ "fazit": "Mit diesen sechs Open‑Source‑ und kostenlosen Tools lässt sich Lucas’ Jarvis‑App nahtlos erweitern, um seine TikTok‑Videoerstellung zu automatisieren, die Arbeitsabläufe zu optimieren und seine Online‑Geschäfte professionell zu präsentieren.",
+ "web": "**Trend‑Scout (Stand 26. Dez 2026) – 8 aktuelle KI‑Highlights**\n\n| # | Tool / Agent | Was es kann (in 1 Satz) | Link |\n|---|--------------|--------------------------|------|\n| 1 | **Sora 2** (OpenAI) | Cinematisches KI‑Video‑Modell, das auf TikTok das „impossible‑footage“‑Segment dominiert – z. B. ein Giraffen‑Auftritt in Times Square. | 【3†L7-L9】 |\n| 2 | **Runway Gen‑4** | AI‑Video‑Editor mit Charakter‑Consistency‑Tooling; auf TikTok beliebt für synthetische Creator‑Formate. | 【3†L50-L56】 |\n| 3 | **Stable Video 3** | Open‑Weights‑Modell für stilisierte Loops und „aesthetic‑ambient“‑Clips, die auf TikTok‑Studien‑und‑Music‑Videos häufig zu sehen sind. | 【3†L67-L71】 |\n| 4 | **Pika 2.5** | Schneller, günstiger Meme‑Loop‑Generator (3‑6 s Clips) und damit das meistgenutzte Werkzeug im TikTok‑Meme‑Edit‑Corner. | 【3†L81-L85】 |\n| 5 | **Buffy (Freebuff)** | 100 % kostenloser persönlicher KI‑Assistent, der Termine bucht, Aufgaben automatisiert und mit Gmail, Calendar, Slack, Notion usw. interagiert. | 【9†L6-L14】 |\n| 6 | **LayerPx** | KI‑Tool, das unstrukturierte Ideen in ein strukturiertes „Plan‑Tree“ für Solo‑ oder Team‑Arbeit umwandelt (Free‑Tier). | 【9†L36-L40】 |\n| 7 | **Kilo Desktop** | Open‑Source‑Desktop‑Umgebung, die mehrere Coding‑Agents (Claude Code, Codex etc.) nebeneinander laufen lässt. | 【9†L66-L70】 |\n| 8 | **own.page 2.0** | Kostenlose AI, die aus einem einzigen Link ein komplett gestaltetes „Bento‑Link‑in‑Bio“ erstellt. | 【9†L74-L78】 |\n\n*Die vier ersten Punkte zeigen, welche KI‑Video‑Generatoren gerade auf TikTok viral gehen (nach TrendWatch Mai 2026). Die letzten vier Punkte sind brandneue, kostenlose KI‑Tools, die in den letzten 7 Tagen (Dezember 2026) veröffentlicht bzw. in den Product‑Hunt‑Best‑of‑Lists gelistet wurden.*",
  "neu": [
-  "99442ec0e9",
-  "302628ec21",
-  "f46fb0ba73",
-  "2e7c9f813b",
-  "2703cca08d",
-  "7acd87833c"
+  "97c6ce0334",
+  "8ae18e40ac"
  ],
  "items": [
+  {
+   "titel": "grok‑cli",
+   "url": "https://github.com/Gitsolutions39/grok-cli",
+   "quelle": "GitHub",
+   "was": "Terminal‑Client für Grok‑Modelle, ermöglicht Skript‑basierte Prompt‑Ausführung und Dateieingabe.",
+   "nutzen": "Erlaubt Lucas, Groq‑Modelle direkt aus seinen GitHub‑Actions heraus zu nutzen, ohne zusätzliche Web‑UI‑Komplexität.",
+   "vorschlag": "Jarvis‑Action kann grok‑cli einsetzen, um Inhalte zu generieren, Fragen zu beantworten und Ergebnisse als Dateien zu speichern, die anschließend in der Web‑App angezeigt werden.",
+   "punkte": 75,
+   "id": "97c6ce0334",
+   "t": 1798270060
+  },
+  {
+   "titel": "superagi",
+   "url": "https://github.com/oldfast1998/superagi",
+   "quelle": "GitHub",
+   "was": "AI‑Agent‑Plattform, die Teams ermöglicht, autonome Assistenten zu bauen und Workflows zu automatisieren.",
+   "nutzen": "Bietet Lucas eine skalierbare Basis, um alle seine Agenten (TikTok‑Creator, Etsy‑Template‑Generator, Social‑Media‑Manager, Krypto‑Bot) zu orchestrieren.",
+   "vorschlag": "In Jarvis ein Superagi‑Agenten‑Modul integrieren, das Aufgaben wie Video‑Upload, Post‑Scheduling und E‑Mail‑Antworten steuert und mit dem Grok‑CLI kommuniziert.",
+   "punkte": 70,
+   "id": "8ae18e40ac",
+   "t": 1798270060
+  },
   {
    "titel": "Larry",
    "url": "https://www.koda.community/editorial/2026-04-30-larry-agent-tiktok.html",
@@ -649,28 +667,6 @@
    "punkte": 90,
    "id": "b93d092d9d",
    "t": 1796731060
-  },
-  {
-   "titel": "Runway Gen‑2 + Beatoven",
-   "url": "https://dev.to/leojulieta/como-criar-tiktoks-virais-com-ia-usando-runway-gen-2-e-beatoven-n6a",
-   "quelle": "Web/TikTok-Recherche",
-   "was": "KI‑Video‑Generator (Runway Gen‑2) kombiniert mit KI‑Musik (Beatoven) liefert in Minuten fertig synchronisierte TikTok‑Videos, die gerade viral gehen.",
-   "nutzen": "Lucas kann komplett automatisierte, hochqualitative TikTok‑Clips erstellen und damit seine Reichweite erhöhen.",
-   "vorschlag": "Jarvis startet einen Workflow, ruft Runway und Beatoven über ihre APIs auf, speichert das Video und legt es in die Posting‑Queue.",
-   "punkte": 88,
-   "id": "b117cc9abf",
-   "t": 1796731060
-  },
-  {
-   "titel": "wrong-nebula/forma",
-   "url": "https://github.com/wrong-nebula/forma",
-   "quelle": "GitHub",
-   "was": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "nutzen": "",
-   "vorschlag": "",
-   "punkte": null,
-   "id": "f2b3f676ba",
-   "t": 1796637610
   }
  ]
 }
