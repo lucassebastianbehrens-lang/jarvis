@@ -1,6 +1,6 @@
 {
- "updated": 1798228541,
- "lagebild": "Weltweit steht die weitgehend intakte Waffenruhe im Ukraine-Krieg im Fokus, während Finnland zudem ein russisches Flugobjekt abgeschossen hat. Bezüglich der in der Liste genannten Themen gibt es keine direkten Fakten zu Preisen, Sprit oder Börse, die Lucas in Deutschland betreffen. Auch sonstige konkrete Auswirkungen auf Lucas' persönliche Finanzen lassen sich aus den Daten nicht ableiten.",
+ "updated": 1798243662,
+ "lagebild": "Weltweit steht die weitgehend intakte Waffenruhe im Ukraine‑Krieg im Mittelpunkt, weil sie die Stabilität in der Region maßgeblich beeinflusst. In Europa rücken gleichzeitig die anstehenden Wahlen in mehreren Ländern sowie die EU‑Asylpolitik stark in den Fokus. Für Lucas in Deutschland gibt es laut den vorliegenden Meldungen keine konkreten Hinweise auf Preis‑, Sprit‑ oder Börsenentwicklungen.",
  "orte": [
   {
    "land": "Russland",
@@ -28,12 +28,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-     "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
      "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
@@ -43,6 +37,57 @@
      "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
      "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 19,
+   "heiss": 12,
+   "meldungen": [
+    {
+     "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+     "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+     "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
+     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+     "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
      "quelle": "tagesschau"
     }
    ]
@@ -88,51 +133,6 @@
      "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
      "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
      "url": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 17,
-   "heiss": 10,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
-     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-     "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
-     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-     "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-     "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -747,6 +747,21 @@
    ]
   },
   {
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+     "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Niederlande",
    "lat": 52.1,
    "lon": 5.3,
@@ -775,32 +790,12 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
   {
    "titel": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
    "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-   "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -832,14 +827,19 @@
    "titel": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
    "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46173,
+   "wert": 46425,
    "einheit": "€",
-   "pct": 2.3,
+   "pct": 1.12,
    "verlauf": [
     42831,
     44095,
@@ -848,20 +848,20 @@
     44870,
     44041,
     45939,
-    46166
+    46420
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1471.12,
+   "wert": 1478.38,
    "einheit": "€",
-   "pct": 2.77
+   "pct": 1.6
   },
   {
    "name": "Solana",
-   "wert": 56.93,
+   "wert": 57.08,
    "einheit": "€",
-   "pct": 1.97
+   "pct": 0.02
   },
   {
    "name": "EUR/CHF",
