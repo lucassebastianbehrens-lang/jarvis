@@ -1,13 +1,13 @@
 {
- "updated": 1798311296,
- "lagebild": "Das geplante US‑Gesetz zu KI‑Chip‑Exporten, dem China mit Gegenmaßnahmen droht, ist derzeit das wichtigste weltweite Thema. Gleichzeitig bleibt der Konflikt in der Ukraine mit erneuten russischen Angriffen und einer weitgehend intakten Waffenruhe ein zentrales globales Geschehen. Beide Entwicklungen berühren Lucas in Deutschland unmittelbar, weil sie die internationalen Börsenkurse und damit seine Anlageentscheidungen stark beeinflussen.",
+ "updated": 1798328575,
+ "lagebild": "Der russische Raketenangriff auf Kiew nach dem offiziellen Ende der Weihnachts‑Waffenruhe stellt das wichtigste weltpolitische Ereignis dar. Durch den Konflikt steigen die europäischen Energiekosten, sodass die Spritpreise in Deutschland für Lucas spürbar höher werden. Die anhaltende Unsicherheit belastet zudem die Börse, weil Rohstoff‑ und Sicherheitsrisiken die Kursentwicklung stark beeinflussen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 14,
+   "anzahl": 20,
+   "heiss": 15,
    "meldungen": [
     {
      "titel": "Selenskyj warnt vor neuen russischen Angriffen",
@@ -61,15 +61,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
-     "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F.",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+     "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -276,9 +276,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 8,
+   "anzahl": 9,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Erneut Proteste gegen Regierung in Israel",
+     "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
      "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg",
@@ -308,12 +314,6 @@
      "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
-     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -630,6 +630,33 @@
    ]
   },
   {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
+     "text": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+     "text": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Südafrika",
    "lat": -30.6,
    "lon": 22.9,
@@ -708,27 +735,6 @@
    ]
   },
   {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-     "text": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
@@ -788,8 +794,8 @@
  ],
  "ohne_land": [
   {
-   "titel": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
-   "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+   "titel": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
    "quelle": "tagesschau"
   },
   {
@@ -818,22 +824,22 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-   "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
+   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
    "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46326,
+   "wert": 46044,
    "einheit": "€",
-   "pct": 0.31,
+   "pct": -1.03,
    "verlauf": [
     44095,
     43460,
@@ -842,20 +848,20 @@
     44041,
     45939,
     46463,
-    46213
+    45928
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1477.47,
+   "wert": 1473.93,
    "einheit": "€",
-   "pct": 0.43
+   "pct": -0.48
   },
   {
    "name": "Solana",
-   "wert": 56.33,
+   "wert": 56.03,
    "einheit": "€",
-   "pct": -1.14
+   "pct": -2.09
   },
   {
    "name": "EUR/CHF",
