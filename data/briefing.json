@@ -1,13 +1,13 @@
 {
- "t": 1798200297,
- "datum": "Freitag, 25.12.2026",
- "fazit": "12 Bots haben 48 Aufträge (4 mit Fehler) erledigt, die Krypto‑ und Memecoin‑Bots laufen im Spielgeld‑Modus, es gibt 3 neue Aufträge und 6 neue Tools (Top: Larry). Wichtigste Sache für heute: Teste das neue Tool Larry, es hat das größte Potenzial.",
+ "t": 1798284998,
+ "datum": "Samstag, 26.12.2026",
+ "fazit": "Deine Bots haben 44 Aufträge abgewickelt (davon 4 mit Fehlern), neue Aufträge und Tools (z. B. grok‑cli) wurden gefunden und Ada hat sich nach einer Laufpause von 4 Stunden selbst neu gestartet. Wichtig heute: Kontrolliere Adas Laufintervall, damit sie wieder planmäßig arbeitet.",
  "zeilen": [
-  "🤖 12 Bots haben 48 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 44 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 764,79 € (+5,04 € in 24 h), 4 Trades – Spielgeld",
-  "🔭 3 neue Aufträge gefunden, z. B. „English PDF to Word Typing“.",
-  "📚 6 neue Tools/Trends entdeckt – Top: Larry.",
+  "📈 Memecoin-Bot: 764,79 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+  "🔭 3 neue Aufträge gefunden, z. B. „Premium Logo Design Angebot“.",
+  "📚 2 neue Tools/Trends entdeckt – Top: grok‑cli.",
   "🛡️ Wächter: 2 Problem(e) – Agentin Ada: letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet",
   "🔧 Selbst repariert: Agentin Ada."
  ],
@@ -21,30 +21,18 @@
   {
    "name": "Agentin Ada",
    "icon": "🛰️",
-   "ok": 7,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 5,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 5,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 5,
+   "ok": 6,
    "fehler": 0
   },
   {
    "name": "Wächter Willi",
    "icon": "🛡️",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
    "ok": 4,
    "fehler": 0
   },
@@ -55,8 +43,20 @@
    "fehler": 0
   },
   {
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
    "name": "Postbote Paul",
    "icon": "📮",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
    "ok": 4,
    "fehler": 0
   },
@@ -95,40 +95,39 @@
   },
   "Memecoin-Bot": {
    "wert": 764.79,
-   "diff": 5.04,
-   "trades": 4,
-   "gewinner": 3,
-   "pnl": 5.04
+   "diff": 0.0,
+   "trades": 0,
+   "gewinner": 0,
+   "pnl": 0
   }
  },
  "neu": [
   {
-   "titel": "Larry",
-   "nutzen": "Beschleunigt Lucas’ TikTok‑Produktionspipeline und steigert Sichtbarkeit",
-   "url": "https://www.koda.community/editorial/2026-04-30-larry-agent-tiktok.html"
+   "titel": "grok‑cli",
+   "nutzen": "Erlaubt Lucas, Groq‑Modelle direkt aus seinen GitHub‑Actions heraus zu nutzen, ohne zusätzliche Web‑UI‑Komplexität.",
+   "url": "https://github.com/Gitsolutions39/grok-cli"
   },
   {
-   "titel": "AI Emma",
-   "nutzen": "Erhöht Engagement und Markenpersönlichkeit bei Lucas’ TikTok‑Kanal",
-   "url": "https://www.buzzfeed.com/beccamonaghan/tiktok-ai-emma-explained"
-  },
-  {
-   "titel": "Microsoft Foundry Local",
-   "nutzen": "Vermindert API‑Kosten und ermöglicht autonome Jarvis‑Funktionen offline",
-   "url": "https://www.makeuseof.com/microsoft-free-tool-ai-models-on-pc-no-internet/"
-  },
-  {
-   "titel": "Loyal Puli 1.5",
-   "nutzen": "Großer Sprach‑Kapazität zu halber Speicher‑Kosten, ideal für Jarvis‑Intelligenz",
-   "url": "https://bestaiforthis.com/new/"
-  },
-  {
-   "titel": "Alma",
-   "nutzen": "Ermöglicht Lucas, KI‑Agenten einfach in JavaScript/TypeScript zu schreiben und in Jarvis einzubinden",
-   "url": "https://github.com/AlmaAI/Alma"
+   "titel": "superagi",
+   "nutzen": "Bietet Lucas eine skalierbare Basis, um alle seine Agenten (TikTok‑Creator, Etsy‑Template‑Generator, Social‑Media‑Manager, Krypto‑Bot) zu orchestrieren.",
+   "url": "https://github.com/oldfast1998/superagi"
   }
  ],
  "verlauf": [
+  {
+   "t": 1798200297,
+   "datum": "Freitag, 25.12.2026",
+   "fazit": "12 Bots haben 48 Aufträge (4 mit Fehler) erledigt, die Krypto‑ und Memecoin‑Bots laufen im Spielgeld‑Modus, es gibt 3 neue Aufträge und 6 neue Tools (Top: Larry). Wichtigste Sache für heute: Teste das neue Tool Larry, es hat das größte Potenzial.",
+   "zeilen": [
+    "🤖 12 Bots haben 48 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 764,79 € (+5,04 € in 24 h), 4 Trades – Spielgeld",
+    "🔭 3 neue Aufträge gefunden, z. B. „English PDF to Word Typing“.",
+    "📚 6 neue Tools/Trends entdeckt – Top: Larry.",
+    "🛡️ Wächter: 2 Problem(e) – Agentin Ada: letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet",
+    "🔧 Selbst repariert: Agentin Ada."
+   ]
+  },
   {
    "t": 1798114781,
    "datum": "Donnerstag, 24.12.2026",
@@ -306,20 +305,6 @@
     "📚 2 neue Tools/Trends entdeckt – Top: machinas-ugc-studio.",
     "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797025994,
-   "datum": "Freitag, 11.12.2026",
-   "fazit": "Deine Bots haben 28 Aufträge erledigt (nur einer mit Fehler) und du hast 2 neue Aufträge sowie ein vielversprechendes Tool entdeckt. Wichtigste Sache heute: das Freelance‑Profil erstellen.",
-   "zeilen": [
-    "🤖 12 Bots haben 28 Aufträge erledigt, 1 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 763,07 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "🔭 2 neue Aufträge gefunden, z. B. „Freelance-Profil erstellen“.",
-    "📚 3 neue Tools/Trends entdeckt – Top: Open‑Higgsfield – Open‑Source Medien‑Studio.",
-    "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
