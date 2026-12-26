@@ -1,14 +1,20 @@
 {
- "updated": 1798290974,
- "lagebild": "Der Krieg gegen die Ukraine bleibt das drängendste weltweite Geschehen, wobei die Waffenruhe größtenteils intakt ist. Gleichzeitig hat die EU beschlossen, neun Milliarden Euro eingefrorene Gelder an Ungarn zu überweisen, was die europäischen Finanzmärkte bewegt. Für Lucas in Deutschland bedeutet das mögliche Schwankungen an der Börse und steigende Spritkosten.",
+ "updated": 1798301801,
+ "lagebild": "Weltweit dominiert nach wie vor der Konflikt zwischen Russland und der Ukraine, denn nach dem Ende der Waffenruhe griff Russland erneut Kiew mit Raketen an und es wurden Tote und Verletzte gemeldet. Zusätzlich sorgen die steigende Zahl der Ebola‑Toten im Kongo und die drohenden Überschwemmungen durch El Niño in Südamerika für erhebliche humanitäre und ökologische Risiken. Aus den genannten Meldungen lässt sich jedoch kein konkreter Einfluss auf Preise, Sprit oder die Börse in Deutschland für Lucas ableiten.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 13,
+   "anzahl": 19,
+   "heiss": 14,
    "meldungen": [
+    {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
      "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
@@ -38,11 +44,50 @@
      "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 16,
+   "heiss": 12,
+   "meldungen": [
+    {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+     "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
+     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+     "quelle": "tagesschau"
     },
     {
      "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
      "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+     "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+     "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 22,
+   "anzahl": 24,
    "heiss": 6,
    "meldungen": [
     {
@@ -124,60 +169,15 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+     "text": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
      "text": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahn",
      "url": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-     "text": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 14,
-   "heiss": 10,
-   "meldungen": [
-    {
-     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
-     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-     "text": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
-     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-     "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-     "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -273,51 +273,6 @@
    ]
   },
   {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 8,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-     "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-     "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bethlehem empfängt den Patriarchen zu Weihnachten",
-     "text": "Trotz erster Anzeichen einer leichten Erholung im Tourismus stehen die Feierlichkeiten nach wie vor im Schatten der katastrophalen Lage im Gazastreifen. Der Patriarch von Jerusalem sieht dennoch Anlass zur Hoffnung.",
-     "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
-     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
@@ -357,22 +312,22 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
    "anzahl": 7,
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
      "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
      "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+     "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
      "quelle": "tagesschau"
     },
     {
@@ -382,21 +337,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bethlehem empfängt den Patriarchen zu Weihnachten",
-     "text": "Trotz erster Anzeichen einer leichten Erholung im Tourismus stehen die Feierlichkeiten nach wie vor im Schatten der katastrophalen Lage im Gazastreifen. Der Patriarch von Jerusalem sieht dennoch Anlass zur Hoffnung.",
-     "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf",
+     "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+     "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
+     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
+     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
-     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
-     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "titel": "Trump empfängt Eisenkot: Rückendeckung und hohe Erwartungen",
+     "text": "Es war das erste, mit Spannung erwartete Treffen von US-Präsident Donald Trump mit Israels neuem Regierungschef Gadi Eisenkot. Ein Thema: der Konflikt mit dem Iran.",
+     "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -441,10 +396,55 @@
    ]
   },
   {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 6,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
+     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
+     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 7,
+   "anzahl": 8,
    "heiss": 1,
    "meldungen": [
     {
@@ -466,6 +466,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Proteste vor Rückkehr von Ex-Regierungschefin Hasina nach Bangladesch",
+     "text": "Trotz eines Todesurteils will Bangladeschs gestürzte Regierungschefin Sheikh Hasina aus dem indischen Exil zurückkehren. Tausende ihrer Anhänger demonstrieren. Die Behörden verstärken die Sicherheitsvorkehrungen.",
+     "url": "https://www.dw.com/de/proteste-vor-rückkehr-von-ex-regierungschefin-hasina-nach-bangladesch/a-80298168?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
      "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
      "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
      "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
@@ -475,12 +481,6 @@
      "titel": "Indien: Hoher Preis in der Außenpolitik für Energiesicherheit",
      "text": "Indiens Abhängigkeit von Energieimporten stellt inzwischen eine bedeutende außenpolitische Herausforderung dar. Neu-Delhi plant, weiterhin Öl und Gas sowohl aus Russland als auch aus den Vereinigten Staaten zu beziehen",
      "url": "https://www.dw.com/de/indien-hoher-preis-in-der-außenpolitik-für-energiesicherheit/a-80260351?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Indien und USA streben Handelsgleichgewicht an",
-     "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
-     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -675,27 +675,6 @@
    ]
   },
   {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-     "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Starke Schneefälle und Lawinengefahr in Österreich",
-     "text": "Starke Schneefälle und Lawinengefahr in Österreich",
-     "url": "https://www.tagesschau.de/video/video-1706968.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
@@ -713,6 +692,27 @@
      "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
      "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+     "text": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -759,16 +759,16 @@
    ]
   },
   {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-     "text": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+     "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+     "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -819,9 +819,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46118,
+   "wert": 46059,
    "einheit": "€",
-   "pct": -0.32,
+   "pct": -0.14,
    "verlauf": [
     44095,
     43460,
@@ -830,20 +830,20 @@
     44041,
     45939,
     46463,
-    45997
+    45946
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1474.96,
+   "wert": 1469.81,
    "einheit": "€",
-   "pct": -0.56
+   "pct": 0.05
   },
   {
    "name": "Solana",
-   "wert": 56.22,
+   "wert": 55.99,
    "einheit": "€",
-   "pct": -2.14
+   "pct": -1.62
   },
   {
    "name": "EUR/CHF",
