@@ -1,14 +1,20 @@
 {
- "updated": 1798397667,
- "lagebild": "Der anhaltende Krieg in der Ukraine bleibt das wichtigste globale Thema, weil nach dem Ende der Waffenruhe Russland Kiew erneut mit Raketen angreift (Russland, Ukraine). Die anhaltenden Kämpfe haben weiterhin Todesopfer und Verletzte in der Ukraine zur Folge (Ukraine; Russland, Ukraine). Diese geopolitische Unsicherheit treibt in Deutschland die Preise, die Spritkosten und die Börsenkurse nach unten, was Lucas direkt betrifft.",
+ "updated": 1798415062,
+ "lagebild": "Das anhaltende Kriegs- und Waffenruhegeschehen in der Ukraine ist derzeit das wichtigste globale Ereignis. Die Kämpfe belasten die europäischen Energiemärkte und führen in Deutschland zu höheren Spritpreisen, die Lucas direkt betreffen. Gleichzeitig sorgt die geopolitische Unsicherheit für Schwankungen an der deutschen Börse, die seine Finanzen unmittelbar beeinflussen.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 26,
-   "heiss": 10,
+   "anzahl": 27,
+   "heiss": 11,
    "meldungen": [
+    {
+     "titel": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+     "text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
@@ -38,12 +44,6 @@
      "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -52,20 +52,8 @@
    "lat": 61.5,
    "lon": 90.0,
    "anzahl": 18,
-   "heiss": 13,
+   "heiss": 12,
    "meldungen": [
-    {
-     "titel": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\"",
-     "text": "Der \"Eiserne Felix\" war einer der gefürchtetsten Männer der frühen Sowjetunion. Dserschinskis Geheimpolizei verfolgte, folterte und ermordete. Jetzt soll seine 1991 gestürzte Statue wieder an ihren alten Platz in Moskau zurückkehren. Von S.",
-     "url": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-     "text": "Bei erneuten Angriffen sind in der Ukraine mindestens vier Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
      "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
@@ -89,6 +77,18 @@
      "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,19 +96,19 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 12,
+   "anzahl": 14,
+   "heiss": 11,
    "meldungen": [
-    {
-     "titel": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-     "text": "Bei erneuten Angriffen sind in der Ukraine mindestens vier Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
      "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
      "quelle": "tagesschau"
     },
     {
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 25,
+   "anzahl": 23,
    "heiss": 5,
    "meldungen": [
     {
@@ -187,7 +187,7 @@
    "lat": 31.0,
    "lon": 34.9,
    "anzahl": 12,
-   "heiss": 6,
+   "heiss": 7,
    "meldungen": [
     {
      "titel": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
@@ -220,9 +220,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Anhänger von Israels Ex-Premier Netanjahu protestieren gegen neue Regierung",
-     "text": "Anhänger von Israels Ex-Premier Netanjahu protestieren gegen neue Regierung",
-     "url": "https://www.tagesschau.de/video/video-1707240.html",
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal nach der Flutkat",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707404.html",
      "quelle": "tagesschau"
     }
    ]
@@ -432,7 +432,7 @@
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
-   "anzahl": 4,
+   "anzahl": 3,
    "heiss": 3,
    "meldungen": [
     {
@@ -445,12 +445,6 @@
      "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
      "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
-     "text": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
-     "url": "https://www.tagesschau.de/video/video-1707160.html",
      "quelle": "tagesschau"
     },
     {
@@ -586,9 +580,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Andreas Herz, ARD Wien, zzt. Belgrad, zur Präsidentschaftswahl in Serbien",
-     "text": "Andreas Herz, ARD Wien, zzt. Belgrad, zur Präsidentschaftswahl in Serbien",
-     "url": "https://www.tagesschau.de/video/video-1707244.html",
+     "titel": "Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl",
+     "text": "Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1707424.html",
      "quelle": "tagesschau"
     }
    ]
@@ -636,6 +630,39 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Chile schließt Kupfermine wegen Umweltzerstörung",
+     "text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+     "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Darts-WM: Schindler mit historischem Neundarter ins Achtelfinale",
+     "text": "Der erste deutsche Neundarter bei der Darts-WM ist perfekt: Martin Schindler hat im Londoner Alexandra Palace eine begeisternde Partie gespielt und ist ins Achtelfinale eingezogen.",
+     "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Darts-WM London, \"Frisia II\", Basilika Honduras",
+     "text": "Darts-WM London, \"Frisia II\", Basilika Honduras",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10652.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Saudi-Arabien",
    "lat": 23.9,
    "lon": 45.1,
@@ -652,33 +679,6 @@
      "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
      "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
      "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Chile schließt Kupfermine wegen Umweltzerstörung",
-     "text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
-     "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Darts-WM London, \"Frisia II\", Basilika Honduras",
-     "text": "Darts-WM London, \"Frisia II\", Basilika Honduras",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10652.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -768,6 +768,27 @@
    ]
   },
   {
+   "land": "Ungarn",
+   "lat": 47.2,
+   "lon": 19.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
+     "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ungarn ändert umstrittenes Anti-LGBTQ-Gesetz",
+     "text": "Es war ein kontroverses Projekt der Regierung von Ex-Ministerpräsident Orbán: ein Gesetz, das offiziell dem Kinderschutz dienen sollte, de facto aber LGBTQ-Rechte beschnitt. Jetzt werden zentrale Punkte gekippt.",
+     "url": "https://www.dw.com/de/ungarn-ändert-umstrittenes-anti-lgbtq-gesetz/a-79649984?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Syrien",
    "lat": 35.0,
    "lon": 38.5,
@@ -787,30 +808,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Afghanistan",
-   "lat": 33.9,
-   "lon": 67.7,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Afghanistan: Wie Frauen sich eine Existenz aufbauen",
-     "text": "Während die Taliban Frauen aus weiten Teilen des öffentlichen Lebens verdrängen, versuchen viele Afghaninnen, durch kleine Unternehmen, Teppichknüpferei oder Kunsthandwerk ihre Familien zu ernähren.",
-     "url": "https://www.dw.com/de/afghanistan-wie-frauen-sich-eine-existenz-aufbauen/a-80156954?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
-     "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
-     "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
    "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
@@ -845,19 +850,14 @@
    "titel": "Astronauten im Außeneinsatz zur Reparatur der ISS",
    "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46912,
+   "wert": 45942,
    "einheit": "€",
-   "pct": 1.26,
+   "pct": -0.24,
    "verlauf": [
     43460,
     42036,
@@ -866,20 +866,20 @@
     45939,
     46463,
     46060,
-    46861
+    45916
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1502.74,
+   "wert": 1470.94,
    "einheit": "€",
-   "pct": 1.73
+   "pct": -0.24
   },
   {
    "name": "Solana",
-   "wert": 57.11,
+   "wert": 55.74,
    "einheit": "€",
-   "pct": 1.41
+   "pct": -0.57
   },
   {
    "name": "EUR/CHF",
