@@ -1,6 +1,6 @@
 {
- "updated": 1798415062,
- "lagebild": "Das anhaltende Kriegs- und Waffenruhegeschehen in der Ukraine ist derzeit das wichtigste globale Ereignis. Die Kämpfe belasten die europäischen Energiemärkte und führen in Deutschland zu höheren Spritpreisen, die Lucas direkt betreffen. Gleichzeitig sorgt die geopolitische Unsicherheit für Schwankungen an der deutschen Börse, die seine Finanzen unmittelbar beeinflussen.",
+ "updated": 1798415941,
+ "lagebild": "Der Krieg zwischen Russland und der Ukraine bleibt größtenteils intakt, und nach dem Ende der Waffenruhe hat Russland erneut Kiew mit Raketen angegriffen. Parallel dazu sorgt El Niño in Südamerika für Hitzewellen und schwere Überschwemmungen. Diese globalen Entwicklungen wirken sich auf die Preise, den Sprit und die Börse in Deutschland aus und betreffen damit Lucas unmittelbar.",
  "orte": [
   {
    "land": "USA",
@@ -855,9 +855,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45942,
+   "wert": 46007,
    "einheit": "€",
-   "pct": -0.24,
+   "pct": -0.06,
    "verlauf": [
     43460,
     42036,
@@ -866,20 +866,20 @@
     45939,
     46463,
     46060,
-    45916
+    46000
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1470.94,
+   "wert": 1474.37,
    "einheit": "€",
-   "pct": -0.24
+   "pct": 0.04
   },
   {
    "name": "Solana",
-   "wert": 55.74,
+   "wert": 55.86,
    "einheit": "€",
-   "pct": -0.57
+   "pct": -0.18
   },
   {
    "name": "EUR/CHF",
