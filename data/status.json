@@ -1,5 +1,5 @@
 {
- "updated": 1798381636,
+ "updated": 1798400332,
  "ok": false,
  "checks": [
   {
@@ -10,17 +10,17 @@
   {
    "name": "Automaton-Schwarm",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 47 Min"
   },
   {
    "name": "Trader Toni",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 4 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "läuft gerade"
+   "info": "ok · vor 4 Min"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,38 +30,38 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 7 h"
+   "info": "ok · vor 12 h"
   },
   {
    "name": "Agentin Ada",
    "ok": true,
-   "info": "ok · vor 59 Min"
+   "info": "ok · vor 45 Min"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 3 h"
+   "info": "ok · vor 8 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 3 h"
+   "info": "ok · vor 8 h"
   },
   {
    "name": "Postbote Paul",
    "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": false,
    "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/52119732395"
+   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/52158070425"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": false,
-   "info": "zuletzt vor 346 Min aktualisiert"
+   "info": "zuletzt vor 235 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -80,11 +80,6 @@
   "Regisseurin Rita"
  ],
  "verlauf": [
-  {
-   "t": 1797352974,
-   "ok": 8,
-   "n": 14
-  },
   {
    "t": 1797407968,
    "ok": 14,
@@ -317,6 +312,11 @@
   },
   {
    "t": 1798381636,
+   "ok": 10,
+   "n": 14
+  },
+  {
+   "t": 1798400332,
    "ok": 10,
    "n": 14
   }
