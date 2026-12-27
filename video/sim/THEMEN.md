@@ -60,6 +60,6 @@
 - [x] Gebraucht-Smartphone vs Neu-Kauf – 2 Jahre Nutzung, CO₂-Bilanz (sim-39-gebraucht-smartphone-vs-neu-ka)
 - [x] Wassermelone schneiden: Messer vs Fadentechnik – 1 ganzer Kopf, Zeitaufwand (sim-40-wassermelone-schneiden-messer-)
 - [x] E-Scooter vs Inlineskates – 3 km Pendelstrecke, Fahrzeit (sim-41-e-scooter-vs-inlineskates)
-- [ ] Brotdose aus Edelstahl vs Alufolie – 1 Monat Pausenbrot, Kosten & Müll
+- [x] Brotdose aus Edelstahl vs Alufolie – 1 Monat Pausenbrot, Kosten & Müll (sim-42-brotdose-aus-edelstahl-vs-aluf)
 - [ ] Seifenstück vs Flüssigseife im Pumpdispenser – 1 Monat Händewaschen, Plastikmüll
 - [ ] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit

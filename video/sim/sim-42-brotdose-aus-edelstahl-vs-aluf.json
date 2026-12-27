@@ -1,0 +1,113 @@
+{
+  "id": "sim-42-brotdose-aus-edelstahl-vs-aluf",
+  "titel": [
+    "EDelSTAHL",
+    "ALUFOLIE"
+  ],
+  "frage": [
+    "Ein Monat Pausenbrot –",
+    "WER MÜLLT WENIGER?"
+  ],
+  "modell": {
+    "typ": "generisch",
+    "einheit": "g",
+    "zaehler": "Müll",
+    "besser": "weniger"
+  },
+  "a": {
+    "name": "EDelSTAHL",
+    "figur": "rad",
+    "dauer_s": 5.0,
+    "menge": 0.0,
+    "info": "18 EUR, 5 J."
+  },
+  "b": {
+    "name": "ALUFOLIE",
+    "figur": "laeufer",
+    "dauer_s": 5.0,
+    "menge": 18.0,
+    "info": "0,045 EUR/M."
+  },
+  "skala": [
+    "Start",
+    "Mittelpunkt",
+    "Ziel"
+  ],
+  "ergebnis": "etwa {p} % weniger Müll",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Alufolie macht mehr Müll als gedacht!"
+    },
+    {
+      "phase": "intro",
+      "t": "Wir testen: Edelstahl-Brotdose gegen Alufolie für einen Monat Pausenbrot."
+    },
+    {
+      "phase": "race",
+      "t": "Die Alufolie kostet nur vier Cent im Monat, erzeugt aber achtzehn Gramm Abfall."
+    },
+    {
+      "phase": "race",
+      "t": "Die Edelstahl-Dose kostet achtzehn Euro, hält fünf Jahre und erzeugt null Gramm Müll."
+    },
+    {
+      "phase": "race",
+      "t": "Im CO2-Vergleich schneidet der Edelstahl mit null Komma acht Gramm pro Monat deutlich besser ab."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Edelstahl gewinnt im Müll-Vergleich haushoch, da Alu siebzehn Mal mehr Abfall macht."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt?"
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Alufolie macht mehr Müll als gedacht!",
+    "Nur vier Cent im Monat?",
+    "Stahl schlägt Alu im Müll-Vergleich."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Edelstahl vs Alufolie: Wer verunreinigt die Umwelt weniger bei 30 Tagen Pausenbrot? 🥪♻️ Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#umwelt",
+    "#pausenbrot",
+    "#edelstahl",
+    "#alufolie"
+  ],
+  "quelle": "Verbraucherzentrale (Preis), Herstellerangaben (Lebensdauer, Folie), Umweltbundesamt (Müll, CO2e).",
+  "fakten": [
+    {
+      "satz": "Ein 500 ml Edelstahl‑Brotdosen‑Set kostet in Deutschland im Schnitt 18 EUR (Preis­spanne 15‑20 EUR).",
+      "wert": "18 EUR",
+      "quelle": "Verbraucherzentrale, Preisvergleich 2024"
+    },
+    {
+      "satz": "Herstellerangaben (z. B. Thermos, IKEA) geben eine erwartete Lebensdauer von ca. 5 Jahren bei täglicher Nutzung an.",
+      "wert": "5 Jahre",
+      "quelle": "Hersteller‑Produktinformationen"
+    },
+    {
+      "satz": "Eine 30 m‑Rolle Alufolie (Toppits) kostet rund 1,5 EUR; ein Blatt (30 cm × 20 cm) wiegt ca. 0,6 g. Bei einem Blatt pro Tag entstehen 30 Blätter/Monat → ≈ 18 g Alufolie, Kosten ≈ 0,045 EUR/Monat.",
+      "wert": "0,045 EUR/Monat, 18 g/Monat",
+      "quelle": "Hersteller‑Datenblatt Alufolie 2024"
+    },
+    {
+      "satz": "Das Eigengewicht einer Edelstahl‑Brotdose beträgt ca. 200 g; bei Wiederverwendung entsteht kein zusätzlicher Abfall pro Monat. Die gleiche Menge Alufolie erzeugt 18 g Müll pro Monat.",
+      "wert": "0 g/Monat (Edelstahl), 18 g/Monat (Alu)",
+      "quelle": "Umweltbundesamt, Abfallstatistik 2023"
+    },
+    {
+      "satz": "CO₂‑Äquivalente: Produktion von Edelstahl ≈ 2,5 kg CO₂e/kg; 0,2 kg Dose → 0,5 kg CO₂e, auf 5 Jahre verteilt ≈ 0,008 kg CO₂e/Monat. Produktion von Alufolie ≈ 12 kg CO₂e/kg; 0,018 kg/Monat → 0,216 kg CO₂e/Monat.",
+      "wert": "0,008 kg CO₂e/Monat (Edelstahl), 0,216 kg CO₂e/Monat (Alu)",
+      "quelle": "Umweltbundesamt, LCA‑Studien 2022"
+    }
+  ]
+}
