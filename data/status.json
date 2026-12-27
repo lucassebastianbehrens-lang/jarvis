@@ -1,11 +1,11 @@
 {
- "updated": 1798355083,
+ "updated": 1798381636,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 34 Min"
+   "info": "ok · vor 31 Min"
   },
   {
    "name": "Automaton-Schwarm",
@@ -15,12 +15,12 @@
   {
    "name": "Trader Toni",
    "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 6 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Royale",
    "ok": true,
-   "info": "ok · vor 12 h"
+   "info": "läuft gerade"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,22 +30,22 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 24 h"
+   "info": "ok · vor 7 h"
   },
   {
    "name": "Agentin Ada",
    "ok": true,
-   "info": "ok · vor 1 h"
+   "info": "ok · vor 59 Min"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 19 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 11 h"
+   "info": "ok · vor 3 h"
   },
   {
    "name": "Postbote Paul",
@@ -55,13 +55,13 @@
   {
    "name": "Regisseurin Rita",
    "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure)",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/51998341214"
+   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
+   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/52119732395"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": false,
-   "info": "zuletzt vor 305 Min aktualisiert"
+   "info": "zuletzt vor 346 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -71,19 +71,15 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.2 s"
+   "info": "antwortet in 0.3 s"
   }
  ],
  "repariert": [
   "Trader Toni",
-  "Postbote Paul"
+  "Postbote Paul",
+  "Regisseurin Rita"
  ],
  "verlauf": [
-  {
-   "t": 1797286943,
-   "ok": 7,
-   "n": 14
-  },
   {
    "t": 1797352974,
    "ok": 8,
@@ -316,6 +312,11 @@
   },
   {
    "t": 1798355083,
+   "ok": 10,
+   "n": 14
+  },
+  {
+   "t": 1798381636,
    "ok": 10,
    "n": 14
   }
