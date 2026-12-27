@@ -1,20 +1,14 @@
 {
- "updated": 1798328575,
- "lagebild": "Der russische Raketenangriff auf Kiew nach dem offiziellen Ende der Weihnachts‑Waffenruhe stellt das wichtigste weltpolitische Ereignis dar. Durch den Konflikt steigen die europäischen Energiekosten, sodass die Spritpreise in Deutschland für Lucas spürbar höher werden. Die anhaltende Unsicherheit belastet zudem die Börse, weil Rohstoff‑ und Sicherheitsrisiken die Kursentwicklung stark beeinflussen.",
+ "updated": 1798350810,
+ "lagebild": "Der anhaltende Krieg in der Ukraine, bei dem die Waffenruhe größtenteils intakt bleibt, aber es immer wieder zu Angriffen kommt, bestimmt derzeit die weltweite Lage. Diese geopolitische Unsicherheit wirkt sich unmittelbar auf die Preise, den Sprit und die Börse in Deutschland aus. Daher ist Lucas besonders von steigenden Kosten und volatilen Märkten betroffen.",
  "orte": [
   {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 20,
-   "heiss": 15,
+   "anzahl": 17,
+   "heiss": 13,
    "meldungen": [
-    {
-     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
      "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
@@ -40,6 +34,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Finnland meldet Luftraumverletzung durch Russland",
      "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
@@ -54,12 +54,6 @@
    "anzahl": 24,
    "heiss": 9,
    "meldungen": [
-    {
-     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
@@ -85,6 +79,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
      "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
      "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
@@ -96,19 +96,25 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 12,
+   "anzahl": 15,
+   "heiss": 11,
    "meldungen": [
     {
-     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "titel": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+     "text": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
      "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
      "quelle": "tagesschau"
     },
     {
@@ -128,12 +134,6 @@
      "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-     "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 25,
+   "anzahl": 24,
    "heiss": 5,
    "meldungen": [
     {
@@ -186,8 +186,8 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 11,
-   "heiss": 9,
+   "anzahl": 10,
+   "heiss": 8,
    "meldungen": [
     {
      "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
@@ -220,9 +220,54 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-     "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-     "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
+     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
+     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 10,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+     "text": "Der israelische Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Dabei wurde der Stabsschef der Hisbollah-Miliz getötet. Laut Israels Armee galt der Angriff gezielt dem Kommandeur.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneut Proteste gegen Regierung in Israel",
+     "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+     "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+     "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneute Proteste gegen neue Regierung in Israel",
+     "text": "Erneute Proteste gegen neue Regierung in Israel",
+     "url": "https://www.tagesschau.de/video/video-1707158.html",
      "quelle": "tagesschau"
     }
    ]
@@ -269,51 +314,6 @@
      "text": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Karibikstaat entscheiden. Während Havanna seine Verteidigungsvorbereitungen intensiviert, warnt China die USA vor einer Eskalation.",
      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 9,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Erneut Proteste gegen Regierung in Israel",
-     "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
-     "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-     "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-     "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -402,47 +402,35 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 6,
-   "heiss": 2,
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 4,
+   "heiss": 3,
    "meldungen": [
     {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+     "text": "Der israelische Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Dabei wurde der Stabsschef der Hisbollah-Miliz getötet. Laut Israels Armee galt der Angriff gezielt dem Kommandeur.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-     "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
-     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
-     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
-     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "text": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "url": "https://www.tagesschau.de/video/video-1707160.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -492,6 +480,45 @@
    ]
   },
   {
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
+   "anzahl": 5,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+     "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
+     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
+     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "USA verkaufen Israel Waffen im Milliarden-Wert",
+     "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
@@ -515,27 +542,6 @@
      "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
      "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -794,8 +800,13 @@
  ],
  "ohne_land": [
   {
-   "titel": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
-   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+   "titel": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+   "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -827,41 +838,36 @@
    "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
    "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
-   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46044,
+   "wert": 45915,
    "einheit": "€",
-   "pct": -1.03,
+   "pct": 0.61,
    "verlauf": [
-    44095,
     43460,
     42036,
     44870,
     44041,
     45939,
     46463,
-    45928
+    46060,
+    45987
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1473.93,
+   "wert": 1471.69,
    "einheit": "€",
-   "pct": -0.48
+   "pct": 1.24
   },
   {
    "name": "Solana",
-   "wert": 56.03,
+   "wert": 55.92,
    "einheit": "€",
-   "pct": -2.09
+   "pct": 0.22
   },
   {
    "name": "EUR/CHF",
