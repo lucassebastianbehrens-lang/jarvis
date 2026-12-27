@@ -41,4 +41,4 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du schaust in den Spiegel und dein Spiegelbild lächelt zurück, obwohl du gerade gestresst bist. (zt-37-du-schaust-in-den-spiege)
 - [x] Du gehst zum Lieblingscafé und die Barista ruft deinen Namen, weil du gerade denselben Song im Kopf hast. (zt-38-du-gehst-zum-lieblingsca)
 - [x] Du bekommst eine Nachricht, dass deine Lieblingsserie heute eine Sonderfolge hat, die exakt 15 Minuten länger ist als üblich. (zt-39-du-bekommst-eine-nachric)
-- [ ] Du gehst zum Park und ein Eichhörnchen legt eine Nuss genau vor deine Füße, genau in dem Moment, in dem du an etwas Wichtiges denkst.
+- [x] Du gehst zum Park und ein Eichhörnchen legt eine Nuss genau vor deine Füße, genau in dem Moment, in dem du an etwas Wichtiges denkst. (zt-40-du-gehst-zum-park-und-ei)

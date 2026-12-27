@@ -1,0 +1,66 @@
+{
+ "id": "zt-40-du-gehst-zum-park-und-ei",
+ "series": "Stell dir vor",
+ "episode": 40,
+ "title": "Nuss im Park",
+ "caption": "Stell dir vor, du findest im Park eine Nuss genau im richtigen Moment … Was würdest du damit machen? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#zeichentrick",
+  "#fyp",
+  "#park"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du gehst zum Park und ein Eichhörnchen legt eine Nuss genau vor deine Füße, genau in dem Moment, in dem du an etwas Wichtiges denkst.",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 15000,
+   "zahl_label": "Ideen",
+   "text": "Stell dir vor, du denkst gerade an das Wichtigste und plötzlich liegt eine Nuss vor deinen Füßen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du überlegst gerade, was du morgen sagen willst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 15001,
+   "zahl_label": "Ideen",
+   "text": "Die Nuss erinnert dich an eine kleine, klare Idee.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Du nimmst sie vorsichtig auf, während die Sonne durch die Bäume fällt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 15002,
+   "zahl_label": "Ideen",
+   "pause": 1.0,
+   "text": "Plötzlich hast du das Gefühl, diese einfache Idee könnte dein Projekt verändern."
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Kann dir das auch passieren? Wie sieht dein Leben dann aus? Was würdest du mit dieser Idee anfangen?",
+   "pause": 0.0
+  }
+ ]
+}
