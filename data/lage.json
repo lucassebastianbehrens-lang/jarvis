@@ -1,7 +1,52 @@
 {
- "updated": 1798350810,
- "lagebild": "Der anhaltende Krieg in der Ukraine, bei dem die Waffenruhe größtenteils intakt bleibt, aber es immer wieder zu Angriffen kommt, bestimmt derzeit die weltweite Lage. Diese geopolitische Unsicherheit wirkt sich unmittelbar auf die Preise, den Sprit und die Börse in Deutschland aus. Daher ist Lucas besonders von steigenden Kosten und volatilen Märkten betroffen.",
+ "updated": 1798378086,
+ "lagebild": "El Niño verursacht in Südamerika Hitzewellen und schwere Überschwemmungen. Gleichzeitig spannen sich die USA und China über ein geplantes KI‑Chip‑Exportgesetz, das weltweit die Börsen bewegt. Für Lucas in Deutschland bedeutet das steigende Risiko für Energie‑ und Spritpreise sowie Schwankungen an der Börse.",
  "orte": [
+  {
+   "land": "USA",
+   "lat": 39.8,
+   "lon": -98.6,
+   "anzahl": 26,
+   "heiss": 10,
+   "meldungen": [
+    {
+     "titel": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "text": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
+     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+     "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+     "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
   {
    "land": "Russland",
    "lat": 61.5,
@@ -43,51 +88,6 @@
      "titel": "Finnland meldet Luftraumverletzung durch Russland",
      "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "USA",
-   "lat": 39.8,
-   "lon": -98.6,
-   "anzahl": 24,
-   "heiss": 9,
-   "meldungen": [
-    {
-     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
-     "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F.",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-     "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -220,9 +220,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
-     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
+     "titel": "Golfstaaten: Immer mehr Frauen in Führungspositionen",
+     "text": "Trotz monatelanger Spannungen in der Region und der wirtschaftlichen Folgen des Iran-Krieges können Unternehmerinnen in den Golfstaaten auf ein erfolgreiches Jahr zurückblicken. Was treibt ihren Erfolg an?",
+     "url": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-führungspositionen/a-80088657?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -231,12 +231,12 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 10,
-   "heiss": 4,
+   "anzahl": 11,
+   "heiss": 5,
    "meldungen": [
     {
-     "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
-     "text": "Der israelische Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Dabei wurde der Stabsschef der Hisbollah-Miliz getötet. Laut Israels Armee galt der Angriff gezielt dem Kommandeur.",
+     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
      "quelle": "tagesschau"
     },
@@ -259,15 +259,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-     "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+     "titel": "Anhänger von Israels Ex-Premier Netanjahu protestieren gegen neue Regierung",
+     "text": "Anhänger von Israels Ex-Premier Netanjahu protestieren gegen neue Regierung",
+     "url": "https://www.tagesschau.de/video/video-1707240.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Erneute Proteste gegen neue Regierung in Israel",
-     "text": "Erneute Proteste gegen neue Regierung in Israel",
-     "url": "https://www.tagesschau.de/video/video-1707158.html",
+     "titel": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "text": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "url": "https://www.tagesschau.de/video/video-1707160.html",
      "quelle": "tagesschau"
     }
    ]
@@ -318,10 +318,49 @@
    ]
   },
   {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 5,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "text": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "url": "https://www.tagesschau.de/video/video-1707160.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
+     "text": "Seit der Waffenruhe im Juni hatte Israel kein Ziel so nahe an der libanesischen Hauptstadt Beirut angegriffen. Nur einen Tag nach der Tötung eines Hisbollah-Kommandeurs meldet der Libanon einen weiteren Luftangriff.",
+     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
-   "anzahl": 6,
+   "anzahl": 5,
    "heiss": 3,
    "meldungen": [
     {
@@ -352,12 +391,6 @@
      "titel": "Der Internationale Strafgerichtshof bekommt den Sacharow-Preis",
      "text": "Das EU-Parlament würdigt den Internationalen Strafgerichtshof mit dem Sacharow-Preis. Die Auszeichnung für Menschenrechte erfolgt zu einer Zeit, in der US-Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.",
      "url": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "EU-Parlament: Förderung der rechtsextremen ESN vor dem Aus?",
-     "text": "Das rechtsextreme Parteienbündnis Europa der Souveränen Nationen (ESN) hat nach Einschätzung eines EU-Expertengremiums gegen die Grundwerte der Europäischen Union verstoßen. Ihr könnten Millionen verloren gehen.",
-     "url": "https://www.dw.com/de/eu-parlament-förderung-der-rechtsextremen-esn-vor-dem-aus/a-80149360?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -397,39 +430,6 @@
      "titel": "Australien: Social-Media-Verbot hat kaum etwas verändert",
      "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 4,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
-     "text": "Der israelische Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Dabei wurde der Stabsschef der Hisbollah-Miliz getötet. Laut Israels Armee galt der Angriff gezielt dem Kommandeur.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-     "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
-     "text": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
-     "url": "https://www.tagesschau.de/video/video-1707160.html",
      "quelle": "tagesschau"
     }
    ]
@@ -573,6 +573,27 @@
    ]
   },
   {
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+     "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Andreas Herz, ARD Wien, zzt. Belgrad, zur Präsidentschaftswahl in Serbien",
+     "text": "Andreas Herz, ARD Wien, zzt. Belgrad, zur Präsidentschaftswahl in Serbien",
+     "url": "https://www.tagesschau.de/video/video-1707244.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Italien",
    "lat": 42.8,
    "lon": 12.6,
@@ -636,29 +657,29 @@
    ]
   },
   {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
    "anzahl": 3,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
-     "text": "Bundespolizei schickt Frau mit Kind zurück nach Syrien",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707102.html",
-     "quelle": "tagesschau"
+     "titel": "Mehr als Döner: 65 Jahre türkische Esskultur in Deutschland",
+     "text": "Einwanderer aus der Türkei haben Deutschlands Esskultur weit über den Döner hinaus bereichert. Viele ihrer Spezialitäten gehören längst zum Alltag. Doch wie vielfältig sie zubereitet werden können, wissen nur wenige.",
+     "url": "https://www.dw.com/de/mehr-als-döner-65-jahre-türkische-esskultur-in-deutschland/a-80119342?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
-     "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-     "text": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-     "quelle": "tagesschau"
+     "titel": "LGBTQ+ in der Türkei unter Druck: Bilanz des Jahres 2026",
+     "text": "Razzien, Verbote, Ermittlungen: 2026 hat sich der Druck auf queere Menschen in der Türkei weiter verstärkt. Mit gemischten Gefühlen blickt die Community auf 2027.",
+     "url": "https://www.dw.com/de/lgbtq-in-der-türkei-unter-druck-bilanz-des-jahres-2026/a-80032985?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -741,23 +762,23 @@
    ]
   },
   {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
+   "land": "Syrien",
+   "lat": 35.0,
+   "lon": 38.5,
    "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "LGBTQ+ in der Türkei unter Druck: Bilanz des Jahres 2026",
-     "text": "Razzien, Verbote, Ermittlungen: 2026 hat sich der Druck auf queere Menschen in der Türkei weiter verstärkt. Mit gemischten Gefühlen blickt die Community auf 2027.",
-     "url": "https://www.dw.com/de/lgbtq-in-der-türkei-unter-druck-bilanz-des-jahres-2026/a-80032985?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+     "text": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -779,21 +800,6 @@
      "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
      "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-     "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-     "quelle": "tagesschau"
     }
    ]
   }
@@ -843,9 +849,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45915,
+   "wert": 46490,
    "einheit": "€",
-   "pct": 0.61,
+   "pct": 0.88,
    "verlauf": [
     43460,
     42036,
@@ -854,20 +860,20 @@
     45939,
     46463,
     46060,
-    45987
+    46567
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1471.69,
+   "wert": 1486.71,
    "einheit": "€",
-   "pct": 1.24
+   "pct": 0.95
   },
   {
    "name": "Solana",
-   "wert": 55.92,
+   "wert": 56.45,
    "einheit": "€",
-   "pct": 0.22
+   "pct": 0.44
   },
   {
    "name": "EUR/CHF",
