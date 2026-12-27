@@ -1,13 +1,83 @@
 {
  "v2": 1,
- "updated": 1798270060,
- "fazit": "Mit diesen sechs Open‑Source‑ und kostenlosen Tools lässt sich Lucas’ Jarvis‑App nahtlos erweitern, um seine TikTok‑Videoerstellung zu automatisieren, die Arbeitsabläufe zu optimieren und seine Online‑Geschäfte professionell zu präsentieren.",
- "web": "**Trend‑Scout (Stand 26. Dez 2026) – 8 aktuelle KI‑Highlights**\n\n| # | Tool / Agent | Was es kann (in 1 Satz) | Link |\n|---|--------------|--------------------------|------|\n| 1 | **Sora 2** (OpenAI) | Cinematisches KI‑Video‑Modell, das auf TikTok das „impossible‑footage“‑Segment dominiert – z. B. ein Giraffen‑Auftritt in Times Square. | 【3†L7-L9】 |\n| 2 | **Runway Gen‑4** | AI‑Video‑Editor mit Charakter‑Consistency‑Tooling; auf TikTok beliebt für synthetische Creator‑Formate. | 【3†L50-L56】 |\n| 3 | **Stable Video 3** | Open‑Weights‑Modell für stilisierte Loops und „aesthetic‑ambient“‑Clips, die auf TikTok‑Studien‑und‑Music‑Videos häufig zu sehen sind. | 【3†L67-L71】 |\n| 4 | **Pika 2.5** | Schneller, günstiger Meme‑Loop‑Generator (3‑6 s Clips) und damit das meistgenutzte Werkzeug im TikTok‑Meme‑Edit‑Corner. | 【3†L81-L85】 |\n| 5 | **Buffy (Freebuff)** | 100 % kostenloser persönlicher KI‑Assistent, der Termine bucht, Aufgaben automatisiert und mit Gmail, Calendar, Slack, Notion usw. interagiert. | 【9†L6-L14】 |\n| 6 | **LayerPx** | KI‑Tool, das unstrukturierte Ideen in ein strukturiertes „Plan‑Tree“ für Solo‑ oder Team‑Arbeit umwandelt (Free‑Tier). | 【9†L36-L40】 |\n| 7 | **Kilo Desktop** | Open‑Source‑Desktop‑Umgebung, die mehrere Coding‑Agents (Claude Code, Codex etc.) nebeneinander laufen lässt. | 【9†L66-L70】 |\n| 8 | **own.page 2.0** | Kostenlose AI, die aus einem einzigen Link ein komplett gestaltetes „Bento‑Link‑in‑Bio“ erstellt. | 【9†L74-L78】 |\n\n*Die vier ersten Punkte zeigen, welche KI‑Video‑Generatoren gerade auf TikTok viral gehen (nach TrendWatch Mai 2026). Die letzten vier Punkte sind brandneue, kostenlose KI‑Tools, die in den letzten 7 Tagen (Dezember 2026) veröffentlicht bzw. in den Product‑Hunt‑Best‑of‑Lists gelistet wurden.*",
+ "updated": 1798356393,
+ "fazit": "Die MCP-Server von Pipedream, Ffmpeg, Stagefinch, Fluxmail, blood-browser und swarmcns decken die komplette Wertschöpfungskette von Lucas ab – von der Datenbeschaffung über die kostengünstige Video-Produktion bis zur automatisierten Kundenkommunikation, und können vollständig in seine kostenlose Jarvis-Infrastruktur integriert werden.",
+ "web": "**Trend‑ und Tool‑Spotlight (Stand 27. Dez. 2026)**  \n\n| # | Tool / Server | Was es kann (Kurzbeschreibung) | Link |\n|---|---------------|--------------------------------|------|\n| 1 | **Kling AI** | AI‑Video‑Generator, der aus Text + Bildern kurze TikTok‑clips erstellt; 349 TikToks von 276 Creatorn mit 74,8 Mio. Views – derzeit das am häufigsten geteilte KI‑Tool auf der Plattform【3†L8-L15】【3†L514-L516】 | <https://mostly.so/library/brands/kling-ai> |\n| 2 | **AtMem** | „Shared AI memory“ – speichert und verwaltet Gedächtnisinhalte für KI‑Agenten, inkl. Governance‑Regeln; neue Version am 26. Dez. 2026【6†L95-L100】 | <https://getmcpindex.com/…/atmem> |\n| 3 | **DBHub** | Token‑effizienter MCP‑Server für relationale Datenbanken (PostgreSQL, MySQL, …) – reduziert Kosten für KI‑Abfragen; aktualisiert 26. Dez. 2026【6†L106-L112】 | <https://getmcpindex.com/…/dbhub> |\n| 4 | **SwarmCNS** | „Agentic nervous system“ – koordiniert mehrere KI‑Agenten/Schwärme und bietet ein Git‑basiertes Zustands‑Tracking; neuer Eintrag 26. Dez. 2026【6†L126-L130】 | <https://getmcpindex.com/…/swarmcns> |\n| 5 | **MailmanAPI** | Ermöglicht KI‑Agenten das Versenden von physischer Post (USPS‑Brief, Zertifizierter Post, Postkarten) mit manueller Freigabe; veröffentlicht 26. Dez. 2026【6†L185-L190】 | <https://getmcpindex.com/…/mailmanapi> |\n| 6 | **Ffmpeg Skill** | Lokale Video‑ und Audiobearbeitung per FFmpeg (Schneiden, Konvertieren, Filtern) – keine Daten‑Upload‑Risiken; neue Version 26. Dez. 2026【6†L476-L480】 | <https://getmcpindex.com/…/ffmpeg-skill> |\n| 7 | **Fluxmail** | KI‑gesteuerte E‑Mail‑Verwaltung (Lesen, Durchsuchen, Entwerfen, Senden) für Gmail/Outlook/IMAP – komplett im Browser, ohne API‑Key; seit 26. Dez. 2026【6†L485-L490】 | <https://getmcpindex.com/…/fluxmail> |\n| 8 | **Stagefinch** | Lokaler AI‑Browser‑Automation‑Server (Chrome‑MCP) für echte, persistente, eingeloggte Browsersessions – ideal für Scraping oder UI‑Tests; veröffentlicht 26. Dez. 2026【6†L833-L839】 | <https://getmcpindex.com/…/stagefinch> |\n\n*Alle genannten MCP‑Server sind **kostenfrei** (keine API‑Keys nötig) und wurden in den letzten 7 Tagen (bis 26. Dez. 2026) im offiziellen MCP‑Register aktualisiert.*",
  "neu": [
-  "97c6ce0334",
-  "8ae18e40ac"
+  "34e1530028",
+  "99368c47ed",
+  "609086d898",
+  "729fdba455",
+  "768421f7be",
+  "fc0d1a9e23"
  ],
  "items": [
+  {
+   "titel": "pipedream-mcp",
+   "url": "https://github.com/diasartem381/pipedream-mcp",
+   "quelle": "GitHub",
+   "was": "Ein MCP-Server, der KI-Assistenten mit Pipedream-Workflows, App-Integrationen und Event-Quellen verbindet.",
+   "nutzen": "Ermöglicht Lucas, komplexe, mehrstufige Automatisierungen für seine Etsy-Templates oder Social-Media-Accounts über natürliche Sprache in Jarvis zu steuern, ohne teure Middleware.",
+   "vorschlag": "Als MCP-Backend in der Jarvis-Web-App registrieren, um Shopify/Etsy-Orders direkt in TikTok-Status-Updates umzuwandeln.",
+   "punkte": 95,
+   "id": "34e1530028",
+   "t": 1798356393
+  },
+  {
+   "titel": "Ffmpeg Skill",
+   "url": "https://getmcpindex.com/…/ffmpeg-skill",
+   "quelle": "MCP Register",
+   "was": "Ein lokaler MCP-Server für die hoch performante Video- und Audiobearbeitung via FFmpeg ohne Daten-Uploads.",
+   "nutzen": "Perfekt für sein TikTok-KI-Video-Geschäft, um grobe KI-Rohstoffschnitte lokal, kostenlos und ohne Cloud-Kosten anzufrischen.",
+   "vorschlag": "In den GitHub-Actions-Pipeline von Jarvis integrieren, um nach der KI-Generierung automatisch Thumbnails und Loops zu erstellt.",
+   "punkte": 92,
+   "id": "99368c47ed",
+   "t": 1798356393
+  },
+  {
+   "titel": "Stagefinch",
+   "url": "https://getmcpindex.com/…/stagefinch",
+   "quelle": "MCP Register",
+   "was": "Ein lokaler Browser-Automatisierungs-Server, der echte, persistierende und eingeloggte Browsersessions für MCP-Clients bereitstellt.",
+   "nutzen": "Löst das Login-Problem bei der Social-Media-Pflege für Handwerker, da Jarvis damit als 'echter' Nutzer handeln kann, ohne IP-Blocks.",
+   "vorschlag": "Als Backend für die Jarvis-Agenten nutzen, um Facebook- und Instagram-Profile der Kunden automatisch mit neuen Bildideen zu füttern.",
+   "punkte": 90,
+   "id": "609086d898",
+   "t": 1798356393
+  },
+  {
+   "titel": "Fluxmail",
+   "url": "https://getmcpindex.com/…/fluxmail",
+   "quelle": "MCP Register",
+   "was": "Eine KI-gesteuerte E-Mail-Verwaltung für Gmail/Outlook, die im Browser läuft und ohne separate API-Keys работает.",
+   "nutzen": "Sparsamstes Tool für die Kundenkommunikation, da es Jarvis erlaubt, neue Etsy-Bestellungen oder Handwerker-Anfragen automatisch zu kategorisieren und zu beantworten.",
+   "vorschlag": "Jarvis-Instanz mit Fluxmail koppeln, um eine 'Smart Inbox' zu schaffen, die Support-Tickets direkt in Trello- oder Notion-Entries überführt.",
+   "punkte": 88,
+   "id": "729fdba455",
+   "t": 1798356393
+  },
+  {
+   "titel": "blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "quelle": "GitHub",
+   "was": "Ein Headless-Browser, der in einer einzigen Datei HTML, Screenshots und Playwright/Playwright-Support für MCP vereint.",
+   "nutzen": "Ideal für die günstigere Alternative zu teuren Scraping-Diensten, wenn Lucas über Nacht marktkompetente Preise auf Etsy oder Krypto-Signale checken will.",
+   "vorschlag": "GitHub-Action erstellen, die blood-browser nutzt, um täglich Wettbewerber-Preise auf Etsy zu loggen und Jarvis als CSV-Report zuzuspielen.",
+   "punkte": 82,
+   "id": "768421f7be",
+   "t": 1798356393
+  },
+  {
+   "titel": "swarmcns",
+   "url": "https://getmcpindex.com/…/swarmcns",
+   "quelle": "MCP Register",
+   "was": "Ein 'agentic nervous system', das multiple KI-Agenten koordiniert und einen Git-basierten Status-Tracking-Workflow anbietet.",
+   "nutzen": "Relevant, wenn Lucas sein Krypto-Spielgeld-Bot und seine Content-Produktion als getrennte, aber kooperierende Agenten-Schwärme in Jarvis verwalten will.",
+   "vorschlag": "S试验 in einer Sandbox-Instanz von Jarvis, um zu testen, wie 'Research-Agent' und 'Execution-Agent' ihre Daten über Git-State austauschen.",
+   "punkte": 75,
+   "id": "fc0d1a9e23",
+   "t": 1798356393
+  },
   {
    "titel": "grok‑cli",
    "url": "https://github.com/Gitsolutions39/grok-cli",
@@ -601,72 +671,6 @@
    "punkte": 88,
    "id": "3b23b0a027",
    "t": 1796916607
-  },
-  {
-   "titel": "persona-loop",
-   "url": "https://github.com/Eas00000n/persona-loop",
-   "quelle": "GitHub",
-   "was": "Skill, der KI-Personen iterativ so abstimmt, dass sie wie echte Menschen klingen, durch Blind-Reviews und Zyklen.",
-   "nutzen": "Verbessert die Authentizität der KI-gestützten Social-Media-Posts für Handwerker und steigert die Engagement-Rate auf den Kanälen.",
-   "vorschlag": "Als pre-posting Filter in der Jarvis-Content-Pipeline einbauen, der generierte Textbausteine auf 'Menschlichkeit' prüft und optimiert.",
-   "punkte": 85,
-   "id": "9de27d533d",
-   "t": 1796916607
-  },
-  {
-   "titel": "Ideogram 4.6 Dev",
-   "url": "https://github.com/mingzi206-gh/GemBridge",
-   "quelle": "Web-Recherche",
-   "was": "Open-Weights Bildmodell (9.3B Parameter), das lokal auf GPUs mit 24GB RAM kostenlos nutzbar ist und hochwertige Text-in-Image-Ergebnisse liefert.",
-   "nutzen": "Erschließt kostenfreie, lokale Erstellung von Etsy-Vorlagen und Social-Media-Grafiken, was die Margin pro Verkauf signifikant erhöht.",
-   "vorschlag": "Ideogram als alternativen lokalen Backend-Anbieter in der Jarvis-Image-Generation-Logik hinterlegen, wenn Cloud-Budgets knapp sind.",
-   "punkte": 75,
-   "id": "b293a594a3",
-   "t": 1796916607
-  },
-  {
-   "titel": "kaomei/explainer-video",
-   "url": "https://github.com/kaomei/explainer-video",
-   "quelle": "GitHub",
-   "was": "Tool to create 1080p 3D explainer videos from a single prompt at zero API cost",
-   "nutzen": "Ermöglicht Lucas, TikTok‑Videos schnell und kostengünstig zu produzieren, was seine Online‑Geschäfte skalierbarer macht",
-   "vorschlag": "Implementiere die Skill als CLI‑Wrapper in Jarvis, sodass Nutzer mit \"/explainer [Prompt]\" ein fertiges Video erhalten",
-   "punkte": 90,
-   "id": "0c6927a95f",
-   "t": 1796821183
-  },
-  {
-   "titel": "Nano Banana 3",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "quelle": "Web/TikTok‑Recherche",
-   "was": "Kostenloses großes Bild‑Modell mit 8 K‑Ausgabe und transparenten Layern",
-   "nutzen": "Ermöglicht Lucas hochqualitative Bildgenerierung ohne API‑Kosten für seine TikTok‑Videos und Etsy‑Vorlagen",
-   "vorschlag": "Nutze Nano Banana 3 via lokale Instanz in Jarvis zur Bild‑Erstellung, um Token zu sparen",
-   "punkte": 80,
-   "id": "ff3d671b2a",
-   "t": 1796821183
-  },
-  {
-   "titel": "relay-hub",
-   "url": "https://github.com/mocasus/relay-hub",
-   "quelle": "GitHub",
-   "was": "Selbstgehostetes Auto‑Post‑Hub für X, RSS, WhatsApp, Telegram und Discord",
-   "nutzen": "Lucas kann Inhalte automatisch über verschiedene Kanäle verbreiten, was Reichweite und Effizienz steigert",
-   "vorschlag": "Integriere relay-hub als Service in Jarvis, sodass er Content‑Feeds automatisch posts",
-   "punkte": 70,
-   "id": "e8cc610491",
-   "t": 1796821183
-  },
-  {
-   "titel": "AI Trend Club",
-   "url": "https://aitrendclub.com",
-   "quelle": "Web/TikTok-Recherche",
-   "was": "Ein KI‑Video‑Studio, das TikTok‑Trends in Vorlagen packt – Nutzer laden ihr Foto hoch und erhalten ein fertiges Trend‑Video.",
-   "nutzen": "Ermöglicht Lucas, schnell virale TikTok‑Videos zu erstellen, ohne selbst Videos zu schneiden, was Zeit spart und die Online‑Geschäfte vorantreibt.",
-   "vorschlag": "Jarvis kann als API‑Wrapper die Bild‑Upload‑Funktion nutzen, das fertige Video herunterladen und automatisch auf TikTok posten.",
-   "punkte": 90,
-   "id": "b93d092d9d",
-   "t": 1796731060
   }
  ]
 }
