@@ -1,15 +1,15 @@
 {
- "t": 1798284998,
- "datum": "Samstag, 26.12.2026",
- "fazit": "Deine Bots haben 44 Aufträge abgewickelt (davon 4 mit Fehlern), neue Aufträge und Tools (z. B. grok‑cli) wurden gefunden und Ada hat sich nach einer Laufpause von 4 Stunden selbst neu gestartet. Wichtig heute: Kontrolliere Adas Laufintervall, damit sie wieder planmäßig arbeitet.",
+ "t": 1798371770,
+ "datum": "Sonntag, 27.12.2026",
+ "fazit": "Deine 12 Bots haben heute 47 Aufträge erledigt (4 mit Fehlern), 3 neue Aufträge (z. B. PDF‑to‑Word) und 6 neue Tools entdeckt, wobei pipedream‑mcp am spannendsten ist. Wichtig: Bearbeite sofort den PDF‑to‑Word‑Auftrag – das hat höchste Priorität.",
  "zeilen": [
-  "🤖 12 Bots haben 44 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 47 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 764,79 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 3 neue Aufträge gefunden, z. B. „Premium Logo Design Angebot“.",
-  "📚 2 neue Tools/Trends entdeckt – Top: grok‑cli.",
-  "🛡️ Wächter: 2 Problem(e) – Agentin Ada: letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet",
-  "🔧 Selbst repariert: Agentin Ada."
+  "📈 Memecoin-Bot: 761,54 € (-3,25 € in 24 h), 2 Trades – Spielgeld",
+  "🔭 3 neue Aufträge gefunden, z. B. „PDF to Word Conversion“.",
+  "📚 6 neue Tools/Trends entdeckt – Top: pipedream-mcp.",
+  "🛡️ Wächter: 4 Problem(e) – Trader Toni: letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet",
+  "🔧 Selbst repariert: Trader Toni, Postbote Paul."
  ],
  "bots": [
   {
@@ -19,9 +19,27 @@
    "fehler": 4
   },
   {
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 6,
+   "fehler": 0
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 6,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 5,
+   "fehler": 0
+  },
+  {
    "name": "Agentin Ada",
    "icon": "🛰️",
-   "ok": 6,
+   "ok": 5,
    "fehler": 0
   },
   {
@@ -31,26 +49,8 @@
    "fehler": 0
   },
   {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
    "name": "Meme-Makler Max",
    "icon": "🎰",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
    "ok": 4,
    "fehler": 0
   },
@@ -73,15 +73,15 @@
    "fehler": 0
   },
   {
-   "name": "Butler Bruno",
-   "icon": "🎩",
+   "name": "Forscherin Frieda",
+   "icon": "📚",
    "ok": 1,
    "fehler": 0
   },
   {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
-   "ok": 1,
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 0,
    "fehler": 0
   }
  ],
@@ -94,26 +94,55 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 764.79,
-   "diff": 0.0,
-   "trades": 0,
-   "gewinner": 0,
-   "pnl": 0
+   "wert": 761.54,
+   "diff": -3.25,
+   "trades": 2,
+   "gewinner": 1,
+   "pnl": -3.24
   }
  },
  "neu": [
   {
-   "titel": "grok‑cli",
-   "nutzen": "Erlaubt Lucas, Groq‑Modelle direkt aus seinen GitHub‑Actions heraus zu nutzen, ohne zusätzliche Web‑UI‑Komplexität.",
-   "url": "https://github.com/Gitsolutions39/grok-cli"
+   "titel": "pipedream-mcp",
+   "nutzen": "Ermöglicht Lucas, komplexe, mehrstufige Automatisierungen für seine Etsy-Templates oder Social-Media-Accounts über natürliche Sprache in Jarvis zu steuern, ohne teure Middleware.",
+   "url": "https://github.com/diasartem381/pipedream-mcp"
   },
   {
-   "titel": "superagi",
-   "nutzen": "Bietet Lucas eine skalierbare Basis, um alle seine Agenten (TikTok‑Creator, Etsy‑Template‑Generator, Social‑Media‑Manager, Krypto‑Bot) zu orchestrieren.",
-   "url": "https://github.com/oldfast1998/superagi"
+   "titel": "Ffmpeg Skill",
+   "nutzen": "Perfekt für sein TikTok-KI-Video-Geschäft, um grobe KI-Rohstoffschnitte lokal, kostenlos und ohne Cloud-Kosten anzufrischen.",
+   "url": "https://getmcpindex.com/…/ffmpeg-skill"
+  },
+  {
+   "titel": "Stagefinch",
+   "nutzen": "Löst das Login-Problem bei der Social-Media-Pflege für Handwerker, da Jarvis damit als 'echter' Nutzer handeln kann, ohne IP-Blocks.",
+   "url": "https://getmcpindex.com/…/stagefinch"
+  },
+  {
+   "titel": "Fluxmail",
+   "nutzen": "Sparsamstes Tool für die Kundenkommunikation, da es Jarvis erlaubt, neue Etsy-Bestellungen oder Handwerker-Anfragen automatisch zu kategorisieren und zu beantworten.",
+   "url": "https://getmcpindex.com/…/fluxmail"
+  },
+  {
+   "titel": "blood-browser",
+   "nutzen": "Ideal für die günstigere Alternative zu teuren Scraping-Diensten, wenn Lucas über Nacht marktkompetente Preise auf Etsy oder Krypto-Signale checken will.",
+   "url": "https://github.com/context-dot-dev/blood-browser"
   }
  ],
  "verlauf": [
+  {
+   "t": 1798284998,
+   "datum": "Samstag, 26.12.2026",
+   "fazit": "Deine Bots haben 44 Aufträge abgewickelt (davon 4 mit Fehlern), neue Aufträge und Tools (z. B. grok‑cli) wurden gefunden und Ada hat sich nach einer Laufpause von 4 Stunden selbst neu gestartet. Wichtig heute: Kontrolliere Adas Laufintervall, damit sie wieder planmäßig arbeitet.",
+   "zeilen": [
+    "🤖 12 Bots haben 44 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 764,79 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 3 neue Aufträge gefunden, z. B. „Premium Logo Design Angebot“.",
+    "📚 2 neue Tools/Trends entdeckt – Top: grok‑cli.",
+    "🛡️ Wächter: 2 Problem(e) – Agentin Ada: letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet",
+    "🔧 Selbst repariert: Agentin Ada."
+   ]
+  },
   {
    "t": 1798200297,
    "datum": "Freitag, 25.12.2026",
@@ -291,20 +320,6 @@
     "📚 1 neue Tools/Trends entdeckt – Top: Jaksenc/icon-design.",
     "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797107881,
-   "datum": "Samstag, 12.12.2026",
-   "fazit": "12 Bots erledigten 25 Aufträge (2 mit Fehlern), die Krypto‑ und Memecoin‑Bots stehen bei Spielgeld, ein neuer Auftrag (Bewerbung/Lebenslauf) und zwei neue Tools wurden entdeckt, und 6 Probleme wurden teilweise selbst behoben. Heute solltest du den neuen Auftrag zur Überarbeitung deiner Bewerbung angehen.",
-   "zeilen": [
-    "🤖 12 Bots haben 25 Aufträge erledigt, 2 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 763,07 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "🔭 1 neue Aufträge gefunden, z. B. „Bewerbung und Lebenslauf überarbeiten lassen“.",
-    "📚 2 neue Tools/Trends entdeckt – Top: machinas-ugc-studio.",
-    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 8 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
