@@ -1,17 +1,83 @@
 {
  "v2": 1,
- "updated": 1798356393,
- "fazit": "Die MCP-Server von Pipedream, Ffmpeg, Stagefinch, Fluxmail, blood-browser und swarmcns decken die komplette Wertschöpfungskette von Lucas ab – von der Datenbeschaffung über die kostengünstige Video-Produktion bis zur automatisierten Kundenkommunikation, und können vollständig in seine kostenlose Jarvis-Infrastruktur integriert werden.",
- "web": "**Trend‑ und Tool‑Spotlight (Stand 27. Dez. 2026)**  \n\n| # | Tool / Server | Was es kann (Kurzbeschreibung) | Link |\n|---|---------------|--------------------------------|------|\n| 1 | **Kling AI** | AI‑Video‑Generator, der aus Text + Bildern kurze TikTok‑clips erstellt; 349 TikToks von 276 Creatorn mit 74,8 Mio. Views – derzeit das am häufigsten geteilte KI‑Tool auf der Plattform【3†L8-L15】【3†L514-L516】 | <https://mostly.so/library/brands/kling-ai> |\n| 2 | **AtMem** | „Shared AI memory“ – speichert und verwaltet Gedächtnisinhalte für KI‑Agenten, inkl. Governance‑Regeln; neue Version am 26. Dez. 2026【6†L95-L100】 | <https://getmcpindex.com/…/atmem> |\n| 3 | **DBHub** | Token‑effizienter MCP‑Server für relationale Datenbanken (PostgreSQL, MySQL, …) – reduziert Kosten für KI‑Abfragen; aktualisiert 26. Dez. 2026【6†L106-L112】 | <https://getmcpindex.com/…/dbhub> |\n| 4 | **SwarmCNS** | „Agentic nervous system“ – koordiniert mehrere KI‑Agenten/Schwärme und bietet ein Git‑basiertes Zustands‑Tracking; neuer Eintrag 26. Dez. 2026【6†L126-L130】 | <https://getmcpindex.com/…/swarmcns> |\n| 5 | **MailmanAPI** | Ermöglicht KI‑Agenten das Versenden von physischer Post (USPS‑Brief, Zertifizierter Post, Postkarten) mit manueller Freigabe; veröffentlicht 26. Dez. 2026【6†L185-L190】 | <https://getmcpindex.com/…/mailmanapi> |\n| 6 | **Ffmpeg Skill** | Lokale Video‑ und Audiobearbeitung per FFmpeg (Schneiden, Konvertieren, Filtern) – keine Daten‑Upload‑Risiken; neue Version 26. Dez. 2026【6†L476-L480】 | <https://getmcpindex.com/…/ffmpeg-skill> |\n| 7 | **Fluxmail** | KI‑gesteuerte E‑Mail‑Verwaltung (Lesen, Durchsuchen, Entwerfen, Senden) für Gmail/Outlook/IMAP – komplett im Browser, ohne API‑Key; seit 26. Dez. 2026【6†L485-L490】 | <https://getmcpindex.com/…/fluxmail> |\n| 8 | **Stagefinch** | Lokaler AI‑Browser‑Automation‑Server (Chrome‑MCP) für echte, persistente, eingeloggte Browsersessions – ideal für Scraping oder UI‑Tests; veröffentlicht 26. Dez. 2026【6†L833-L839】 | <https://getmcpindex.com/…/stagefinch> |\n\n*Alle genannten MCP‑Server sind **kostenfrei** (keine API‑Keys nötig) und wurden in den letzten 7 Tagen (bis 26. Dez. 2026) im offiziellen MCP‑Register aktualisiert.*",
+ "updated": 1798446227,
+ "fazit": "Durch die Kombination dieser Tools wird Jarvis zu einem vollautomatisierten, kosteneffizienten Produktions- und Monitoring‑System für Lucas’ Online‑Geschäfte.",
+ "web": "**1. Luma AI Dream Machine** – Text‑zu‑Video‑Generator, der aus einem Bild + Prompt kurze animierte Clips erzeugt und dank der kostenlosen Tier‑Stufe bis zu 30 Videos/Monat ermöglicht; ist gerade der Kern des TikTok‑Trends „AI‑Time‑Travel“【1†L11-L14】【1†L45-L48】.  \n[https://lumalabs.ai/dream‑machine](https://lumalabs.ai/dream-machine)\n\n**2. Kling AI** – Chinesischer Sora‑Konkurrent, der mehrstufige 1080p‑Videos (bis 120 fps) aus Text erzeugt und in TikTok‑Feeds viral geht【3†L20-L23】【3†L44-L48】.  \n[https://kling.ai](https://kling.ai)\n\n**3. Viggle AI** – Video‑Tool, das statische Bilder mit „Mix“‑ und „Move“-Funktionen in tanzende TikTok‑Clips verwandelt; zahlreiche 10 M‑Views‑Videos nutzen den Trend【2†L15-L23】【2†L45-L48】.  \n[https://viggle.ai](https://viggle.ai)\n\n**4. CapCut AI Voice‑Generator** – Kostenlose Text‑zu‑Speech‑Lösung mit vielen Stimmen & Effekten, die TikTok‑Creator für Voice‑overs und Charakter‑Sketche nutzen【9†L6-L9】【9†L16-L20】.  \n[https://www.capcut.com/tools/tiktok‑ai‑voice](https://www.capcut.com/tools/tiktok-ai-voice)\n\n**5. Google Flow Agent** – Neuer Google‑Flow‑Assistent, der aus einer einzigen Prompt‑Beschreibung ein 60‑Sekunden‑Multi‑Shot‑Video plant, schneidet und vertont; Early‑Access‑Nutzer erhalten täglich 50 Credits kostenlos【22†L9-L12】【22†L55-L60】.  \n[https://flow.google.com](https://flow.google.com)\n\n**6. Google Stitch Skills** – Kostenlose Bibliothek von 16 Open‑Source‑Skills, die KI‑Coding‑Agenten (Claude, Codex, Cursor u.a.) UI‑Design, Code‑Generierung und Produkt‑Walkthrough‑Videos ermöglicht; beinhaltet ein MCP‑Server‑Endpunkt【24†L9-L13】【24†L20-L23】.  \n[https://stitch.withgoogle.com](https://stitch.withgoogle.com)\n\n**7. Second Brain for AI 4.2** – Open‑Source‑MCP‑Server (MIT‑Lizenz) für geteiltes Gedächtnis zwischen Claude, ChatGPT, Cursor & Co.; bietet Memory‑Explorer, Undo‑Funktion und Fakten‑Historie – kostenlos verfügbar seit 26. Dez. 2026【27†L23-L28】【27†L32‑36】.  \n[https://second‑brain.ai](https://second-brain.ai)\n\n**8. Loglane** – Open‑Source‑Observability‑Plattform (OpenTelemetry‑native) mit eigenem MCP‑Server, mit dem KI‑Agenten Logs, Traces & Metriken abfragen können; kostenlos selbst‑gehostet auf Cloudflare【31†L8‑12】【31†L28‑33】.  \n[https://loglane.dev](https://loglane.dev)",
  "neu": [
-  "34e1530028",
-  "99368c47ed",
-  "609086d898",
-  "729fdba455",
-  "768421f7be",
-  "fc0d1a9e23"
+  "259cb9786b",
+  "46d4f1b297",
+  "17a1c8babe",
+  "a0bd4926a8",
+  "af069c508f",
+  "a0daf3a304"
  ],
  "items": [
+  {
+   "titel": "Luma AI Dream Machine",
+   "url": "https://lumalabs.ai/dream-machine",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Text‑zu‑Video‑Generator, erzeugt animierte Clips aus Bild+Prompt",
+   "nutzen": "Ermöglicht Lucas, schnell TikTok‑Videos ohne teure Render‑Software zu produzieren",
+   "vorschlag": "Jarvis nutzt die kostenlose Tier‑API, um für jeden TikTok‑Post ein kurzes Video zu generieren und lädt es automatisch hoch",
+   "punkte": 88,
+   "id": "259cb9786b",
+   "t": 1798446227
+  },
+  {
+   "titel": "CapCut AI Voice Generator",
+   "url": "https://www.capcut.com/tools/tiktok-ai-voice",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Kostenlose Text‑zu‑Speech‑Lösung mit vielen Stimmen und Effekten",
+   "nutzen": "Lucas kann Voice‑Overs für TikTok‑Videos erstellen ohne eigene Sprecherkosten",
+   "vorschlag": "Jarvis integriert die TTS‑API als Modul, das Text aus dem Content‑Plan in Audiodateien umwandelt und zusammen mit Video exportiert",
+   "punkte": 86,
+   "id": "46d4f1b297",
+   "t": 1798446227
+  },
+  {
+   "titel": "Google Flow Agent",
+   "url": "https://flow.google.com",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Assistent, der Prompt‑Beschreibung in komplettes 60‑Sekunden‑Video plant, schneidet und vertont",
+   "nutzen": "Schneller Produktionsprozess: Lucas muss nicht selbst planen, sondern kann komplette Videos in wenigen Minuten erhalten",
+   "vorschlag": "Jarvis nutzt die Early‑Access‑API, um Video‑Skripte aus dem Content‑Plan zu generieren und das Ergebnis zur Veröffentlichung bereitstellen",
+   "punkte": 90,
+   "id": "17a1c8babe",
+   "t": 1798446227
+  },
+  {
+   "titel": "Second Brain for AI 4.2",
+   "url": "https://second-brain.ai",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Open‑Source‑MCP‑Server für geteiltes Gedächtnis zwischen AI‑Agenten",
+   "nutzen": "Erlaubt Lucas, Kontexte zwischen mehreren Agenten (z.B. Video‑Generator, Text‑Generator) zu teilen und konsistent zu bleiben",
+   "vorschlag": "Jarvis installiert den Server lokal, verbindet die vorhandenen Groq‑KI‑Bots und nutzt die Memory‑Explorer‑API für bessere Agentenkoordination",
+   "punkte": 92,
+   "id": "a0bd4926a8",
+   "t": 1798446227
+  },
+  {
+   "titel": "Loglane",
+   "url": "https://loglane.dev",
+   "quelle": "Web/TikTok-Recherche",
+   "was": "Open‑Source‑Observability‑Plattform mit MCP‑Server für Logs, Traces und Metriken",
+   "nutzen": "Lucas kann den Betrieb seiner Bots in Echtzeit überwachen und Probleme schnell identifizieren",
+   "vorschlag": "Jarvis setzt Loglane als Monitoring‑Layer ein, integriert es in die GitHub‑Action‑Pipeline und erstellt Alerts für Fehlfunktionen",
+   "punkte": 85,
+   "id": "af069c508f",
+   "t": 1798446227
+  },
+  {
+   "titel": "onlyTerp/TerpPilot",
+   "url": "https://github.com/OnlyTerp/TerpPilot",
+   "quelle": "GitHub",
+   "was": "Open‑Source‑Voice‑Assistant, der Windows‑Apps steuert",
+   "nutzen": "Lucas kann Jarvis per Sprache steuern und Windows‑Anwendungen automatisch ausführen lassen",
+   "vorschlag": "Jarvis startet TerpPilot als Hintergrundservice, bindet die Sprachbefehle an eigene Skripte und erweitert die UI-Funktionalität",
+   "punkte": 80,
+   "id": "a0daf3a304",
+   "t": 1798446227
+  },
   {
    "titel": "pipedream-mcp",
    "url": "https://github.com/diasartem381/pipedream-mcp",
@@ -605,72 +671,6 @@
    "punkte": 90,
    "id": "992ec3fb32",
    "t": 1797090147
-  },
-  {
-   "titel": "muse-xkit",
-   "url": "https://github.com/Jonnyhlkw/muse-xkit",
-   "quelle": "GitHub",
-   "was": "Tool zum Lesen und Analysieren von X‑Posts ohne API‑Key",
-   "nutzen": "Lucas kann Trends, Hashtags und Wettbewerber in Echtzeit erfassen, um Inhalte zu optimieren",
-   "vorschlag": "Nutze Muse‑XKit in einem Jarvis‑Bot, der täglich Trend‑Reports generiert und Inhalte anpasst",
-   "punkte": 85,
-   "id": "88ff2d10ac",
-   "t": 1797090147
-  },
-  {
-   "titel": "Open‑Higgsfield – Open‑Source Medien‑Studio",
-   "url": "https://github.com/synvia-corp/Open-Higgsfield",
-   "quelle": "GitHub",
-   "was": "Ein freies Studio für AI‑gestützte Bilder, Videos und Audios mit über 240 Modellen und einer MCP‑Schnittstelle",
-   "nutzen": "Lucas kann hochwertige TikTok‑Videos und Audio‑Clips selbstständig generieren, ohne API‑Kosten",
-   "vorschlag": "Setzt Open‑Higgsfield in einem Container ein, verbindet Jarvis mit der CLI‑API, und nutzt es als Mediaproduktionstool für TikTok‑Templates",
-   "punkte": 85,
-   "id": "b10d068b6a",
-   "t": 1797007112
-  },
-  {
-   "titel": "Kilo Code – Open‑Source AI Coding Agent",
-   "url": "https://kilo.ai",
-   "quelle": "Web",
-   "was": "Ein plattformübergreifender Agent, der 500+ Modelle nutzt und direkt in VS Code, CLI oder Slack eingebunden werden kann",
-   "nutzen": "Automatisiert die Erstellung von Etsy‑Vorlagen, Social‑Media‑Bots und anderen Code‑Aufgaben, reduziert manuellen Aufwand",
-   "vorschlag": "Bindet Kilo Code als Jarvis‑Skill ein, legt Templates vor, und lässt Agenten Code generieren, testen und deployen",
-   "punkte": 88,
-   "id": "d309677bc3",
-   "t": 1797007112
-  },
-  {
-   "titel": "Chimera – Open‑Source Voice Synthesizer",
-   "url": "https://chimera.audio",
-   "quelle": "Web",
-   "was": "Ein browser‑basierter, physik‑basierter Stimmen‑Synthesizer, der bereits Millionen Views auf TikTok hat",
-   "nutzen": "Erstellt kostengünstige, einzigartige Voice‑Overs für Lucas’ TikTok‑Videos ohne kostenpflichtige TTS‑APIs",
-   "vorschlag": "Nutzt Headless‑Chromium, um Chimera automatisch zu starten, Audio aus Vorlagen zu generieren und an Jarvis zurückzugeben",
-   "punkte": 83,
-   "id": "1c30373af3",
-   "t": 1797007112
-  },
-  {
-   "titel": "dictator-win",
-   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-   "quelle": "GitHub",
-   "was": "Open-Source Hermes-AI-Agent für Windows mit Docker-Isolation, Chrome-Kontrolle, Telegram-Tasking und interaktiver Deep-Memory-Graph-Analyse.",
-   "nutzen": "Verschafft Jarvis lokale Autonomie zum automatisierten Testen von Online-Geschäften (Etsy-Uploads, Social-Posts) und Krypto-Bot-Monitoring ohne Cloud-Kosten.",
-   "vorschlag": "Docker-Container lokal auf dem Build-Schritt-Server ausführen, um Jarvis-Web-App-Updates automatisch zu testen und Fehler per Telegram-Bot zu melden.",
-   "punkte": 90,
-   "id": "e9954d5210",
-   "t": 1796916607
-  },
-  {
-   "titel": "Antigravity-Chrome",
-   "url": "https://github.com/AIFansX/Antigravity-Chrome",
-   "quelle": "GitHub",
-   "was": "Zero-Dependency MV3 Chrome Extension mit lokalem MCP-Server und ultra-niedrigem Token-Verbrauch für Browser-Automatisierung.",
-   "nutzen": "Optimiert die Token-Kosten von Jarvis-Bots bei der Navigation durch Dashboards oder dem Scraping von Krypto-Marktdaten.",
-   "vorschlag": "Als MCP-Endpunkt in die Jarvis-Architektur aufnehmen, um Browser-Aufgaben wie Etsy-Layout-Checks oder Krypto-Preis-Verifikation durchzuführen.",
-   "punkte": 88,
-   "id": "3b23b0a027",
-   "t": 1796916607
   }
  ]
 }
