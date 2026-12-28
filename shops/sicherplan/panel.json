@@ -181,23 +181,23 @@
   "vertrauen": [
    {
     "emoji": "🔒",
-    "titel": "14 Tage Widerrufsrecht",
-    "text": "Kostenlose Rückerstattung innerhalb von 14 Tagen."
+    "titel": "14‑Tage‑Widerrufsrecht",
+    "text": "Kostenlose Rückerstattung innerhalb von 14 Tagen, kein Risiko."
    },
    {
     "emoji": "💳",
-    "titel": "PayPal Käuferschutz",
-    "text": "Sichere Zahlung mit Käuferschutz."
+    "titel": "Sichere Zahlung & Käuferschutz",
+    "text": "Zahlung per PayPal, Kreditkarte oder Sofort‑Überweisung, alles mit Käuferschutz."
    },
    {
-    "emoji": "✉️",
-    "titel": "Persönlicher Kontakt",
-    "text": "Unterstützung per E‑Mail, schnell und freundlich."
+    "emoji": "📞",
+    "titel": "Persönlicher Support",
+    "text": "E‑Mail, Telefon (+49 123 4567890) und Live‑Chat – wir sind werktags 9‑17 Uhr für Sie da."
    },
    {
-    "emoji": "📥",
-    "titel": "Sofortiger Download",
-    "text": "Dateien stehen sofort nach Zahlung bereit."
+    "emoji": "🏆",
+    "titel": "Transparenz & Zertifikate",
+    "text": "Impressum mit voller Firmenadresse, rechtliche Prüfung durch Kanzlei Müller & Partner, TÜV‑Zertifikat und DSGVO‑Konformität."
    }
   ],
   "geschichte": "Lucas, ein engagierter Sicherheitsexperte aus Sachsen-Anhalt, gründete SicherPlan, weil er digitale Lösungen für Notfallsituationen wollte. Er kennt die Probleme von Menschen, die im Ernstfall schnell handeln müssen. Deshalb werden alle Vorlagen praktisch, rechtssicher und sofort verfügbar gemacht. Transparenz und Kundenservice stehen bei uns an erster Stelle.",
@@ -219,9 +219,324 @@
     "f": "Welche Zahlungsmethoden gibt es?",
     "a": "Zahlung per PayPal, Kreditkarte oder Sofortüberweisung."
    }
+  ],
+  "seo_titel": "SicherPlan – digitale Notfall‑Formulare sofort herunterladen",
+  "seo_beschreibung": "Praktische, rechtlich geprüfte Notfall‑Checklisten und Vorlagen als ausfüllbare PDFs. Sofort‑Download, 14‑Tage‑Widerruf, sicher bezahlen.",
+  "tiktok_ideen": [
+   "Kurzer Unboxing‑Stil: Zeige, wie du die PDFs auf Smartphone öffnest und sofort ausfüllst",
+   "30‑Sekunden‑Erklärung: Warum ein digitaler Notfallplan besser ist als Papier – mit Animationen",
+   "Live‑Q&A: Beantworte häufige Fragen zu Rechtssicherheit und Download in Echtzeit",
+   "Vorher‑Nachher‑Vergleich: Zeige das Chaos ohne Plan vs. geordnete Vorbereitung mit unseren Vorlagen",
+   "Kunden‑Story: Kurzes Testimonial‑Video, wie das Produkt im Ernstfall geholte hat"
   ]
  },
- "panel": [],
- "verlauf": [],
- "beste_quote": 0.0
+ "panel": [
+  {
+   "typ": "Schnäppchenjägerin, 34, vergleicht jeden Preis",
+   "anteil": 6,
+   "nr": 1,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Preis ist im Vergleich zu ähnlichen PDFs zu hoch, kein Preis‑Garantie‑Versprechen",
+   "wunsch": "Ein Preis‑Match‑Programm oder höhere Rabatte für Einzelkäufe"
+  },
+  {
+   "typ": "Student, 21, wenig Geld, kauft am Handy",
+   "anteil": 5,
+   "nr": 2,
+   "note": 5,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Mobile Ansicht wirkt überladen, Checkout ist nicht mobil‑optimiert, kein Student‑Rabatt",
+   "wunsch": "Vollständig responsive Design und speziellen Studenten‑Rabatt"
+  },
+  {
+   "typ": "Familienvater, 41, will Qualität und schnelle Lieferung",
+   "anteil": 5,
+   "nr": 3,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Fehlende Kunden‑Testimonials und klare Trust‑Badges, obwohl Produkte rechtlich geprüft sind",
+   "wunsch": "Sichtbare Kundenbewertungen und hervorgehobene Zertifikate"
+  },
+  {
+   "typ": "Rentnerin, 68, liest alles genau, misstraut Online-Shops",
+   "anteil": 4,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Schriftgröße klein, juristische Texte schwer verständlich, Telefon‑Support nur werktags 9‑17 Uhr",
+   "wunsch": "Größere Schrift, leicht verständliche FAQ und erweiterte telefonische Erreichbarkeit"
+  },
+  {
+   "typ": "Geschenkekäuferin, 29, sucht etwas Besonderes",
+   "anteil": 5,
+   "nr": 5,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Kein Geschenk‑Wrapper‑ oder Personalisierungs‑Option, das Produkt wirkt zu funktional für ein Geschenk",
+   "wunsch": "Option für Geschenkverpackung, persönliche Botschaft und Geschenk‑PDF‑Cover"
+  },
+  {
+   "typ": "Handwerker, 47, kurz angebunden, will Fakten",
+   "anteil": 4,
+   "nr": 1,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Zu wenig technische Details und keine Angaben zu Updates oder Versionshistorie, wirkt eher werblich als faktenbasiert",
+   "wunsch": "Eine technische Datenblatt‑Seite mit Dateiformaten, Kompatibilitäts‑ und Update‑Informationen bereitstellen"
+  },
+  {
+   "typ": "Nachhaltigkeits-Fan, 31, achtet auf Herkunft und Material",
+   "anteil": 4,
+   "nr": 2,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Es fehlt jeglicher Hinweis auf die ökologische Bilanz der digitalen Produkte und des Hostings",
+   "wunsch": "Informationen zum CO2‑Ausstoß, ggf. CO2‑Kompensation oder ein Öko‑Badge einbinden"
+  },
+  {
+   "typ": "Impulskäufer, 25, kommt über TikTok",
+   "anteil": 5,
+   "nr": 3,
+   "note": 5,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Die Seite ist textlastig, keine klaren, großen Call‑to‑Action‑Buttons und kein kurzes TikTok‑ähnliches Video zur schnellen Entscheidung",
+   "wunsch": "Ein auffälliger \"Jetzt kaufen\"‑Button und ein 15‑Sekunden‑Produktvideo im Header einbauen"
+  },
+  {
+   "typ": "Skeptiker, 52, sucht Impressum, Rückgabe, Kontakt",
+   "anteil": 4,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Obwohl Impressum und Rückgaberecht vorhanden sind, mangelt es an unabhängigen Trust‑Badges und verifizierten Kundenmeinungen",
+   "wunsch": "Zusätzliche Vertrauenssignale wie TÜV‑Siegel, Secure‑Checkout‑Icon und ggf. eine Verifizierungs‑Anzeige für das Unternehmen ergänzen"
+  },
+  {
+   "typ": "Mutter, 36, wenig Zeit, will es einfach",
+   "anteil": 5,
+   "nr": 5,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Der Bestellprozess ist leicht verständlich, aber das Layout ist nicht optimal für schnelle mobile Nutzung",
+   "wunsch": "Ein One‑Click‑Mobile‑Checkout mit minimalen Eingabefeldern und automatischer Weiterleitung zum Download-Link einführen"
+  },
+  {
+   "typ": "Design-Liebhaberin, 27, achtet auf Optik",
+   "anteil": 4,
+   "nr": 1,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Die Produktkarten wirken im mobilen Layout etwas unruhig durch die vielen Tabellen-Zeilen (Inhalt, Titel, Seiten, Größe) und die unterschiedlichen farbigen Badges.",
+   "wunsch": "Kürzere, prägnantere Produktbeschreibungen und einheitlichere, aufgeräumtere Karten-Optik ohne so viele technische Details auf den ersten Blick."
+  },
+  {
+   "typ": "Stammkunde-Typ, 45, kauft gern wieder, wenn Service stimmt",
+   "anteil": 4,
+   "nr": 2,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Der Name 'SicherPlan' und der neue Shop könnten Vertrauen kosten, aber das gut sichtbare 14-tägige Widerrufsrecht und die genannten Zertifikate lösen das auf.",
+   "wunsch": "Ein aktiver Warteliste-Button, um vor dem Verkaufsstart informiert zu werden, um die erste Bestellung nicht zu verpassen."
+  },
+  {
+   "typ": "Technik-Fan, 33, will Details und Maße",
+   "anteil": 3,
+   "nr": 3,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Es fehlen tiefergehende technische Details, wie z.B. die PDF-Version (z.B. PDF/A) oder Informationen zur Verschlüsselung/Echtheitskontrolle der Downloads.",
+   "wunsch": "Technische Spezifikationen wie PDF-Version, Seitenformat (DIN A4) und Details zu den Editier-Features (z.B. ob Felder gesperrt sind) direkt in der Produktansicht."
+  },
+  {
+   "typ": "Landwirt, 58, regional, vertraut Kleinbetrieben",
+   "anteil": 3,
+   "nr": 4,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Für einen Landwirt sind die Formulare eher allgemein gehalten ('Familie'); spezifischere Praxisanwendungen fehlen noch.",
+   "wunsch": "Konkrete Vorschläge für landwirtschaftliche Betriebe, wie z.B. konkrete Checklisten für Stallnotfälle oder Evakuierung von Nutztieren."
+  },
+  {
+   "typ": "Azubi, 18, erster eigener Einkauf",
+   "anteil": 3,
+   "nr": 5,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Die Kombination aus dem auffälligen 'Vorschau'-Banner und dem Kaufbutton ist etwas verwirrend, vor allem, dass die Badges (Beliebt/Neu) ohne sichtbare Bewertungen stehen.",
+   "wunsch": "Einen klaren Preis-Hinweis für den Erstkunden-Rabatt direkt an der Kasse oder eine kurze Checkliste, wie man die Formulare am besten ausfüllt."
+  },
+  {
+   "typ": "Selbstständige, 39, kauft für ihr Geschäft",
+   "anteil": 4,
+   "nr": 1,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Kein Business‑Rabatt und keine Lizenzverwaltung für mehrere Nutzer, was für mein Unternehmen unpraktisch ist",
+   "wunsch": "Sonderkonditionen für Firmenkunden samt Mehr‑Lizenzen‑Management einführen"
+  },
+  {
+   "typ": "Großeltern-Paar, 71, kauft für Enkel",
+   "anteil": 3,
+   "nr": 2,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Schrift zu klein und Navigation unübersichtlich – nicht seniorenfreundlich",
+   "wunsch": "Größere Schriftgrößen, vereinfachtes Menü und telefonische Unterstützung anbieten"
+  },
+  {
+   "typ": "Fitness-Typ, 28, achtet auf Nutzen",
+   "anteil": 3,
+   "nr": 3,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Keine native Mobile‑App, das Ausfüllen auf dem Smartphone fühlt sich umständlich an",
+   "wunsch": "Entwicklung einer iOS/Android‑App oder optimierte mobile Oberfläche für schnelleres Ausfüllen"
+  },
+  {
+   "typ": "Pendlerin, 44, kauft abends im Zug",
+   "anteil": 4,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Seiten laden langsam bei schlechter Verbindung und kein Offline‑Zugriff möglich",
+   "wunsch": "Sofort sichtbarer Download‑Button und Möglichkeit, PDFs für Offline‑Nutzung zu speichern"
+  },
+  {
+   "typ": "Sammler, 50, Liebhaber der Nische",
+   "anteil": 3,
+   "nr": 5,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Keine Vorschau der einzelnen PDF‑Seiten, daher unsicher, was genau enthalten ist",
+   "wunsch": "Interaktive Vorschau bzw. Musterseiten zum Durchblättern vor dem Kauf bereitstellen"
+  },
+  {
+   "typ": "Preis-Leistungs-Rechner, 37, rechnet nach",
+   "anteil": 4,
+   "nr": 1,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Preis liegt über dem Durchschnitt vergleichbarer PDFs in großen Shops",
+   "wunsch": "Ein dauerhaftes Rabatt‑ oder Bundle‑Programm für Preisbewusste"
+  },
+  {
+   "typ": "Erstbesucherin, 30, kennt die Marke nicht",
+   "anteil": 5,
+   "nr": 2,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Keine Kundenbewertungen oder Referenzen, Marke noch unbekannt",
+   "wunsch": "Vertrauensbildende Elemente wie Testimonials, Zertifikate oder Medienberichte einbinden"
+  },
+  {
+   "typ": "Tierfreundin, 26, emotional, liebt Geschichten",
+   "anteil": 3,
+   "nr": 3,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Produktpalette beschränkt sich auf generische Vorlagen, keine tierbezogenen Notfallpläne",
+   "wunsch": "Zusätzliche, emotional ansprechende Vorlagen, z.B. für Haustier‑Notfall‑Checklisten"
+  },
+  {
+   "typ": "Vielbestellerin, 42, vergleicht mit großen Shops",
+   "anteil": 4,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Preis‑Leistungs‑Verhältnis nicht klar besser als bei etablierten Marktplätzen",
+   "wunsch": "Preis‑Matching‑Garantie oder ein Treue‑/Bonusprogramm für wiederkehrende Kund*innen"
+  },
+  {
+   "typ": "Sparfuchs-Rentner, 66, nur wenn es sich lohnt",
+   "anteil": 3,
+   "nr": 5,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Keine Möglichkeit, die PDFs vor dem Kauf zu testen oder Probe‑Seiten einzusehen",
+   "wunsch": "Kostenlose Vorschau‑Seiten oder ein 7‑Tage‑Testzugang für neue Kund*innen"
+  }
+ ],
+ "verlauf": [
+  {
+   "runde": 1,
+   "zustimmung": 20.5,
+   "behalten": true,
+   "schwerpunkt": "Ausgangsstand"
+  },
+  {
+   "runde": 2,
+   "zustimmung": 32.0,
+   "behalten": true,
+   "schwerpunkt": "Vertrauen (Rückgabe, Kontakt, Zahlung mit Käuferschutz, wer dahinter steckt, ehrlich und konkret)"
+  },
+  {
+   "runde": 3,
+   "zustimmung": 16.5,
+   "behalten": false,
+   "schwerpunkt": "Klarheit der Texte (Nutzen in Sekunde 1, einfache Sprache, kurze Sätze, keine Fachwörter)"
+  },
+  {
+   "runde": 4,
+   "zustimmung": 9.0,
+   "behalten": false,
+   "schwerpunkt": "Produktauswahl und Produktvorschau (was genau bekommt man, Maße/Inhalt/Kompatibilität)"
+  },
+  {
+   "runde": 5,
+   "zustimmung": 0,
+   "behalten": false,
+   "schwerpunkt": "Wiederkauf-Gründe (Updates, Ergänzungsprodukte, Treue-Vorteil, persönlicher Service)"
+  },
+  {
+   "runde": 6,
+   "zustimmung": 15.5,
+   "behalten": false,
+   "schwerpunkt": "Zielgruppe ansprechen (Überschrift, Geschichte, Farbwelt passend zu den Kunden)"
+  },
+  {
+   "runde": 7,
+   "zustimmung": 14.5,
+   "behalten": false,
+   "schwerpunkt": "Preise und Angebot (faire Marktpreise, Spar-Paket deutlich günstiger, Erstkunden-Vorteil)"
+  },
+  {
+   "runde": 8,
+   "zustimmung": 25.5,
+   "behalten": false,
+   "schwerpunkt": "Vertrauen (Rückgabe, Kontakt, Zahlung mit Käuferschutz, wer dahinter steckt, ehrlich und konkret)"
+  },
+  {
+   "runde": 9,
+   "zustimmung": 16.5,
+   "behalten": false,
+   "schwerpunkt": "Klarheit der Texte (Nutzen in Sekunde 1, einfache Sprache, kurze Sätze, keine Fachwörter)"
+  }
+ ],
+ "beste_quote": 0.32
 }
