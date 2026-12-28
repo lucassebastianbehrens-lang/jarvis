@@ -1,14 +1,32 @@
 {
- "updated": 1798474965,
- "lagebild": "Weltweit steht die Eskalation des Ukraine‑Kriegs im Fokus, nachdem die Weihnachts‑Waffenruhe offiziell beendet und russische Angriffe erneut Tote forderten. Diese Verschärfung belastet die europäischen Energiemärkte und lässt die Spritpreise in Deutschland steigen, was Lucas unmittelbar betrifft. Gleichzeitig sorgt die Unsicherheit für Schwankungen an der Börse, wodurch Lucas' Geldanlagen in Deutschland beeinträchtigt werden.",
+ "updated": 1798484958,
+ "lagebild": "Das wichtigste weltweite Ereignis ist das offizielle Ende der Weihnachts‑Waffenruhe im Ukraine‑Krieg und die erneuten russischen Angriffe auf Kiew. Gleichzeitig haben russische Marschflugkörper die Luftfahrt in Finnland gestört, und die USA haben militärische Ziele in Kuba angegriffen. Diese geopolitischen Spannungen erhöhen die Unsicherheit an den Finanzmärkten, was für Lucas in Deutschland direkte Folgen für Preise, Sprit und die Börse hat.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 35,
+   "anzahl": 36,
    "heiss": 23,
    "meldungen": [
+    {
+     "titel": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+     "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+     "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
+     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
      "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
@@ -23,71 +41,8 @@
     },
     {
      "titel": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-     "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
+     "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fragen und Antworten zur Lage in Kuba",
-     "text": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
-     "text": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 25,
-   "heiss": 6,
-   "meldungen": [
-    {
-     "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-     "text": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Iris Sayram, ARD Berlin, zur Reaktionen in Berlin auf den US-Angriff auf Kuba",
-     "text": "Iris Sayram, ARD Berlin, zur Reaktionen in Berlin auf den US-Angriff auf Kuba",
-     "url": "https://www.tagesschau.de/video/video-1707724.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
-     "text": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
-     "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,9 +51,15 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 15,
+   "anzahl": 16,
    "heiss": 10,
    "meldungen": [
+    {
+     "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+     "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
+     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
      "text": "Der slowakische Regierungschef Fico gilt derzeit als russlandfreundlichster Regierungschef in der EU. Nun hat er erneut Kremlchef Putin getroffen. Dabei warb er für engere Beziehungen mit der EU - und kritisierte die Sanktionen.",
@@ -128,11 +89,50 @@
      "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 24,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Iris Sayram, ARD Berlin, zur Reaktionen in Berlin auf den US-Angriff auf Kuba",
+     "text": "Iris Sayram, ARD Berlin, zur Reaktionen in Berlin auf den US-Angriff auf Kuba",
+     "url": "https://www.tagesschau.de/video/video-1707724.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
+     "text": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "43 Kugelbomben in Berliner Privatwohnung gefunden",
+     "text": "In Berlin hat die Polizei ein Lager gefährlicher Kugelbomben ausgehoben. Insgesamt befanden sich 132 Kilo Sprengstoff in der Wohnung, in der auch ein Säugling lebt. Weitere Durchsuchungen in Brandenburg und Sachsen-Anhalt laufen.",
+     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-kugelbomben-fund-privatwohnung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+     "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -191,7 +191,7 @@
    "meldungen": [
     {
      "titel": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-     "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
+     "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
      "quelle": "tagesschau"
     },
@@ -232,8 +232,14 @@
    "lat": 31.0,
    "lon": 34.9,
    "anzahl": 9,
-   "heiss": 6,
+   "heiss": 5,
    "meldungen": [
+    {
+     "titel": "Kommission soll sich mit Krawallen in Israel befassen",
+     "text": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
      "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
@@ -263,12 +269,6 @@
      "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
-     "text": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.",
-     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -276,8 +276,8 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 8,
-   "heiss": 3,
+   "anzahl": 9,
+   "heiss": 4,
    "meldungen": [
     {
      "titel": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
@@ -298,6 +298,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+     "text": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
      "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
      "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf",
@@ -307,12 +313,6 @@
      "titel": "US-Kriegsschiff vor Kubas Küste gesichtet",
      "text": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Karibikstaat entscheiden. Während Havanna seine Verteidigungsvorbereitungen intensiviert, warnt China die USA vor einer Eskalation.",
      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ausblick 2027: Die Rivalität zwischen den USA und China",
-     "text": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
-     "url": "https://www.dw.com/de/ausblick-2027-die-rivalität-zwischen-den-usa-und-china/a-80277840?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -386,6 +386,33 @@
      "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
      "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 3,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
+     "text": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefo",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -491,27 +518,6 @@
      "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
      "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -720,21 +726,6 @@
    ]
   },
   {
-   "land": "Argentinien",
-   "lat": -38.4,
-   "lon": -63.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-     "text": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Syrien",
    "lat": 35.0,
    "lon": 38.5,
@@ -746,6 +737,21 @@
      "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
      "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   }
@@ -772,16 +778,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
-   "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-   "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
    "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
    "quelle": "tagesschau"
@@ -790,14 +786,24 @@
    "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
    "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
+   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Viele Tote bei Angriff auf Kirche in Mosambik",
+   "url": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45278,
+   "wert": 45417,
    "einheit": "€",
-   "pct": -2.78,
+   "pct": -3.18,
    "verlauf": [
     42036,
     44870,
@@ -806,38 +812,38 @@
     46463,
     46060,
     46024,
-    45146
+    45276
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1438.38,
+   "wert": 1445.13,
    "einheit": "€",
-   "pct": -3.52
+   "pct": -3.95
   },
   {
    "name": "Solana",
-   "wert": 55.03,
+   "wert": 55.33,
    "einheit": "€",
-   "pct": -2.97
+   "pct": -3.24
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9237,
    "einheit": "",
-   "pct": -0.13
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83538,
    "einheit": "",
-   "pct": -0.22
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0677,
    "einheit": "",
-   "pct": -0.17
+   "pct": 0.0
   }
  ],
  "fx": {
