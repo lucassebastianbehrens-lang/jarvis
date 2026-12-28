@@ -18,7 +18,7 @@
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 8.19,
+   "verbrauch": 8.54,
    "abgegeben": 0.0,
    "idee": {
     "titel": "Familien-Notfallplan-Set",
@@ -38,6 +38,18 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1798474959,
+     "ep": "POST /panel",
+     "eur": -0.3,
+     "info": "sicherplan"
+    },
+    {
+     "t": 1798474959,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1798439591,
      "ep": "BEAT  /herz",
@@ -205,22 +217,9 @@
      "ep": "POST /panel",
      "eur": -0.3,
      "info": "sicherplan"
-    },
-    {
-     "t": 1797929635,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
-    },
-    {
-     "t": 1797924575,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
     }
    ],
    "puls": [
-    5.06,
     5.01,
     4.96,
     4.61,
@@ -267,15 +266,21 @@
     1.96,
     1.91,
     1.86,
-    1.81
+    1.81,
+    1.46
    ],
    "kinder": [],
-   "letztes_panel": 1798206402,
+   "letztes_panel": 1798474960,
    "geschaeft_seit": 1797404335,
-   "wallet": 1.81
+   "wallet": 1.46
   }
  ],
  "feed": [
+  {
+   "t": 1798474960,
+   "a": "A-0001",
+   "text": "🧪 Kundenpanel prüft und verbessert den Shop"
+  },
   {
    "t": 1798206402,
    "a": "A-0001",
@@ -385,12 +390,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 1.81,
+  "wallets": 1.46,
   "einnahmen": 0.0,
-  "verbrauch": 8.19,
+  "verbrauch": 8.54,
   "shops": 1,
-  "gewinn": -8.19
+  "gewinn": -8.54
  },
  "paypal": false,
- "updated": 1798439591
+ "updated": 1798474959
 }
