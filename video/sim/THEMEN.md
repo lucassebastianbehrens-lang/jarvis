@@ -61,5 +61,5 @@
 - [x] Wassermelone schneiden: Messer vs Fadentechnik – 1 ganzer Kopf, Zeitaufwand (sim-40-wassermelone-schneiden-messer-)
 - [x] E-Scooter vs Inlineskates – 3 km Pendelstrecke, Fahrzeit (sim-41-e-scooter-vs-inlineskates)
 - [x] Brotdose aus Edelstahl vs Alufolie – 1 Monat Pausenbrot, Kosten & Müll (sim-42-brotdose-aus-edelstahl-vs-aluf)
-- [ ] Seifenstück vs Flüssigseife im Pumpdispenser – 1 Monat Händewaschen, Plastikmüll
+- [x] Seifenstück vs Flüssigseife im Pumpdispenser – 1 Monat Händewaschen, Plastikmüll (sim-43-seifenstueck-vs-fluessigseife-)
 - [ ] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit

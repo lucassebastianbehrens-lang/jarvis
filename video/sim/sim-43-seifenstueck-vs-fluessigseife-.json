@@ -1,0 +1,101 @@
+{
+  "id": "sim-43-seifenstueck-vs-fluessigseife-",
+  "titel": [
+    "SEIFE",
+    "PUMPE"
+  ],
+  "frage": [
+    "Ein Monat Händewaschen –",
+    "WER MACHT WENIGER MÜLL?"
+  ],
+  "modell": {
+    "typ": "generisch",
+    "einheit": "g",
+    "zaehler": "Abfall",
+    "besser": "weniger"
+  },
+  "a": {
+    "name": "SEIFENSTÜCK",
+    "figur": "geher",
+    "dauer_s": 30.0,
+    "menge": 5.0,
+    "info": "5 g Papierschachtel"
+  },
+  "b": {
+    "name": "FLÜSSIGSEIFE",
+    "figur": "auto",
+    "dauer_s": 20.0,
+    "menge": 20.0,
+    "info": "20 g Plastikspender"
+  },
+  "skala": [
+    "0 g",
+    "10 g",
+    "20 g"
+  ],
+  "ergebnis": "etwa {p} % weniger Gesamt-Abfall",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Seifenstück oder Plastikspender?"
+    },
+    {
+      "phase": "race",
+      "t": "Das Seifenstück wiegt hundert Gramm. Es kommt in einer kleinen Papierschachtel, die nur fünf Gramm wiegt. Das ist der gesamte Abfall."
+    },
+    {
+      "phase": "race",
+      "t": "Bei der Flüssigseife zählt nur der Plastikspender. Der wiegt zwanzig Gramm. Die Seife selbst wird flüssig ausgespült und zählt hier nicht als Festmüll."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Das Seifenstück erzeugt nur fünf Gramm Abfall, der Spender zwanzig. Das Stück gewinnt klar."
+    },
+    {
+      "phase": "result",
+      "t": "Welches nutzt du zuhause? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Seifenstück oder Plastikspender?",
+    "Zwanzig Gramm Plastikmüll!",
+    "Die Seife macht fast keinen Müll."
+  ],
+  "kommentar_frage": "Welches nutzt du zuhause?",
+  "caption": "Seifenstück vs. Pumpspender: Wer macht nach 1 Monat weniger Müll? 🧼♻️ #hygiene #umwelt Welches nutzt du zuhause? 👇",
+  "hashtags": [
+    "#simulation",
+    "#umwelt",
+    "#hygiene",
+    "#plastikfrei",
+    "#tök"
+  ],
+  "quelle": "Verbraucherzentrale, Hygienestatistik 2023 (9x/Tag). Herstellerangaben (Dr. Bronner, 100g). UBA, Produktdatenbank 2022 (20g Plastiks). VZ, Verpackungsdaten 2023 (5g Papier). Annahme: Abfall = Verpackung/Behälter, Inhalt wird flüssig/hygenisch entsorgt.",
+  "fakten": [
+    {
+      "satz": "Ein durchschnittlicher Deutscher wäscht seine Hände etwa 9 mal pro Tag",
+      "wert": "9 Waschungen/Tag",
+      "quelle": "Verbraucherzentrale, Hygienestatistik 2023"
+    },
+    {
+      "satz": "Ein Pumpstoß von Flüssigseife gibt ca. 1,5 ml Produkt ab",
+      "wert": "1,5 ml/Spenderstoß",
+      "quelle": "Herstellerangaben gängiger Pumpdispenser (z.B. Ecolab)"
+    },
+    {
+      "satz": "Ein handelsübliches Seifenstück wiegt rund 100 g",
+      "wert": "100 g/ Stück",
+      "quelle": "Herstellerangaben (z.B. Dr. Bronner)"
+    },
+    {
+      "satz": "Ein typischer Plastik‑Pumpdispenser wiegt etwa 20 g",
+      "wert": "20 g/ Dispenser",
+      "quelle": "Umweltbundesamt, Produktdatenbank Plastikbehälter 2022"
+    },
+    {
+      "satz": "Die Verpackung eines Seifenstücks besteht meist aus Papier/Cardboard und wiegt ca. 5 g",
+      "wert": "5 g/ Verpackung",
+      "quelle": "Verbraucherzentrale, Verpackungsdaten 2023"
+    }
+  ]
+}
