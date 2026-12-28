@@ -1,0 +1,109 @@
+{
+  "id": "sim-44-staubsauger-roboter-vs-akkusta",
+  "titel": [
+    "STAUBSAUGER",
+    "ROBOTER"
+  ],
+  "frage": [
+    "70 m² Wohnung –",
+    "WER VERBRAUCHT WENIGER STROM?"
+  ],
+  "a": {
+    "name": "ROBOTER",
+    "figur": "auto",
+    "dauer_s": 5400.0,
+    "menge": 0.07,
+    "info": "0,07 kWh"
+  },
+  "b": {
+    "name": "AKKUSTAUBER",
+    "figur": "rad",
+    "dauer_s": 2700.0,
+    "menge": 0.19,
+    "info": "0,19 kWh"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "kWh",
+    "zaehler": "Energieverbrauch",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Start",
+    "Mitte",
+    "Ziel"
+  ],
+  "ergebnis": "etwa {p} % weniger",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Der Roboter spart über 60 Prozent Energie!"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Roboter reinigt 1,5 Stunden, der Akkusauger 45 Minuten."
+    },
+    {
+      "phase": "race",
+      "t": "Der Roboter benötigt 45 W, das entspricht 0,07 kWh pro Reinigung."
+    },
+    {
+      "phase": "race",
+      "t": "Der Akkusauger benötigt 250 W, das entspricht 0,19 kWh pro Reinigung."
+    },
+    {
+      "phase": "race",
+      "t": "Beide Geräte haben genug Akku: Roboter etwa 40 Wh, Akkusauger etwa 80 Wh."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Der Roboter verbraucht etwa 63 Prozent weniger Energie."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welcher Sauger verbraucht weniger Strom?",
+    "Der Roboter spart über 60 % Energie!",
+    "Mythos: Akkusauger sind effizienter."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Roboter vs. Akkusauger – wer ist im Alltag energieeffizienter? ⚡️🏠 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#staubsauger",
+    "#energie",
+    "#haushalt",
+    "#tiktokwissen"
+  ],
+  "quelle": "Verbraucherzentrale 2023 (Leistungsaufnahme), Berechnet aus obigen Werten (Reinigungszeit Robot 1,5 h, Akku 0,75 h), Herstellerangaben iRobot 2022 (Batteriekapazität Robot), Dyson 2022 (Batteriekapazität Akku).",
+  "fakten": [
+    {
+      "satz": "Typischer Leistungsaufnahme eines Saugroboters beim Reinigen liegt bei 30‑60 W",
+      "wert": "45 W (Mittelwert)",
+      "quelle": "Verbraucherzentrale, 2023"
+    },
+    {
+      "satz": "Typischer Leistungsaufnahme eines Akkustaubsaugers beim Reinigen liegt bei 200‑300 W",
+      "wert": "250 W (Mittelwert)",
+      "quelle": "Verbraucherzentrale, 2023"
+    },
+    {
+      "satz": "Energieverbrauch für das Reinigen einer 70 m²‑Wohnung",
+      "wert": "Robot: 0,07 kWh; Akkustaubsauger: 0,19 kWh",
+      "quelle": "Berechnet aus obigen Werten, Annahme Reinigungszeit Robot 1,5 h, Akku 0,75 h"
+    },
+    {
+      "satz": "Batteriekapazität typischer Saugroboter",
+      "wert": "≈ 40 Wh (z.B. iRobot Roomba i7+, 3 Ah @ 14,8 V)",
+      "quelle": "Herstellerangaben, iRobot 2022"
+    },
+    {
+      "satz": "Batteriekapazität typischer Akkustaubsauger",
+      "wert": "≈ 80 Wh (z.B. Dyson V11, 4 Ah @ 20 V)",
+      "quelle": "Herstellerangaben, Dyson 2022"
+    }
+  ]
+}

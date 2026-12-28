@@ -62,4 +62,4 @@
 - [x] E-Scooter vs Inlineskates – 3 km Pendelstrecke, Fahrzeit (sim-41-e-scooter-vs-inlineskates)
 - [x] Brotdose aus Edelstahl vs Alufolie – 1 Monat Pausenbrot, Kosten & Müll (sim-42-brotdose-aus-edelstahl-vs-aluf)
 - [x] Seifenstück vs Flüssigseife im Pumpdispenser – 1 Monat Händewaschen, Plastikmüll (sim-43-seifenstueck-vs-fluessigseife-)
-- [ ] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit
+- [x] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit (sim-44-staubsauger-roboter-vs-akkusta)
