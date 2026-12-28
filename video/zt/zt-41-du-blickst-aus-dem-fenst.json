@@ -1,0 +1,66 @@
+{
+ "id": "zt-41-du-blickst-aus-dem-fenst",
+ "series": "Stell dir vor",
+ "episode": 41,
+ "title": "Die grüne Welle",
+ "caption": "Stell dir vor, jede Ampel schaltet exakt für deinen Schritt auf Grün … 🚦 Hattest du schon mal so ein absurdes Glück im Alltag? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#alltag",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du blickst aus dem Fenster und merkst, dass die Ampel für jeden deiner Schritte exakt auf Grün springt.",
+ "scenes": [
+  {
+   "bg": "strasse",
+   "pose": "neutral",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Grüne Ampeln",
+   "text": "Stell dir vor, du gehst morgens los und die Fußgängerampel springt genau in deiner Sekunde auf Grün.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du denkst dir nichts dabei, gehst einfach weiter zur großen Kreuzung und setzt deinen Fuß auf den Asphalt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 4,
+   "zahl_label": "Grüne Ampeln",
+   "text": "Wieder Grün. Ohne zu warten, ohne Knopf drücken. Die nächste Ampel schaltet exakt um, als du hinsiehst.",
+   "pause": 0.0
+  },
+  {
+   "bg": "strasse",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 9,
+   "zahl_label": "Grüne Ampeln",
+   "pause": 1.1,
+   "text": "Neun Ampeln hintereinander. Kein einziges Mal Rot. Du bleibst kurz stehen und die ganze Stadt scheint auf deinen Schritt zu warten."
+  },
+  {
+   "bg": "strasse",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Du läufst schneller, machst einen Haken, testest es aus. Jedes Mal schaltet das Licht genau für dich.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Hattest du jemals einen Tag, an dem im Alltag plötzlich alles wie von Zauberhand perfekt geklappt hat?",
+   "pause": 0.0
+  }
+ ]
+}

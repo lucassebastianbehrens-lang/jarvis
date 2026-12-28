@@ -42,3 +42,11 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du gehst zum Lieblingscafé und die Barista ruft deinen Namen, weil du gerade denselben Song im Kopf hast. (zt-38-du-gehst-zum-lieblingsca)
 - [x] Du bekommst eine Nachricht, dass deine Lieblingsserie heute eine Sonderfolge hat, die exakt 15 Minuten länger ist als üblich. (zt-39-du-bekommst-eine-nachric)
 - [x] Du gehst zum Park und ein Eichhörnchen legt eine Nuss genau vor deine Füße, genau in dem Moment, in dem du an etwas Wichtiges denkst. (zt-40-du-gehst-zum-park-und-ei)
+- [x] Du blickst aus dem Fenster und merkst, dass die Ampel für jeden deiner Schritte exakt auf Grün springt. (zt-41-du-blickst-aus-dem-fenst)
+- [ ] Du öffnest deinen Kleiderschrank und findest ein T-Shirt, das nach Sommer riecht und perfekt passt.
+- [ ] Du schaust auf dein Handy und siehst, dass du noch genau 1 % Akku hast, aber das wichtigste Video des Tages flüssig lädt.
+- [ ] Du setzt dich ins Café und der Stuhl gegenüber zieht sich von selbst einen Zentimeter näher heran.
+- [ ] Du tippst eine Nachricht an deinen besten Freund und er schreibt exakt im selben Moment genau dasselbe zurück.
+- [ ] Du nimmst den letzten Schluck aus deiner Tasse und merkst, dass sie sich wie von Zauberhand wieder füllt.
+- [ ] Du betrittst den Supermarkt und hörst im Radio sofort deinen absoluten Lieblingssong aus der Kindheit.
+- [ ] Du schließt die Augen im Bus und weckst auf, in dem Moment, in dem die Durchsage deine Haltestelle nennt.
