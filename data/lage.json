@@ -1,17 +1,17 @@
 {
- "updated": 1798437918,
- "lagebild": "Die jüngsten russischen Angriffe auf Kiew und das offizielle Ende der Weihnachts‑Waffenruhe lassen den Ukraine‑Krieg erneut eskalieren. Diese Entwicklungen dominieren derzeit die internationale Berichterstattung und treiben die Unsicherheit auf den Energiemärkten. Für Lucas in Deutschland bedeutet das steigende Risiko für Energie‑ und Rohstoffpreise sowie schwankende Börsenkurse, die seinen Alltag direkt beeinflussen.",
+ "updated": 1798440459,
+ "lagebild": "Der anhaltende Ukraine‑Krieg mit neuen russischen Angriffen und dem offiziellen Ende der Waffenruhe prägt derzeit die weltweite Sicherheit und die Energieversorgung. Gleichzeitig sorgt das durch El Niño ausgelöste Wetterphänomen in Südamerika für extreme Hitzewellen und Überschwemmungen, was die globalen Agrarmärkte belastet. Für Lucas in Deutschland bedeutet das steigende Kraftstoff‑ und Strompreise sowie volatile Börsenkurse, weil die Konflikte die Rohstoff‑ und Energiemärkte stark verunsichern.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 27,
-   "heiss": 11,
+   "heiss": 12,
    "meldungen": [
     {
-     "titel": "US-Präsident Trump will Gesetz zu Chip-Exporten nicht unterzeichnen",
-     "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren und hat dafür ein entsprechendes Gesetz verabschiedet. Präsident Trump kündigte nun an, dieses nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+     "titel": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+     "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
      "quelle": "tagesschau"
     },
@@ -51,8 +51,8 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 11,
+   "anzahl": 19,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
@@ -280,8 +280,8 @@
    "heiss": 4,
    "meldungen": [
     {
-     "titel": "US-Präsident Trump will Gesetz zu Chip-Exporten nicht unterzeichnen",
-     "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren und hat dafür ein entsprechendes Gesetz verabschiedet. Präsident Trump kündigte nun an, dieses nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+     "titel": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+     "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
      "quelle": "tagesschau"
     },
@@ -399,7 +399,7 @@
     {
      "titel": "Ausschreitungen vor Rückkehr von Ex-Premier Hasina nach Bangladesch",
      "text": "Bangladeschs Ex-Regierungschefin Hasina will heute aus dem Exil in Indien in ihr Heimatland zurückkehren - obwohl sie dort wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt ist. Vor ihrer erwarteten Ankunft gab es Ausschreitunge",
-     "url": "https://www.tagesschau.de/ausland/bangladesch-hasina-rueckkehr-102.html",
+     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
      "quelle": "tagesschau"
     },
     {
@@ -768,27 +768,6 @@
    ]
   },
   {
-   "land": "Ungarn",
-   "lat": 47.2,
-   "lon": 19.5,
-   "anzahl": 2,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
-     "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ungarn ändert umstrittenes Anti-LGBTQ-Gesetz",
-     "text": "Es war ein kontroverses Projekt der Regierung von Ex-Ministerpräsident Orbán: ein Gesetz, das offiziell dem Kinderschutz dienen sollte, de facto aber LGBTQ-Rechte beschnitt. Jetzt werden zentrale Punkte gekippt.",
-     "url": "https://www.dw.com/de/ungarn-ändert-umstrittenes-anti-lgbtq-gesetz/a-79649984?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Syrien",
    "lat": 35.0,
    "lon": 38.5,
@@ -806,6 +785,27 @@
      "text": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Afghanistan",
+   "lat": 33.9,
+   "lon": 67.7,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Afghanistan: Wie Frauen sich eine Existenz aufbauen",
+     "text": "Während die Taliban Frauen aus weiten Teilen des öffentlichen Lebens verdrängen, versuchen viele Afghaninnen, durch kleine Unternehmen, Teppichknüpferei oder Kunsthandwerk ihre Familien zu ernähren.",
+     "url": "https://www.dw.com/de/afghanistan-wie-frauen-sich-eine-existenz-aufbauen/a-80156954?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
+     "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
+     "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   }
@@ -855,9 +855,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45308,
+   "wert": 45075,
    "einheit": "€",
-   "pct": -1.31,
+   "pct": -1.97,
    "verlauf": [
     42036,
     44870,
@@ -866,20 +866,20 @@
     46463,
     46060,
     46024,
-    45219
+    45125
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1456.99,
+   "wert": 1444.34,
    "einheit": "€",
-   "pct": -0.97
+   "pct": -2.02
   },
   {
    "name": "Solana",
-   "wert": 55.35,
+   "wert": 55.08,
    "einheit": "€",
-   "pct": -0.98
+   "pct": -1.63
   },
   {
    "name": "EUR/CHF",
