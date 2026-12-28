@@ -1,40 +1,33 @@
 {
- "t": 1798371770,
- "datum": "Sonntag, 27.12.2026",
- "fazit": "Deine 12 Bots haben heute 47 Aufträge erledigt (4 mit Fehlern), 3 neue Aufträge (z. B. PDF‑to‑Word) und 6 neue Tools entdeckt, wobei pipedream‑mcp am spannendsten ist. Wichtig: Bearbeite sofort den PDF‑to‑Word‑Auftrag – das hat höchste Priorität.",
+ "t": 1798466753,
+ "datum": "Montag, 28.12.2026",
+ "fazit": "Deine Bots haben 46 Aufträge erledigt (davon 2 mit Fehlern) und du hast 6 neue Tools entdeckt, wobei Luma AI Dream Machine besonders hervorsticht. Wichtig heute: Halte den Automaton Ava im Auge, da er gerade eigenständig neu gestartet ist.",
  "zeilen": [
-  "🤖 12 Bots haben 47 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 46 Aufträge erledigt, 2 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 761,54 € (-3,25 € in 24 h), 2 Trades – Spielgeld",
-  "🔭 3 neue Aufträge gefunden, z. B. „PDF to Word Conversion“.",
-  "📚 6 neue Tools/Trends entdeckt – Top: pipedream-mcp.",
-  "🛡️ Wächter: 4 Problem(e) – Trader Toni: letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet",
-  "🔧 Selbst repariert: Trader Toni, Postbote Paul."
+  "📈 Memecoin-Bot: 750,06 € (-11,48 € in 24 h), 3 Trades – Spielgeld",
+  "📚 6 neue Tools/Trends entdeckt – Top: Luma AI Dream Machine.",
+  "🛡️ Wächter: 5 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
-   "name": "Regisseurin Rita",
-   "icon": "🎬",
-   "ok": 4,
-   "fehler": 4
-  },
-  {
    "name": "Postbote Paul",
    "icon": "📮",
-   "ok": 6,
+   "ok": 8,
    "fehler": 0
   },
   {
    "name": "Trader Toni",
    "icon": "📈",
-   "ok": 6,
+   "ok": 7,
    "fehler": 0
   },
   {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 5,
-   "fehler": 0
+   "name": "Regisseurin Rita",
+   "icon": "🎬",
+   "ok": 4,
+   "fehler": 2
   },
   {
    "name": "Agentin Ada",
@@ -43,14 +36,14 @@
    "fehler": 0
   },
   {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
    "ok": 4,
    "fehler": 0
   },
   {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
+   "name": "Automaton Ava",
+   "icon": "🧬",
    "ok": 4,
    "fehler": 0
   },
@@ -61,9 +54,9 @@
    "fehler": 0
   },
   {
-   "name": "Scout Sam",
-   "icon": "🔭",
-   "ok": 2,
+   "name": "Wächter Willi",
+   "icon": "🛡️",
+   "ok": 4,
    "fehler": 0
   },
   {
@@ -75,6 +68,12 @@
   {
    "name": "Forscherin Frieda",
    "icon": "📚",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 1,
    "fehler": 0
   },
@@ -94,41 +93,55 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 761.54,
-   "diff": -3.25,
-   "trades": 2,
+   "wert": 750.06,
+   "diff": -11.48,
+   "trades": 3,
    "gewinner": 1,
-   "pnl": -3.24
+   "pnl": -11.49
   }
  },
  "neu": [
   {
-   "titel": "pipedream-mcp",
-   "nutzen": "Ermöglicht Lucas, komplexe, mehrstufige Automatisierungen für seine Etsy-Templates oder Social-Media-Accounts über natürliche Sprache in Jarvis zu steuern, ohne teure Middleware.",
-   "url": "https://github.com/diasartem381/pipedream-mcp"
+   "titel": "Luma AI Dream Machine",
+   "nutzen": "Ermöglicht Lucas, schnell TikTok‑Videos ohne teure Render‑Software zu produzieren",
+   "url": "https://lumalabs.ai/dream-machine"
   },
   {
-   "titel": "Ffmpeg Skill",
-   "nutzen": "Perfekt für sein TikTok-KI-Video-Geschäft, um grobe KI-Rohstoffschnitte lokal, kostenlos und ohne Cloud-Kosten anzufrischen.",
-   "url": "https://getmcpindex.com/…/ffmpeg-skill"
+   "titel": "CapCut AI Voice Generator",
+   "nutzen": "Lucas kann Voice‑Overs für TikTok‑Videos erstellen ohne eigene Sprecherkosten",
+   "url": "https://www.capcut.com/tools/tiktok-ai-voice"
   },
   {
-   "titel": "Stagefinch",
-   "nutzen": "Löst das Login-Problem bei der Social-Media-Pflege für Handwerker, da Jarvis damit als 'echter' Nutzer handeln kann, ohne IP-Blocks.",
-   "url": "https://getmcpindex.com/…/stagefinch"
+   "titel": "Google Flow Agent",
+   "nutzen": "Schneller Produktionsprozess: Lucas muss nicht selbst planen, sondern kann komplette Videos in wenigen Minuten erhalten",
+   "url": "https://flow.google.com"
   },
   {
-   "titel": "Fluxmail",
-   "nutzen": "Sparsamstes Tool für die Kundenkommunikation, da es Jarvis erlaubt, neue Etsy-Bestellungen oder Handwerker-Anfragen automatisch zu kategorisieren und zu beantworten.",
-   "url": "https://getmcpindex.com/…/fluxmail"
+   "titel": "Second Brain for AI 4.2",
+   "nutzen": "Erlaubt Lucas, Kontexte zwischen mehreren Agenten (z.B. Video‑Generator, Text‑Generator) zu teilen und konsistent zu bleiben",
+   "url": "https://second-brain.ai"
   },
   {
-   "titel": "blood-browser",
-   "nutzen": "Ideal für die günstigere Alternative zu teuren Scraping-Diensten, wenn Lucas über Nacht marktkompetente Preise auf Etsy oder Krypto-Signale checken will.",
-   "url": "https://github.com/context-dot-dev/blood-browser"
+   "titel": "Loglane",
+   "nutzen": "Lucas kann den Betrieb seiner Bots in Echtzeit überwachen und Probleme schnell identifizieren",
+   "url": "https://loglane.dev"
   }
  ],
  "verlauf": [
+  {
+   "t": 1798371770,
+   "datum": "Sonntag, 27.12.2026",
+   "fazit": "Deine 12 Bots haben heute 47 Aufträge erledigt (4 mit Fehlern), 3 neue Aufträge (z. B. PDF‑to‑Word) und 6 neue Tools entdeckt, wobei pipedream‑mcp am spannendsten ist. Wichtig: Bearbeite sofort den PDF‑to‑Word‑Auftrag – das hat höchste Priorität.",
+   "zeilen": [
+    "🤖 12 Bots haben 47 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 761,54 € (-3,25 € in 24 h), 2 Trades – Spielgeld",
+    "🔭 3 neue Aufträge gefunden, z. B. „PDF to Word Conversion“.",
+    "📚 6 neue Tools/Trends entdeckt – Top: pipedream-mcp.",
+    "🛡️ Wächter: 4 Problem(e) – Trader Toni: letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet",
+    "🔧 Selbst repariert: Trader Toni, Postbote Paul."
+   ]
+  },
   {
    "t": 1798284998,
    "datum": "Samstag, 26.12.2026",
@@ -306,20 +319,6 @@
     "📚 6 neue Tools/Trends entdeckt – Top: Wan 2.1 (Video‑Generator).",
     "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797191480,
-   "datum": "Sonntag, 13.12.2026",
-   "fazit": "Deine Bots haben 31 Aufträge erledigt (2 mit Fehler), neue Aufträge und ein Top‑Tool‑Trend entdeckt; alles läuft weiter. Wichtigste Sache heute: sofort den Auftrag für 10 Produktbeschreibungen angehen.",
-   "zeilen": [
-    "🤖 12 Bots haben 31 Aufträge erledigt, 2 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 752,48 € (-10,59 € in 24 h), 1 Trades – Spielgeld",
-    "🔭 2 neue Aufträge gefunden, z. B. „10 Produktbeschreibungen für deinen Onlineshop“.",
-    "📚 1 neue Tools/Trends entdeckt – Top: Jaksenc/icon-design.",
-    "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
