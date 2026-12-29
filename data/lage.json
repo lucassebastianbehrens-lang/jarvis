@@ -1,30 +1,36 @@
 {
- "updated": 1798531935,
- "lagebild": "Die erneuten russischen Angriffe in der Ukraine, die bereits zu weiteren Toten geführt haben, stehen derzeit im Zentrum der weltweiten Aufmerksamkeit.  \nFür Lucas in Deutschland bedeutet diese Eskalation vor allem mögliche Auswirkungen auf die Preise, den Sprit und die Börse.  \nEr beobachtet deshalb die Entwicklungen sehr aufmerksam, um seine finanziellen Entscheidungen rechtzeitig anpassen zu können.",
+ "updated": 1798548018,
+ "lagebild": "Das Ende der Waffenruhe und die erneuten russischen Raketenangriffe auf Kiew bestimmen derzeit die weltweite Lage. UNICEF meldet, dass jedes zwölfte Kind dringend humanitäre Hilfe benötigt. In Deutschland beobachtet Lucas die offiziellen Zweifel der Bundesregierung an der Einhaltung des Völkerrechts.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 38,
-   "heiss": 24,
+   "anzahl": 37,
+   "heiss": 22,
    "meldungen": [
     {
-     "titel": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
-     "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten bezweifeln, dass von dem Inselstaat eine Gefahr ausgeht. Auch die Demokraten hegen starke Zweifel daran. Von Samuel Jackisch.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+     "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
-     "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+     "titel": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+     "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+     "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -38,12 +44,6 @@
      "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,8 +51,8 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 26,
-   "heiss": 6,
+   "anzahl": 30,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
@@ -79,15 +79,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
-     "text": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen. Während sich Fans von Pyrotechnik für Silvester eindecken, bleiben Forderungen nach einem Böllerverbot aktuell.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
+     "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
+     "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+     "titel": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
+     "text": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen. Während sich Fans von Pyrotechnik für Silvester eindecken, bleiben Forderungen nach einem Böllerverbot aktuell.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,9 +96,15 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 15,
-   "heiss": 10,
+   "anzahl": 18,
+   "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
      "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
@@ -128,12 +134,6 @@
      "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Finnland meldet Luftraumverletzung durch Russland",
-     "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,9 +141,15 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 12,
-   "heiss": 9,
+   "anzahl": 14,
+   "heiss": 11,
    "meldungen": [
+    {
+     "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
      "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
@@ -172,12 +178,6 @@
      "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
      "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
-     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
      "quelle": "tagesschau"
     }
    ]
@@ -231,8 +231,8 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
-   "heiss": 5,
+   "anzahl": 10,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
@@ -247,27 +247,27 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
-     "text": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+     "titel": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+     "text": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
+     "text": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10656.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Trump nach US-Militärschlag gegen Kuba unter Druck",
+     "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
+     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "News kompakt: UN-Sicherheitsrat berät zu US-Angriff auf Kuba",
      "text": "Russland und China haben wegen des US-Angriffs gegen Kuba eine Sondersitzung des UN-Sicherheitsrats beantragt. Weltweit wird 2027 voraussichtlich jedes zwölfte Kind humanitäre Hilfe brauchen. Der DW-Nachrichtenüberblick.",
      "url": "https://www.dw.com/de/news-kompakt-un-sicherheitsrat-berät-zu-us-angriff-auf-kuba/a-80311441?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
-     "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
-     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "US-Kriegsschiff vor Kubas Küste gesichtet",
-     "text": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Karibikstaat entscheiden. Während Havanna seine Verteidigungsvorbereitungen intensiviert, warnt China die USA vor einer Eskalation.",
-     "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -276,8 +276,8 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 8,
-   "heiss": 4,
+   "anzahl": 7,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "Kommission soll sich mit Krawallen in Israel befassen",
@@ -321,8 +321,8 @@
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 6,
-   "heiss": 4,
+   "anzahl": 5,
+   "heiss": 3,
    "meldungen": [
     {
      "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
@@ -352,12 +352,6 @@
      "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
      "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
      "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Vom Geächteten zum Gesprächspartner - Frankreich und der RN",
-     "text": "Unternehmer treffen Marine Le Pen, in den Ministerien wächst die Offenheit für den RN. Ein Sieg bei der Präsidentenwahl im kommenden Jahr gilt als realistisch. Was ist vom einstigen Abwehrbündnis noch übrig?",
-     "url": "https://www.dw.com/de/vom-geächteten-zum-gesprächspartner-frankreich-und-der-rn/a-80166099?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -402,33 +396,6 @@
    ]
   },
   {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 3,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
-     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
-     "text": "Seit der Waffenruhe im Juni hatte Israel kein Ziel so nahe an der libanesischen Hauptstadt Beirut angegriffen. Nur einen Tag nach der Tötung eines Hisbollah-Kommandeurs meldet der Libanon einen weiteren Luftangriff.",
-     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
@@ -454,9 +421,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Wintermorgen in Indien, Gangesgavial am Narayani-Fluss, Times Square Ball",
-     "text": "Wintermorgen in Indien, Gangesgavial am Narayani-Fluss, Times Square Ball",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10654.html",
+     "titel": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
+     "text": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10656.html",
      "quelle": "tagesschau"
     },
     {
@@ -490,6 +457,27 @@
      "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
      "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -807,9 +795,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45278,
+   "wert": 45331,
    "einheit": "€",
-   "pct": 0.82,
+   "pct": 0.19,
    "verlauf": [
     44870,
     44041,
@@ -818,20 +806,20 @@
     46060,
     46024,
     45901,
-    45265
+    45312
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1450.13,
+   "wert": 1452.57,
    "einheit": "€",
-   "pct": 1.22
+   "pct": 1.04
   },
   {
    "name": "Solana",
-   "wert": 55.69,
+   "wert": 55.77,
    "einheit": "€",
-   "pct": 1.71
+   "pct": 1.29
   },
   {
    "name": "EUR/CHF",
