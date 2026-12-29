@@ -1,0 +1,66 @@
+{
+ "id": "zt-42-du-oeffnest-deinen-kleid",
+ "series": "Stell dir vor",
+ "episode": 42,
+ "title": "Das Sommer‑T‑Shirt",
+ "caption": "Stell dir vor, du findest das T‑Shirt, das nach Sommer riecht und perfekt passt. Welches Teil in deinem Kleiderschrank erinnert dich an deinen Lieblingssommer? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#animation",
+  "#fyp",
+  "#sommer"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du öffnest deinen Kleiderschrank und findest ein T-Shirt, das nach Sommer riecht und perfekt passt.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 1200,
+   "zahl_label": "Erinnerungen",
+   "text": "Stell dir vor, du öffnest deinen Schrank und entdeckst ein T‑Shirt, das nach Sommer riecht, und darüber leuchtet die Zahl 1200.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Der Duft lässt dich an die letzten warmen Nachmittage denken, du erinnerst dich an Eis und Sonnenstrahlen.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "text": "Du ziehst es an, es sitzt perfekt, fast wie für dich gemacht.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "zahl": 3000,
+   "zahl_label": "Momente",
+   "text": "Plötzlich erscheint die Zahl 3000, weil du dich jetzt an dreißig kleine Sommermomente erinnerst, die das T‑Shirt in dir weckt.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 5000,
+   "zahl_label": "Glücksmomente",
+   "pause": 1.0,
+   "text": "Dann springt die Anzeige auf 5000 – das ist das Gefühl, das du bekommst, wenn du das T‑Shirt trägst und das Herz schneller schlägt."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Und jetzt: Welches Teil in deinem Kleiderschrank lässt dich sofort an deinen Lieblingssommer denken?",
+   "pause": 0.0
+  }
+ ]
+}
