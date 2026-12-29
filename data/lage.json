@@ -1,14 +1,20 @@
 {
- "updated": 1798506049,
- "lagebild": "Weltweit dominieren militärische Spannungen: Die USA haben militärische Ziele in Kuba angegriffen und Russland hat mit einem Marschflugkörper über Finnland für eine Luftraumverletzung gesorgt. Gleichzeitig ist die Waffenruhe im Ukraine‑Krieg endgültig beendet, sodass erneute Angriffe auf Kiew gemeldet werden. Diese geopolitischen Krisen belasten die deutsche Wirtschaft, wodurch Lucas steigende Spritpreise, volatile Börsenkurse und allgemein höhere Lebenshaltungskosten spürt.",
+ "updated": 1798513269,
+ "lagebild": "Die jüngsten russischen Raketenangriffe auf Kiew markieren das derzeit wichtigste Ereignis weltweit. Sie treiben die Energie‑ und Spritpreise in Deutschland in die Höhe und sorgen für Nervosität an der Börse. Deshalb spürt Lucas die steigenden Kosten und die unsichere Kursentwicklung direkt.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 37,
-   "heiss": 23,
+   "anzahl": 38,
+   "heiss": 24,
    "meldungen": [
+    {
+     "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+     "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
      "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
@@ -16,15 +22,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
-     "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+     "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -37,12 +43,6 @@
      "titel": "Angriffe der USA: Was Trump von Kuba verlangt",
      "text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-     "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -106,12 +106,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
-     "text": "Der slowakische Regierungschef Fico gilt derzeit als russlandfreundlichster Regierungschef in der EU. Nun hat er erneut Kremlchef Putin getroffen. Dabei warb er für engere Beziehungen mit der EU - und kritisierte die Sanktionen.",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
      "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
@@ -133,6 +127,12 @@
      "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
      "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
      "quelle": "tagesschau"
     }
    ]
@@ -276,7 +276,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
+   "anzahl": 8,
    "heiss": 4,
    "meldungen": [
     {
@@ -289,12 +289,6 @@
      "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
      "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
      "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
-     "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
-     "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -313,6 +307,12 @@
      "titel": "US-Kriegsschiff vor Kubas Küste gesichtet",
      "text": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Karibikstaat entscheiden. Während Havanna seine Verteidigungsvorbereitungen intensiviert, warnt China die USA vor einer Eskalation.",
      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Ausblick 2027: Die Rivalität zwischen den USA und China",
+     "text": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
+     "url": "https://www.dw.com/de/ausblick-2027-die-rivalität-zwischen-den-usa-und-china/a-80277840?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -386,6 +386,33 @@
      "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
      "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 3,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+     "text": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -491,27 +518,6 @@
      "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
      "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -675,6 +681,27 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
+     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
+     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Österreich",
    "lat": 47.5,
    "lon": 14.6,
@@ -716,21 +743,6 @@
      "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
      "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -795,9 +807,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45834,
+   "wert": 45748,
    "einheit": "€",
-   "pct": -0.26,
+   "pct": 0.78,
    "verlauf": [
     44870,
     44041,
@@ -806,20 +818,20 @@
     46060,
     46024,
     45901,
-    45821
+    45748
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1470.34,
+   "wert": 1472.57,
    "einheit": "€",
-   "pct": -0.12
+   "pct": 0.97
   },
   {
    "name": "Solana",
-   "wert": 55.98,
+   "wert": 56.16,
    "einheit": "€",
-   "pct": 0.28
+   "pct": 1.54
   },
   {
    "name": "EUR/CHF",
