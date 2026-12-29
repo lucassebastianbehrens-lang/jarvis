@@ -1,51 +1,51 @@
 {
- "updated": 1798506025,
+ "updated": 1798531913,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
-   "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Automaton-Schwarm",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet"
+   "info": "letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet"
   },
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 20 Min"
+   "info": "ok · vor 28 Min"
   },
   {
    "name": "Royale",
-   "ok": true,
-   "info": "ok · vor 7 h"
+   "ok": false,
+   "info": "letzter Lauf vor 15 h (erwartet alle 14 h) → selbst gestartet"
   },
   {
    "name": "Meme-Makler Max",
-   "ok": true,
-   "info": "ok · vor 2 h"
+   "ok": false,
+   "info": "letzter Lauf vor 3 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 17 h"
+   "info": "ok · vor 24 h"
   },
   {
    "name": "Agentin Ada",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 5 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 11 h"
+   "info": "ok · vor 18 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 42 Min"
+   "info": "ok · vor 8 h"
   },
   {
    "name": "Postbote Paul",
@@ -54,14 +54,13 @@
   },
   {
    "name": "Regisseurin Rita",
-   "ok": false,
-   "info": "letzter Lauf fehlgeschlagen (failure) → automatisch neu gestartet",
-   "url": "https://github.com/lucassebastianbehrens-lang/jarvis/actions/runs/52415469781"
+   "ok": true,
+   "info": "ok · vor 6 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 19 Min aktualisiert"
+   "info": "zuletzt vor 27 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -71,22 +70,17 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.4 s"
+   "info": "antwortet in 0.2 s"
   }
  ],
  "repariert": [
-  "Automaton Ava",
   "Automaton-Schwarm",
+  "Royale",
+  "Meme-Makler Max",
   "Agentin Ada",
-  "Postbote Paul",
-  "Regisseurin Rita"
+  "Postbote Paul"
  ],
  "verlauf": [
-  {
-   "t": 1797517012,
-   "ok": 9,
-   "n": 14
-  },
   {
    "t": 1797536466,
    "ok": 11,
@@ -319,6 +313,11 @@
   },
   {
    "t": 1798506025,
+   "ok": 9,
+   "n": 14
+  },
+  {
+   "t": 1798531913,
    "ok": 9,
    "n": 14
   }
