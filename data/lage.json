@@ -1,14 +1,20 @@
 {
- "updated": 1798564212,
- "lagebild": "Weltweit steht die erneute Verschärfung des Russland‑Ukraine‑Kriegs im Fokus, nachdem Russland nach dem Ende der Waffenruhe Kiew mit Raketen angegriffen hat und erneut zivile Opfer in der Ukraine gemeldet wurden. Die anhaltenden Angriffe erhöhen die Unsicherheit in Europa und wirken sich unmittelbar auf die deutschen Märkte aus. Die Bundesregierung zweifelt an der Einhaltung des Völkerrechts, was die Börse verunsichert und damit auch Lucas' Preise, Spritkosten und Investitionen belastet.",
+ "updated": 1798578917,
+ "lagebild": "Weltweit stehen die erneuten US‑Angriffe auf Kuba und die anhaltenden russischen Angriffe in der Ukraine im Vordergrund.  \nDie EU richtet zudem einen sorgenvollen Blick auf zahlreiche bevorstehende Wahlen in mehreren Mitgliedstaaten.  \nFür Lucas in Deutschland ist besonders relevant, dass die Bundesregierung die Einhaltung des Völkerrechts bezweifelt.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 36,
-   "heiss": 23,
+   "anzahl": 37,
+   "heiss": 25,
    "meldungen": [
+    {
+     "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+     "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
      "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
@@ -22,72 +28,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
-     "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
      "quelle": "tagesschau"
     },
     {
+     "titel": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+     "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
      "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
      "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
-     "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
-     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 31,
-   "heiss": 10,
-   "meldungen": [
-    {
-     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
-     "text": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ein Überblick.",
-     "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundesarbeitsminister Alexander Schweitzer über die Rentenpläne der Bundesregierung",
-     "text": "Bundesarbeitsminister Alexander Schweitzer über die Rentenpläne der Bundesregierung",
-     "url": "https://www.tagesschau.de/video/video-1708048.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Liveblog zu US-Angriff: ++ Putin zeigt sich solidarisch mit Kuba ++",
-     "text": "Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch erklärt. In Deutschland fordern die Grünen eine klare Positionierung von Bundeskanzler Merz zum US-Angriff.",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -99,6 +54,12 @@
    "anzahl": 19,
    "heiss": 13,
    "meldungen": [
+    {
+     "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+     "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
      "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
@@ -128,11 +89,50 @@
      "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 25,
+   "heiss": 8,
+   "meldungen": [
+    {
+     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+     "text": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
+     "text": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ein Überblick.",
+     "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
+     "text": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen. Während sich Fans von Pyrotechnik für Silvester eindecken, bleiben Forderungen nach einem Böllerverbot aktuell.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,7 +141,7 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 13,
+   "anzahl": 12,
    "heiss": 10,
    "meldungen": [
     {
@@ -235,15 +235,15 @@
    "heiss": 4,
    "meldungen": [
     {
-     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+     "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "US-Angriff auf Kuba: China und Russland beantragen Dringlichkeitssitzung des UN-Sicherheitsrats",
-     "text": "US-Angriff auf Kuba: China und Russland beantragen Dringlichkeitssitzung des UN-Sicherheitsrats",
-     "url": "https://www.tagesschau.de/video/video-1708248.html",
+     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -276,7 +276,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
     {
@@ -304,15 +304,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
-     "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
      "text": "In Israel ist es bei Kundgebungen gegen die Regierung von Premier Eisenkot erneut zu Ausschreitungen gekommen. Ex-Ministerpräsident Netanjahu bekräftigte, die Proteste würden bis zum Sturz der Regierung fortgesetzt.",
      "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
+     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
+     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -675,6 +675,21 @@
    ]
   },
   {
+   "land": "Mexiko",
+   "lat": 23.6,
+   "lon": -102.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Marie-Kristin Boese, ARD Mexiko-Stadt, zur aktuellen Lage in Kuba einen Tag nach US-Angriff",
+     "text": "Marie-Kristin Boese, ARD Mexiko-Stadt, zur aktuellen Lage in Kuba einen Tag nach US-Angriff",
+     "url": "https://www.tagesschau.de/video/video-1708304.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -733,24 +748,14 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Syrien",
-   "lat": 35.0,
-   "lon": 38.5,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-     "text": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
+  {
+   "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+   "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+   "quelle": "tagesschau"
+  },
   {
    "titel": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
@@ -785,19 +790,14 @@
    "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
    "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Viele Tote bei Angriff auf Kirche in Mosambik",
-   "url": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45275,
+   "wert": 45171,
    "einheit": "€",
-   "pct": -0.58,
+   "pct": -0.91,
    "verlauf": [
     44870,
     44041,
@@ -806,38 +806,38 @@
     46060,
     46024,
     45901,
-    45101
+    44970
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1450.88,
+   "wert": 1445.87,
    "einheit": "€",
-   "pct": 0.18
+   "pct": -0.93
   },
   {
    "name": "Solana",
-   "wert": 56.0,
+   "wert": 55.63,
    "einheit": "€",
-   "pct": 1.14
+   "pct": 0.03
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9242,
    "einheit": "",
-   "pct": 0.05
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83415,
    "einheit": "",
-   "pct": -0.15
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0662,
    "einheit": "",
-   "pct": -0.14
+   "pct": 0.0
   }
  ],
  "fx": {
