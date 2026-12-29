@@ -1,17 +1,23 @@
 {
- "updated": 1798548018,
- "lagebild": "Das Ende der Waffenruhe und die erneuten russischen Raketenangriffe auf Kiew bestimmen derzeit die weltweite Lage. UNICEF meldet, dass jedes zwölfte Kind dringend humanitäre Hilfe benötigt. In Deutschland beobachtet Lucas die offiziellen Zweifel der Bundesregierung an der Einhaltung des Völkerrechts.",
+ "updated": 1798564212,
+ "lagebild": "Weltweit steht die erneute Verschärfung des Russland‑Ukraine‑Kriegs im Fokus, nachdem Russland nach dem Ende der Waffenruhe Kiew mit Raketen angegriffen hat und erneut zivile Opfer in der Ukraine gemeldet wurden. Die anhaltenden Angriffe erhöhen die Unsicherheit in Europa und wirken sich unmittelbar auf die deutschen Märkte aus. Die Bundesregierung zweifelt an der Einhaltung des Völkerrechts, was die Börse verunsichert und damit auch Lucas' Preise, Spritkosten und Investitionen belastet.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 37,
-   "heiss": 22,
+   "anzahl": 36,
+   "heiss": 23,
    "meldungen": [
     {
+     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
      "quelle": "tagesschau"
     },
@@ -38,12 +44,6 @@
      "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
      "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
-     "text": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,9 +51,15 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 30,
-   "heiss": 9,
+   "anzahl": 31,
+   "heiss": 10,
    "meldungen": [
+    {
+     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
      "text": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ein Überblick.",
@@ -73,21 +79,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Alexander Schweitzer, Bundesarbeitsminister, über die Rentenpläne der Bundesregierung",
-     "text": "Alexander Schweitzer, Bundesarbeitsminister, über die Rentenpläne der Bundesregierung",
+     "titel": "Bundesarbeitsminister Alexander Schweitzer über die Rentenpläne der Bundesregierung",
+     "text": "Bundesarbeitsminister Alexander Schweitzer über die Rentenpläne der Bundesregierung",
      "url": "https://www.tagesschau.de/video/video-1708048.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
-     "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
+     "titel": "Liveblog zu US-Angriff: ++ Putin zeigt sich solidarisch mit Kuba ++",
+     "text": "Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch erklärt. In Deutschland fordern die Grünen eine klare Positionierung von Bundeskanzler Merz zum US-Angriff.",
      "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
-     "text": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen. Während sich Fans von Pyrotechnik für Silvester eindecken, bleiben Forderungen nach einem Böllerverbot aktuell.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,12 +96,12 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 12,
+   "anzahl": 19,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
      "quelle": "tagesschau"
     },
@@ -141,12 +141,12 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 14,
-   "heiss": 11,
+   "anzahl": 13,
+   "heiss": 10,
    "meldungen": [
     {
      "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
      "quelle": "tagesschau"
     },
@@ -232,14 +232,8 @@
    "lat": 35.9,
    "lon": 104.2,
    "anzahl": 10,
-   "heiss": 3,
+   "heiss": 4,
    "meldungen": [
-    {
-     "titel": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
-     "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
      "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
@@ -247,15 +241,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
-     "text": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
+     "titel": "US-Angriff auf Kuba: China und Russland beantragen Dringlichkeitssitzung des UN-Sicherheitsrats",
+     "text": "US-Angriff auf Kuba: China und Russland beantragen Dringlichkeitssitzung des UN-Sicherheitsrats",
+     "url": "https://www.tagesschau.de/video/video-1708248.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
      "text": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10656.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+     "text": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -318,45 +318,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 5,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Präsidentschaftswahl in Frankreich vorverlegt",
-     "text": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Frankreich und die Illusion vom mächtigen Präsidenten",
-     "text": "Alle fünf Jahre wählen die Franzosen einen Präsidenten, der das Land verändern soll. Doch dessen Handlungsspielraum schrumpft. Wird die Fixierung auf den Élysée-Palast selbst zum politischen Problem?",
-     "url": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
-     "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
-     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
-     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
-     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Australien",
    "lat": -25.3,
    "lon": 133.8,
@@ -392,6 +353,39 @@
      "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 4,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Frankreich und die Illusion vom mächtigen Präsidenten",
+     "text": "Alle fünf Jahre wählen die Franzosen einen Präsidenten, der das Land verändern soll. Doch dessen Handlungsspielraum schrumpft. Wird die Fixierung auf den Élysée-Palast selbst zum politischen Problem?",
+     "url": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
+     "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
+     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
+     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
+     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -479,6 +473,33 @@
      "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 3,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
+     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
+     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -669,23 +690,17 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 2,
+   "land": "Spanien",
+   "lat": 40.4,
+   "lon": -3.7,
+   "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
-     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
-     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "titel": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+     "text": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -733,29 +748,9 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Afghanistan",
-   "lat": 33.9,
-   "lon": 67.7,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Roya Karimi: Von der Kinderbraut in Afghanistan zur Bodybuilding-Elite",
-     "text": "In Afghanistan entkommt Roya Karimi der Zwangsehe, in Norwegen baut sie sich ein neues Leben auf. Heute ist sie eine Bodybuilderin von Weltklasse und macht afghanischen Frauen Mut, nach Freiheit und Träumen zu streben.",
-     "url": "https://www.dw.com/de/roya-karimi-von-der-kinderbraut-in-afghanistan-zur-bodybuilding-elite/a-80021046?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
   }
  ],
  "ohne_land": [
-  {
-   "titel": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
-   "url": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
-   "quelle": "tagesschau"
-  },
   {
    "titel": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
@@ -769,6 +764,11 @@
   {
    "titel": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
    "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+   "quelle": "tagesschau"
+  },
+  {
+   "titel": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+   "url": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -795,9 +795,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45331,
+   "wert": 45275,
    "einheit": "€",
-   "pct": 0.19,
+   "pct": -0.58,
    "verlauf": [
     44870,
     44041,
@@ -806,44 +806,44 @@
     46060,
     46024,
     45901,
-    45312
+    45101
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1452.57,
+   "wert": 1450.88,
    "einheit": "€",
-   "pct": 1.04
+   "pct": 0.18
   },
   {
    "name": "Solana",
-   "wert": 55.77,
+   "wert": 56.0,
    "einheit": "€",
-   "pct": 1.29
+   "pct": 1.14
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9237,
+   "wert": 0.9242,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.05
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83538,
+   "wert": 0.83415,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.15
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0677,
+   "wert": 1.0662,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.14
   }
  ],
  "fx": {
-  "CHF": 0.9237,
-  "GBP": 0.83538,
-  "USD": 1.0677
+  "CHF": 0.9242,
+  "GBP": 0.83415,
+  "USD": 1.0662
  },
  "fehler": []
 }
