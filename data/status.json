@@ -1,26 +1,26 @@
 {
- "updated": 1798531913,
+ "updated": 1798564174,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
    "ok": true,
-   "info": "ok · vor 5 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Automaton-Schwarm",
-   "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 5 h"
   },
   {
    "name": "Trader Toni",
    "ok": true,
-   "info": "ok · vor 28 Min"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Royale",
-   "ok": false,
-   "info": "letzter Lauf vor 15 h (erwartet alle 14 h) → selbst gestartet"
+   "ok": true,
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,37 +30,37 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 24 h"
+   "info": "ok · vor 9 h"
   },
   {
    "name": "Agentin Ada",
    "ok": false,
-   "info": "letzter Lauf vor 5 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 18 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 8 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Postbote Paul",
    "ok": false,
-   "info": "letzter Lauf vor 6 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 7 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": true,
-   "info": "ok · vor 6 h"
+   "info": "ok · vor 1 h"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": true,
-   "info": "zuletzt vor 27 Min aktualisiert"
+   "info": "zuletzt vor 70 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -70,22 +70,15 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.2 s"
+   "info": "antwortet in 0.4 s"
   }
  ],
  "repariert": [
-  "Automaton-Schwarm",
-  "Royale",
   "Meme-Makler Max",
   "Agentin Ada",
   "Postbote Paul"
  ],
  "verlauf": [
-  {
-   "t": 1797536466,
-   "ok": 11,
-   "n": 14
-  },
   {
    "t": 1797550431,
    "ok": 12,
@@ -319,6 +312,11 @@
   {
    "t": 1798531913,
    "ok": 9,
+   "n": 14
+  },
+  {
+   "t": 1798564174,
+   "ok": 11,
    "n": 14
   }
  ]
