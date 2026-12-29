@@ -1,0 +1,68 @@
+{
+ "id": "zt-43-du-schaust-auf-dein-hand",
+ "series": "Stell dir vor",
+ "episode": 43,
+ "title": "Nur 1 % Akku",
+ "caption": "Stell dir vor, du schaust auf dein Handy und siehst: 1 % Akku, aber dein wichtigstes Video läuft trotzdem. Wie hast du das geschafft? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#video",
+  "#handy",
+  "#tiktok"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du schaust auf dein Handy und siehst, dass du noch genau 1 % Akku hast, aber das wichtigste Video des Tages flüssig lädt.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "handy",
+   "zahl": 1,
+   "zahl_label": "Akku",
+   "text": "Stell dir vor, du checkst dein Handy und siehst: nur noch ein Prozent Akku.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "handy",
+   "text": "Du willst gerade dein wichtigstes Video hochladen, aber dein Akku ist fast leer.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 30,
+   "zahl_label": "Video",
+   "pause": 0.8,
+   "text": "Das Video startet trotzdem und ist schon zu dreißig Prozent geladen."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "freude",
+   "prop": "handy",
+   "zahl": 70,
+   "zahl_label": "Video",
+   "pause": 1.0,
+   "text": "Der Upload läuft weiter, obwohl der Akku bei einem Prozent bleibt."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "handy",
+   "zahl": 100,
+   "zahl_label": "Video",
+   "pause": 1.2,
+   "text": "Und dann – fertig! Das Video ist vollständig hochgeladen, während dein Handy noch einen Prozent bleibt."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "zeigen",
+   "prop": "handy",
+   "text": "Hast du schon mal ein Video hochgeladen, als dein Akku knapp war? Welche Tricks nutzt du?",
+   "pause": 0.0
+  }
+ ]
+}

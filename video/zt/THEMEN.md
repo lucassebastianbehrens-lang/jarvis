@@ -44,7 +44,7 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du gehst zum Park und ein Eichhörnchen legt eine Nuss genau vor deine Füße, genau in dem Moment, in dem du an etwas Wichtiges denkst. (zt-40-du-gehst-zum-park-und-ei)
 - [x] Du blickst aus dem Fenster und merkst, dass die Ampel für jeden deiner Schritte exakt auf Grün springt. (zt-41-du-blickst-aus-dem-fenst)
 - [x] Du öffnest deinen Kleiderschrank und findest ein T-Shirt, das nach Sommer riecht und perfekt passt. (zt-42-du-oeffnest-deinen-kleid)
-- [ ] Du schaust auf dein Handy und siehst, dass du noch genau 1 % Akku hast, aber das wichtigste Video des Tages flüssig lädt.
+- [x] Du schaust auf dein Handy und siehst, dass du noch genau 1 % Akku hast, aber das wichtigste Video des Tages flüssig lädt. (zt-43-du-schaust-auf-dein-hand)
 - [ ] Du setzt dich ins Café und der Stuhl gegenüber zieht sich von selbst einen Zentimeter näher heran.
 - [ ] Du tippst eine Nachricht an deinen besten Freund und er schreibt exakt im selben Moment genau dasselbe zurück.
 - [ ] Du nimmst den letzten Schluck aus deiner Tasse und merkst, dass sie sich wie von Zauberhand wieder füllt.
