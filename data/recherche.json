@@ -1,17 +1,35 @@
 {
  "v2": 1,
- "updated": 1798446227,
- "fazit": "Durch die Kombination dieser Tools wird Jarvis zu einem vollautomatisierten, kosteneffizienten Produktions- und Monitoring‑System für Lucas’ Online‑Geschäfte.",
- "web": "**1. Luma AI Dream Machine** – Text‑zu‑Video‑Generator, der aus einem Bild + Prompt kurze animierte Clips erzeugt und dank der kostenlosen Tier‑Stufe bis zu 30 Videos/Monat ermöglicht; ist gerade der Kern des TikTok‑Trends „AI‑Time‑Travel“【1†L11-L14】【1†L45-L48】.  \n[https://lumalabs.ai/dream‑machine](https://lumalabs.ai/dream-machine)\n\n**2. Kling AI** – Chinesischer Sora‑Konkurrent, der mehrstufige 1080p‑Videos (bis 120 fps) aus Text erzeugt und in TikTok‑Feeds viral geht【3†L20-L23】【3†L44-L48】.  \n[https://kling.ai](https://kling.ai)\n\n**3. Viggle AI** – Video‑Tool, das statische Bilder mit „Mix“‑ und „Move“-Funktionen in tanzende TikTok‑Clips verwandelt; zahlreiche 10 M‑Views‑Videos nutzen den Trend【2†L15-L23】【2†L45-L48】.  \n[https://viggle.ai](https://viggle.ai)\n\n**4. CapCut AI Voice‑Generator** – Kostenlose Text‑zu‑Speech‑Lösung mit vielen Stimmen & Effekten, die TikTok‑Creator für Voice‑overs und Charakter‑Sketche nutzen【9†L6-L9】【9†L16-L20】.  \n[https://www.capcut.com/tools/tiktok‑ai‑voice](https://www.capcut.com/tools/tiktok-ai-voice)\n\n**5. Google Flow Agent** – Neuer Google‑Flow‑Assistent, der aus einer einzigen Prompt‑Beschreibung ein 60‑Sekunden‑Multi‑Shot‑Video plant, schneidet und vertont; Early‑Access‑Nutzer erhalten täglich 50 Credits kostenlos【22†L9-L12】【22†L55-L60】.  \n[https://flow.google.com](https://flow.google.com)\n\n**6. Google Stitch Skills** – Kostenlose Bibliothek von 16 Open‑Source‑Skills, die KI‑Coding‑Agenten (Claude, Codex, Cursor u.a.) UI‑Design, Code‑Generierung und Produkt‑Walkthrough‑Videos ermöglicht; beinhaltet ein MCP‑Server‑Endpunkt【24†L9-L13】【24†L20-L23】.  \n[https://stitch.withgoogle.com](https://stitch.withgoogle.com)\n\n**7. Second Brain for AI 4.2** – Open‑Source‑MCP‑Server (MIT‑Lizenz) für geteiltes Gedächtnis zwischen Claude, ChatGPT, Cursor & Co.; bietet Memory‑Explorer, Undo‑Funktion und Fakten‑Historie – kostenlos verfügbar seit 26. Dez. 2026【27†L23-L28】【27†L32‑36】.  \n[https://second‑brain.ai](https://second-brain.ai)\n\n**8. Loglane** – Open‑Source‑Observability‑Plattform (OpenTelemetry‑native) mit eigenem MCP‑Server, mit dem KI‑Agenten Logs, Traces & Metriken abfragen können; kostenlos selbst‑gehostet auf Cloudflare【31†L8‑12】【31†L28‑33】.  \n[https://loglane.dev](https://loglane.dev)",
+ "updated": 1798533033,
+ "fazit": "",
+ "web": "**1. Luma AI – Dream Machine** – erzeugt aus einem einzelnen Bild und einem Text‑Prompt ein kurzer, animierter Clip; ist seit einer Woche das Herzstück des TikTok‑Trends „AI‑Time‑Travel“【12†L11-L13】【12†L45-L47】  \n\n**2. Studio Ghibli‑Filter (TikTok)** – verwandelt dein Gesicht per KI in einen Charakter im typischen Ghibli‑Anime‑Stil und sorgt für über 180 000 Aufrufe【13†L16-L22】  \n\n**3. Lego AI‑Filter (TikTok)** – wandelt Personen, Tiere und Objekte in bunte Lego‑Steine um und lässt die Videos wie ein Lego‑Set wirken【17†L13-L15】【17†L24-L26】  \n\n**4. Sandboxguard X402** – ein AI‑Code‑Execution‑Sandbox‑Firewall, das vm2/Python‑Escapes, Docker‑Socket‑ und SSRF‑Angriffe für nur $0,002 pro Aufruf blockiert【15†L50-L52】  \n\n**5. Levelrail** – selbst‑gehosteter MCP‑Server, der Levelrail‑Deployments, Server, Datenbanken und Domains für Agenten bereitstellt【15†L51-L53】  \n\n**6. DripGrep** – read‑only‑Schema‑Katalog & Suche über Parquet, Arrow, DuckDB, SQLite, Excel, HDF5 & CSV, ideal für datenintensive Agenten【15†L53-L55】  \n\n**7. TaskBeacon** – Benachrichtigt AI‑Agenten, wenn geplante Jobs, Skripte, Power‑BI‑Refreshes oder Webseiten ausfallen oder verspätet sind【15†L54-L56】  \n\n**8. SayShape** – generative UI, die Diagramme, Dashboards, Tabellen und Formulare direkt im Chat zeichnet – komplett kostenlos und Open‑Source【15†L58-L60】",
  "neu": [
-  "259cb9786b",
-  "46d4f1b297",
-  "17a1c8babe",
-  "a0bd4926a8",
-  "af069c508f",
-  "a0daf3a304"
+  "dcb2632c3b",
+  "73b1feeb8f"
  ],
  "items": [
+  {
+   "titel": "ai-api-price-calculator",
+   "url": "https://github.com/cscsearching/ai-api-price-calculator",
+   "quelle": "GitHub",
+   "was": "Ein Tool, das Preise und Zuverlässigkeit verschiedener AI-API‑Mittel vergleicht.",
+   "nutzen": "Hilft Lucas, die kostengünstigsten Anlaufstellen für seine KI‑Videos und Bots auszuwählen, wodurch Ersparnisse entstehen.",
+   "vorschlag": "In Jarvis einen API‑Preis‑Dashboard‑Bot einbinden, der bei jeder Anfrage die günstigste Option auswählt und automatisch die API‑Schlüssel ändert.",
+   "punkte": 90,
+   "id": "dcb2632c3b",
+   "t": 1798533033
+  },
+  {
+   "titel": "Inferrax",
+   "url": "https://github.com/erfanzar/inferrax",
+   "quelle": "GitHub",
+   "was": "Ein Apple‑Silicon‑optimiertes LLM‑Inference‑Engine, das 95B MoE‑Modelle mit ca. 23 GiB RAM ausführen kann.",
+   "nutzen": "Ermöglicht Lucas, KI‑Modelle lokal zu betreiben und damit auf teure Cloud‑Kosten zu verzichten, ideal für Groq‑Alternative.",
+   "vorschlag": "Jarvis installiert Inferrax als lokale LLM‑Server; die Web‑App nutzt über REST API die Modelle für Text‑Generierung und Video‑Script‑Erstellung.",
+   "punkte": 85,
+   "id": "73b1feeb8f",
+   "t": 1798533033
+  },
   {
    "titel": "Luma AI Dream Machine",
    "url": "https://lumalabs.ai/dream-machine",
@@ -649,28 +667,6 @@
    "punkte": 91,
    "id": "ca2ec4f80e",
    "t": 1797263701
-  },
-  {
-   "titel": "Jaksenc/icon-design",
-   "url": "https://github.com/Jaksenc/icon-design",
-   "quelle": "GitHub",
-   "was": "Ein Skill zur Generierung von App‑Icons für Claude Code, Codex und Cursor",
-   "nutzen": "Lucas kann individuell gestaltete Icons für seine Etsy‑Vorlagen und eigene Apps ohne Design‑Kosten erstellen",
-   "vorschlag": "Jarvis integriert den Icon‑Design‑Skill als Skript, um bei jedem neuen Produkt‑Upload automatisch passende Icons zu generieren",
-   "punkte": 65,
-   "id": "38a5187bce",
-   "t": 1797172580
-  },
-  {
-   "titel": "machinas-ugc-studio",
-   "url": "https://github.com/machina-exm/machinas-ugc-studio",
-   "quelle": "GitHub",
-   "was": "Open‑source Studio zur lokalen AI‑Erstellung von UGC mit vier Agenten (Teardown, Scriptwriter, Montage etc.)",
-   "nutzen": "Ermöglicht Lucas, TikTok‑Videos und Etsy‑Vorlagen ohne teure APIs zu generieren",
-   "vorschlag": "Integriere das Studio als GitHub Action in Jarvis, um automatisierte Video‑ und Vorlage‑Workflows auszuführen",
-   "punkte": 90,
-   "id": "992ec3fb32",
-   "t": 1797090147
   }
  ]
 }
