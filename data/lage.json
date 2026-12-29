@@ -1,12 +1,12 @@
 {
- "updated": 1798484958,
- "lagebild": "Das wichtigste weltweite Ereignis ist das offizielle Ende der Weihnachts‑Waffenruhe im Ukraine‑Krieg und die erneuten russischen Angriffe auf Kiew. Gleichzeitig haben russische Marschflugkörper die Luftfahrt in Finnland gestört, und die USA haben militärische Ziele in Kuba angegriffen. Diese geopolitischen Spannungen erhöhen die Unsicherheit an den Finanzmärkten, was für Lucas in Deutschland direkte Folgen für Preise, Sprit und die Börse hat.",
+ "updated": 1798506049,
+ "lagebild": "Weltweit dominieren militärische Spannungen: Die USA haben militärische Ziele in Kuba angegriffen und Russland hat mit einem Marschflugkörper über Finnland für eine Luftraumverletzung gesorgt. Gleichzeitig ist die Waffenruhe im Ukraine‑Krieg endgültig beendet, sodass erneute Angriffe auf Kiew gemeldet werden. Diese geopolitischen Krisen belasten die deutsche Wirtschaft, wodurch Lucas steigende Spritpreise, volatile Börsenkurse und allgemein höhere Lebenshaltungskosten spürt.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 36,
+   "anzahl": 37,
    "heiss": 23,
    "meldungen": [
     {
@@ -48,11 +48,56 @@
    ]
   },
   {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 24,
+   "heiss": 6,
+   "meldungen": [
+    {
+     "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
+     "text": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "43 Kugelbomben in Berliner Privatwohnung gefunden",
+     "text": "In Berlin hat die Polizei ein Lager gefährlicher Kugelbomben ausgehoben. Insgesamt befanden sich 132 Kilo Sprengstoff in der Wohnung, in der auch ein Säugling lebt. Weitere Durchsuchungen in Brandenburg und Sachsen-Anhalt laufen.",
+     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-kugelbomben-fund-privatwohnung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+     "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+     "text": "Dienstag gibts viele Wolken und gebietsweise etwas Regen, in den Hochlagen ein paar Flocken. Im Norden und Nordosten regnet es häufiger und es ist windig, in Alpennähe freundlich. 4 bis 11 Grad.",
+     "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 16,
-   "heiss": 10,
+   "anzahl": 15,
+   "heiss": 9,
    "meldungen": [
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
@@ -88,51 +133,6 @@
      "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
      "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 24,
-   "heiss": 6,
-   "meldungen": [
-    {
-     "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Iris Sayram, ARD Berlin, zur Reaktionen in Berlin auf den US-Angriff auf Kuba",
-     "text": "Iris Sayram, ARD Berlin, zur Reaktionen in Berlin auf den US-Angriff auf Kuba",
-     "url": "https://www.tagesschau.de/video/video-1707724.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
-     "text": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "43 Kugelbomben in Berliner Privatwohnung gefunden",
-     "text": "In Berlin hat die Polizei ein Lager gefährlicher Kugelbomben ausgehoben. Insgesamt befanden sich 132 Kilo Sprengstoff in der Wohnung, in der auch ein Säugling lebt. Weitere Durchsuchungen in Brandenburg und Sachsen-Anhalt laufen.",
-     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-kugelbomben-fund-privatwohnung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
-     "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -390,33 +390,6 @@
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 3,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
-     "text": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefo",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Libanon",
    "lat": 33.9,
    "lon": 35.9,
@@ -518,6 +491,27 @@
      "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
      "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -666,21 +660,6 @@
    ]
   },
   {
-   "land": "Mexiko",
-   "lat": 23.6,
-   "lon": -102.6,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Marie-Kristin Boese, ARD Mexiko-Stadt, zur Lage in Kuba nach US-Angriff",
-     "text": "Marie-Kristin Boese, ARD Mexiko-Stadt, zur Lage in Kuba nach US-Angriff",
-     "url": "https://www.tagesschau.de/video/video-1707800.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -754,6 +733,21 @@
      "quelle": "DW"
     }
    ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Wann kommt das Böllerverbot zu Silvester in Deutschland?",
+     "text": "Nach der Volksabstimmung für ein Böllerverbot in der Schweiz wächst der Druck, Feuerwerk zum Jahresausklang zu verbieten. Der Pyrotechnik-Verband ist dagegen, für Verletzte, Ärzte und die Polizei ist es höchste Zeit.",
+     "url": "https://www.dw.com/de/wann-kommt-das-böllerverbot-zu-silvester-in-deutschland/a-80240942?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
   }
  ],
  "ohne_land": [
@@ -801,31 +795,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45417,
+   "wert": 45834,
    "einheit": "€",
-   "pct": -3.18,
+   "pct": -0.26,
    "verlauf": [
-    42036,
     44870,
     44041,
     45939,
     46463,
     46060,
     46024,
-    45276
+    45901,
+    45821
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1445.13,
+   "wert": 1470.34,
    "einheit": "€",
-   "pct": -3.95
+   "pct": -0.12
   },
   {
    "name": "Solana",
-   "wert": 55.33,
+   "wert": 55.98,
    "einheit": "€",
-   "pct": -3.24
+   "pct": 0.28
   },
   {
    "name": "EUR/CHF",
