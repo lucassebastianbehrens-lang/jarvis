@@ -1,37 +1,44 @@
 {
- "t": 1798466753,
- "datum": "Montag, 28.12.2026",
- "fazit": "Deine Bots haben 46 Aufträge erledigt (davon 2 mit Fehlern) und du hast 6 neue Tools entdeckt, wobei Luma AI Dream Machine besonders hervorsticht. Wichtig heute: Halte den Automaton Ava im Auge, da er gerade eigenständig neu gestartet ist.",
+ "t": 1798550817,
+ "datum": "Dienstag, 29.12.2026",
+ "fazit": "Heute haben 12 Bots 48 Aufträge erledigt (davon 4 fehlerhaft) und es gibt neue Aufträge, Tools und ein paar kleinere Probleme, die bereits behoben wurden. Priorität: Die neuen Aufträge, besonders das „ATS‑Friendly Resume Design“, sofort angehen.",
  "zeilen": [
-  "🤖 12 Bots haben 46 Aufträge erledigt, 2 mit Fehler.",
+  "🤖 12 Bots haben 48 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 750,06 € (-11,48 € in 24 h), 3 Trades – Spielgeld",
-  "📚 6 neue Tools/Trends entdeckt – Top: Luma AI Dream Machine.",
-  "🛡️ Wächter: 5 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 746,17 € (-3,89 € in 24 h), 2 Trades – Spielgeld",
+  "🔭 6 neue Aufträge gefunden, z. B. „ATS-Friendly Resume Design und Formatierung“.",
+  "📚 2 neue Tools/Trends entdeckt – Top: ai-api-price-calculator.",
+  "🛡️ Wächter: 5 Problem(e) – Automaton-Schwarm: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton-Schwarm, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
  ],
  "bots": [
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 8,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 7,
-   "fehler": 0
-  },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
    "ok": 4,
-   "fehler": 2
+   "fehler": 4
   },
   {
    "name": "Agentin Ada",
    "icon": "🛰️",
+   "ok": 6,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 6,
+   "fehler": 0
+  },
+  {
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 6,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
    "ok": 5,
    "fehler": 0
   },
@@ -42,45 +49,39 @@
    "fehler": 0
   },
   {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 4,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 4,
+   "name": "Royale",
+   "icon": "🎰",
+   "ok": 3,
    "fehler": 0
   },
   {
    "name": "Wächter Willi",
    "icon": "🛡️",
-   "ok": 4,
+   "ok": 3,
    "fehler": 0
   },
   {
-   "name": "Royale",
-   "icon": "🎰",
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 3,
+   "fehler": 0
+  },
+  {
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 1,
    "fehler": 0
   },
   {
    "name": "Forscherin Frieda",
    "icon": "📚",
    "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Scout Sam",
-   "icon": "🔭",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Butler Bruno",
-   "icon": "🎩",
-   "ok": 0,
    "fehler": 0
   }
  ],
@@ -93,41 +94,39 @@
    "pnl": 0
   },
   "Memecoin-Bot": {
-   "wert": 750.06,
-   "diff": -11.48,
-   "trades": 3,
+   "wert": 746.17,
+   "diff": -3.89,
+   "trades": 2,
    "gewinner": 1,
-   "pnl": -11.49
+   "pnl": -3.89
   }
  },
  "neu": [
   {
-   "titel": "Luma AI Dream Machine",
-   "nutzen": "Ermöglicht Lucas, schnell TikTok‑Videos ohne teure Render‑Software zu produzieren",
-   "url": "https://lumalabs.ai/dream-machine"
+   "titel": "ai-api-price-calculator",
+   "nutzen": "Hilft Lucas, die kostengünstigsten Anlaufstellen für seine KI‑Videos und Bots auszuwählen, wodurch Ersparnisse entstehen.",
+   "url": "https://github.com/cscsearching/ai-api-price-calculator"
   },
   {
-   "titel": "CapCut AI Voice Generator",
-   "nutzen": "Lucas kann Voice‑Overs für TikTok‑Videos erstellen ohne eigene Sprecherkosten",
-   "url": "https://www.capcut.com/tools/tiktok-ai-voice"
-  },
-  {
-   "titel": "Google Flow Agent",
-   "nutzen": "Schneller Produktionsprozess: Lucas muss nicht selbst planen, sondern kann komplette Videos in wenigen Minuten erhalten",
-   "url": "https://flow.google.com"
-  },
-  {
-   "titel": "Second Brain for AI 4.2",
-   "nutzen": "Erlaubt Lucas, Kontexte zwischen mehreren Agenten (z.B. Video‑Generator, Text‑Generator) zu teilen und konsistent zu bleiben",
-   "url": "https://second-brain.ai"
-  },
-  {
-   "titel": "Loglane",
-   "nutzen": "Lucas kann den Betrieb seiner Bots in Echtzeit überwachen und Probleme schnell identifizieren",
-   "url": "https://loglane.dev"
+   "titel": "Inferrax",
+   "nutzen": "Ermöglicht Lucas, KI‑Modelle lokal zu betreiben und damit auf teure Cloud‑Kosten zu verzichten, ideal für Groq‑Alternative.",
+   "url": "https://github.com/erfanzar/inferrax"
   }
  ],
  "verlauf": [
+  {
+   "t": 1798466753,
+   "datum": "Montag, 28.12.2026",
+   "fazit": "Deine Bots haben 46 Aufträge erledigt (davon 2 mit Fehlern) und du hast 6 neue Tools entdeckt, wobei Luma AI Dream Machine besonders hervorsticht. Wichtig heute: Halte den Automaton Ava im Auge, da er gerade eigenständig neu gestartet ist.",
+   "zeilen": [
+    "🤖 12 Bots haben 46 Aufträge erledigt, 2 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 750,06 € (-11,48 € in 24 h), 3 Trades – Spielgeld",
+    "📚 6 neue Tools/Trends entdeckt – Top: Luma AI Dream Machine.",
+    "🛡️ Wächter: 5 Problem(e) – Automaton Ava: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1798371770,
    "datum": "Sonntag, 27.12.2026",
@@ -304,20 +303,6 @@
     "🔭 1 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
     "📚 4 neue Tools/Trends entdeckt – Top: freefall.",
     "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797286876,
-   "datum": "Montag, 14.12.2026",
-   "fazit": "12 Bots erledigten 20 Aufträge (ein Fehlversuch), die Krypto‑/Memecoin‑Bots liegen im Spielgeldmodus, 3 neue Aufträge und 6 neue Tools (Top: Wan 2.1) wurden gefunden. Wichtig ist heute, das neue Angebot für klare, ansprechende Inhalte schnell zu prüfen und zu sichern.",
-   "zeilen": [
-    "🤖 12 Bots haben 20 Aufträge erledigt, 1 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 752,48 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "🔭 3 neue Aufträge gefunden, z. B. „Angebot für klare, ansprechende Inhalte“.",
-    "📚 6 neue Tools/Trends entdeckt – Top: Wan 2.1 (Video‑Generator).",
-    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
