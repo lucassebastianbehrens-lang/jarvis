@@ -1,13 +1,71 @@
 {
  "v2": 1,
- "updated": 1798533033,
- "fazit": "",
- "web": "**1. Luma AI – Dream Machine** – erzeugt aus einem einzelnen Bild und einem Text‑Prompt ein kurzer, animierter Clip; ist seit einer Woche das Herzstück des TikTok‑Trends „AI‑Time‑Travel“【12†L11-L13】【12†L45-L47】  \n\n**2. Studio Ghibli‑Filter (TikTok)** – verwandelt dein Gesicht per KI in einen Charakter im typischen Ghibli‑Anime‑Stil und sorgt für über 180 000 Aufrufe【13†L16-L22】  \n\n**3. Lego AI‑Filter (TikTok)** – wandelt Personen, Tiere und Objekte in bunte Lego‑Steine um und lässt die Videos wie ein Lego‑Set wirken【17†L13-L15】【17†L24-L26】  \n\n**4. Sandboxguard X402** – ein AI‑Code‑Execution‑Sandbox‑Firewall, das vm2/Python‑Escapes, Docker‑Socket‑ und SSRF‑Angriffe für nur $0,002 pro Aufruf blockiert【15†L50-L52】  \n\n**5. Levelrail** – selbst‑gehosteter MCP‑Server, der Levelrail‑Deployments, Server, Datenbanken und Domains für Agenten bereitstellt【15†L51-L53】  \n\n**6. DripGrep** – read‑only‑Schema‑Katalog & Suche über Parquet, Arrow, DuckDB, SQLite, Excel, HDF5 & CSV, ideal für datenintensive Agenten【15†L53-L55】  \n\n**7. TaskBeacon** – Benachrichtigt AI‑Agenten, wenn geplante Jobs, Skripte, Power‑BI‑Refreshes oder Webseiten ausfallen oder verspätet sind【15†L54-L56】  \n\n**8. SayShape** – generative UI, die Diagramme, Dashboards, Tabellen und Formulare direkt im Chat zeichnet – komplett kostenlos und Open‑Source【15†L58-L60】",
+ "updated": 1798617892,
+ "fazit": "Die ausgewählten Tools maximieren Lucas’ Effizienz bei TikTok‑Produktion, Etsy‑Design und Kundenanalysen – alles in kostenlosen, Open‑Source‑Lösungen.",
+ "web": "**Trend‑Scout – 8 aktuelle KI‑Tools & Agenten (Stand 30. Dez 2026)**  \n\n| # | Tool / Agent | Kurzbeschreibung (1 Satz) | Link |\n|---|--------------|---------------------------|------|\n| 1 | **Luma AI – Dream Machine** | Verwandelt ein einzelnes Bild in ein kurzer Video‑Clip per Text‑Prompt – dank dem „AI‑Time‑Traveller“-Trend sprühen jetzt Meme‑Vines auf TikTok. | https://www.thedrum.com/opinion/new-tiktok-trend-puts-new-spooky-twists-old-memes-with-ai【0†L11-L14】 |\n| 2 | **Clipcat Skill** | Ein AI‑Agent‑Skill, das den kompletten TikTok‑Video‑Workflow (Recherche, Sammlung, Generation, Replikation, Bild‑ und Analyse) per natürlicher Sprache steuert. | https://clipcat.ai/en/tiktok/openclaw【2†L6-L13】【2†L31-L38】 |\n| 3 | **Viggle** | 3‑D‑Motion‑Engine, mit der man Charaktere tauschen und Meme‑Videos (z. B. TikTok‑Dance‑Remixe) in Sekundenschnelle erzeugt. | https://viggle.ai/【16†L16-L27】 |\n| 4 | **Runable** | Kostenloser AI‑Agent, der aus einem einzelnen Satz sofort Präsentations‑Slides, Webseiten, Reports oder Recherchen generiert. | https://i4u.business/en/deals/【15†L79-L83】 |\n| 5 | **Durable** | Kostenloser AI‑Website‑Builder (300 Credits) mit automatischer Hosting, Buchungs‑ und Kundenlisten‑Funktion. | https://i4u.business/en/deals/【15†L87-L92】 |\n| 6 | **Upload‑Post** | Kostenlose Social‑Media‑Cross‑Posting‑Lösung: ein Bild/Video auf Instagram, YouTube, LinkedIn & TikTok gleichzeitig (10 Uploads/Monat). | https://i4u.business/en/deals/【15†L95-L100】 |\n| 7 | **Superlist** | AI‑gestützter Aufgaben‑Manager, der per Sprachbefehl Aufgaben erfasst und Listen mit anderen teilt. | https://i4u.business/en/deals/【15†L103-L106】 |\n| 8 | **FirstRun** | Kostenloses Tool, das Onboarding‑Flows aus Screenshots / Screen‑Recordings analysiert, einen Score / Friktions‑Map liefert und Experimente priorisiert (launched 6 Dez 2026). | https://occcy.com/firstrun-launch-december-2026/【17†L31-L38】【17†L48-L53】 |\n\n*Alle genannten Tools sind in den letzten 7 Tagen (bzw. seit kurzer Zeit) neu bzw. haben kostenlose Pläne erhalten und sorgen aktuell für viel Buzz – besonders auf TikTok und in AI‑Agent‑Ökosystemen.*",
  "neu": [
-  "dcb2632c3b",
-  "73b1feeb8f"
+  "255d01ec10",
+  "28b63802bf",
+  "ab27173ee8",
+  "8f9d94088d",
+  "3b56db3aa6"
  ],
  "items": [
+  {
+   "titel": "gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "quelle": "GitHub",
+   "was": "Open‑Source Studio zur Bild‑/Videogenerierung für AI‑Agenten über Google‑Flows",
+   "nutzen": "Lucas kann damit kostengünstig ansprechende TikTok‑Videos und Etsy‑Produktbilder erstellen",
+   "vorschlag": "Jarvis um einen GFlow‑Agenten erweitern, der Bild‑/Video‑Requests von Nutzern verarbeitet",
+   "punkte": 88,
+   "id": "255d01ec10",
+   "t": 1798617892
+  },
+  {
+   "titel": "Clipcat Skill",
+   "url": "https://clipcat.ai/en/tiktok/openclaw",
+   "quelle": "Web",
+   "was": "AI‑Agenten‑Skill für den kompletten TikTok‑Video‑Workflow (Recherche, Generation, Analyse)",
+   "nutzen": "Automatisiert Lucas’ TikTok‑Produktion, spart Zeit und erhöht Engagement",
+   "vorschlag": "In Jarvis einen Clipcat‑Skill hinzufügen, um per Sprachbefehl Video‑Inhalte zu generieren und zu posten",
+   "punkte": 95,
+   "id": "28b63802bf",
+   "t": 1798617892
+  },
+  {
+   "titel": "viral‑hook‑launch",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "quelle": "GitHub",
+   "was": "Skill, das aus einer Website einen 7‑Sekunden‑Launch‑Video extrahiert",
+   "nutzen": "Lucas kann schnell Teaser‑Videos für Handwerker‑Social‑Media erstellen",
+   "vorschlag": "Jarvis um das Skill‑Plugin einbinden, damit Handwerker‑Kunden automatisch Video‑Teaser erhalten",
+   "punkte": 90,
+   "id": "ab27173ee8",
+   "t": 1798617892
+  },
+  {
+   "titel": "Openhawk",
+   "url": "https://github.com/every-app/openhawk",
+   "quelle": "GitHub",
+   "was": "Self‑Hosted PostHog‑Alternative, 10x günstiger und Open‑Source",
+   "nutzen": "Lucas kann Kunden‑Analysen und Produkt‑Feedback zu seinen TikTok‑ und Etsy‑Kampagnen kostenfrei verfolgen",
+   "vorschlag": "Jarvis mit Openhawk‑Tracking‑SDK koppeln, um Nutzungsstatistiken in Echtzeit zu sammeln",
+   "punkte": 85,
+   "id": "8f9d94088d",
+   "t": 1798617892
+  },
+  {
+   "titel": "open‑maker",
+   "url": "https://github.com/afterlight-engineering/open-maker",
+   "quelle": "GitHub",
+   "was": "Open‑Source AI‑Text‑zu‑CAD für 3D‑Printing, läuft lokal auf Mac/Windows",
+   "nutzen": "Ermöglicht Lucas, Etsy‑Vorlagen in 3D zu erstellen und Kunden maßgeschneiderte Produkte anzubieten",
+   "vorschlag": "Jarvis um ein Open‑Maker‑Modul erweitern, das auf Text‑Befehl ein 3D‑Modell erzeugt",
+   "punkte": 80,
+   "id": "3b56db3aa6",
+   "t": 1798617892
+  },
   {
    "titel": "ai-api-price-calculator",
    "url": "https://github.com/cscsearching/ai-api-price-calculator",
@@ -611,61 +669,6 @@
    "vorschlag": "In Jarvis als \"Video‑Skill\" einbinden: Prompt → WAN‑API → Video‑Datei → automatischer Upload zu TikTok über die vorhandene Schnittstelle.",
    "punkte": 92,
    "id": "0a540d4b96",
-   "t": 1797263701
-  },
-  {
-   "titel": "Browser‑Use (MCP‑Server)",
-   "url": "https://github.com/browser-use/browser-use",
-   "quelle": "Web/TikTok‑Recherche",
-   "was": "Ermöglicht KI‑Agenten, autonom im Web zu surfen, Formulare auszufüllen und Daten zu extrahieren.",
-   "nutzen": "Für die Recherche von Trend‑Keywords, Produkt‑Ideen und Krypto‑Daten, ohne manuelle Eingriffe.",
-   "vorschlag": "Jarvis‑Agenten über MCP anbinden, damit sie automatisch Marktanalysen laufen lassen und Ergebnisse in Echtzeit an die Content‑Generator‑Skills weitergeben.",
-   "punkte": 88,
-   "id": "2f48be63fe",
-   "t": 1797263701
-  },
-  {
-   "titel": "Desktop‑Commander MCP",
-   "url": "https://github.com/wonderwhy-er/desktop-commander",
-   "quelle": "Web/TikTok‑Recherche",
-   "was": "Open‑Source‑MCP‑Server, der LLMs erlaubt, lokale Terminal‑Befehle, Datei‑Operationen und Entwicklungs‑Umgebungen zu steuern.",
-   "nutzen": "Lucas kann automatisierte Builds, Bild‑Render‑Jobs und Skript‑Ausführungen für Etsy‑Vorlagen oder Krypto‑Bots ohne manuelles Eingreifen starten.",
-   "vorschlag": "Jarvis‑Modul \"Shell‑Executor\" einbauen, das über Desktop‑Commander Befehle wie \"ffmpeg\" oder \"git push\" ausführt und Status zurückmeldet.",
-   "punkte": 85,
-   "id": "9e7c4b48a4",
-   "t": 1797263701
-  },
-  {
-   "titel": "n8n mit DeepSeek‑R1 Integration",
-   "url": "https://n8n.io",
-   "quelle": "Web/TikTok‑Recherche",
-   "was": "Low‑code Automatisierungsplattform, die mit lokalen LLM‑Modellen wie DeepSeek R1 verknüpft werden kann.",
-   "nutzen": "Ermöglicht komplexe, token‑freie Workflows (z. B. Content‑Erstellung → Upload → Social‑Media‑Post) komplett offline.",
-   "vorschlag": "Jarvis‑Workflow‑Engine auf n8n aufsetzen, um wiederkehrende Prozesse (Video‑Render, Etsy‑Listing‑Upload, Krypto‑Bot‑Reporting) zu orchestrieren.",
-   "punkte": 90,
-   "id": "3f00af3704",
-   "t": 1797263701
-  },
-  {
-   "titel": "Lumo – Lokale AI‑Arbeitsplattform",
-   "url": "https://github.com/bubugx/lumo",
-   "quelle": "GitHub",
-   "was": "Ein lokaler AI‑Desktop, der Agent‑Zusammenarbeit, Plugin‑Erweiterungen und privaten Deployment unterstützt.",
-   "nutzen": "Bietet Lucas eine sichere, offline‑zentrale Umgebung für seine Agenten, wodurch Datenschutz‑ und Token‑Kosten reduziert werden.",
-   "vorschlag": "Jarvis‑Kernel auf Lumo aufsetzen, sodass alle Agent‑Skills (Video, Text, Datenbank) über ein gemeinsames Memory‑ und Plugin‑System kommunizieren.",
-   "punkte": 87,
-   "id": "2fe9b140a4",
-   "t": 1797263701
-  },
-  {
-   "titel": "Omega – Framework für autonome Agenten‑Teams",
-   "url": "https://github.com/future-agi/omega",
-   "quelle": "GitHub",
-   "was": "Ein Apache‑2.0‑lizenziertes Framework für langfristig selbstverbessernde, multi‑agent Systeme.",
-   "nutzen": "Ermöglicht Lucas, skalierbare Agent‑Teams zu bauen, die eigenständig Content‑Ideen generieren, testen und optimieren.",
-   "vorschlag": "Omega als Orchestrator in Jarvis einbinden, damit einzelne Skills (z. B. Video‑Skill, Prompt‑Skill, Daten‑Skill) koordiniert werden und kontinuierlich Lern‑Loops durchführen.",
-   "punkte": 91,
-   "id": "ca2ec4f80e",
    "t": 1797263701
   }
  ]
