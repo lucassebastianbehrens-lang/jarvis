@@ -1,15 +1,14 @@
 {
- "t": 1798550817,
- "datum": "Dienstag, 29.12.2026",
- "fazit": "Heute haben 12 Bots 48 Aufträge erledigt (davon 4 fehlerhaft) und es gibt neue Aufträge, Tools und ein paar kleinere Probleme, die bereits behoben wurden. Priorität: Die neuen Aufträge, besonders das „ATS‑Friendly Resume Design“, sofort angehen.",
+ "t": 1798634662,
+ "datum": "Mittwoch, 30.12.2026",
+ "fazit": "Hey Lucas, deine 12 Bots haben 48 Aufträge erledigt (5 mit Fehler), die Krypto‑ und Memecoin‑Bots liegen bei 936,26 € bzw. 746,17 € ohne neue Trades, und es gibt 5 neue Tools, wobei gflow4ai am spannendsten ist. Wichtigste Sache heute: Achte darauf, dass Automaton Ava nach ihrem letzten Lauf nicht erneut stoppt.",
  "zeilen": [
-  "🤖 12 Bots haben 48 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 48 Aufträge erledigt, 5 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📈 Memecoin-Bot: 746,17 € (-3,89 € in 24 h), 2 Trades – Spielgeld",
-  "🔭 6 neue Aufträge gefunden, z. B. „ATS-Friendly Resume Design und Formatierung“.",
-  "📚 2 neue Tools/Trends entdeckt – Top: ai-api-price-calculator.",
-  "🛡️ Wächter: 5 Problem(e) – Automaton-Schwarm: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton-Schwarm, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+  "📈 Memecoin-Bot: 746,17 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+  "📚 5 neue Tools/Trends entdeckt – Top: gflow4ai.",
+  "🛡️ Wächter: 3 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Agentin Ada."
  ],
  "bots": [
   {
@@ -19,22 +18,10 @@
    "fehler": 4
   },
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 6,
-   "fehler": 0
-  },
-  {
    "name": "Postbote Paul",
    "icon": "📮",
    "ok": 6,
-   "fehler": 0
+   "fehler": 1
   },
   {
    "name": "Automaton Ava",
@@ -43,27 +30,39 @@
    "fehler": 0
   },
   {
+   "name": "Agentin Ada",
+   "icon": "🛰️",
+   "ok": 5,
+   "fehler": 0
+  },
+  {
    "name": "Meme-Makler Max",
    "icon": "🎰",
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Wächter Willi",
+   "icon": "🛡️",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
    "ok": 4,
    "fehler": 0
   },
   {
    "name": "Royale",
    "icon": "🎰",
-   "ok": 3,
-   "fehler": 0
-  },
-  {
-   "name": "Wächter Willi",
-   "icon": "🛡️",
-   "ok": 3,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 3,
+   "ok": 2,
    "fehler": 0
   },
   {
@@ -95,25 +94,54 @@
   },
   "Memecoin-Bot": {
    "wert": 746.17,
-   "diff": -3.89,
-   "trades": 2,
-   "gewinner": 1,
-   "pnl": -3.89
+   "diff": 0.0,
+   "trades": 0,
+   "gewinner": 0,
+   "pnl": 0
   }
  },
  "neu": [
   {
-   "titel": "ai-api-price-calculator",
-   "nutzen": "Hilft Lucas, die kostengünstigsten Anlaufstellen für seine KI‑Videos und Bots auszuwählen, wodurch Ersparnisse entstehen.",
-   "url": "https://github.com/cscsearching/ai-api-price-calculator"
+   "titel": "gflow4ai",
+   "nutzen": "Lucas kann damit kostengünstig ansprechende TikTok‑Videos und Etsy‑Produktbilder erstellen",
+   "url": "https://github.com/andrew-babo/gflow4ai"
   },
   {
-   "titel": "Inferrax",
-   "nutzen": "Ermöglicht Lucas, KI‑Modelle lokal zu betreiben und damit auf teure Cloud‑Kosten zu verzichten, ideal für Groq‑Alternative.",
-   "url": "https://github.com/erfanzar/inferrax"
+   "titel": "Clipcat Skill",
+   "nutzen": "Automatisiert Lucas’ TikTok‑Produktion, spart Zeit und erhöht Engagement",
+   "url": "https://clipcat.ai/en/tiktok/openclaw"
+  },
+  {
+   "titel": "viral‑hook‑launch",
+   "nutzen": "Lucas kann schnell Teaser‑Videos für Handwerker‑Social‑Media erstellen",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch"
+  },
+  {
+   "titel": "Openhawk",
+   "nutzen": "Lucas kann Kunden‑Analysen und Produkt‑Feedback zu seinen TikTok‑ und Etsy‑Kampagnen kostenfrei verfolgen",
+   "url": "https://github.com/every-app/openhawk"
+  },
+  {
+   "titel": "open‑maker",
+   "nutzen": "Ermöglicht Lucas, Etsy‑Vorlagen in 3D zu erstellen und Kunden maßgeschneiderte Produkte anzubieten",
+   "url": "https://github.com/afterlight-engineering/open-maker"
   }
  ],
  "verlauf": [
+  {
+   "t": 1798550817,
+   "datum": "Dienstag, 29.12.2026",
+   "fazit": "Heute haben 12 Bots 48 Aufträge erledigt (davon 4 fehlerhaft) und es gibt neue Aufträge, Tools und ein paar kleinere Probleme, die bereits behoben wurden. Priorität: Die neuen Aufträge, besonders das „ATS‑Friendly Resume Design“, sofort angehen.",
+   "zeilen": [
+    "🤖 12 Bots haben 48 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 746,17 € (-3,89 € in 24 h), 2 Trades – Spielgeld",
+    "🔭 6 neue Aufträge gefunden, z. B. „ATS-Friendly Resume Design und Formatierung“.",
+    "📚 2 neue Tools/Trends entdeckt – Top: ai-api-price-calculator.",
+    "🛡️ Wächter: 5 Problem(e) – Automaton-Schwarm: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton-Schwarm, Royale, Meme-Makler Max, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1798466753,
    "datum": "Montag, 28.12.2026",
@@ -290,20 +318,6 @@
     "📚 9 neue Tools/Trends entdeckt – Top: springwall/mini-game-video-skill.",
     "🛡️ Wächter: 2 Problem(e) – Meme-Makler Max: letzter Lauf vor 15 h (erwartet alle 3 h) → selbst gestartet",
     "🔧 Selbst repariert: Meme-Makler Max, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797382981,
-   "datum": "Mittwoch, 16.12.2026",
-   "fazit": "Heute haben 14 Bots 21 Aufträge erledigt (einmal mit Fehler) und es gibt neue Aufträge und Tools, darunter ein Übersetzungsjob bis 1.000 Wörter. Wichtigste Sache: den neuen „Deutsch↔Englisch“-Übersetzungsauftrag sofort annehmen.",
-   "zeilen": [
-    "🤖 14 Bots haben 21 Aufträge erledigt, 1 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 752,48 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "🔭 1 neue Aufträge gefunden, z. B. „Deutsch ↔ Englisch: Übersetzung bis 1.000 Wörter“.",
-    "📚 4 neue Tools/Trends entdeckt – Top: freefall.",
-    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
