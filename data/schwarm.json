@@ -12,13 +12,13 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "verkaufen",
+   "phase": "idee",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 8.89,
+   "verbrauch": 8.94,
    "abgegeben": 0.0,
    "idee": {
     "titel": "Familien-Notfallplan-Set",
@@ -38,6 +38,12 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1798631205,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1798598515,
      "ep": "BEAT  /herz",
@@ -211,16 +217,9 @@
      "ep": "BEAT  /herz",
      "eur": -0.05,
      "info": ""
-    },
-    {
-     "t": 1798071697,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
     }
    ],
    "puls": [
-    4.36,
     4.31,
     4.26,
     4.21,
@@ -267,15 +266,21 @@
     1.26,
     1.21,
     1.16,
-    1.11
+    1.11,
+    1.06
    ],
    "kinder": [],
    "letztes_panel": 1798474960,
    "geschaeft_seit": 1797404335,
-   "wallet": 1.11
+   "wallet": 1.06
   }
  ],
  "feed": [
+  {
+   "t": 1798631205,
+   "a": "A-0001",
+   "text": "🔄 14 Tage ohne Verkauf – suche neue Idee (Shop bleibt archiviert)"
+  },
   {
    "t": 1798474960,
    "a": "A-0001",
@@ -390,12 +395,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 1.11,
+  "wallets": 1.06,
   "einnahmen": 0.0,
-  "verbrauch": 8.89,
+  "verbrauch": 8.94,
   "shops": 1,
-  "gewinn": -8.89
+  "gewinn": -8.94
  },
  "paypal": false,
- "updated": 1798598515
+ "updated": 1798631205
 }
