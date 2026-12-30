@@ -1,6 +1,6 @@
 {
- "updated": 1798658774,
- "lagebild": "Die jüngsten russisch‑ukrainischen Angriffe, die nach dem Ende der Waffenruhe wieder an Intensität zunehmen, stehen im Fokus der weltweiten Aufmerksamkeit. Sie belasten in Deutschland die Energie‑ und Rohstoffmärkte, wodurch Sprit‑ und Verbraucherpreise steigen und die Börsenkurse schwanken – ein direkter Einfluss auf Lucas. Damit bleibt die geopolitische Lage das wichtigste globale Thema und wirkt unmittelbar auf seine Alltagskosten.",
+ "updated": 1798659560,
+ "lagebild": "Der Ukraine‑Russland‑Konflikt bleibt die bedeutendste weltpolitische Entwicklung, weil Russland erneut Angriffe vor der Feuerpause startet und weitere Tote in der Ukraine verursacht. Durch die anhaltenden Kämpfe steigen in Deutschland die Energie‑ und Spritpreise, was Lucas direkt belastet. Gleichzeitig führt die Unsicherheit an den Finanzmärkten zu Kursverlusten an der Börse, die Lucas ebenfalls betreffen.",
  "orte": [
   {
    "land": "USA",
@@ -52,7 +52,7 @@
    "lat": 61.5,
    "lon": 90.0,
    "anzahl": 21,
-   "heiss": 13,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
@@ -142,7 +142,7 @@
    "lat": 49.0,
    "lon": 31.3,
    "anzahl": 15,
-   "heiss": 12,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
@@ -783,9 +783,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45456,
+   "wert": 45468,
    "einheit": "€",
-   "pct": 1.06,
+   "pct": 1.12,
    "verlauf": [
     44041,
     45939,
@@ -794,38 +794,38 @@
     46024,
     45901,
     45203,
-    45380
+    45385
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1465.16,
+   "wert": 1463.06,
    "einheit": "€",
-   "pct": 1.93
+   "pct": 1.9
   },
   {
    "name": "Solana",
-   "wert": 55.22,
+   "wert": 55.18,
    "einheit": "€",
-   "pct": -0.15
+   "pct": -0.16
   },
   {
    "name": "EUR/CHF",
    "wert": 0.921,
    "einheit": "",
-   "pct": -0.35
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.83448,
    "einheit": "",
-   "pct": 0.04
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0597,
    "einheit": "",
-   "pct": -0.61
+   "pct": 0.0
   }
  ],
  "fx": {
