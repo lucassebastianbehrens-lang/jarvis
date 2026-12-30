@@ -12,23 +12,23 @@
    "id": "A-0001",
    "name": "Agent #0001",
    "status": "lebt",
-   "phase": "idee",
+   "phase": "bauen",
    "geboren": 1796044346,
    "eltern": null,
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 8.94,
+   "verbrauch": 9.02,
    "abgegeben": 0.0,
    "idee": {
-    "titel": "Familien-Notfallplan-Set",
-    "zielgruppe": "Eltern mit Kindern, die ihre Familie für Notfälle vorbereiten wollen",
-    "warum": "Etsy‑Verkäufe zeigen bereits mehrere Notfallplan‑Vorlagen, z. B. ein 13‑Seiten‑PDF für 1,14 € mit 5‑Sterne‑Bewertung und zahlreiche ähnliche Listings",
-    "wunsch": "Erstelle ein sofortiger‑Download‑Produkt mit ausfüllbaren PDF‑Formularen: Notfallplan, Grab‑and‑Go‑Checkliste, Kommunikations‑ und Evakuierungs‑Vorlage, bereit für den Shop‑Baukasten.",
+    "titel": "Digitaler Hochzeitsplaner Download",
+    "zielgruppe": "Verlobte Paare, die ihre Hochzeit selbst organisieren wollen",
+    "warum": "Auf Etsy gibt es einen druckbaren Hochzeitsplaner mit über 80 positiven Bewertungen und bei deutschen Suchanfragen tauchen Keywords wie „hochzeits checklist“ und „hochzeitsplaner pdf“ stark auf",
+    "wunsch": "Erstelle im Shop‑Baukasten ein Produkt‑Listing für den sofortigen PDF‑Download eines anpassbaren Hochzeitsplaners (inkl. To‑Do‑Liste, Timeline und Checklisten) zum Preis von 9,99 €, mit klarer Hinweis‑Seite zum Download nach Kauf.",
     "quellen": [
-     "https://kuhn-arbeitssicherheit.de/wp-content/uploads/2026/09/alarm-und-notfallplan.pdf",
-     "https://de.vorlagen-recht.de/notfallplan-vorlage/",
-     "https://karrierebibel.de/notfallplan/"
+     "https://www.etsy.com/de/listing/1190844696/hochzeitsplaner-printable-bearbeitbares",
+     "https://www.etsy.com/listing/1700890876/digital-wedding-planner-printable",
+     "https://www.etsy.com/de/listing/1377701732/150-page-wedding-planner"
     ]
    },
    "shop": {
@@ -38,6 +38,18 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1798631573,
+     "ep": "GET  /web/suche",
+     "eur": -0.03,
+     "info": "Nische suchen"
+    },
+    {
+     "t": 1798631573,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1798631205,
      "ep": "BEAT  /herz",
@@ -205,22 +217,9 @@
      "ep": "BEAT  /herz",
      "eur": -0.05,
      "info": ""
-    },
-    {
-     "t": 1798132417,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
-    },
-    {
-     "t": 1798102321,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
     }
    ],
    "puls": [
-    4.31,
     4.26,
     4.21,
     4.16,
@@ -267,15 +266,21 @@
     1.21,
     1.16,
     1.11,
-    1.06
+    1.06,
+    0.98
    ],
    "kinder": [],
    "letztes_panel": 1798474960,
    "geschaeft_seit": 1797404335,
-   "wallet": 1.06
+   "wallet": 0.98
   }
  ],
  "feed": [
+  {
+   "t": 1798631577,
+   "a": "A-0001",
+   "text": "💡 Idee: Digitaler Hochzeitsplaner Download – Auf Etsy gibt es einen druckbaren Hochzeitsplaner mit über 80 positiven Bewertungen und bei deutschen Suchanfragen "
+  },
   {
    "t": 1798631205,
    "a": "A-0001",
@@ -395,12 +400,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 1.06,
+  "wallets": 0.98,
   "einnahmen": 0.0,
-  "verbrauch": 8.94,
+  "verbrauch": 9.02,
   "shops": 1,
-  "gewinn": -8.94
+  "gewinn": -9.02
  },
  "paypal": false,
- "updated": 1798631205
+ "updated": 1798631573
 }
