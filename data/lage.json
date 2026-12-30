@@ -1,30 +1,24 @@
 {
- "updated": 1798631805,
- "lagebild": "Die Ukraine ist nach dem Ende der Waffenruhe erneut von russischen Raketenangriffen getroffen worden. Gleichzeitig hat ein US‑Militärschlag auf Kuba internationale Spannungen ausgelöst und zu einer kritischen Debatte im UN‑Sicherheitsrat geführt. Diese geopolitischen Unsicherheiten wirken sich auf Preise, Spritkosten und Börsenkurse in Deutschland aus, was Lucas unmittelbar betrifft.",
+ "updated": 1798658774,
+ "lagebild": "Die jüngsten russisch‑ukrainischen Angriffe, die nach dem Ende der Waffenruhe wieder an Intensität zunehmen, stehen im Fokus der weltweiten Aufmerksamkeit. Sie belasten in Deutschland die Energie‑ und Rohstoffmärkte, wodurch Sprit‑ und Verbraucherpreise steigen und die Börsenkurse schwanken – ein direkter Einfluss auf Lucas. Damit bleibt die geopolitische Lage das wichtigste globale Thema und wirkt unmittelbar auf seine Alltagskosten.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 34,
+   "anzahl": 33,
    "heiss": 17,
    "meldungen": [
     {
-     "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-     "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+     "titel": "Hintergrund: Wer hat welche Macht in Kuba?",
+     "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
+     "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
      "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -44,6 +38,12 @@
      "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -55,15 +55,9 @@
    "heiss": 13,
    "meldungen": [
     {
-     "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-     "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-     "text": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
      "quelle": "tagesschau"
     },
     {
@@ -89,6 +83,57 @@
      "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+     "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 27,
+   "heiss": 9,
+   "meldungen": [
+    {
+     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+     "text": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch.",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+     "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
+     "text": "Die Berliner Theater- und Filmschauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben. Bekannt wurde sie durch zahlreiche DEFA-Produktionen, nach der Wende konnte sie ihre Bühnen- und Filmkarriere nahtlos fortsetzen.",
+     "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,12 +141,18 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 14,
+   "anzahl": 15,
    "heiss": 12,
    "meldungen": [
     {
+     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-     "text": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+     "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
      "quelle": "tagesschau"
     },
@@ -127,57 +178,6 @@
      "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
      "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-     "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 23,
-   "heiss": 7,
-   "meldungen": [
-    {
-     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
-     "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
-     "text": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
-     "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-     "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
-     "text": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -231,7 +231,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 8,
+   "anzahl": 10,
    "heiss": 3,
    "meldungen": [
     {
@@ -253,6 +253,12 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Auf der Suche nach Unsterblichkeit: Wie das Feuerwerk entstand",
+     "text": "Vom alten China über die Schlachtfelder bis an die Königshöfe Europas: Die Geschichte des Feuerwerks birgt einige Überraschungen. Wie aus einer explosiven Mischung ein Symbol für Freude und Feierlichkeiten wurde.",
+     "url": "https://www.dw.com/de/auf-der-suche-nach-unsterblichkeit-wie-das-feuerwerk-entstand/a-80271201?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
      "titel": "Trump nach US-Militärschlag gegen Kuba unter Druck",
      "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
      "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf",
@@ -262,12 +268,6 @@
      "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
      "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
      "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Ausblick 2027: Die Rivalität zwischen den USA und China",
-     "text": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
-     "url": "https://www.dw.com/de/ausblick-2027-die-rivalität-zwischen-den-usa-und-china/a-80277840?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -355,8 +355,14 @@
    "lat": 46.2,
    "lon": 2.2,
    "anzahl": 4,
-   "heiss": 2,
+   "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
+     "text": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
      "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
@@ -373,12 +379,6 @@
      "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
      "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
      "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "EM-Silber, Stolz und Strukturprobleme: Deutschlands Frauen-Handball",
-     "text": "Deutschland verliert das EM-Finale gegen Frankreich - und feiert trotz aller Enttäuschung. Zweimal in zwölf Monaten im Finale: Das hat historischen Wert, obwohl der deutsche Frauen-Handball ein Strukturproblem hat.",
-     "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -450,22 +450,22 @@
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
    "anzahl": 2,
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -498,33 +498,6 @@
    ]
   },
   {
-   "land": "Gaza",
-   "lat": 31.4,
-   "lon": 34.4,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
-     "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
-     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
-     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -548,6 +521,27 @@
      "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
      "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 2,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Wie die EU größer werden soll",
+     "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickh",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -601,15 +595,15 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-     "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
      "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+     "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -617,21 +611,6 @@
      "text": "Einwanderer aus der Türkei haben Deutschlands Esskultur weit über den Döner hinaus bereichert. Viele ihrer Spezialitäten gehören längst zum Alltag. Doch wie vielfältig sie zubereitet werden können, wissen nur wenige.",
      "url": "https://www.dw.com/de/türkische-küche-in-deutschland-mehr-als-nur-döner/a-80119342?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -663,6 +642,21 @@
    ]
   },
   {
+   "land": "Mexiko",
+   "lat": 23.6,
+   "lon": -102.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
+     "text": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708910.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -678,23 +672,23 @@
    ]
   },
   {
-   "land": "Niederlande",
-   "lat": 52.1,
-   "lon": 5.3,
+   "land": "Gaza",
+   "lat": 31.4,
+   "lon": 34.4,
    "anzahl": 2,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-     "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-     "quelle": "tagesschau"
+     "titel": "Eine neue Polizei für Gaza - und viele offene Fragen",
+     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
+     "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
-     "titel": "Böllerverbot und Grenzkontrollen: Wie die Niederlande gegen Einsatz und Einfuhr von Silvester-Feuerwerk vorgeht",
-     "text": "Böllerverbot und Grenzkontrollen: Wie die Niederlande gegen Einsatz und Einfuhr von Silvester-Feuerwerk vorgeht",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1708484.html",
-     "quelle": "tagesschau"
+     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
+     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
+     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -789,9 +783,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45878,
+   "wert": 45456,
    "einheit": "€",
-   "pct": 1.53,
+   "pct": 1.06,
    "verlauf": [
     44041,
     45939,
@@ -800,44 +794,44 @@
     46024,
     45901,
     45203,
-    45800
+    45380
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1490.09,
+   "wert": 1465.16,
    "einheit": "€",
-   "pct": 2.82
+   "pct": 1.93
   },
   {
    "name": "Solana",
-   "wert": 56.95,
+   "wert": 55.22,
    "einheit": "€",
-   "pct": 2.23
+   "pct": -0.15
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.9242,
+   "wert": 0.921,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.35
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83415,
+   "wert": 0.83448,
    "einheit": "",
-   "pct": 0.0
+   "pct": 0.04
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0662,
+   "wert": 1.0597,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.61
   }
  ],
  "fx": {
-  "CHF": 0.9242,
-  "GBP": 0.83415,
-  "USD": 1.0662
+  "CHF": 0.921,
+  "GBP": 0.83448,
+  "USD": 1.0597
  },
  "fehler": []
 }
