@@ -1,6 +1,6 @@
 {
- "updated": 1798631211,
- "lagebild": "Weltweit steht die erneute Eskalation des Russland‑Ukraine‑Kriegs im Fokus, nachdem Russland nach Ende der Waffenruhe Kiew wieder mit Raketen angegriffen hat. Gleichzeitig sorgt der US‑Militärschlag auf Kuba für internationale Spannungen und scharfe Kritik im UN‑Sicherheitsrat. Für Lucas in Deutschland bedeuten diese geopolitischen Krisen steigende Spritpreise und eine volatile Börsenlage.",
+ "updated": 1798631805,
+ "lagebild": "Die Ukraine ist nach dem Ende der Waffenruhe erneut von russischen Raketenangriffen getroffen worden. Gleichzeitig hat ein US‑Militärschlag auf Kuba internationale Spannungen ausgelöst und zu einer kritischen Debatte im UN‑Sicherheitsrat geführt. Diese geopolitischen Unsicherheiten wirken sich auf Preise, Spritkosten und Börsenkurse in Deutschland aus, was Lucas unmittelbar betrifft.",
  "orte": [
   {
    "land": "USA",
@@ -276,7 +276,7 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 6,
+   "anzahl": 5,
    "heiss": 3,
    "meldungen": [
     {
@@ -302,12 +302,6 @@
      "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg",
      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
-     "text": "In Israel ist es bei Kundgebungen gegen die Regierung von Premier Eisenkot erneut zu Ausschreitungen gekommen. Ex-Ministerpräsident Netanjahu bekräftigte, die Proteste würden bis zum Sturz der Regierung fortgesetzt.",
-     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     },
     {
      "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
@@ -795,9 +789,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46034,
+   "wert": 45878,
    "einheit": "€",
-   "pct": 1.79,
+   "pct": 1.53,
    "verlauf": [
     44041,
     45939,
@@ -806,20 +800,20 @@
     46024,
     45901,
     45203,
-    45950
+    45800
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1493.45,
+   "wert": 1490.09,
    "einheit": "€",
-   "pct": 2.96
+   "pct": 2.82
   },
   {
    "name": "Solana",
-   "wert": 57.07,
+   "wert": 56.95,
    "einheit": "€",
-   "pct": 2.36
+   "pct": 2.23
   },
   {
    "name": "EUR/CHF",
