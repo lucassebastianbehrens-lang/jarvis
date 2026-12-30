@@ -1,0 +1,514 @@
+{
+ "wunsch": "",
+ "shop": {
+  "name": "Lucas NaturKiste",
+  "slogan": "Ehrliche Produkte, direkter Draht, echte Ersparnis",
+  "palette": "salbei",
+  "hero_titel": "Einfacher Alltag – nachhaltige Produkte, die du wiederholst",
+  "hero_text": "Entdecke handverlesene, umweltfreundliche Alltagshelfer, die dir Zeit und Geld sparen – immer frisch und fair versendet.",
+  "cta": "Produkte entdecken",
+  "vorteile": [
+   {
+    "emoji": "💌",
+    "titel": "Direkter Draht zu Lucas",
+    "text": "Persönliche E‑Mail-Beratung statt Callcenter-Nummern, Antwort oft am selben Tag."
+   },
+   {
+    "emoji": "🎁",
+    "titel": "Treue‑Rabatt & Restfüllungen",
+    "text": "Sammle Punkte für deinen nächsten Einkauf & spare bei Nachkäufern von Konsumgütern."
+   },
+   {
+    "emoji": "💸",
+    "titel": "Echter Mengenrabatt ab 3 Stk",
+    "text": "Ab der dritten Einheit gibt es automatisch 15 % Nachlass auf den Warenkorbwert."
+   },
+   {
+    "emoji": "🧾",
+    "titel": "Full Legal Info",
+    "text": "Vollständiges Impressum, USt‑ID & klare Rückgaberichtlinien direkt im Footer."
+   }
+  ],
+  "produkte": [
+   {
+    "emoji": "🪥",
+    "name": "Bambus Zahnbürste",
+    "preis": 3.99,
+    "alter_preis": null,
+    "kurz": "Sanfte Reinigung, plastikfrei & in 12 Farbtönen verfügbar.",
+    "details": [
+     "Material: FSC‑zertifizierter Moso‑Bambus",
+     "Maße: 19 cm Länge, Borsten harte/medium",
+     "Lieferumfang: 1 Zahnbürste, recycelbare Pappverpackung"
+    ],
+    "badge": "Beliebt",
+    "vorschau": {
+     "titel": "Wiederaufstocker‑Sparset",
+     "zeilen": [
+      [
+       "1 Stück",
+       "3,99 €"
+      ],
+      [
+       "3 Stück",
+       "10,18 € (Pro 3,39 €)"
+      ],
+      [
+       "6 Stück",
+       "19,15 € (Pro 3,19 €)"
+      ],
+      [
+       "Farbe",
+       "Nach Auswahl"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "👜",
+    "name": "Leder Tragetasche",
+    "preis": 24.9,
+    "alter_preis": 29.9,
+    "kurz": "Stilvoll und langlebig, aus pflanzlich gegerbtem Rindersleder.",
+    "details": [
+     "Material: Pflanzlich gegerbtes Rindersleder",
+     "Maße: 30x20x10 cm, Gewicht 180 g",
+     "Lieferumfang: 1 Tasche, Gratis‑Geschenkband als Option"
+    ],
+    "badge": "Neu",
+    "vorschau": {
+     "titel": "Variante & Maße",
+     "zeilen": [
+      [
+       "Größe",
+       "One Size"
+      ],
+      [
+       "Tragegurt",
+       "Verstellbar"
+      ],
+      [
+       "Innenfach",
+       "Ja"
+      ],
+      [
+       "Fotos",
+       "8 Ansichten + Video"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "🥤",
+    "name": "Wiederverwendbare Trinkflasche",
+    "preis": 12.5,
+    "alter_preis": null,
+    "kurz": "Isoliert, hält Getränke 12 h kalt und 6 h warm.",
+    "details": [
+     "Material: Edelstahl 18/8 (frostbeständig)",
+     "Maße: 22 cm Höhe, 750 ml Fassungsvermögen",
+     "Lieferumfang: 1 Flasche, auslaufsicherer Sportdeckel"
+    ],
+    "badge": "Tipp",
+    "vorschau": {
+     "titel": "Farbvarianten",
+     "zeilen": [
+      [
+       "Sandbeige",
+       "Auf Lager"
+      ],
+      [
+       "Grafit",
+       "Auf Lager"
+      ],
+      [
+       "Koralle",
+       "Auf Lager"
+      ],
+      [
+       "Volumen",
+       "750 ml"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "🌿",
+    "name": "Ökologisches Gewürzset",
+    "preis": 19.99,
+    "alter_preis": 24.99,
+    "kurz": "6 Bio‑Gewürze in wiederverwendbaren Glasdosen, ideal zum Verschenken.",
+    "details": [
+     "Material: Bio‑Gewürze, Gläser aus Sekundärglas",
+     "Maße: 10x10x10 cm pro Dose",
+     "Lieferumfang: 6 Dosen (Basilikum, Oregano, Cumin, Kurkuma, Paprika, Koriander)"
+    ],
+    "badge": "",
+    "vorschau": {
+     "titel": "Inhalt der Kiste",
+     "zeilen": [
+      [
+       "Basilikum",
+       "20 g"
+      ],
+      [
+       "Oregano",
+       "20 g"
+      ],
+      [
+       "Cumin",
+       "20 g"
+      ],
+      [
+       "Kurkuma",
+       "20 g"
+      ]
+     ]
+    }
+   },
+   {
+    "emoji": "🧴",
+    "name": "Festseife Ylang Ylang",
+    "preis": 4.5,
+    "alter_preis": null,
+    "kurz": "Schumitelle Seife auf Basis kaltverarbeiteter Öle, seifenfrei.",
+    "details": [
+     "Material: Olivenöl, Kokosöl, Ylang Ylang‑Öl",
+     "Maße: 100 g Gewicht pro Seife",
+     "Lieferumfang: 1 Seife, in Bienenwachsfolie verpackt"
+    ],
+    "badge": "Beliebt",
+    "vorschau": {
+     "titel": "Duo-Angebot",
+     "zeilen": [
+      [
+       "1 Stück",
+       "4,50 €"
+      ],
+      [
+       "2 Stück",
+       "8,10 € (Spare 0,90 €)"
+      ],
+      [
+       "3 Stück",
+       "11,50 € (Spare 2,00 €)"
+      ],
+      [
+       "Herkunft",
+       "Naturkosmetik"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "panel": [
+  {
+   "typ": "Schnäppchenjägerin, 34, vergleicht jeden Preis",
+   "anteil": 6,
+   "nr": 1,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Fehlende Vergleichspreise und unklare Versandkosten schmälern das Spar-Potenzial im direkten Wettbewerb mit Drogeriemärkten.",
+   "wunsch": "Transparente Vergleichspreise (z.B. 'spare 20% zu X') und eine feste Rechnung der Versandkosten bereits auf der Produktseite."
+  },
+  {
+   "typ": "Student, 21, wenig Geld, kauft am Handy",
+   "anteil": 5,
+   "nr": 2,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Die Produktauswahl ist für kleines Budget als Einstiegswelle zu schmal und der Warenkorb-Button stört oft das Scrollen auf dem Handy.",
+   "wunsch": "Kleine 'Starter-Packs' oder Einzel-Varianten für unter 5€ und das schwebende Button-Element dem App-Einstieg anpassbar gestalten (z.B. oben fixieren)."
+  },
+  {
+   "typ": "Familienvater, 41, will Qualität und schnelle Lieferung",
+   "anteil": 5,
+   "nr": 3,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Das Fehlen konkreter Lieferzeiten im Hero und auf den Produktseiten erzeugt Unsicherheit bei dringend benötigten Alltagsprodukten.",
+   "wunsch": "Feste Zusagetermine für den Versand (z.B. 'In 24-48h bei dir') direkt auf der Produkt-Karte und in der Vorschau-Banner-Anzeige."
+  },
+  {
+   "typ": "Rentnerin, 68, liest alles genau, misstraut Online-Shops",
+   "anteil": 4,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Zu wenig sichtbare Details zur konkreten Sicherheit beim Zahlungsvorgang und den genauen Rückgabe-Schritten im Erstkontakt.",
+   "wunsch": "Direkt einsehbare Sicherheits-Shields (z.B. PayPal-Logo) im Kassenbereich und eine detaillierte, schrittweise Erklär-Box zur Umtausch-Prozedur."
+  },
+  {
+   "typ": "Geschenkekäuferin, 29, sucht etwas Besonderes",
+   "anteil": 5,
+   "nr": 5,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Die Geschenk-Optionen sind zu dezent integriert; für das Verschenken fehlt das finale 'Wow-Element' wie eine persönliche Grußkarte.",
+   "wunsch": "Möglichkeit einer kostenlosen personalisierten Grußkarte und eine optionale Geschenkverpackung direkt an der Kasse."
+  },
+  {
+   "typ": "Handwerker, 47, kurz angebunden, will Fakten",
+   "anteil": 4,
+   "nr": 1,
+   "note": 8,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Unklare Bestellprozesse im Vorschau, Warten auf Bestellstart",
+   "wunsch": "Klare Startzeit und klare Bestellungsmöglichkeit"
+  },
+  {
+   "typ": "Nachhaltigkeits-Fan, 31, achtet auf Herkunft und Material",
+   "anteil": 4,
+   "nr": 2,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Fehlen von detaillierten Herkunftsnachweisen auf einigen Produkten",
+   "wunsch": "Zertifikate oder Herkunftsangaben leicht zugänglich machen"
+  },
+  {
+   "typ": "Impulskäufer, 25, kommt über TikTok",
+   "anteil": 5,
+   "nr": 3,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Zu viel Text und nicht genügend visuelle Hook",
+   "wunsch": "Bessere Produktfotos und schnelle Kaufoption"
+  },
+  {
+   "typ": "Skeptiker, 52, sucht Impressum, Rückgabe, Kontakt",
+   "anteil": 4,
+   "nr": 4,
+   "note": 8,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Kontaktinformationen unauffindbar im Footer",
+   "wunsch": "Kontakt-CTA prominenter"
+  },
+  {
+   "typ": "Mutter, 36, wenig Zeit, will es einfach",
+   "anteil": 5,
+   "nr": 5,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Navigation ist nicht mobilfreundlich",
+   "wunsch": "Mobile Optimierung und Schnellzugriff auf Produkte"
+  },
+  {
+   "typ": "Design-Liebhaberin, 27, achtet auf Optik",
+   "anteil": 4,
+   "nr": 1,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Die Produktfotografie (insb. die Leder-Tasche) schaut in der Vorschau technisch etwas flach und nicht aus dem Lifestyle-Studio.",
+   "wunsch": "High-End-Lifestyle-Fotos statt grober Platzhalter und größere Ansicht der Farben bei der Zahnbürste."
+  },
+  {
+   "typ": "Stammkunde-Typ, 45, kauft gern wieder, wenn Service stimmt",
+   "anteil": 4,
+   "nr": 2,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Der 'Treue-Rabatt' klingt erst noch etwas vage, da die Shop-Logik im Detail nicht erklärt wird.",
+   "wunsch": "Eine kleine Info-Box erklären, wie genau die 'Restfüllungen' und Punkte beim Nachkauf funktionieren."
+  },
+  {
+   "typ": "Technik-Fan, 33, will Details und Maße",
+   "anteil": 3,
+   "nr": 3,
+   "note": 9,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Bei der Zahnbürste fehlt die Angabe, wie lange der Bambus stabil bleibt, und der Deckel der Flasche ist nicht weiter spezifiziert.",
+   "wunsch": "Ergänzung der genauen Gewichte für die Bierkrug-Flasche und eine klare Erklärung zur Härte der Zahnbürsten-Borsten."
+  },
+  {
+   "typ": "Landwirt, 58, regional, vertraut Kleinbetrieben",
+   "anteil": 3,
+   "nr": 4,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Die Herkunft der Produkte (woher das Leder oder die Bio-Gewürze kommen) ist noch ein bisschen unklar.",
+   "wunsch": "Informationen zum regionalen Bezug oder den regionalen Partnern hinter Lucas NaturKiste."
+  },
+  {
+   "typ": "Azubi, 18, erster eigener Einkauf",
+   "anteil": 3,
+   "nr": 5,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Die sehr kleinen Preise wiegen noch nicht das nötige 'Erstmal-Vertrauen', um als Azubi zuzuschlagen.",
+   "wunsch": "Mehr Auswahl an wirklich attraktiven, coolen Einzelprodukten im Preisbereich unter 20 €."
+  },
+  {
+   "typ": "Selbstständige, 39, kauft für ihr Geschäft",
+   "anteil": 4,
+   "nr": 1,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "fehlende klare Angaben zu Versandzeiten und Business‑Rechnungen",
+   "wunsch": "Transparente Lieferinformationen und separate Business‑Kundenoption mit Rechnung"
+  },
+  {
+   "typ": "Großeltern-Paar, 71, kauft für Enkel",
+   "anteil": 3,
+   "nr": 2,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "überladene Seitenstruktur und zu kleine Schrift für Senioren",
+   "wunsch": "größere Schriftgrößen und vereinfachter Checkout‑Prozess"
+  },
+  {
+   "typ": "Fitness-Typ, 28, achtet auf Nutzen",
+   "anteil": 3,
+   "nr": 3,
+   "note": 8,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "Produktbeschreibungen zu knapp, fehlen technische Details",
+   "wunsch": "ausführliche Spezifikationen und Vergleichstabellen für jedes Produkt"
+  },
+  {
+   "typ": "Pendlerin, 44, kauft abends im Zug",
+   "anteil": 4,
+   "nr": 4,
+   "note": 5,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "nicht mobil‑optimiert, lange Ladezeiten auf dem Smartphone",
+   "wunsch": "responsive Design und Schnell‑Checkout für mobile Nutzer"
+  },
+  {
+   "typ": "Sammler, 50, Liebhaber der Nische",
+   "anteil": 3,
+   "nr": 5,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": true,
+   "kritik": "begrenzte Nischen‑Produktpalette, keine exklusiven Sammlerstücke",
+   "wunsch": "Erweiterung des Sortiments um limitierte, exklusive Artikel"
+  },
+  {
+   "typ": "Preis-Leistungs-Rechner, 37, rechnet nach",
+   "anteil": 4,
+   "nr": 1,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Mangelnde Vertrauenssignale und fehlende Zahlungsoptionen im aktuellen Preview",
+   "wunsch": "Klare Darstellung von Zahlungsmodalitäten und Kundenbewertungen, um Preis-Leistungs-Anspruch zu untermauern"
+  },
+  {
+   "typ": "Erstbesucherin, 30, kennt die Marke nicht",
+   "anteil": 5,
+   "nr": 2,
+   "note": 6,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Unvollständige Startseite ohne Bestellfunktion und wenig Markenstory",
+   "wunsch": "Mehr Informationen zur Marke, Produktvorteile und einfacher Bestellprozess"
+  },
+  {
+   "typ": "Tierfreundin, 26, emotional, liebt Geschichten",
+   "anteil": 3,
+   "nr": 3,
+   "note": 8,
+   "sehr_gut": true,
+   "oefter_kaufen": true,
+   "kritik": "Begrenzte Storytelling-Elemente zu den Produkten",
+   "wunsch": "Mehr emotionale Produktgeschichten und Kundenberichte"
+  },
+  {
+   "typ": "Vielbestellerin, 42, vergleicht mit großen Shops",
+   "anteil": 4,
+   "nr": 4,
+   "note": 5,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Kleine Produktauswahl und fehlende Vergleichsmöglichkeiten mit großen Shops",
+   "wunsch": "Erweiterung des Sortiments und Vergleichsfeatures"
+  },
+  {
+   "typ": "Sparfuchs-Rentner, 66, nur wenn es sich lohnt",
+   "anteil": 3,
+   "nr": 5,
+   "note": 7,
+   "sehr_gut": false,
+   "oefter_kaufen": false,
+   "kritik": "Unklare Kosten bei Versand und Restfüllungen",
+   "wunsch": "Transparente Versandkosten und klare Informationen zu Restfüllungen"
+  }
+ ],
+ "verlauf": [
+  {
+   "runde": 1,
+   "zustimmung": 18.5,
+   "behalten": true,
+   "schwerpunkt": "Ausgangsstand"
+  },
+  {
+   "runde": 2,
+   "zustimmung": 10.0,
+   "behalten": false,
+   "schwerpunkt": "Vertrauen (Rückgabe, Kontakt, Zahlung mit Käuferschutz, wer dahinter steckt, ehrlich und konkret)"
+  },
+  {
+   "runde": 3,
+   "zustimmung": 14.0,
+   "behalten": false,
+   "schwerpunkt": "Klarheit der Texte (Nutzen in Sekunde 1, einfache Sprache, kurze Sätze, keine Fachwörter)"
+  },
+  {
+   "runde": 4,
+   "zustimmung": 14.0,
+   "behalten": false,
+   "schwerpunkt": "Produktauswahl und Produktvorschau (was genau bekommt man, Maße/Inhalt/Kompatibilität)"
+  },
+  {
+   "runde": 5,
+   "zustimmung": 22.5,
+   "behalten": true,
+   "schwerpunkt": "Wiederkauf-Gründe (Updates, Ergänzungsprodukte, Treue-Vorteil, persönlicher Service)"
+  },
+  {
+   "runde": 6,
+   "zustimmung": 23.0,
+   "behalten": true,
+   "schwerpunkt": "Zielgruppe ansprechen (Überschrift, Geschichte, Farbwelt passend zu den Kunden)"
+  },
+  {
+   "runde": 7,
+   "zustimmung": 11.5,
+   "behalten": false,
+   "schwerpunkt": "Preise und Angebot (faire Marktpreise, Spar-Paket deutlich günstiger, Erstkunden-Vorteil)"
+  },
+  {
+   "runde": 8,
+   "zustimmung": 24.0,
+   "behalten": true,
+   "schwerpunkt": "Vertrauen (Rückgabe, Kontakt, Zahlung mit Käuferschutz, wer dahinter steckt, ehrlich und konkret)"
+  },
+  {
+   "runde": 9,
+   "zustimmung": 8.5,
+   "behalten": false,
+   "schwerpunkt": "Klarheit der Texte (Nutzen in Sekunde 1, einfache Sprache, kurze Sätze, keine Fachwörter)"
+  }
+ ],
+ "beste_quote": 0.24
+}

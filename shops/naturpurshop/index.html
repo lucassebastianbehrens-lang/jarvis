@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucas NaturKiste</title><meta name="description" content="">
+<meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://lucassebastianbehrens-lang.github.io/jarvis/shops/naturpurshop/">
+<meta property="og:title" content="Lucas NaturKiste – Ehrliche Produkte, direkter Draht, echte Ersparnis"><meta property="og:description" content="">
+<style>
+:root{--p:#4f6f52;--h:#f1f5ee;--a:#d98e04;--t:#1c1d21;--m:#5d6270}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--t);background:#fff}
+.vor{background:#fff3cd;color:#664d03;text-align:center;font-size:14px;padding:8px 12px}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #eee}
+nav b{font-size:19px;color:var(--p)}nav a{color:var(--t);text-decoration:none;margin-left:14px;font-size:15px}
+.wk{background:var(--p);color:#fff!important;padding:7px 12px;border-radius:999px}
+.hero{background:linear-gradient(135deg,var(--p),color-mix(in srgb,var(--p) 65%,#000));color:#fff;padding:64px 20px 72px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:0 auto 14px;max-width:820px}.hero p{max-width:620px;margin:0 auto 26px;font-size:18px;opacity:.93}
+.knopf{display:inline-block;background:var(--a);color:#1c1d21;font-weight:700;padding:14px 28px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.angebot{background:var(--h);text-align:center;padding:14px;font-weight:600;color:var(--p)}
+.wrap{max-width:1100px;margin:0 auto;padding:46px 18px}h2{font-size:30px;text-align:center;margin:0 0 26px}
+.vts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.vt{background:var(--h);border-radius:18px;padding:20px}.vt span{font-size:30px}.vt b{display:block;margin:8px 0 4px}.vt p{margin:0;color:var(--m)}
+.prs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.pr{position:relative;border:1px solid #ececf1;border-radius:20px;padding:18px;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.pr:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.08)}
+.bild{height:150px;border-radius:14px;background:linear-gradient(135deg,var(--h),#fff);display:grid;place-items:center;font-size:72px;margin-bottom:12px}
+.vs{display:block;height:auto;padding:12px;font-size:14px;text-align:left;background:#fff;border:1px solid #e4e6ec;box-shadow:inset 0 3px 0 var(--p)}
+.vk{display:flex;align-items:center;gap:8px;margin-bottom:8px}.vk span{font-size:26px}.vk b{font-size:14px;color:var(--p)}
+.vs table{width:100%;border-collapse:collapse}.vs td{padding:5px 6px;border-top:1px solid #eef0f4;color:#333}.vs td:last-child{text-align:right;font-weight:600}
+.vs tr:nth-child(odd) td{background:var(--h)}
+.bun{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;border:2px solid var(--a);border-radius:22px;padding:24px;background:linear-gradient(135deg,#fff,var(--h))}
+.bun h2{text-align:left;margin:6px 0}.bun p{margin:4px 0;color:var(--m)}.bp{text-align:center;font-size:30px}.bp s{color:#999;font-size:18px}.bp b{color:var(--p)}
+.bp button{display:block;margin-top:10px;background:var(--a);border:0;border-radius:12px;padding:12px 18px;font-weight:700;font-size:16px;cursor:pointer}
+.bd2{background:var(--a);color:#1c1d21;font-style:normal;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.vts2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.vt2{display:flex;gap:12px;align-items:flex-start}.vt2 span{font-size:26px}.vt2 p{margin:2px 0 0;color:var(--m);font-size:15px}
+.mob{display:none}@media(max-width:640px){.mob{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:8;text-align:center;background:var(--a);color:#1c1d21;font-weight:700;padding:14px;border-radius:14px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.2)}#korb{bottom:76px}}
+.pr h3{margin:0 0 6px;font-size:19px}.pr p{margin:0 0 8px;color:var(--m)}.pr ul{margin:0 0 12px;padding-left:18px;color:var(--m);font-size:14px}
+.preis{margin-top:auto;font-size:22px}.preis s{color:#999;font-size:16px}.preis b{color:var(--p)}
+.pr button{margin-top:12px;background:var(--p);color:#fff;border:0;border-radius:12px;padding:12px;font-size:16px;font-weight:600;cursor:pointer}
+.bd{position:absolute;top:14px;right:14px;background:var(--a);color:#1c1d21;font-style:normal;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.gesch{background:var(--h)}.gesch p{max-width:720px;margin:0 auto;font-size:18px;text-align:center}
+details{border-bottom:1px solid #eee;padding:14px 4px;max-width:760px;margin:0 auto}summary{font-weight:600;cursor:pointer}details p{color:var(--m)}
+footer{background:#111;color:#bbb;padding:30px 18px;text-align:center;font-size:14px}footer a{color:#ddd}
+#korb{position:fixed;right:16px;bottom:16px;background:#fff;border:1px solid #ddd;border-radius:16px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.15);display:none;max-width:300px;z-index:9}
+#korb button{width:100%;margin-top:8px;background:var(--a);border:0;border-radius:10px;padding:10px;font-weight:700;cursor:pointer}
+</style></head><body>
+<div class="vor">🔒 Vorschau – der Verkauf startet in Kürze. Bestellungen sind noch nicht möglich.</div>
+<nav><b>Lucas NaturKiste</b><div><a href="#produkte">Produkte</a><a href="#faq">Fragen</a><a class="wk" href="#produkte" id="wkz">🛒 0</a></div></nav>
+<header class="hero"><h1>Einfacher Alltag – nachhaltige Produkte, die du wiederholst</h1><p>Entdecke handverlesene, umweltfreundliche Alltagshelfer, die dir Zeit und Geld sparen – immer frisch und fair versendet.</p><a class="knopf" href="#produkte">Produkte entdecken</a></header>
+<div class="angebot">🎁 </div>
+<section class="wrap"><div class="vts"><div class="vt"><span>💌</span><b>Direkter Draht zu Lucas</b><p>Persönliche E‑Mail-Beratung statt Callcenter-Nummern, Antwort oft am selben Tag.</p></div><div class="vt"><span>🎁</span><b>Treue‑Rabatt &amp; Restfüllungen</b><p>Sammle Punkte für deinen nächsten Einkauf &amp; spare bei Nachkäufern von Konsumgütern.</p></div><div class="vt"><span>💸</span><b>Echter Mengenrabatt ab 3 Stk</b><p>Ab der dritten Einheit gibt es automatisch 15 % Nachlass auf den Warenkorbwert.</p></div><div class="vt"><span>🧾</span><b>Full Legal Info</b><p>Vollständiges Impressum, USt‑ID &amp; klare Rückgaberichtlinien direkt im Footer.</p></div></div></section>
+<section class="wrap" id="produkte"><h2>Unsere Produkte</h2><div class="prs"><article class="pr"><i class="bd">Beliebt</i><div class="bild vs"><div class="vk"><span>🪥</span><b>Wiederaufstocker‑Sparset</b></div><table><tr><td>1 Stück</td><td>3,99 €</td></tr><tr><td>3 Stück</td><td>10,18 € (Pro 3,39 €)</td></tr><tr><td>6 Stück</td><td>19,15 € (Pro 3,19 €)</td></tr><tr><td>Farbe</td><td>Nach Auswahl</td></tr></table></div><h3>Bambus Zahnbürste</h3><p>Sanfte Reinigung, plastikfrei &amp; in 12 Farbtönen verfügbar.</p><ul><li>Material: FSC‑zertifizierter Moso‑Bambus</li><li>Maße: 19 cm Länge, Borsten harte/medium</li><li>Lieferumfang: 1 Zahnbürste, recycelbare Pappverpackung</li></ul><div class="preis"><b>3,99 €</b></div><button onclick="rein(0)">In den Warenkorb</button></article><article class="pr"><i class="bd">Neu</i><div class="bild vs"><div class="vk"><span>👜</span><b>Variante &amp; Maße</b></div><table><tr><td>Größe</td><td>One Size</td></tr><tr><td>Tragegurt</td><td>Verstellbar</td></tr><tr><td>Innenfach</td><td>Ja</td></tr><tr><td>Fotos</td><td>8 Ansichten + Video</td></tr></table></div><h3>Leder Tragetasche</h3><p>Stilvoll und langlebig, aus pflanzlich gegerbtem Rindersleder.</p><ul><li>Material: Pflanzlich gegerbtes Rindersleder</li><li>Maße: 30x20x10 cm, Gewicht 180 g</li><li>Lieferumfang: 1 Tasche, Gratis‑Geschenkband als Option</li></ul><div class="preis"><s>29,90 €</s> <b>24,90 €</b></div><button onclick="rein(1)">In den Warenkorb</button></article><article class="pr"><i class="bd">Tipp</i><div class="bild vs"><div class="vk"><span>🥤</span><b>Farbvarianten</b></div><table><tr><td>Sandbeige</td><td>Auf Lager</td></tr><tr><td>Grafit</td><td>Auf Lager</td></tr><tr><td>Koralle</td><td>Auf Lager</td></tr><tr><td>Volumen</td><td>750 ml</td></tr></table></div><h3>Wiederverwendbare Trinkflasche</h3><p>Isoliert, hält Getränke 12 h kalt und 6 h warm.</p><ul><li>Material: Edelstahl 18/8 (frostbeständig)</li><li>Maße: 22 cm Höhe, 750 ml Fassungsvermögen</li><li>Lieferumfang: 1 Flasche, auslaufsicherer Sportdeckel</li></ul><div class="preis"><b>12,50 €</b></div><button onclick="rein(2)">In den Warenkorb</button></article><article class="pr"><div class="bild vs"><div class="vk"><span>🌿</span><b>Inhalt der Kiste</b></div><table><tr><td>Basilikum</td><td>20 g</td></tr><tr><td>Oregano</td><td>20 g</td></tr><tr><td>Cumin</td><td>20 g</td></tr><tr><td>Kurkuma</td><td>20 g</td></tr></table></div><h3>Ökologisches Gewürzset</h3><p>6 Bio‑Gewürze in wiederverwendbaren Glasdosen, ideal zum Verschenken.</p><ul><li>Material: Bio‑Gewürze, Gläser aus Sekundärglas</li><li>Maße: 10x10x10 cm pro Dose</li><li>Lieferumfang: 6 Dosen (Basilikum, Oregano, Cumin, Kurkuma, Paprika, Koriander)</li></ul><div class="preis"><s>24,99 €</s> <b>19,99 €</b></div><button onclick="rein(3)">In den Warenkorb</button></article><article class="pr"><i class="bd">Beliebt</i><div class="bild vs"><div class="vk"><span>🧴</span><b>Duo-Angebot</b></div><table><tr><td>1 Stück</td><td>4,50 €</td></tr><tr><td>2 Stück</td><td>8,10 € (Spare 0,90 €)</td></tr><tr><td>3 Stück</td><td>11,50 € (Spare 2,00 €)</td></tr><tr><td>Herkunft</td><td>Naturkosmetik</td></tr></table></div><h3>Festseife Ylang Ylang</h3><p>Schumitelle Seife auf Basis kaltverarbeiteter Öle, seifenfrei.</p><ul><li>Material: Olivenöl, Kokosöl, Ylang Ylang‑Öl</li><li>Maße: 100 g Gewicht pro Seife</li><li>Lieferumfang: 1 Seife, in Bienenwachsfolie verpackt</li></ul><div class="preis"><b>4,50 €</b></div><button onclick="rein(4)">In den Warenkorb</button></article></div></section>
+
+<section class="wrap"><h2>Darauf kannst du dich verlassen</h2><div class="vts2"></div></section>
+<section class="gesch"><div class="wrap"><h2>Wer steckt dahinter?</h2><p></p></div></section>
+<section class="wrap" id="faq"><h2>Häufige Fragen</h2></section>
+<footer id="kontakt"><b>Lucas NaturKiste</b> · Ehrliche Produkte, direkter Draht, echte Ersparnis<br><br>Impressum · Datenschutz · AGB · Widerruf – folgen vor Verkaufsstart</footer>
+<a class="mob" href="#produkte">Produkte entdecken</a>
+<div id="korb"><b>Warenkorb</b><div id="kl"></div><div id="ks"></div><button onclick="alert0()">Zur Kasse</button></div>
+<script>
+const P=[{"n": "Bambus Zahnbürste", "p": 3.99}, {"n": "Leder Tragetasche", "p": 24.9}, {"n": "Wiederverwendbare Trinkflasche", "p": 12.5}, {"n": "Ökologisches Gewürzset", "p": 19.99}, {"n": "Festseife Ylang Ylang", "p": 4.5}],B={"n": "", "p": 0.0};let K=[];try{K=JSON.parse(localStorage.getItem("korb_lucas-naturkiste")||"[]")}catch(e){}
+function zeig(){let s=0;document.getElementById("kl").innerHTML=K.map(i=>{const x=i<0?B:P[i];s+=x.p;return x.n}).join("<br>");
+document.getElementById("ks").innerHTML="<b>Summe: "+s.toFixed(2).replace(".",",")+" €</b>";document.getElementById("wkz").textContent="🛒 "+K.length;
+document.getElementById("korb").style.display=K.length?"block":"none";try{localStorage.setItem("korb_lucas-naturkiste",JSON.stringify(K))}catch(e){}}
+function rein(i){K.push(i);zeig()}
+function alert0(){document.getElementById("ks").innerHTML+="<p>🔒 Der Verkauf startet in Kürze – schau bald wieder vorbei!</p>"}
+zeig();
+</script></body></html>
