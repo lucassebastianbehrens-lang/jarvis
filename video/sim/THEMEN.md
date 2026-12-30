@@ -63,3 +63,11 @@
 - [x] Brotdose aus Edelstahl vs Alufolie – 1 Monat Pausenbrot, Kosten & Müll (sim-42-brotdose-aus-edelstahl-vs-aluf)
 - [x] Seifenstück vs Flüssigseife im Pumpdispenser – 1 Monat Händewaschen, Plastikmüll (sim-43-seifenstueck-vs-fluessigseife-)
 - [x] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit (sim-44-staubsauger-roboter-vs-akkusta)
+- [x] Besen vs Staubsauger – wer reinigt 30 m² schneller? (sim-45-besen-vs-staubsauger)
+- [ ] Eimer Wasser vs Sprühflasche – wer verbraucht beim Fensterputzen weniger Wasser?
+- [ ] Kabelgebundene Maus vs Wireless‑Maus – welcher verbraucht über 8 Stunden weniger Strom?
+- [ ] Papierstrohhalm vs Metallstrohhalm – welcher verursacht nach einem Tag weniger Müll?
+- [ ] Cerankochfeld vs Induktionskochfeld – wer kocht 1 l Suppe schneller?
+- [ ] Wasserkocher vs Mikrowelle – welche Methode erhitzt 0,5 l Wasser schneller?
+- [ ] Kältepackung vs Eiswürfel – welche Option hält 30 Minuten eine Verletzung kühler?
+- [ ] Manuelle Zahnbürste vs elektrische Zahnbürste – welcher verbraucht über ein Jahr weniger Strom?
