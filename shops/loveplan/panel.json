@@ -1,0 +1,133 @@
+{
+ "wunsch": "Erstelle im Shop‑Baukasten ein Produkt‑Listing für den sofortigen PDF‑Download eines anpassbaren Hochzeitsplaners (inkl. To‑Do‑Liste, Timeline und Checklisten) zum Preis von 9,99 €, mit klarer Hinweis‑Seite zum Download nach Kauf.",
+ "shop": {
+  "name": "LovePlan",
+  "slogan": "Traumhochzeit leicht gemacht",
+  "palette": "salbei",
+  "hero_titel": "Der digitale Hochzeitsplaner für deine Traumhochzeit",
+  "hero_text": "Plane jeden Schritt individuell und behalte alles im Blick. Sofortiger PDF-Download nach dem Kauf – kein Warten, keine Versandkosten.",
+  "cta": "Jetzt kaufen",
+  "vorteile": [
+   {
+    "emoji": "🚚",
+    "titel": "Schnelle Lieferung",
+    "text": "Der Planner erscheint sofort im Downloadbereich nach dem Kauf."
+   },
+   {
+    "emoji": "🛠️",
+    "titel": "Einfach zu bedienen",
+    "text": "Intuitive PDF-Struktur, damit du mühelos planen kannst."
+   },
+   {
+    "emoji": "🎨",
+    "titel": "Kreative Gestaltung",
+    "text": "Anpassbare Abschnitte für deine persönliche Note."
+   },
+   {
+    "emoji": "💬",
+    "titel": "Kostenloser Support",
+    "text": "Fragen? Unser Team beantwortet deine Mail schnell."
+   }
+  ],
+  "produkte": [
+   {
+    "emoji": "📄",
+    "name": "Anpassbarer Hochzeitsplaner PDF",
+    "preis": 9.99,
+    "alter_preis": null,
+    "kurz": "Digitaler Planer – sofort verfügbar",
+    "details": [
+     "PDF-Format, A4",
+     "Inklusive To‑Do‑Liste, Timeline & Checklisten",
+     "Kompatibel mit Windows, Mac, Linux"
+    ],
+    "badge": "Neu",
+    "vorschau": {
+     "titel": "Inhalt des Planers",
+     "zeilen": [
+      [
+       "Dateigröße",
+       "3 MB"
+      ],
+      [
+       "Format",
+       "PDF (1–50 Seiten)"
+      ],
+      [
+       "Kompatibel",
+       "Windows/Mac/Linux"
+      ],
+      [
+       "Fertigstellung",
+       "24 h"
+      ]
+     ]
+    }
+   }
+  ],
+  "bundle": {
+   "name": "Komplett-Paket",
+   "preis": 0.0,
+   "enthaelt": [],
+   "vorteil": ""
+  },
+  "vertrauen": [
+   {
+    "emoji": "🔒",
+    "titel": "14‑Tage Widerrufsrecht",
+    "text": "Du kannst jederzeit vom Kauf zurücktreten."
+   },
+   {
+    "emoji": "🔒",
+    "titel": "PayPal mit Käuferschutz",
+    "text": "Sichere Zahlung, erstattet bei Problemen."
+   },
+   {
+    "emoji": "🔒",
+    "titel": "Persönlicher Kontakt per E‑Mail",
+    "text": "Wir antworten schnell auf deine Fragen."
+   },
+   {
+    "emoji": "🔒",
+    "titel": "Download sofort nach Kauf",
+    "text": "Kein Warten, kein Versand erforderlich."
+   }
+  ],
+  "geschichte": "LovePlan wurde von Lucas aus Sachsen‑Anhalt gegründet. Mit seiner Leidenschaft für Organisation und Liebe zu Hochzeiten bietet er einen digitalen Planer, der jedes Brautpaar unterstützt. Transparenz, Zuverlässigkeit und persönliche Betreuung sind seine Prioritäten.",
+  "angebot": "Versandkostenfrei ab 0 € – digitaler Download sofort verfügbar",
+  "faq": [
+   {
+    "f": "Wie lange dauert der Download?",
+    "a": "Der Planner ist sofort im Downloadbereich verfügbar, sobald der Kauf abgeschlossen ist."
+   },
+   {
+    "f": "Welche Versandkosten fallen an?",
+    "a": "Keine – der Planner ist ein digitaler Download, kein Versand nötig."
+   },
+   {
+    "f": "Wie kann ich den Planner zurückgeben?",
+    "a": "Du hast 14 Tage Widerrufsrecht – einfach die Rückabwicklung über PayPal starten."
+   },
+   {
+    "f": "Welche Zahlungsmöglichkeiten gibt es?",
+    "a": "Zahlung per PayPal, sicherer Käuferschutz."
+   },
+   {
+    "f": "Wie erreiche ich den Kundenservice?",
+    "a": "Schreibe uns per E‑Mail an support@loveplan.de – wir antworten schnell."
+   }
+  ],
+  "seo_titel": "Digitaler Hochzeitsplaner – 9,99 € | LovePlan",
+  "seo_beschreibung": "Plane deine Hochzeit mit unserem anpassbaren PDF-Planer. Sofortiger Download, 14 Tage Widerrufsrecht und PayPal-Zahlung. Jetzt kaufen!",
+  "tiktok_ideen": [
+   "1. Kurzvideo: 5 Schritte zur Planung einer Hochzeit mit unserem Planner",
+   "2. Live‑Demo: So passt du den Planner an deine Vorlieben an",
+   "3. Vorher‑nachher‑Story: Wie ein Planner die Vorfreude steigert",
+   "4. FAQ‑Session: Beantwortung der häufigsten Fragen",
+   "5. Rabatt‑Ankündigung: 10% für die ersten 100 Käufer"
+  ]
+ },
+ "panel": [],
+ "verlauf": [],
+ "beste_quote": 0.0
+}
