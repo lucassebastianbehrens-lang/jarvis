@@ -1,14 +1,20 @@
 {
- "updated": 1798578917,
- "lagebild": "Weltweit stehen die erneuten US‑Angriffe auf Kuba und die anhaltenden russischen Angriffe in der Ukraine im Vordergrund.  \nDie EU richtet zudem einen sorgenvollen Blick auf zahlreiche bevorstehende Wahlen in mehreren Mitgliedstaaten.  \nFür Lucas in Deutschland ist besonders relevant, dass die Bundesregierung die Einhaltung des Völkerrechts bezweifelt.",
+ "updated": 1798598670,
+ "lagebild": "Der anhaltende Konflikt zwischen Russland und der Ukraine, mit erneuten russischen Angriffen und dem offiziellen Ende der Weihnachts‑Waffenruhe, dominiert derzeit die weltweite Lage. In Deutschland äußert die Bundesregierung Zweifel an der Einhaltung des Völkerrechts, was die politische Situation im Land prägt. Für Lucas in Deutschland stehen deshalb insbesondere die Entwicklung der Preise, die Spritkosten und die Börsenentwicklung im Fokus.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 37,
+   "anzahl": 38,
    "heiss": 25,
    "meldungen": [
+    {
+     "titel": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
+     "text": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Politik für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
      "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
@@ -19,12 +25,6 @@
      "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
      "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
      "quelle": "tagesschau"
     },
     {
@@ -61,12 +61,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
      "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
      "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
@@ -89,6 +83,12 @@
      "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -96,7 +96,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 25,
+   "anzahl": 26,
    "heiss": 8,
    "meldungen": [
     {
@@ -118,15 +118,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
-     "text": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+     "titel": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+     "text": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+     "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
-     "text": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ein Überblick.",
-     "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+     "titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+     "text": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -144,12 +144,6 @@
    "anzahl": 12,
    "heiss": 10,
    "meldungen": [
-    {
-     "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-     "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
      "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
@@ -178,6 +172,12 @@
      "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
      "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+     "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
      "quelle": "tagesschau"
     }
    ]
@@ -795,31 +795,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45171,
+   "wert": 45208,
    "einheit": "€",
-   "pct": -0.91,
+   "pct": -1.45,
    "verlauf": [
-    44870,
     44041,
     45939,
     46463,
     46060,
     46024,
     45901,
-    44970
+    45203,
+    45265
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1445.87,
+   "wert": 1448.76,
    "einheit": "€",
-   "pct": -0.93
+   "pct": -1.75
   },
   {
    "name": "Solana",
-   "wert": 55.63,
+   "wert": 55.72,
    "einheit": "€",
-   "pct": 0.03
+   "pct": -0.91
   },
   {
    "name": "EUR/CHF",
