@@ -1,6 +1,29 @@
 {
  "auftraege": [
   {
+   "id": "eigen-20261231",
+   "t": 1798722831,
+   "datum": "31.12.2026",
+   "quelle": "Eigenes Tagesangebot",
+   "plattform": false,
+   "url": "",
+   "titel": "10 Social-Media-Posts für Ihr lokales Unternehmen",
+   "original": "10 Social-Media-Posts für einen lokalen Betrieb",
+   "auftrag": "Kein passender fremder Auftrag gefunden – eigenes Angebot zum Posten (Kleinanzeigen, Facebook-Gruppen, Instagram, WhatsApp-Status).",
+   "punkte": 0,
+   "warum": "",
+   "preis_eur": 39,
+   "lieferzeit": "3 Tage",
+   "angebot": "Erhalten Sie 10 individuelle Social‑Media‑Posts, maßgeschneidert für Ihre Zielgruppe, inklusive einzigartiger Bilder, ansprechender Texte und Hashtag‑Planung. Unsere KI‑gestützte Technik garantiert relevanten Content, der Ihre Reichweite steigert. Lieferung in 3 Tagen, damit Sie schnell aktiv werden können – alles für nur 39 € inklusive eines kleinen überarbeitungsfreien Revisionen.\n\nBezahlen per PayPal: https://paypal.me/LucasBehrenski/39EUR",
+   "ergebnis": "Beispiel: \"📸 Unsere #BörnenBräu bringt frischen Wind ins Herz der Börde! Probieren Sie unser Sommer-Special: Eistee & Pommes. 🍃🧡 \n#Börde #Harz #Sommer2026\"",
+   "schritte": [
+    "Briefing • Auswahl von 10 Posts • KI‑Erstellung • Bildauswahl • Texte & Hashtags • Lieferung"
+   ],
+   "paypal": "https://paypal.me/LucasBehrenski/39EUR",
+   "zahlung": "Direkt per PayPal-Link.",
+   "status": "neu"
+  },
+  {
    "id": "fl-40887414",
    "t": 1798666880,
    "datum": "30.12.2026",
@@ -1504,37 +1527,13 @@
    "paypal": "",
    "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
    "status": "neu"
-  },
-  {
-   "id": "fl-40834176",
-   "t": 1795565414,
-   "datum": "25.11.2026",
-   "quelle": "Freelancer.com",
-   "plattform": true,
-   "url": "https://www.freelancer.com/projects/academic-writing/College-Application-Essay-Assistance-40834176",
-   "titel": "College Application Essay Assistance",
-   "original": "College Application Essay Assistance",
-   "auftrag": "I need help writing or improving my main personal statement for college applications.  \n\nRequirements:  \n- Expert guidance on structure, content, and tone  \n- Experience with college application essays  \n- Ability to work quickly and meet tight deadlines",
-   "punkte": 90,
-   "warum": "Ein einzelnes College‑Essay kann von einer KI generiert und in kürzester Zeit geprüft werden.",
-   "preis_eur": 80,
-   "lieferzeit": "3 days after receiving initial details",
-   "angebot": "Hello! I understand you need expert help crafting or polishing your main personal statement for college applications. I’ll provide clear guidance on structure, compelling content, and an authentic tone that fits the admissions process. With proven experience in college application essays, I’ll deliver a polished draft quickly and meet your tight deadline. I’ll communicate openly, offer revisions, and ensure the final piece aligns with your voice and goals. The project will be completed within 3 days after initial information exchange. You’ll receive the final draft in the agreed format ready for submission. I’m ready to start – just share your current outline or draft and any specific prompts you’re responding to. I’ll keep the process transparent and straightforward. Thank you for the opportunity!",
-   "ergebnis": "[Prüfen: Hier wird das fertige Essay-Dokument eingefügt.]",
-   "schritte": [
-    "Überprüfe, ob alle Vorgaben aus dem Kunden-Post (z. B. Wortzahl, Prompt) im Ergebnis berücksichtigt wurden.",
-    "Stelle sicher, dass das Ergebnis den Stil laut der hochgeladenen Vorlage oder Vorgaben widerspiegelt."
-   ],
-   "paypal": "",
-   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
-   "status": "neu"
   }
  ],
- "stand": "30.12.2026 22:43",
+ "stand": "31.12.2026 14:13",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 214,
+  "gefunden": 220,
   "gefiltert": 12,
-  "neu": 3
+  "neu": 1
  }
 }
