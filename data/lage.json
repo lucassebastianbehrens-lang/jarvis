@@ -1,14 +1,20 @@
 {
- "updated": 1798709437,
- "lagebild": "Der anhaltende Konflikt zwischen Russland und der Ukraine ist derzeit das wichtigste weltweite Ereignis, wobei Russland erneut Kiew mit Raketen angegriffen hat. Diese Eskalation lässt die Energie‑ und Spritpreise in Deutschland deutlich steigen. Für Lucas bedeutet das direkte finanzielle Belastungen und mögliche Schwankungen an der Börse.",
+ "updated": 1798733923,
+ "lagebild": "Der Ukraine‑Krieg bleibt das drängendste globale Thema, nachdem der größte Gefangenenaustausch abgeschlossen und Russland erneut Angriffe vor einer Feuerpause gestartet hat. Diese Entwicklungen beeinflussen die weltweiten Energie‑ und Rohstoffmärkte. Für Lucas in Deutschland bedeutet das steigende Sprit‑ und Lebensmittelfinanzpreise sowie volatile Börsenkurse.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 29,
+   "anzahl": 28,
    "heiss": 15,
    "meldungen": [
+    {
+     "titel": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
+     "text": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
      "text": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger",
@@ -38,12 +44,6 @@
      "text": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
      "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Warum Rubio in der Kuba-Krise viel zu verlieren hat",
-     "text": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Kurs für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,9 +51,15 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 13,
+   "anzahl": 19,
+   "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+     "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
      "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
@@ -64,12 +70,6 @@
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-     "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
      "quelle": "tagesschau"
     },
     {
@@ -97,12 +97,18 @@
    "lat": 51.2,
    "lon": 10.4,
    "anzahl": 27,
-   "heiss": 9,
+   "heiss": 8,
    "meldungen": [
     {
      "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
      "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zusammenhalt auf",
+     "text": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zusammenhalt auf",
+     "url": "https://www.tagesschau.de/video/video-1709078.html",
      "quelle": "tagesschau"
     },
     {
@@ -112,27 +118,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
-     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
-     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+     "titel": "Diese positiven Trends brachte 2026",
+     "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bis",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-     "text": "Die Berliner Theater- und Filmschauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben. Bekannt wurde sie durch zahlreiche DEFA-Produktionen, nach der Wende konnte sie ihre Bühnen- und Filmkarriere nahtlos fortsetzen.",
-     "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
+     "titel": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
+     "text": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
      "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-     "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,9 +141,15 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 15,
+   "anzahl": 14,
    "heiss": 12,
    "meldungen": [
+    {
+     "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+     "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
@@ -173,12 +179,6 @@
      "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-     "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -186,8 +186,8 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 8,
-   "heiss": 7,
+   "anzahl": 7,
+   "heiss": 6,
    "meldungen": [
     {
      "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
@@ -208,12 +208,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
-     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Golfstaaten: Immer mehr Frauen in Führungspositionen",
      "text": "Trotz monatelanger Spannungen in der Region und der wirtschaftlichen Folgen des Iran-Krieges können Unternehmerinnen in den Golfstaaten auf ein erfolgreiches Jahr zurückblicken. Was treibt ihren Erfolg an?",
      "url": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-führungspositionen/a-80088657?maca=de-rss-de-all-1119-rdf",
@@ -224,6 +218,12 @@
      "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
      "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    },
+    {
+     "titel": "Irans Universitäten verlieren im Uni-Ranking an Boden",
+     "text": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich. Und der Wissenschaftsbetrug nimmt zu.",
+     "url": "https://www.dw.com/de/irans-universitäten-verlieren-im-uni-ranking-an-boden/a-80272828?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -231,13 +231,13 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 9,
+   "anzahl": 10,
    "heiss": 3,
    "meldungen": [
     {
-     "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-     "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+     "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
+     "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -247,10 +247,16 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
-     "text": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
+     "titel": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+     "text": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "China protestiert gegen US-Auto-Importverbot",
+     "text": "Die Volksrepublik gibt sich verschnupft und erklärt ihre \"entschiedene Ablehnung\". Mit dem Verbot hätten die USA \"den Begriff der nationalen Sicherheit überdehnt\", so das Außenministerium in Peking.",
+     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     },
     {
      "titel": "Auf der Suche nach Unsterblichkeit: Wie das Feuerwerk entstand",
@@ -263,50 +269,50 @@
      "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
      "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
-     "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
-     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
   {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 5,
+   "land": "Indien",
+   "lat": 21.0,
+   "lon": 78.0,
+   "anzahl": 7,
    "heiss": 3,
    "meldungen": [
     {
-     "titel": "Kommission soll sich mit Krawallen in Israel befassen",
-     "text": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+     "titel": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
-     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "titel": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
+     "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Erneut Proteste gegen Regierung in Israel",
-     "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
+     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
+     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
-     "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
+     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
+     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
-     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
+     "titel": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
+     "text": "Seit Tagen sorgen in der Himalaya-Region heftige Schnee- und Regenfälle für Erdrutsche und Unfälle. Im indischen Teil Kaschmirs wurde nun ein ganzes Dorf unter einer Lawine begraben.",
+     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -315,9 +321,15 @@
    "land": "Australien",
    "lat": -25.3,
    "lon": 133.8,
-   "anzahl": 5,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
+    {
+     "titel": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+     "text": "Nach und nach begrüßen Milliarden Menschen rund um die Welt das neue Jahr. Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit. Es folgten unter anderem Neuseeland und Australien - mit einem gigantischen Feuerwerk.",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
      "text": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston.",
@@ -351,18 +363,57 @@
    ]
   },
   {
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 6,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
+     "text": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von Sabina Matthay.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kommission soll sich mit Krawallen in Israel befassen",
+     "text": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneut Proteste gegen Regierung in Israel",
+     "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+     "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
+     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
+     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
    "anzahl": 5,
-   "heiss": 1,
+   "heiss": 2,
    "meldungen": [
-    {
-     "titel": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-     "text": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
-     "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
      "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
@@ -370,9 +421,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-     "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+     "titel": "Reisebus stürzt in der Türkei Abhang hinunter - 23 Tote",
+     "text": "Reisebus stürzt in der Türkei Abhang hinunter - 23 Tote",
+     "url": "https://www.tagesschau.de/video/video-1709006.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+     "text": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
+     "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -386,6 +443,39 @@
      "text": "Einwanderer aus der Türkei haben Deutschlands Esskultur weit über den Döner hinaus bereichert. Viele ihrer Spezialitäten gehören längst zum Alltag. Doch wie vielfältig sie zubereitet werden können, wissen nur wenige.",
      "url": "https://www.dw.com/de/türkische-küche-in-deutschland-mehr-als-nur-döner/a-80119342?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Libanon",
+   "lat": 33.9,
+   "lon": 35.9,
+   "anzahl": 4,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
+     "text": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von Sabina Matthay.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+     "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -412,72 +502,6 @@
      "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
      "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
      "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Libanon",
-   "lat": 33.9,
-   "lon": 35.9,
-   "anzahl": 3,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Extremisten oder Staat - wer hat die Macht im Libanon?",
-     "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
-     "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Indien",
-   "lat": 21.0,
-   "lon": 78.0,
-   "anzahl": 5,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
-     "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
-     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
-     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
-     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
-     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Indien und USA streben Handelsgleichgewicht an",
-     "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
-     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -510,23 +534,17 @@
    ]
   },
   {
-   "land": "Saudi-Arabien",
-   "lat": 23.9,
-   "lon": 45.1,
-   "anzahl": 2,
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 1,
    "heiss": 1,
    "meldungen": [
     {
-     "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
-     "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
-     "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
-     "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -541,21 +559,6 @@
      "titel": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
      "text": "Im Oktober stehen in Argentinien Präsidentschaftswahlen an. Der selbsternannte \"Anarcho-Kapitalist\" Milei hat angekündigt, wieder zu kandidieren. Nach drei Amtsjahren ist sein Land zunehmend gespalten. Von Kai Laufen.",
      "url": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
-     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -690,21 +693,6 @@
    ]
   },
   {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-     "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Syrien",
    "lat": 35.0,
    "lon": 38.5,
@@ -718,17 +706,42 @@
      "quelle": "tagesschau"
     }
    ]
+  },
+  {
+   "land": "Schweiz",
+   "lat": 46.8,
+   "lon": 8.2,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans Montana",
+     "text": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans Montana",
+     "url": "https://www.tagesschau.de/video/video-1709076.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Saudi-Arabien",
+   "lat": 23.9,
+   "lon": 45.1,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
+     "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
+     "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
   }
  ],
  "ohne_land": [
   {
    "titel": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
    "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
-   "quelle": "tagesschau"
-  },
-  {
-   "titel": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
-   "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -752,22 +765,27 @@
    "quelle": "tagesschau"
   },
   {
+   "titel": "Silvesterfeier in New York: \"Es ist ein magischer Moment\"",
+   "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
    "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-   "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+   "titel": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
+   "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
    "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 47846,
+   "wert": 46810,
    "einheit": "€",
-   "pct": 4.3,
+   "pct": 1.76,
    "verlauf": [
     45939,
     46463,
@@ -776,44 +794,44 @@
     45901,
     45203,
     47147,
-    47856
+    46652
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1536.96,
+   "wert": 1514.05,
    "einheit": "€",
-   "pct": 3.64
+   "pct": 2.07
   },
   {
    "name": "Solana",
-   "wert": 56.98,
+   "wert": 56.41,
    "einheit": "€",
-   "pct": -0.11
+   "pct": 0.31
   },
   {
    "name": "EUR/CHF",
-   "wert": 0.921,
+   "wert": 0.9209,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.01
   },
   {
    "name": "EUR/GBP",
-   "wert": 0.83448,
+   "wert": 0.833,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.18
   },
   {
    "name": "EUR/USD",
-   "wert": 1.0597,
+   "wert": 1.0585,
    "einheit": "",
-   "pct": 0.0
+   "pct": -0.11
   }
  ],
  "fx": {
-  "CHF": 0.921,
-  "GBP": 0.83448,
-  "USD": 1.0597
+  "CHF": 0.9209,
+  "GBP": 0.833,
+  "USD": 1.0585
  },
  "fehler": []
 }
