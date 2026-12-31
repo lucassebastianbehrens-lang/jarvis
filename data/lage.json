@@ -1,13 +1,13 @@
 {
- "updated": 1798733923,
- "lagebild": "Der Ukraine‑Krieg bleibt das drängendste globale Thema, nachdem der größte Gefangenenaustausch abgeschlossen und Russland erneut Angriffe vor einer Feuerpause gestartet hat. Diese Entwicklungen beeinflussen die weltweiten Energie‑ und Rohstoffmärkte. Für Lucas in Deutschland bedeutet das steigende Sprit‑ und Lebensmittelfinanzpreise sowie volatile Börsenkurse.",
+ "updated": 1798739781,
+ "lagebild": "Der Ukraine‑Krieg dominiert weiterhin die weltweiten Schlagzeilen, mit erneuten russischen Angriffen und einem großen Gefangenenaustausch. Selenskyj warnt vor weiteren Attacken, während die Front weiterhin instabil bleibt. Diese Unsicherheit wirkt sich unmittelbar auf die Preise, den Sprit und die Börse in Deutschland aus, was Lucas direkt betrifft.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 28,
-   "heiss": 15,
+   "anzahl": 27,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
@@ -48,51 +48,6 @@
    ]
   },
   {
-   "land": "Russland",
-   "lat": 61.5,
-   "lon": 90.0,
-   "anzahl": 19,
-   "heiss": 12,
-   "meldungen": [
-    {
-     "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-     "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
-     "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
-     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
-     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-     "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
-     "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
@@ -106,15 +61,21 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zusammenhalt auf",
-     "text": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zusammenhalt auf",
-     "url": "https://www.tagesschau.de/video/video-1709078.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
      "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
+     "text": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
+     "url": "https://www.tagesschau.de/video/video-1709108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Vorbereitungen in Berlin auf Silvesterfeier",
+     "text": "Vorbereitungen in Berlin auf Silvesterfeier",
+     "url": "https://www.tagesschau.de/video/video-1709110.html",
      "quelle": "tagesschau"
     },
     {
@@ -128,32 +89,32 @@
      "text": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
-     "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Ukraine",
-   "lat": 49.0,
-   "lon": 31.3,
-   "anzahl": 14,
+   "land": "Russland",
+   "lat": 61.5,
+   "lon": 90.0,
+   "anzahl": 18,
    "heiss": 12,
    "meldungen": [
     {
-     "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-     "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+     "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+     "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
+     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
      "quelle": "tagesschau"
     },
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+     "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
      "quelle": "tagesschau"
     },
     {
@@ -173,11 +134,50 @@
      "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Ukraine",
+   "lat": 49.0,
+   "lon": 31.3,
+   "anzahl": 14,
+   "heiss": 12,
+   "meldungen": [
+    {
+     "titel": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+     "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+     "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+     "quelle": "tagesschau"
     },
     {
-     "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "titel": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+     "text": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+     "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+     "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
      "quelle": "tagesschau"
     }
    ]
@@ -196,15 +196,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
      "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
      "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -273,60 +273,15 @@
    ]
   },
   {
-   "land": "Indien",
-   "lat": 21.0,
-   "lon": 78.0,
+   "land": "Australien",
+   "lat": -25.3,
+   "lon": 133.8,
    "anzahl": 7,
    "heiss": 3,
    "meldungen": [
     {
-     "titel": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
-     "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
-     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
-     "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
-     "url": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
-     "text": "Seit Tagen sorgen in der Himalaya-Region heftige Schnee- und Regenfälle für Erdrutsche und Unfälle. Im indischen Teil Kaschmirs wurde nun ein ganzes Dorf unter einer Lawine begraben.",
-     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
-     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Australien",
-   "lat": -25.3,
-   "lon": 133.8,
-   "anzahl": 6,
-   "heiss": 3,
-   "meldungen": [
-    {
      "titel": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-     "text": "Nach und nach begrüßen Milliarden Menschen rund um die Welt das neue Jahr. Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit. Es folgten unter anderem Neuseeland und Australien - mit einem gigantischen Feuerwerk.",
+     "text": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüßt.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
      "quelle": "tagesschau"
     },
@@ -359,6 +314,51 @@
      "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
      "url": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Indien",
+   "lat": 21.0,
+   "lon": 78.0,
+   "anzahl": 6,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
+     "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wirbelsturm \"Kaani\" erreicht die Malediven",
+     "text": "Die Malediven im Indischen Ozean sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen. Der Zyklon \"Kaani\" brachte starke Regenfälle und hohe Wellen. Über Schäden ist noch nichts bekannt.",
+     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
+     "text": "Seit Tagen sorgen in der Himalaya-Region heftige Schnee- und Regenfälle für Erdrutsche und Unfälle. Im indischen Teil Kaschmirs wurde nun ein ganzes Dorf unter einer Lawine begraben.",
+     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+     "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Indien und USA streben Handelsgleichgewicht an",
+     "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
+     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -421,9 +421,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Reisebus stürzt in der Türkei Abhang hinunter - 23 Tote",
-     "text": "Reisebus stürzt in der Türkei Abhang hinunter - 23 Tote",
-     "url": "https://www.tagesschau.de/video/video-1709006.html",
+     "titel": "Tote und Verletzte bei Busunglück im Osten der Türkei",
+     "text": "Tote und Verletzte bei Busunglück im Osten der Türkei",
+     "url": "https://www.tagesschau.de/video/video-1709116.html",
      "quelle": "tagesschau"
     },
     {
@@ -591,21 +591,6 @@
    ]
   },
   {
-   "land": "Mexiko",
-   "lat": 23.6,
-   "lon": -102.6,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
-     "text": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708910.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Sudan",
    "lat": 12.9,
    "lon": 30.2,
@@ -663,6 +648,21 @@
    ]
   },
   {
+   "land": "Österreich",
+   "lat": 47.5,
+   "lon": 14.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+     "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+     "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Belgien/EU",
    "lat": 50.8,
    "lon": 4.4,
@@ -715,25 +715,25 @@
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans Montana",
-     "text": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans Montana",
-     "url": "https://www.tagesschau.de/video/video-1709076.html",
+     "titel": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
+     "text": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
+     "url": "https://www.tagesschau.de/video/video-1709114.html",
      "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Saudi-Arabien",
-   "lat": 23.9,
-   "lon": 45.1,
+   "land": "Südkorea",
+   "lat": 36.5,
+   "lon": 127.9,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
-     "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
-     "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
+     "titel": "Feuerwerk zum Jahreswechsel in Australien und Südkorea",
+     "text": "Feuerwerk zum Jahreswechsel in Australien und Südkorea",
+     "url": "https://www.tagesschau.de/video/video-1709118.html",
+     "quelle": "tagesschau"
     }
    ]
   }
@@ -783,9 +783,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46810,
+   "wert": 46528,
    "einheit": "€",
-   "pct": 1.76,
+   "pct": 1.91,
    "verlauf": [
     45939,
     46463,
@@ -794,38 +794,38 @@
     45901,
     45203,
     47147,
-    46652
+    46275
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1514.05,
+   "wert": 1498.07,
    "einheit": "€",
-   "pct": 2.07
+   "pct": 1.91
   },
   {
    "name": "Solana",
-   "wert": 56.41,
+   "wert": 56.17,
    "einheit": "€",
-   "pct": 0.31
+   "pct": 1.0
   },
   {
    "name": "EUR/CHF",
    "wert": 0.9209,
    "einheit": "",
-   "pct": -0.01
+   "pct": 0.0
   },
   {
    "name": "EUR/GBP",
    "wert": 0.833,
    "einheit": "",
-   "pct": -0.18
+   "pct": 0.0
   },
   {
    "name": "EUR/USD",
    "wert": 1.0585,
    "einheit": "",
-   "pct": -0.11
+   "pct": 0.0
   }
  ],
  "fx": {
