@@ -64,7 +64,7 @@
 - [x] Seifenstück vs Flüssigseife im Pumpdispenser – 1 Monat Händewaschen, Plastikmüll (sim-43-seifenstueck-vs-fluessigseife-)
 - [x] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit (sim-44-staubsauger-roboter-vs-akkusta)
 - [x] Besen vs Staubsauger – wer reinigt 30 m² schneller? (sim-45-besen-vs-staubsauger)
-- [ ] Eimer Wasser vs Sprühflasche – wer verbraucht beim Fensterputzen weniger Wasser?
+- [x] Eimer Wasser vs Sprühflasche – wer verbraucht beim Fensterputzen weniger Wasser? (sim-46-eimer-wasser-vs-spruehflasche)
 - [ ] Kabelgebundene Maus vs Wireless‑Maus – welcher verbraucht über 8 Stunden weniger Strom?
 - [ ] Papierstrohhalm vs Metallstrohhalm – welcher verursacht nach einem Tag weniger Müll?
 - [ ] Cerankochfeld vs Induktionskochfeld – wer kocht 1 l Suppe schneller?

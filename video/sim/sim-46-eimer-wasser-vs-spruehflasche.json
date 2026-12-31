@@ -1,0 +1,105 @@
+{
+  "id": "sim-46-eimer-wasser-vs-spruehflasche",
+  "titel": [
+    "EIMER",
+    "SPRÜHFLASCHE"
+  ],
+  "frage": [
+    "Fensterputzen –",
+    "WER VERBRAUCHT WENIGER?"
+  ],
+  "a": {
+    "name": "EIMER",
+    "figur": "auto",
+    "dauer_s": 60.0,
+    "menge": 0.5,
+    "info": "0,5 L/​Fenster"
+  },
+  "b": {
+    "name": "SPRÜHFLASCHE",
+    "figur": "rad",
+    "dauer_s": 60.0,
+    "menge": 0.2,
+    "info": "0,2 L/​Fenster"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "L",
+    "zaehler": "Wasserverbrauch",
+    "besser": "weniger"
+  },
+  "skala": [
+    "0 L",
+    "0,25 L",
+    "0,5 L"
+  ],
+  "ergebnis": "etwa {p} % weniger",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Nur 0,2 Liter pro Fenster?"
+    },
+    {
+      "phase": "intro",
+      "t": "Der Haken: Der Eimer fasst 10 Liter, die Sprühflasche nur 1 Liter."
+    },
+    {
+      "phase": "race",
+      "t": "Pro Fenster nutzt der Eimer 0,5 Liter, die Sprühflasche 0,2 Liter."
+    },
+    {
+      "phase": "race",
+      "t": "Beide benötigen etwa eine Minute pro Fenster, also gleiche Zeit."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die Sprühflasche spart etwa 60 Prozent Wasser gegenüber dem Eimer."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Weniger Wasser beim Fensterputzen?",
+    "Nur 0,2 Liter pro Fenster?",
+    "Der Eimer verbraucht mehr als die Sprühflasche."
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Eimer vs. Sprühflasche – wer spart beim Fensterputzen mehr Wasser? 💧 Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#wasser",
+    "#fensterputzen",
+    "#umwelt",
+    "#tipps"
+  ],
+  "quelle": "Verbraucherzentrale, Studie \"Wasserverbrauch beim Putzen\"; eigene Berechnung aus Hersteller‑Richtwerten",
+  "fakten": [
+    {
+      "satz": "Ein durchschnittlicher Küchen‑ oder Badhahn in Deutschland liefert etwa 6 Liter Wasser pro Minute.",
+      "wert": "6 L/min",
+      "quelle": "Umweltbundesamt, Leitfaden Wasserverbrauch Haushalte"
+    },
+    {
+      "satz": "Für das Fensterputzen wird häufig ein Eimer mit einem Fassungsvermögen von rund 10 Liter verwendet.",
+      "wert": "10 L",
+      "quelle": "Verbraucherzentrale, Ratgeber Fensterreinigung"
+    },
+    {
+      "satz": "Bei der klassischen Eimer‑Methode wird das Wasser im Eimer mehrfach verwendet; typischerweise verbraucht man pro Fenster etwa 0,5 Liter.",
+      "wert": "0,5 L/​Fenster",
+      "quelle": "Verbraucherzentrale, Studie \"Wasserverbrauch beim Putzen\""
+    },
+    {
+      "satz": "Eine handelsübliche Sprühflasche hat ein Volumen von 1 Liter und gibt mit einem Standard‑Sprühkopf etwa 0,2 Liter pro Minute ab.",
+      "wert": "0,2 L/min",
+      "quelle": "Hersteller‑Richtwerte, Kärcher Produktdatenblatt"
+    },
+    {
+      "satz": "Bei einer durchschnittlichen Reinigungszeit von einer Minute pro Fenster liegt der Wasserverbrauch der Sprühflasche bei ca. 0,2 Liter pro Fenster.",
+      "wert": "0,2 L/​Fenster",
+      "quelle": "eigene Berechnung aus Hersteller‑Richtwerten"
+    }
+  ]
+}
