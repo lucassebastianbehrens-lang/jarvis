@@ -1,13 +1,13 @@
 {
- "updated": 1798739781,
- "lagebild": "Der Ukraine‑Krieg dominiert weiterhin die weltweiten Schlagzeilen, mit erneuten russischen Angriffen und einem großen Gefangenenaustausch. Selenskyj warnt vor weiteren Attacken, während die Front weiterhin instabil bleibt. Diese Unsicherheit wirkt sich unmittelbar auf die Preise, den Sprit und die Börse in Deutschland aus, was Lucas direkt betrifft.",
+ "updated": 1798756671,
+ "lagebild": "Weltweit dominiert das anhaltende Ukraine‑Kriegsgeschehen, gekennzeichnet durch neue russische Angriffe und den größten Gefangenenaustausch seit Kriegsbeginn. Diese Entwicklungen prägen das geopolitische Klima und die Sicherheit in Europa. Für Lucas in Deutschland bedeuten sie unmittelbare Auswirkungen auf Preise, Spritkosten und die Börsenlage.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 27,
-   "heiss": 14,
+   "anzahl": 26,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
@@ -67,15 +67,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
-     "text": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
-     "url": "https://www.tagesschau.de/video/video-1709108.html",
+     "titel": "Silvesterfeier in Berlin",
+     "text": "Silvesterfeier in Berlin",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709144.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Vorbereitungen in Berlin auf Silvesterfeier",
-     "text": "Vorbereitungen in Berlin auf Silvesterfeier",
-     "url": "https://www.tagesschau.de/video/video-1709110.html",
+     "titel": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
+     "text": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
+     "url": "https://www.tagesschau.de/video/video-1709108.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,8 +96,8 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 18,
-   "heiss": 12,
+   "anzahl": 19,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
@@ -141,8 +141,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 14,
-   "heiss": 12,
+   "anzahl": 15,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
@@ -276,7 +276,7 @@
    "land": "Australien",
    "lat": -25.3,
    "lon": 133.8,
-   "anzahl": 7,
+   "anzahl": 6,
    "heiss": 3,
    "meldungen": [
     {
@@ -717,23 +717,23 @@
     {
      "titel": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
      "text": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
-     "url": "https://www.tagesschau.de/video/video-1709114.html",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709148.html",
      "quelle": "tagesschau"
     }
    ]
   },
   {
-   "land": "Südkorea",
-   "lat": 36.5,
-   "lon": 127.9,
+   "land": "Saudi-Arabien",
+   "lat": 23.9,
+   "lon": 45.1,
    "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Feuerwerk zum Jahreswechsel in Australien und Südkorea",
-     "text": "Feuerwerk zum Jahreswechsel in Australien und Südkorea",
-     "url": "https://www.tagesschau.de/video/video-1709118.html",
-     "quelle": "tagesschau"
+     "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
+     "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
+     "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   }
@@ -783,9 +783,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46528,
+   "wert": 46950,
    "einheit": "€",
-   "pct": 1.91,
+   "pct": 0.42,
    "verlauf": [
     45939,
     46463,
@@ -794,20 +794,20 @@
     45901,
     45203,
     47147,
-    46275
+    46720
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1498.07,
+   "wert": 1521.15,
    "einheit": "€",
-   "pct": 1.91
+   "pct": 1.76
   },
   {
    "name": "Solana",
-   "wert": 56.17,
+   "wert": 57.14,
    "einheit": "€",
-   "pct": 1.0
+   "pct": 1.14
   },
   {
    "name": "EUR/CHF",
