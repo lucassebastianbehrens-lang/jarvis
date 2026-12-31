@@ -1,6 +1,6 @@
 {
- "updated": 1798756671,
- "lagebild": "Weltweit dominiert das anhaltende Ukraine‑Kriegsgeschehen, gekennzeichnet durch neue russische Angriffe und den größten Gefangenenaustausch seit Kriegsbeginn. Diese Entwicklungen prägen das geopolitische Klima und die Sicherheit in Europa. Für Lucas in Deutschland bedeuten sie unmittelbare Auswirkungen auf Preise, Spritkosten und die Börsenlage.",
+ "updated": 1798760417,
+ "lagebild": "Der Ukraine‑Krieg bleibt das vorrangige globale Thema, wobei ein großer Gefangenenaustausch zwischen der Ukraine und Russland abgeschlossen wurde. Gleichzeitig führt Russland neue Angriffe vor einer Feuerpause durch, und Präsident Selenskyj warnt vor weiterer Gewalt. Für Lucas in Deutschland bedeutet diese Lage, dass die Entwicklungen die Preise, die Spritkosten und die Börsenkurse direkt beeinflussen.",
  "orte": [
   {
    "land": "USA",
@@ -783,9 +783,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46950,
+   "wert": 46643,
    "einheit": "€",
-   "pct": 0.42,
+   "pct": -0.98,
    "verlauf": [
     45939,
     46463,
@@ -794,20 +794,20 @@
     45901,
     45203,
     47147,
-    46720
+    46425
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1521.15,
+   "wert": 1512.77,
    "einheit": "€",
-   "pct": 1.76
+   "pct": 0.96
   },
   {
    "name": "Solana",
-   "wert": 57.14,
+   "wert": 56.53,
    "einheit": "€",
-   "pct": 1.14
+   "pct": -0.38
   },
   {
    "name": "EUR/CHF",
