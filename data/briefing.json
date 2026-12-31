@@ -1,14 +1,15 @@
 {
- "t": 1798634662,
- "datum": "Mittwoch, 30.12.2026",
- "fazit": "Hey Lucas, deine 12 Bots haben 48 Aufträge erledigt (5 mit Fehler), die Krypto‑ und Memecoin‑Bots liegen bei 936,26 € bzw. 746,17 € ohne neue Trades, und es gibt 5 neue Tools, wobei gflow4ai am spannendsten ist. Wichtigste Sache heute: Achte darauf, dass Automaton Ava nach ihrem letzten Lauf nicht erneut stoppt.",
+ "t": 1798721952,
+ "datum": "Donnerstag, 31.12.2026",
+ "fazit": "Heute haben 12 Bots 45 Aufträge erledigt (davon 4 mit Fehlern), neue Aufträge und Tools entdeckt und mehrere Automaton‑Einheiten selbst repariert. Wichtigste Sache: Schau dir sofort den Wächter‑Fehler bei Automaton Ava an, denn ihr letzter Lauf liegt über 7 Stunden zurück.",
  "zeilen": [
-  "🤖 12 Bots haben 48 Aufträge erledigt, 5 mit Fehler.",
+  "🤖 12 Bots haben 45 Aufträge erledigt, 4 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
   "📈 Memecoin-Bot: 746,17 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "📚 5 neue Tools/Trends entdeckt – Top: gflow4ai.",
-  "🛡️ Wächter: 3 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Agentin Ada."
+  "🔭 3 neue Aufträge gefunden, z. B. „Native Gujarati Listener — Pronunciation Check“.",
+  "📚 2 neue Tools/Trends entdeckt – Top: bleed.",
+  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Agentin Ada."
  ],
  "bots": [
   {
@@ -18,45 +19,45 @@
    "fehler": 4
   },
   {
-   "name": "Postbote Paul",
-   "icon": "📮",
+   "name": "Trader Toni",
+   "icon": "📈",
    "ok": 6,
-   "fehler": 1
+   "fehler": 0
   },
   {
    "name": "Automaton Ava",
    "icon": "🧬",
-   "ok": 5,
+   "ok": 6,
    "fehler": 0
   },
   {
    "name": "Agentin Ada",
    "icon": "🛰️",
-   "ok": 5,
-   "fehler": 0
-  },
-  {
-   "name": "Meme-Makler Max",
-   "icon": "🎰",
-   "ok": 5,
+   "ok": 6,
    "fehler": 0
   },
   {
    "name": "Automaton-Schwarm",
    "icon": "🧬",
-   "ok": 4,
+   "ok": 6,
    "fehler": 0
   },
   {
    "name": "Wächter Willi",
    "icon": "🛡️",
-   "ok": 4,
+   "ok": 3,
    "fehler": 0
   },
   {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 4,
+   "name": "Meme-Makler Max",
+   "icon": "🎰",
+   "ok": 3,
+   "fehler": 0
+  },
+  {
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 3,
    "fehler": 0
   },
   {
@@ -66,21 +67,21 @@
    "fehler": 0
   },
   {
+   "name": "Forscherin Frieda",
+   "icon": "📚",
+   "ok": 1,
+   "fehler": 0
+  },
+  {
    "name": "Scout Sam",
    "icon": "🔭",
-   "ok": 2,
+   "ok": 1,
    "fehler": 0
   },
   {
    "name": "Butler Bruno",
    "icon": "🎩",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Forscherin Frieda",
-   "icon": "📚",
-   "ok": 1,
+   "ok": 0,
    "fehler": 0
   }
  ],
@@ -102,32 +103,30 @@
  },
  "neu": [
   {
-   "titel": "gflow4ai",
-   "nutzen": "Lucas kann damit kostengünstig ansprechende TikTok‑Videos und Etsy‑Produktbilder erstellen",
-   "url": "https://github.com/andrew-babo/gflow4ai"
+   "titel": "bleed",
+   "nutzen": "Erleichtert Lucas das schnelle Erstellen von Etsy‑Vorlagen und Social‑Media‑Grafiken mit wenig Design‑Know‑How",
+   "url": "https://github.com/anomalyco/bleed"
   },
   {
-   "titel": "Clipcat Skill",
-   "nutzen": "Automatisiert Lucas’ TikTok‑Produktion, spart Zeit und erhöht Engagement",
-   "url": "https://clipcat.ai/en/tiktok/openclaw"
-  },
-  {
-   "titel": "viral‑hook‑launch",
-   "nutzen": "Lucas kann schnell Teaser‑Videos für Handwerker‑Social‑Media erstellen",
-   "url": "https://github.com/atharvamhaske/viral-hook-launch"
-  },
-  {
-   "titel": "Openhawk",
-   "nutzen": "Lucas kann Kunden‑Analysen und Produkt‑Feedback zu seinen TikTok‑ und Etsy‑Kampagnen kostenfrei verfolgen",
-   "url": "https://github.com/every-app/openhawk"
-  },
-  {
-   "titel": "open‑maker",
-   "nutzen": "Ermöglicht Lucas, Etsy‑Vorlagen in 3D zu erstellen und Kunden maßgeschneiderte Produkte anzubieten",
-   "url": "https://github.com/afterlight-engineering/open-maker"
+   "titel": "not‑just‑x",
+   "nutzen": "Gewährleistet Authentizität der Inhalte von Lucas, verhindert Algorithmen‑Filter bei TikTok und Etsy",
+   "url": "https://github.com/farrashaykar/not-just-x"
   }
  ],
  "verlauf": [
+  {
+   "t": 1798634662,
+   "datum": "Mittwoch, 30.12.2026",
+   "fazit": "Hey Lucas, deine 12 Bots haben 48 Aufträge erledigt (5 mit Fehler), die Krypto‑ und Memecoin‑Bots liegen bei 936,26 € bzw. 746,17 € ohne neue Trades, und es gibt 5 neue Tools, wobei gflow4ai am spannendsten ist. Wichtigste Sache heute: Achte darauf, dass Automaton Ava nach ihrem letzten Lauf nicht erneut stoppt.",
+   "zeilen": [
+    "🤖 12 Bots haben 48 Aufträge erledigt, 5 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 746,17 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📚 5 neue Tools/Trends entdeckt – Top: gflow4ai.",
+    "🛡️ Wächter: 3 Problem(e) – Automaton Ava: letzter Lauf vor 9 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Agentin Ada."
+   ]
+  },
   {
    "t": 1798550817,
    "datum": "Dienstag, 29.12.2026",
@@ -305,19 +304,6 @@
     "📚 9 neue Tools/Trends entdeckt – Top: DeskDive.",
     "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797436501,
-   "datum": "Mittwoch, 16.12.2026",
-   "fazit": "Heute haben 14 Bots 32 Aufträge abgewickelt (2 mit Fehler) und der Wächter meldet ein Problem bei Meme‑Makler Max, der nach 15 h eigenständig neu gestartet wurde. Wichtig: Sorge dafür, dass Max stabil bleibt, sonst gibt’s weitere Ausfälle.",
-   "zeilen": [
-    "🤖 14 Bots haben 32 Aufträge erledigt, 2 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 752,48 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📚 9 neue Tools/Trends entdeckt – Top: springwall/mini-game-video-skill.",
-    "🛡️ Wächter: 2 Problem(e) – Meme-Makler Max: letzter Lauf vor 15 h (erwartet alle 3 h) → selbst gestartet",
-    "🔧 Selbst repariert: Meme-Makler Max, Postbote Paul."
    ]
   }
  ]
