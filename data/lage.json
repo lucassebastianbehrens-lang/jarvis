@@ -1,14 +1,26 @@
 {
- "updated": 1798679210,
- "lagebild": "Weltweit eskaliert die Lage durch russische Angriffe in der Ukraine sowie die US-Militäraktion in Kuba, die zum Luftraumverstoß in Finnland führte. In Europa sorgt der neue Cyberangriff auf Frankreich für Alarm, während die EU vor ihren kommenden Wahlen steht. Für Lucas bedeutet dies direkt steigende Risikoprämien in der Börse und potenziell höhere Rohstoffpreise durch die anhaltende geo­politische Instabilität.",
+ "updated": 1798703648,
+ "lagebild": "Weltweit rücken die erneuten russischen Angriffe in der Ukraine in den Fokus, nachdem nach dem Ende der Waffenruhe Kiew erneut von Raketen beschossen wurde. Für Lucas in Deutschland liefert die aktuelle Meldung jedoch keine konkreten Fakten zu Preisentwicklungen, Spritkosten oder Börsenbewegungen. Eine genaue Einschätzung seiner finanziellen Situation ist daher momentan nicht möglich.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
    "anzahl": 33,
-   "heiss": 17,
+   "heiss": 18,
    "meldungen": [
+    {
+     "titel": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+     "text": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+     "text": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien. Haushalte sind ohne Strom, einige Viertel wurden evakuiert. In Pasadena wurde die traditionsreiche Neujahrsparade verschoben.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Hintergrund: Wer hat welche Macht in Kuba?",
      "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
@@ -32,18 +44,6 @@
      "text": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Kurs für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-     "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,7 +51,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 29,
+   "anzahl": 28,
    "heiss": 11,
    "meldungen": [
     {
@@ -67,9 +67,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
      "quelle": "tagesschau"
     },
     {
@@ -79,15 +79,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
-     "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
-     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
-     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+     "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+     "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,25 +96,13 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 22,
+   "anzahl": 21,
    "heiss": 14,
    "meldungen": [
-    {
-     "titel": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
-     "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
      "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
      "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-     "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -134,6 +122,18 @@
      "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
      "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -141,15 +141,9 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 17,
+   "anzahl": 16,
    "heiss": 13,
    "meldungen": [
-    {
-     "titel": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
-     "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
@@ -178,6 +172,12 @@
      "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
      "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+     "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
      "quelle": "tagesschau"
     }
    ]
@@ -231,7 +231,7 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 10,
+   "anzahl": 9,
    "heiss": 3,
    "meldungen": [
     {
@@ -354,19 +354,13 @@
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 3,
+   "anzahl": 3,
+   "heiss": 2,
    "meldungen": [
     {
      "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
      "text": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -450,27 +444,6 @@
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
-     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Großbritannien",
    "lat": 54.0,
    "lon": -2.5,
@@ -525,48 +498,6 @@
    ]
   },
   {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Wie die EU größer werden soll",
-     "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickh",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Polen",
-   "lat": 52.1,
-   "lon": 19.4,
-   "anzahl": 2,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-     "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Karateka Mariam Bsharat, 17, gewinnt zweimal U21-WM-Gold für Palästina - trotz Reisebeschränkungen, finanzieller Not und Olympia-Ausschluss",
-     "text": "Mariam Bsharat ist 17 Jahre alt, wuchs im besetzten Westjordanland auf - und lebt wegen des Nahost-Konflikts heute in Hamburg. In Polen holt sie ihr zweites WM-Gold für Palästina. Olympia ist ihr großer Traum.",
-     "url": "https://www.dw.com/de/karateka-mariam-bsharat-17-gewinnt-zweimal-u21-wm-gold-für-palästina-trotz-reisebeschränkungen-finanzieller-not-und-olympia-ausschluss/a-79874096?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Saudi-Arabien",
    "lat": 23.9,
    "lon": 45.1,
@@ -584,6 +515,36 @@
      "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
      "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Argentinien",
+   "lat": -38.4,
+   "lon": -63.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
+     "text": "Im Oktober stehen in Argentinien Präsidentschaftswahlen an. Der selbsternannte \"Anarcho-Kapitalist\" Milei hat angekündigt, wieder zu kandidieren. Nach drei Amtsjahren ist sein Land zunehmend gespalten. Von Kai Laufen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -693,6 +654,21 @@
    ]
   },
   {
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Wie die EU größer werden soll",
+     "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickh",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
@@ -740,6 +716,11 @@
  ],
  "ohne_land": [
   {
+   "titel": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
+   "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
    "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
    "quelle": "tagesschau"
@@ -770,11 +751,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
-   "url": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
    "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
    "quelle": "tagesschau"
@@ -783,9 +759,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 48562,
+   "wert": 48476,
    "einheit": "€",
-   "pct": 7.6,
+   "pct": 6.04,
    "verlauf": [
     45939,
     46463,
@@ -794,20 +770,20 @@
     45901,
     45203,
     47147,
-    48625
+    48354
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1555.72,
+   "wert": 1558.46,
    "einheit": "€",
-   "pct": 7.8
+   "pct": 5.29
   },
   {
    "name": "Solana",
-   "wert": 58.44,
+   "wert": 57.84,
    "einheit": "€",
-   "pct": 4.85
+   "pct": 2.38
   },
   {
    "name": "EUR/CHF",
