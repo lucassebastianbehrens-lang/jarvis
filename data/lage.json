@@ -1,6 +1,6 @@
 {
- "updated": 1798678778,
- "lagebild": "Das anhaltende Kriegs- und Gefangenenaustauschgeschehen zwischen Russland und der Ukraine bestimmt derzeit die weltpolitische Lage. In Deutschland führt diese Krise für Lucas zu deutlich höheren Preisen. Gleichzeitig belastet sie ihn durch steigende Spritkosten und eine volatile Börse.",
+ "updated": 1798679210,
+ "lagebild": "Weltweit eskaliert die Lage durch russische Angriffe in der Ukraine sowie die US-Militäraktion in Kuba, die zum Luftraumverstoß in Finnland führte. In Europa sorgt der neue Cyberangriff auf Frankreich für Alarm, während die EU vor ihren kommenden Wahlen steht. Für Lucas bedeutet dies direkt steigende Risikoprämien in der Börse und potenziell höhere Rohstoffpreise durch die anhaltende geo­politische Instabilität.",
  "orte": [
   {
    "land": "USA",
@@ -783,9 +783,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 48082,
+   "wert": 48562,
    "einheit": "€",
-   "pct": 6.18,
+   "pct": 7.6,
    "verlauf": [
     45939,
     46463,
@@ -794,20 +794,20 @@
     45901,
     45203,
     47147,
-    48114
+    48625
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1542.99,
+   "wert": 1555.72,
    "einheit": "€",
-   "pct": 6.5
+   "pct": 7.8
   },
   {
    "name": "Solana",
-   "wert": 57.91,
+   "wert": 58.44,
    "einheit": "€",
-   "pct": 3.59
+   "pct": 4.85
   },
   {
    "name": "EUR/CHF",
