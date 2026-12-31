@@ -1,0 +1,59 @@
+{
+ "id": "zt-44-du-setzt-dich-ins-caf-un",
+ "series": "Stell dir vor",
+ "episode": 44,
+ "title": "Stuhl zieht näher",
+ "caption": "Stell dir vor, du setzt dich im Café und der Stuhl zieht sich von selbst einen Zentimeter näher heran. Was würdest du tun, wenn das passiert? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#cafe",
+  "#stuhlschub",
+  "#tanz",
+  "#tiktok"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du setzt dich ins Café und der Stuhl gegenüber zieht sich von selbst einen Zentimeter näher heran.",
+ "scenes": [
+  {
+   "bg": "schreibtisch",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Stell dir vor, du setzt dich im Café und der Stuhl gegenüber zieht sich von selbst einen Zentimeter näher heran.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Zentimeter",
+   "pause": 0.8,
+   "text": "Ein Zentimeter. Du spürst die leichte Bewegung, fast wie ein Flüstern."
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 2,
+   "zahl_label": "Zentimeter",
+   "pause": 0.8,
+   "text": "Jetzt zwei Zentimeter. Das Gewicht des Stuhls scheint zu wippen, doch du bleibst sitzen."
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "freude",
+   "prop": "keins",
+   "zahl": 3,
+   "zahl_label": "Zentimeter",
+   "pause": 1.2,
+   "text": "Drei Zentimeter – und du spürst, wie die Welt ein wenig enger wird. Deine Gedanken rasen."
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Was würdest du tun, wenn dein Stuhl sich immer näher zieht?",
+   "pause": 0.0
+  }
+ ]
+}
