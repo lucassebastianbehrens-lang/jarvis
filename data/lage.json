@@ -1,6 +1,6 @@
 {
- "updated": 1798659560,
- "lagebild": "Der Ukraine‑Russland‑Konflikt bleibt die bedeutendste weltpolitische Entwicklung, weil Russland erneut Angriffe vor der Feuerpause startet und weitere Tote in der Ukraine verursacht. Durch die anhaltenden Kämpfe steigen in Deutschland die Energie‑ und Spritpreise, was Lucas direkt belastet. Gleichzeitig führt die Unsicherheit an den Finanzmärkten zu Kursverlusten an der Börse, die Lucas ebenfalls betreffen.",
+ "updated": 1798678778,
+ "lagebild": "Das anhaltende Kriegs- und Gefangenenaustauschgeschehen zwischen Russland und der Ukraine bestimmt derzeit die weltpolitische Lage. In Deutschland führt diese Krise für Lucas zu deutlich höheren Preisen. Gleichzeitig belastet sie ihn durch steigende Spritkosten und eine volatile Börse.",
  "orte": [
   {
    "land": "USA",
@@ -48,16 +48,61 @@
    ]
   },
   {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 29,
+   "heiss": 11,
+   "meldungen": [
+    {
+     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "tagesschau 20:00 Uhr",
+     "text": "Rettungskräfte bergen insgesamt acht Tote nach Hauseinsturz in Leverkusen, Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba, Gefangenenaustausch und massive russische Angriffe auf die Ukraine unmittelbar vor Waffenstillstan",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708922.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+     "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 21,
-   "heiss": 12,
+   "anzahl": 22,
+   "heiss": 14,
    "meldungen": [
     {
-     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
-     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "titel": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+     "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
      "quelle": "tagesschau"
     },
     {
@@ -73,9 +118,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Finnland: \"Höchstwahrscheinlich\" Marschflugkörper aus Russland abgeschossen",
-     "text": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um einen russischen Marschflugkörper. Der russische Botschafter wurde einbestellt.",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-russischer-marschflugkoerper-100.html",
+     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
      "quelle": "tagesschau"
     },
     {
@@ -93,57 +138,18 @@
    ]
   },
   {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 27,
-   "heiss": 9,
-   "meldungen": [
-    {
-     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
-     "text": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch.",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
-     "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
-     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
-     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-     "text": "Die Berliner Theater- und Filmschauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben. Bekannt wurde sie durch zahlreiche DEFA-Produktionen, nach der Wende konnte sie ihre Bühnen- und Filmkarriere nahtlos fortsetzen.",
-     "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 15,
-   "heiss": 11,
+   "anzahl": 17,
+   "heiss": 13,
    "meldungen": [
+    {
+     "titel": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+     "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
@@ -172,12 +178,6 @@
      "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
      "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-     "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
      "quelle": "tagesschau"
     }
    ]
@@ -740,6 +740,11 @@
  ],
  "ohne_land": [
   {
+   "titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+   "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+   "quelle": "tagesschau"
+  },
+  {
    "titel": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
    "url": "https://www.tagesschau.de/ausland/europa/rueckblick-2026-bewegende-begegnungen-100.html",
    "quelle": "tagesschau"
@@ -773,41 +778,36 @@
    "titel": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
    "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
    "quelle": "tagesschau"
-  },
-  {
-   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 45468,
+   "wert": 48082,
    "einheit": "€",
-   "pct": 1.12,
+   "pct": 6.18,
    "verlauf": [
-    44041,
     45939,
     46463,
     46060,
     46024,
     45901,
     45203,
-    45385
+    47147,
+    48114
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1463.06,
+   "wert": 1542.99,
    "einheit": "€",
-   "pct": 1.9
+   "pct": 6.5
   },
   {
    "name": "Solana",
-   "wert": 55.18,
+   "wert": 57.91,
    "einheit": "€",
-   "pct": -0.16
+   "pct": 3.59
   },
   {
    "name": "EUR/CHF",
