@@ -46,7 +46,7 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du öffnest deinen Kleiderschrank und findest ein T-Shirt, das nach Sommer riecht und perfekt passt. (zt-42-du-oeffnest-deinen-kleid)
 - [x] Du schaust auf dein Handy und siehst, dass du noch genau 1 % Akku hast, aber das wichtigste Video des Tages flüssig lädt. (zt-43-du-schaust-auf-dein-hand)
 - [x] Du setzt dich ins Café und der Stuhl gegenüber zieht sich von selbst einen Zentimeter näher heran. (zt-44-du-setzt-dich-ins-caf-un)
-- [ ] Du tippst eine Nachricht an deinen besten Freund und er schreibt exakt im selben Moment genau dasselbe zurück.
+- [x] Du tippst eine Nachricht an deinen besten Freund und er schreibt exakt im selben Moment genau dasselbe zurück. (zt-45-du-tippst-eine-nachricht)
 - [ ] Du nimmst den letzten Schluck aus deiner Tasse und merkst, dass sie sich wie von Zauberhand wieder füllt.
 - [ ] Du betrittst den Supermarkt und hörst im Radio sofort deinen absoluten Lieblingssong aus der Kindheit.
 - [ ] Du schließt die Augen im Bus und weckst auf, in dem Moment, in dem die Durchsage deine Haltestelle nennt.

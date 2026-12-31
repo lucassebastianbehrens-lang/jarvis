@@ -1,0 +1,57 @@
+{
+ "id": "zt-45-du-tippst-eine-nachricht",
+ "series": "Stell dir vor",
+ "episode": 45,
+ "title": "Gleichzeitigkeit",
+ "caption": "Stell dir vor, ihr tippt gleichzeitig denselben Satz. 📱 Wie oft passiert dir das? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#freundschaft",
+  "#zeichentrick",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du tippst eine Nachricht an deinen besten Freund und er schreibt exakt im selben Moment genau dasselbe zurück.",
+ "scenes": [
+  {
+   "bg": "zimmer",
+   "pose": "staunen",
+   "prop": "handy",
+   "zahl": 2,
+   "zahl_label": "Nachrichten",
+   "text": "Stell dir vor, dein Handy piept. Und direkt danach: wieder. Zwei Nachrichten. Von ihm.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "handy",
+   "text": "Du schaust auf den Bildschirm. Da steht: 'Lass uns Kaffee trinken'. Unter dir dein eigener Satz: 'Lass uns Kaffee trinken'.",
+   "pause": 0.0
+  },
+  {
+   "bg": "zimmer",
+   "pose": "schock",
+   "prop": "handy",
+   "pause": 1.0,
+   "text": "Ihr habt die gleiche Idee. Im selben Millisekunde. Ohne zu sprechen."
+  },
+  {
+   "bg": "kueche",
+   "pose": "freude",
+   "prop": "handy",
+   "zahl": 500,
+   "zahl_label": "Male",
+   "text": "Dein Lächeln breitet sich aus. Du denkst an die 500 Male, die ihr so tickt wie ihr.",
+   "pause": 0.0
+  },
+  {
+   "bg": "kueche",
+   "pose": "zeigen",
+   "prop": "keins",
+   "text": "Wie oft hast du das Gefühl, dein Gegenüber denkt mit? Erzähl es.",
+   "pause": 0.0
+  }
+ ]
+}
