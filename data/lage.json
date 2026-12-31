@@ -1,13 +1,13 @@
 {
- "updated": 1798703648,
- "lagebild": "Weltweit rücken die erneuten russischen Angriffe in der Ukraine in den Fokus, nachdem nach dem Ende der Waffenruhe Kiew erneut von Raketen beschossen wurde. Für Lucas in Deutschland liefert die aktuelle Meldung jedoch keine konkreten Fakten zu Preisentwicklungen, Spritkosten oder Börsenbewegungen. Eine genaue Einschätzung seiner finanziellen Situation ist daher momentan nicht möglich.",
+ "updated": 1798709437,
+ "lagebild": "Der anhaltende Konflikt zwischen Russland und der Ukraine ist derzeit das wichtigste weltweite Ereignis, wobei Russland erneut Kiew mit Raketen angegriffen hat. Diese Eskalation lässt die Energie‑ und Spritpreise in Deutschland deutlich steigen. Für Lucas bedeutet das direkte finanzielle Belastungen und mögliche Schwankungen an der Börse.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 33,
-   "heiss": 18,
+   "anzahl": 29,
+   "heiss": 15,
    "meldungen": [
     {
      "titel": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
@@ -48,56 +48,11 @@
    ]
   },
   {
-   "land": "Deutschland",
-   "lat": 51.2,
-   "lon": 10.4,
-   "anzahl": 28,
-   "heiss": 11,
-   "meldungen": [
-    {
-     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
-     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
-     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "tagesschau 20:00 Uhr",
-     "text": "Rettungskräfte bergen insgesamt acht Tote nach Hauseinsturz in Leverkusen, Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba, Gefangenenaustausch und massive russische Angriffe auf die Ukraine unmittelbar vor Waffenstillstan",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708922.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-     "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
    "anzahl": 21,
-   "heiss": 14,
+   "heiss": 13,
    "meldungen": [
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
@@ -138,11 +93,56 @@
    ]
   },
   {
+   "land": "Deutschland",
+   "lat": 51.2,
+   "lon": 10.4,
+   "anzahl": 27,
+   "heiss": 9,
+   "meldungen": [
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+     "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+     "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
+     "text": "Die Berliner Theater- und Filmschauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben. Bekannt wurde sie durch zahlreiche DEFA-Produktionen, nach der Wende konnte sie ihre Bühnen- und Filmkarriere nahtlos fortsetzen.",
+     "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+     "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+     "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 16,
-   "heiss": 13,
+   "anzahl": 15,
+   "heiss": 12,
    "meldungen": [
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
@@ -351,6 +351,45 @@
    ]
   },
   {
+   "land": "Türkei",
+   "lat": 39.0,
+   "lon": 35.2,
+   "anzahl": 5,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+     "text": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
+     "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+     "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mindestens 23 Tote bei Reisebus-Unglück in der Türkei",
+     "text": "Ein Bus startet im Osten der Türkei zu einer touristischen Fahrt rund um Neujahr. Doch dann kommt das Fahrzeug von der Straße ab und stürzt eine verschneite Böschung hinunter.",
+     "url": "https://www.dw.com/de/mindestens-23-tote-bei-reisebus-unglück-in-der-türkei/a-80324167?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Türkische Küche in Deutschland: Mehr als nur Döner",
+     "text": "Einwanderer aus der Türkei haben Deutschlands Esskultur weit über den Döner hinaus bereichert. Viele ihrer Spezialitäten gehören längst zum Alltag. Doch wie vielfältig sie zubereitet werden können, wissen nur wenige.",
+     "url": "https://www.dw.com/de/türkische-küche-in-deutschland-mehr-als-nur-döner/a-80119342?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
@@ -444,33 +483,6 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 3,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
-     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
-     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-     "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -549,33 +561,6 @@
    ]
   },
   {
-   "land": "Türkei",
-   "lat": 39.0,
-   "lon": 35.2,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
-     "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-     "text": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Türkische Küche in Deutschland: Mehr als nur Döner",
-     "text": "Einwanderer aus der Türkei haben Deutschlands Esskultur weit über den Döner hinaus bereichert. Viele ihrer Spezialitäten gehören längst zum Alltag. Doch wie vielfältig sie zubereitet werden können, wissen nur wenige.",
-     "url": "https://www.dw.com/de/türkische-küche-in-deutschland-mehr-als-nur-döner/a-80119342?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Südafrika",
    "lat": -30.6,
    "lon": 22.9,
@@ -628,6 +613,27 @@
      "titel": "Sudan und Äthiopien: Droht am Horn von Afrika ein neuer Krieg?",
      "text": "Machtkämpfe am Horn von Afrika drohen, die Region zu erschüttern. Die Lage gleicht einem komplexen Schachspiel, bei dem der Krieg im Sudan den Nachbarstaat Äthiopien in einen größeren regionalen Konflikt hineinzieht.",
      "url": "https://www.dw.com/de/sudan-und-äthiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 2,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
+     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
+     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -716,13 +722,13 @@
  ],
  "ohne_land": [
   {
-   "titel": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
-   "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
+   "titel": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
+   "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
-   "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+   "titel": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
+   "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
    "quelle": "tagesschau"
   },
   {
@@ -746,22 +752,22 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-   "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+   "titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+   "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
    "quelle": "tagesschau"
   },
   {
-   "titel": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
-   "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
+   "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+   "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
    "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 48476,
+   "wert": 47846,
    "einheit": "€",
-   "pct": 6.04,
+   "pct": 4.3,
    "verlauf": [
     45939,
     46463,
@@ -770,20 +776,20 @@
     45901,
     45203,
     47147,
-    48354
+    47856
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1558.46,
+   "wert": 1536.96,
    "einheit": "€",
-   "pct": 5.29
+   "pct": 3.64
   },
   {
    "name": "Solana",
-   "wert": 57.84,
+   "wert": 56.98,
    "einheit": "€",
-   "pct": 2.38
+   "pct": -0.11
   },
   {
    "name": "EUR/CHF",
