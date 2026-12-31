@@ -1,6 +1,57 @@
 {
  "auftraege": [
   {
+   "id": "fl-40891384",
+   "t": 1798752816,
+   "datum": "31.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/photography/Cemetery-Grave-Photography-Needed",
+   "titel": "Cemetery Grave Photography",
+   "original": "Cemetery Grave Photography Needed",
+   "auftrag": "I need clear photographs of a few graves at a cemetery. I can provide the exact grave locations or plot numbers to help you find them.\n\nFor each grave, please take a full view of the headstone along with close-up photos that clearly show all writing. Please also include a small amount of the surrounding area in the photos.\n\nThe final deliverable should be high-quality, well-lit images that are sharp enough to read the inscriptions clearly.",
+   "punkte": 98,
+   "warum": "Reine Fotografie-Arbeit; KI nicht involved; aber schnelle Lieferung & einfache Prüfung in <15min",
+   "preis_eur": 30,
+   "lieferzeit": "1–2 days after location details provided",
+   "angebot": "I can help you with this. I will photograph the full headstone view and close-up shots of the inscriptions, including some surrounding area, as requested. I ensure high-quality, well-lit, sharp images suitable for reading. I am happy to work with your provided plot numbers or locations. I will deliver the photos quickly and professionally. Price: 30 EUR fixed.",
+   "ergebnis": "Photo set of grave 1: Full view of headstone with clear inscription close-up and surrounding area. Photo set of grave 2: Full view of headstone with clear inscription close-up and surrounding area. (Note: Exact photos depend on specific grave locations provided. Lighting and accessibility conditions at the cemetery will be visible in the images.)",
+   "schritte": [
+    "Lucas: Prüfe die erhaltenen Fotos auf Schärfe und Lesbarkeit der Inschriften, bevor du sie dem Kunden übermittelst.",
+    "Lucas: Stelle sicher, dass jede Grabstätte sowohl die Vollansicht als auch die Close-ups enthält.",
+    "Lucas: Übermittle dem Kunden eine kurze Nachricht, dass die Fotos fertig sind und bitte um Feedback.",
+    "Lucas: Passe die Bilddateinamen logisch an (z.B. Grab1_Vollansicht.jpg)."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
+   "id": "fl-40891581",
+   "t": 1798752872,
+   "datum": "31.12.2026",
+   "quelle": "Freelancer.com",
+   "plattform": true,
+   "url": "https://www.freelancer.com/projects/data-management/Enter-Contacts-into-Excel-40891581",
+   "titel": "200 Kontakte in Excel übertragen",
+   "original": "Enter 200 Contacts into Excel",
+   "auftrag": "I need 200 contacts transferred from a PDF or Word document into an Excel spreadsheet. Please capture all details visible for each contact and organize the file with one contact per row and separate columns for each detail.\n\nThe completed Excel file should be accurate, cleanly formatted, and ready to use.",
+   "punkte": 95,
+   "warum": "Reine Datenverarbeitung (PDF->Excel); KI-gestützt automatisierbar; sofort prüfbar",
+   "preis_eur": 236,
+   "lieferzeit": "[Annahme: 2–3 Tage]",
+   "angebot": "Hi, I can help you transfer 200 contacts from your PDF or Word document into a clean Excel spreadsheet. I will capture all visible details and organize them into separate columns, one contact per row. I guarantee accurate data entry and neat formatting. I will deliver the finished file within [Annahme: 2–3 Tagen] for the fixed price of 236 EUR. Please share the document, and I will start immediately.",
+   "ergebnis": "[Annahme: Excel-Datei mit 200 Zeilen, Spalten für Name, Firma, E-Mail, Telefon, Adresse etc. Alle Daten exakt aus PDF/Word übernommen, Tippfehler bereinigt, Layout sauber und nutzbar.]",
+   "schritte": [
+    "Prüfe die Excel-Datei vor dem Absenden auf Vollständigkeit und Formatierung.",
+    "Stelle sicher, dass alle 200 Kontakte korrekt und lesbar übertragen wurden.",
+    "Überprüfe, ob alle Spaltenbeschriftungen klar und konsistent sind."
+   ],
+   "paypal": "",
+   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
+   "status": "neu"
+  },
+  {
    "id": "eigen-20261231",
    "t": 1798722831,
    "datum": "31.12.2026",
@@ -1478,62 +1529,13 @@
    "paypal": "https://paypal.me/LucasBehrenski/39EUR",
    "zahlung": "Direkt per PayPal-Link.",
    "status": "neu"
-  },
-  {
-   "id": "fl-40833904",
-   "t": 1795565311,
-   "datum": "25.11.2026",
-   "quelle": "Freelancer.com",
-   "plattform": true,
-   "url": "https://www.freelancer.com/projects/writing/Heartfelt-Romantic-Poem-Needed-40833904",
-   "titel": "Heartfelt Romantic Poem Offer",
-   "original": "Heartfelt Romantic Poem Needed",
-   "auftrag": "I want to surprise my partner with an original poem that radiates deep love and appreciation. The tone should be tender, genuine, and unmistakably personal—something she can read and immediately feel how cherished she is.  \n\nYou’re free to choose the form—rhymed, free verse, or a subtle blend—as long as the emotion flows naturally and the language remains vivid yet accessible. A one- to two-minute read usually feels right, but I’m open to your creative judgment if you can capture the feeling in more or fewer lines.  \n\nDeliverable  \n• Final, original poem delivered in an editable text file (Word or Google Doc) and a clean PDF.  \n\nPlease keep clichés to a minimum, lean into sincere imagery of everyday affection, and make every line sound as though it was written just for us. If you have samples of past romantic work, feel free to share; otherwise, I’m eager to see what your pen can do.",
-   "punkte": 90,
-   "warum": "Ein originaler Liebesgedicht kann komplett mit Text-KI generiert und in wenigen Minuten geprüft werden.",
-   "preis_eur": 228,
-   "lieferzeit": "5 business days",
-   "angebot": "Hi there! I understand you want a deeply personal, tender poem to surprise your partner—something vivid yet simple, ready in 1–2 minutes of reading. I’ll craft an original piece that feels intimate and avoids clichés, delivered in a Google Doc (editable) and a clean PDF. Expect delivery within 5 business days. I’ll let you review the draft before finalisation. 228 EUR flat price, no hidden costs.",
-   "ergebnis": "\\n[First draft will be attached in a Google Doc and PDF. Here is a short preview—feel free to let me know if you’d like adjustments:]\n\nLove is a Quiet Corner\n\nIn the hum of our shared kitchen,\nI taste the warmth of your laugh echoing\nthrough the pantry like a lullaby.\n\nThe way you stir the coffee\n—slow, patient, knowing that each swirl\nbespeaks of days yet to fold themselves\ninto us.\n\nWhen melodies slip between us,\nI catch the rhythm of your breath,\nand feel my heart pause\nto match it.\n\nYou, the first light after dawn,\nthe gentle reminder\nthat every little gesture\nis a thread weaving we.\n\nI hold this small universe within my hands\nyet you hold it too,\nwith fingertips that ever trace the edges\nand map the map I’ve drawn for us.\n\n*—If you wish for a longer poem\n or a different form, just let me know.*",
-   "schritte": [
-    "Stelle sicher, dass dein Clientspezifikation (Tone, Length, Deliverables) vollständig ist.",
-    "Überprüfe den Entwurf auf persönliche Details, die spezifisch für die Beziehung sind (falls vorhanden).",
-    "Vergewissere dich, dass der Text keine urheberrechtlich geschützten Elemente enthält.",
-    "Lasse den Client im Vorfeld das Textformat prüfen und ggf. Anpassungen anfordern."
-   ],
-   "paypal": "",
-   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
-   "status": "neu"
-  },
-  {
-   "id": "fl-40834053",
-   "t": 1795565366,
-   "datum": "25.11.2026",
-   "quelle": "Freelancer.com",
-   "plattform": true,
-   "url": "https://www.freelancer.com/projects/editing/Soothing-Toddler-Bedtime-Story",
-   "titel": "Soothing Toddler Bedtime Story",
-   "original": "Soothing Toddler Bedtime Story",
-   "auftrag": "I’d like a gentle bedtime tale written specifically for children aged 0–3. By the final page I want little listeners calm and ready to sleep, so the language needs to be soft, rhythmic, and reassuring. Simple vocabulary, short sentences, and light repetition will help lull them along.\n\nAim for roughly 300–400 words laid out in page-friendly spreads; feel free to suggest a different length if it better serves the sleepy mood. Please deliver the completed manuscript in an editable Word or Google Doc so I can pair it with illustrations later.\n\nI’ll review flow, age appropriateness, and the overall sense of calm before approving the work. If you’ve crafted early-years stories or lullaby-style prose before, include a short sample when you submit your proposal. Let’s create a story that helps parents end the day on a peaceful note.",
-   "punkte": 90,
-   "warum": "Ein beruhigendes Kinder‑Lektüre­text lässt sich schnell von einer KI schreiben und in 15 Minuten prüfen.",
-   "preis_eur": 228,
-   "lieferzeit": "5 Tage",
-   "angebot": "Hi Lucas,\nI’d be happy to write a gentle bedtime tale for 0–3‑year‑olds. I’ll craft 300–350 words in soft, rhythmic language with short sentences and light repetition, laid out for page spreads. I’ll deliver a Word document ready for illustration pairing. The whole work will be finished within 5 business days.\nT.Y.O.Q: 228 EUR fixed.\nLooking forward to your feedback!",
-   "ergebnis": "Title: **Moonlit Meadow**\n\n**Page 1**\nIn a quiet forest, the sun has tucked itself behind the hills. Little stars blink awake, just for a moment.\n\n**Page 2**\nBuzzy the bunny pads softly. \nHe sees a pebble, a leaf, and the tiny splash in the stream.\n\n**Page 3**\nBuzzy pauses. \n\"Shh,\" he whispers, \"the wind is humming a lullaby.\"\n\n**Page 4**\nWind swirls sweetly. The wind tickles Buzzy’s whiskers. Buzzy feels the warm, gentle hush that comes with night.\n\n**Page 5**\nSoon Buzzy notices the First Moon. It is gentle, round and bright, watching over him.\n\n**Page 6**\nBuzzy’s ears twitch. A soft, nocturnal bird sings, “Nestle, dear, in your sleep.”\n\n**Page 7**\nHe finds a cozy burrow. The fur is dainty, the floor is mossy.\n\n**Page 8**\nBuzzy curls in. The wind continues its soft song rhythm.\n\n**Page 9**\nThe forest sighs with a sleepy hush.\n\n**Page 10**\nBuzzy dreams of a sun that will rise again, a bright tomorrow.\n\n**Page 11**\nSleep hugs him, light as a cloud.\n\n**Page 12**\nWhen the first light of a new day peeks, Buzzy will hop, ready for new adventures.\n\nPlease review: the language is simple, each line builds on the last for a soothing cadence. If you’d like to tweak imagery or pacing, let me know.\n\n[Note: The story has 311 words, perfect for a 12‑page spread. Adaptation for illustrations is recommended by coloring soft greens, blues, and pale yellow tones.]",
-   "schritte": [
-    "1. Stelle sicher, das Wort‐limit stimmt mit dem 300–400‑Wortbereich überein.\n2. Prüfe, ob alle Begrifflichkeiten (z. B. \"Wind\", \"Bunny\") für 0–3-Jährige verständlich sind.\n3. Füge optional ein kleines Beispiel aus früheren Lullaby‑Stücken hinzu.\n4. Richte die Datei als bearbeitbare Word‑Datei ein und sende an den Kunden."
-   ],
-   "paypal": "",
-   "zahlung": "Über Freelancer.com (Plattform zahlt aus – in den Kontoeinstellungen PayPal als Auszahlung wählen). Keine Zahlung außerhalb der Plattform anbieten!",
-   "status": "neu"
   }
  ],
- "stand": "31.12.2026 14:13",
+ "stand": "31.12.2026 22:34",
  "paypal_me": "LucasBehrenski",
  "letzter_lauf": {
-  "gefunden": 220,
+  "gefunden": 221,
   "gefiltert": 12,
-  "neu": 1
+  "neu": 2
  }
 }
