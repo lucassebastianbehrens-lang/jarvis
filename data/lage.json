@@ -1,13 +1,13 @@
 {
- "updated": 1798775078,
- "lagebild": "Der Ukraine‑Russland‑Konflikt bleibt das wichtigste globale Ereignis, gekennzeichnet durch neue Angriffe und den Abschluss des größten Gefangenaustauschs. In Deutschland spürt Lucas die Folgen sofort: Die Energie‑ und Spritpreise steigen stark. Zudem führen die geopolitischen Spannungen zu erheblichen Schwankungen an der Börse, die Lucas unmittelbar betreffen.",
+ "updated": 1798787008,
+ "lagebild": "Weltweit bleibt der Ukraine‑Russland‑Krieg das drängendste Thema, zuletzt wurde der größte Gefangenenaustausch abgeschlossen. Der anhaltende Konflikt treibt die Energie‑ und Spritpreise in Deutschland weiter nach oben, was Lucas unmittelbar betrifft. Die anhaltende Unsicherheit lässt die deutschen Börsen stark schwanken, wodurch Lucas ebenfalls direkt betroffen ist.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 26,
-   "heiss": 13,
+   "anzahl": 27,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
@@ -51,7 +51,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 28,
+   "anzahl": 29,
    "heiss": 8,
    "meldungen": [
     {
@@ -62,7 +62,7 @@
     },
     {
      "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-     "text": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
+     "text": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern fanden in Berlin, München und Hamburg statt - meist friedlich, aber es gab auch Zwischenfälle.",
      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
      "quelle": "tagesschau"
     },
@@ -70,6 +70,12 @@
      "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
      "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Diese positiven Trends brachte 2026",
+     "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bis",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -82,12 +88,6 @@
      "titel": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
      "text": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
      "url": "https://www.tagesschau.de/video/video-1709108.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Diese positiven Trends brachte 2026",
-     "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bis",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -507,6 +507,27 @@
    ]
   },
   {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 2,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Italien: Parlament billigt Melonis umstrittenes Wahlrecht",
+     "text": "Italiens Regierungschefin Meloni hat den Machtpoker um ihre vieldiskutierte Wahlrechtsreform vorerst gewonnen. Vor der Abstimmung drohte sie noch - für den Fall eines Neins - mit harten Konsequenzen.",
+     "url": "https://www.dw.com/de/italien-parlament-billigt-melonis-umstrittenes-wahlrecht/a-79596399?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Ägypten",
    "lat": 26.8,
    "lon": 30.8,
@@ -530,21 +551,6 @@
      "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
      "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 1,
-   "heiss": 1,
-   "meldungen": [
-    {
-     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
-     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -587,6 +593,21 @@
      "text": "Tausende weiße Südafrikaner sind als Flüchtlinge in die USA gekommen. Doch für manche hat sich die Einladung von US-Präsident Trump als Albtraum entpuppt.",
      "url": "https://www.dw.com/de/südafrikanische-flüchtlinge-in-den-usa-zwischen-hoffen-und-bedauern/a-80265042?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "Kanada",
+   "lat": 56.1,
+   "lon": -106.3,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+     "text": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+     "quelle": "tagesschau"
     }
    ]
   },
@@ -721,21 +742,6 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Saudi-Arabien",
-   "lat": 23.9,
-   "lon": 45.1,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Saudi-Arabiens Musikszene boomt: Wer profitiert wirklich?",
-     "text": "Saudi-Arabien fördert im Rahmen seiner Vision 2030 Indie, Pop und Hip-Hop mit Milliarden. Für viele Musiker eröffnen sich neue Möglichkeiten. Doch wie sehr stützt ihr Erfolg die autoritäre Herrschaft im Königreich?",
-     "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
   }
  ],
  "ohne_land": [
@@ -783,9 +789,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46673,
+   "wert": 46781,
    "einheit": "€",
-   "pct": -3.06,
+   "pct": -2.69,
    "verlauf": [
     46463,
     46060,
@@ -794,20 +800,20 @@
     45203,
     47147,
     46781,
-    46676
+    46794
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1509.27,
+   "wert": 1518.45,
    "einheit": "€",
-   "pct": -2.71
+   "pct": -2.04
   },
   {
    "name": "Solana",
-   "wert": 56.89,
+   "wert": 57.03,
    "einheit": "€",
-   "pct": -1.51
+   "pct": -0.98
   },
   {
    "name": "EUR/CHF",
