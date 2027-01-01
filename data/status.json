@@ -1,26 +1,26 @@
 {
- "updated": 1798775059,
+ "updated": 1798807162,
  "ok": false,
  "checks": [
   {
    "name": "Automaton Ava",
-   "ok": true,
-   "info": "ok · vor 4 h"
+   "ok": false,
+   "info": "letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet"
   },
   {
    "name": "Automaton-Schwarm",
-   "ok": true,
-   "info": "ok · vor 4 h"
+   "ok": false,
+   "info": "letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet"
   },
   {
    "name": "Trader Toni",
    "ok": false,
-   "info": "letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet"
+   "info": "letzter Lauf vor 5 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Royale",
-   "ok": true,
-   "info": "ok · vor 6 h"
+   "ok": false,
+   "info": "letzter Lauf vor 15 h (erwartet alle 14 h) → selbst gestartet"
   },
   {
    "name": "Meme-Makler Max",
@@ -30,37 +30,37 @@
   {
    "name": "Forscherin Frieda",
    "ok": true,
-   "info": "ok · vor 20 h"
+   "info": "ok · vor 4 h"
   },
   {
    "name": "Agentin Ada",
    "ok": false,
-   "info": "letzter Lauf vor 4 h (erwartet alle 3 h) → selbst gestartet"
+   "info": "letzter Lauf vor 6 h (erwartet alle 3 h) → selbst gestartet"
   },
   {
    "name": "Butler Bruno",
    "ok": true,
-   "info": "ok · vor 15 h"
+   "info": "ok · vor 24 h"
   },
   {
    "name": "Scout Sam",
    "ok": true,
-   "info": "ok · vor 6 h"
+   "info": "ok · vor 15 h"
   },
   {
    "name": "Postbote Paul",
-   "ok": true,
-   "info": "ok · vor 2 h"
+   "ok": false,
+   "info": "letzter Lauf vor 3 h (erwartet alle 2 h) → selbst gestartet"
   },
   {
    "name": "Regisseurin Rita",
    "ok": true,
-   "info": "ok · vor 4 h"
+   "info": "läuft gerade"
   },
   {
    "name": "Spielgeld-Daten",
    "ok": false,
-   "info": "zuletzt vor 201 Min aktualisiert"
+   "info": "zuletzt vor 306 Min aktualisiert"
   },
   {
    "name": "Jarvis-App online",
@@ -70,19 +70,18 @@
   {
    "name": "KI-Motor (Groq)",
    "ok": true,
-   "info": "antwortet in 0.4 s"
+   "info": "antwortet in 0.3 s"
   }
  ],
  "repariert": [
+  "Automaton Ava",
+  "Automaton-Schwarm",
   "Trader Toni",
-  "Agentin Ada"
+  "Royale",
+  "Agentin Ada",
+  "Postbote Paul"
  ],
  "verlauf": [
-  {
-   "t": 1797717682,
-   "ok": 13,
-   "n": 14
-  },
   {
    "t": 1797727858,
    "ok": 14,
@@ -316,6 +315,11 @@
   {
    "t": 1798775059,
    "ok": 11,
+   "n": 14
+  },
+  {
+   "t": 1798807162,
+   "ok": 7,
    "n": 14
   }
  ]
