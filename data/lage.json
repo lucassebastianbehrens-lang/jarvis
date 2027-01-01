@@ -1,14 +1,26 @@
 {
- "updated": 1798807177,
- "lagebild": "Der anhaltende Konflikt zwischen Russland und der Ukraine, gekennzeichnet durch eine brüchige Waffenruhe und erneute Angriffe, bleibt das wichtigste globale Ereignis. Die EU hat ein Verbot für Importe von russischem Flüssiggas in Kraft gesetzt, was die Energieversorgung und damit die Kraftstoffpreise in Deutschland stark belastet. Durch die steigenden Energie‑ und Rohstoffkosten spürt Lucas an der Börse und im Alltag die Folgen, insbesondere höhere Spritpreise und volatile Aktienkurse.",
+ "updated": 1798821913,
+ "lagebild": "Weltweit steht die brüchige Waffenruhe zwischen Russland und der Ukraine im Mittelpunkt, weil sie die Stabilität in Europa gefährdet. Die EU hat ein Verbot für Importe von russischem Flüssiggas in Kraft gesetzt, wodurch die Energiepreise in Deutschland weiter steigen. Lucas in Deutschland spürt das unmittelbar an höheren Spritpreisen und an einer volatilen Börse.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 24,
+   "anzahl": 25,
    "heiss": 12,
    "meldungen": [
+    {
+     "titel": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+     "text": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+     "text": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
      "text": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
@@ -32,18 +44,6 @@
      "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
      "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
-     "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -51,19 +51,13 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 17,
-   "heiss": 11,
+   "anzahl": 16,
+   "heiss": 10,
    "meldungen": [
     {
      "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
      "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-     "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
-     "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -76,6 +70,12 @@
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+     "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+     "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,8 +96,8 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 14,
-   "heiss": 12,
+   "anzahl": 13,
+   "heiss": 11,
    "meldungen": [
     {
      "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
@@ -106,15 +106,15 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-     "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
-     "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+     "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+     "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -141,7 +141,7 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 25,
+   "anzahl": 23,
    "heiss": 6,
    "meldungen": [
     {
@@ -154,6 +154,12 @@
      "titel": "Mirja Fiedler, RBB, zur vorläufigen Silvesterbilanz für Berlin",
      "text": "Mirja Fiedler, RBB, zur vorläufigen Silvesterbilanz für Berlin",
      "url": "https://www.tagesschau.de/video/video-1709220.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mindestlohn auf 14,60 Euro gestiegen",
+     "text": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+     "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
      "quelle": "tagesschau"
     },
     {
@@ -173,12 +179,6 @@
      "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Diese positiven Trends brachte 2026",
-     "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bis",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -190,15 +190,15 @@
    "heiss": 7,
    "meldungen": [
     {
-     "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-     "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
      "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
      "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+     "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -235,8 +235,8 @@
    "heiss": 5,
    "meldungen": [
     {
-     "titel": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
-     "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 14 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+     "titel": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+     "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
      "quelle": "tagesschau"
     },
@@ -276,8 +276,8 @@
    "land": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "anzahl": 11,
-   "heiss": 3,
+   "anzahl": 10,
+   "heiss": 2,
    "meldungen": [
     {
      "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
@@ -286,14 +286,8 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
-     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Golden Tempel Amritsar, Beihai-Park Peking, Jogyesa-Tempel Seoul",
-     "text": "Golden Tempel Amritsar, Beihai-Park Peking, Jogyesa-Tempel Seoul",
+     "titel": "Sturm \"Eric\", Beihai-Park Peking, Jogyesa-Tempel Seoul",
+     "text": "Sturm \"Eric\", Beihai-Park Peking, Jogyesa-Tempel Seoul",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10662.html",
      "quelle": "tagesschau"
     },
@@ -313,6 +307,12 @@
      "titel": "Auf der Suche nach Unsterblichkeit: Wie das Feuerwerk entstand",
      "text": "Vom alten China über die Schlachtfelder bis an die Königshöfe Europas: Die Geschichte des Feuerwerks birgt einige Überraschungen. Wie aus einer explosiven Mischung ein Symbol für Freude und Feierlichkeiten wurde.",
      "url": "https://www.dw.com/de/auf-der-suche-nach-unsterblichkeit-wie-das-feuerwerk-entstand/a-80271201?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Trump nach US-Militärschlag gegen Kuba unter Druck",
+     "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
+     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -366,7 +366,7 @@
    "land": "Indien",
    "lat": 21.0,
    "lon": 78.0,
-   "anzahl": 5,
+   "anzahl": 4,
    "heiss": 3,
    "meldungen": [
     {
@@ -392,12 +392,6 @@
      "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
      "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Indien und USA streben Handelsgleichgewicht an",
-     "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
-     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -405,7 +399,7 @@
    "land": "Frankreich",
    "lat": 46.2,
    "lon": 2.2,
-   "anzahl": 4,
+   "anzahl": 3,
    "heiss": 3,
    "meldungen": [
     {
@@ -419,12 +413,6 @@
      "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
      "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Frankreich und die Illusion vom mächtigen Präsidenten",
-     "text": "Alle fünf Jahre wählen die Franzosen einen Präsidenten, der das Land verändern soll. Doch dessen Handlungsspielraum schrumpft. Wird die Fixierung auf den Élysée-Palast selbst zum politischen Problem?",
-     "url": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     },
     {
      "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
@@ -442,8 +430,8 @@
    "heiss": 2,
    "meldungen": [
     {
-     "titel": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
-     "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 14 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+     "titel": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+     "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
      "quelle": "tagesschau"
     },
@@ -528,27 +516,6 @@
    ]
   },
   {
-   "land": "Italien",
-   "lat": 42.8,
-   "lon": 12.6,
-   "anzahl": 2,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
-     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Italien: Parlament billigt Melonis umstrittenes Wahlrecht",
-     "text": "Italiens Regierungschefin Meloni hat den Machtpoker um ihre vieldiskutierte Wahlrechtsreform vorerst gewonnen. Vor der Abstimmung drohte sie noch - für den Fall eines Neins - mit harten Konsequenzen.",
-     "url": "https://www.dw.com/de/italien-parlament-billigt-melonis-umstrittenes-wahlrecht/a-79596399?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Türkei",
    "lat": 39.0,
    "lon": 35.2,
@@ -603,6 +570,33 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 3,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+     "text": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
+     "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
+     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
+     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Niederlande",
    "lat": 52.1,
    "lon": 5.3,
@@ -613,6 +607,21 @@
      "titel": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
      "text": "In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.",
      "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Italien",
+   "lat": 42.8,
+   "lon": 12.6,
+   "anzahl": 1,
+   "heiss": 1,
+   "meldungen": [
+    {
+     "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+     "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -690,23 +699,17 @@
    ]
   },
   {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 2,
+   "land": "Venezuela",
+   "lat": 6.4,
+   "lon": -66.6,
+   "anzahl": 1,
    "heiss": 0,
    "meldungen": [
     {
-     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
-     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
-     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "titel": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+     "text": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -739,27 +742,12 @@
      "quelle": "tagesschau"
     }
    ]
-  },
-  {
-   "land": "Österreich",
-   "lat": 47.5,
-   "lon": 14.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
-     "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Die baltischen Länder schließen sich an. Beim Orchester selbst reagiert man irritiert.",
-     "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
   }
  ],
  "ohne_land": [
   {
-   "titel": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
-   "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html",
+   "titel": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+   "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
    "quelle": "tagesschau"
   },
   {
@@ -778,11 +766,6 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-   "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-   "quelle": "tagesschau"
-  },
-  {
    "titel": "Silvesterfeier in New York: \"Es ist ein magischer Moment\"",
    "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
    "quelle": "tagesschau"
@@ -796,14 +779,19 @@
    "titel": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise",
    "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
    "quelle": "tagesschau"
+  },
+  {
+   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+   "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46840,
+   "wert": 46513,
    "einheit": "€",
-   "pct": -2.7,
+   "pct": -0.12,
    "verlauf": [
     46463,
     46060,
@@ -812,20 +800,20 @@
     45203,
     47147,
     46781,
-    46843
+    46510
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1530.27,
+   "wert": 1528.73,
    "einheit": "€",
-   "pct": -1.09
+   "pct": 1.74
   },
   {
    "name": "Solana",
-   "wert": 57.55,
+   "wert": 57.51,
    "einheit": "€",
-   "pct": -1.7
+   "pct": 2.47
   },
   {
    "name": "EUR/CHF",
