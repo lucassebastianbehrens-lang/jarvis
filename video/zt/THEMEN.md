@@ -47,6 +47,6 @@ Regeln stehen in 00-BIBEL.md. Jarvis nimmt das oberste offene Thema; ist der Poo
 - [x] Du schaust auf dein Handy und siehst, dass du noch genau 1 % Akku hast, aber das wichtigste Video des Tages flüssig lädt. (zt-43-du-schaust-auf-dein-hand)
 - [x] Du setzt dich ins Café und der Stuhl gegenüber zieht sich von selbst einen Zentimeter näher heran. (zt-44-du-setzt-dich-ins-caf-un)
 - [x] Du tippst eine Nachricht an deinen besten Freund und er schreibt exakt im selben Moment genau dasselbe zurück. (zt-45-du-tippst-eine-nachricht)
-- [ ] Du nimmst den letzten Schluck aus deiner Tasse und merkst, dass sie sich wie von Zauberhand wieder füllt.
+- [x] Du nimmst den letzten Schluck aus deiner Tasse und merkst, dass sie sich wie von Zauberhand wieder füllt. (zt-46-du-nimmst-den-letzten-sc)
 - [ ] Du betrittst den Supermarkt und hörst im Radio sofort deinen absoluten Lieblingssong aus der Kindheit.
 - [ ] Du schließt die Augen im Bus und weckst auf, in dem Moment, in dem die Durchsage deine Haltestelle nennt.

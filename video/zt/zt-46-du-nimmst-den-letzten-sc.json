@@ -1,0 +1,66 @@
+{
+ "id": "zt-46-du-nimmst-den-letzten-sc",
+ "series": "Stell dir vor",
+ "episode": 46,
+ "title": "Die volle Tasse",
+ "caption": "Stell dir vor, dein Kaffee ist leer, aber die Tasse füllt sich wieder. ☕ Hättest du auch Angst, dass sie explodiert? 👇",
+ "hashtags": [
+  "#stelldirvor",
+  "#kiserie",
+  "#zeichentrick",
+  "#alltag",
+  "#fyp"
+ ],
+ "end": "TEIL 2? SCHREIB'S IN DIE KOMMENTARE",
+ "thema": "Du nimmst den letzten Schluck aus deiner Tasse und merkst, dass sie sich wie von Zauberhand wieder füllt.",
+ "scenes": [
+  {
+   "bg": "schreibtisch",
+   "pose": "neutral",
+   "prop": "keins",
+   "text": "Stell dir vor, du trinkst deinen letzten Schluck Kaffee aus der Tasse.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Du schüttelst den Kopf. Es ist schwer zu glauben, aber die Tasse ist wieder voll.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "staunen",
+   "prop": "keins",
+   "zahl": 1,
+   "zahl_label": "Mal gefüllt",
+   "text": "Du füllst sie ab, trinkst sie leer. Sie füllt sich sofort wieder.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 5,
+   "zahl_label": "Mal gefüllt",
+   "text": "Du verstehst nicht, was passiert. Es ist ein bisschen unheimlich.",
+   "pause": 0.0
+  },
+  {
+   "bg": "schreibtisch",
+   "pose": "schock",
+   "prop": "keins",
+   "zahl": 10,
+   "zahl_label": "Mal gefüllt",
+   "pause": 1.0,
+   "text": "Nach dem zehnten Mal hältst du die Luft an, während du zuschaust."
+  },
+  {
+   "bg": "zimmer",
+   "pose": "denken",
+   "prop": "keins",
+   "text": "Kann mir das auch passieren? Wenn ja, was würdest du zuerst trinken?",
+   "pause": 0.0
+  }
+ ]
+}
