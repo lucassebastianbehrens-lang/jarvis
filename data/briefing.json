@@ -1,63 +1,62 @@
 {
- "t": 1798721952,
- "datum": "Donnerstag, 31.12.2026",
- "fazit": "Heute haben 12 Bots 45 Aufträge erledigt (davon 4 mit Fehlern), neue Aufträge und Tools entdeckt und mehrere Automaton‑Einheiten selbst repariert. Wichtigste Sache: Schau dir sofort den Wächter‑Fehler bei Automaton Ava an, denn ihr letzter Lauf liegt über 7 Stunden zurück.",
+ "t": 1798810375,
+ "datum": "Freitag, 01.01.2027",
+ "fazit": "12 Bots haben 48 Aufträge erledigt (3 mit Fehler), die Krypto‑ und Memecoin‑Bots liegen bei 936,26 €/746,17 € Spielgeld ohne Trades, wir haben 2 neue Aufträge (z. B. „Cemetery Grave Photography“) und 7 Wächter‑Probleme, wobei Ava sich selbst neu gestartet hat. Wichtigste Sache: Die beiden neuen Aufträge sofort prüfen und priorisieren.",
  "zeilen": [
-  "🤖 12 Bots haben 45 Aufträge erledigt, 4 mit Fehler.",
+  "🤖 12 Bots haben 48 Aufträge erledigt, 3 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
   "📈 Memecoin-Bot: 746,17 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 3 neue Aufträge gefunden, z. B. „Native Gujarati Listener — Pronunciation Check“.",
-  "📚 2 neue Tools/Trends entdeckt – Top: bleed.",
-  "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Agentin Ada."
+  "🔭 2 neue Aufträge gefunden, z. B. „Cemetery Grave Photography“.",
+  "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Agentin Ada, Postbote Paul."
  ],
  "bots": [
   {
-   "name": "Regisseurin Rita",
-   "icon": "🎬",
-   "ok": 4,
-   "fehler": 4
+   "name": "Agentin Ada",
+   "icon": "🛰️",
+   "ok": 7,
+   "fehler": 0
   },
   {
    "name": "Trader Toni",
    "icon": "📈",
-   "ok": 6,
+   "ok": 7,
    "fehler": 0
   },
   {
-   "name": "Automaton Ava",
-   "icon": "🧬",
-   "ok": 6,
-   "fehler": 0
+   "name": "Regisseurin Rita",
+   "icon": "🎬",
+   "ok": 4,
+   "fehler": 3
   },
   {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
-   "ok": 6,
+   "name": "Postbote Paul",
+   "icon": "📮",
+   "ok": 5,
    "fehler": 0
   },
   {
    "name": "Automaton-Schwarm",
    "icon": "🧬",
-   "ok": 6,
+   "ok": 5,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 5,
    "fehler": 0
   },
   {
    "name": "Wächter Willi",
    "icon": "🛡️",
-   "ok": 3,
+   "ok": 4,
    "fehler": 0
   },
   {
    "name": "Meme-Makler Max",
    "icon": "🎰",
-   "ok": 3,
-   "fehler": 0
-  },
-  {
-   "name": "Postbote Paul",
-   "icon": "📮",
-   "ok": 3,
+   "ok": 4,
    "fehler": 0
   },
   {
@@ -101,19 +100,22 @@
    "pnl": 0
   }
  },
- "neu": [
-  {
-   "titel": "bleed",
-   "nutzen": "Erleichtert Lucas das schnelle Erstellen von Etsy‑Vorlagen und Social‑Media‑Grafiken mit wenig Design‑Know‑How",
-   "url": "https://github.com/anomalyco/bleed"
-  },
-  {
-   "titel": "not‑just‑x",
-   "nutzen": "Gewährleistet Authentizität der Inhalte von Lucas, verhindert Algorithmen‑Filter bei TikTok und Etsy",
-   "url": "https://github.com/farrashaykar/not-just-x"
-  }
- ],
+ "neu": [],
  "verlauf": [
+  {
+   "t": 1798721952,
+   "datum": "Donnerstag, 31.12.2026",
+   "fazit": "Heute haben 12 Bots 45 Aufträge erledigt (davon 4 mit Fehlern), neue Aufträge und Tools entdeckt und mehrere Automaton‑Einheiten selbst repariert. Wichtigste Sache: Schau dir sofort den Wächter‑Fehler bei Automaton Ava an, denn ihr letzter Lauf liegt über 7 Stunden zurück.",
+   "zeilen": [
+    "🤖 12 Bots haben 45 Aufträge erledigt, 4 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 746,17 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 3 neue Aufträge gefunden, z. B. „Native Gujarati Listener — Pronunciation Check“.",
+    "📚 2 neue Tools/Trends entdeckt – Top: bleed.",
+    "🛡️ Wächter: 6 Problem(e) – Automaton Ava: letzter Lauf vor 7 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Agentin Ada."
+   ]
+  },
   {
    "t": 1798634662,
    "datum": "Mittwoch, 30.12.2026",
@@ -291,19 +293,6 @@
     "📚 1 neue Tools/Trends entdeckt – Top: opentv.",
     "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797507374,
-   "datum": "Donnerstag, 17.12.2026",
-   "fazit": "Letzte Nacht haben 12 Bots 46 Aufträge erledigt (3 mit Fehlern), 9 neue Tools entdeckt – DeskDive ist top – und die Krypto‑/Memecoin‑Bots laufen noch im Spielgeld‑Modus. Heute solltest du den automatischen Schwarm‑Fehler im Blick behalten und rechtzeitig eingreifen.",
-   "zeilen": [
-    "🤖 12 Bots haben 46 Aufträge erledigt, 3 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 749,18 € (-3,30 € in 24 h), 1 Trades – Spielgeld",
-    "📚 9 neue Tools/Trends entdeckt – Top: DeskDive.",
-    "🛡️ Wächter: 4 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton-Schwarm, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
