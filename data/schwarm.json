@@ -18,7 +18,7 @@
    "start": 10.0,
    "erhalten": 0.0,
    "einnahmen": 0.0,
-   "verbrauch": 9.94,
+   "verbrauch": 9.99,
    "abgegeben": 0.0,
    "idee": {
     "titel": "Digitaler Hochzeitsplaner Download",
@@ -38,6 +38,12 @@
     "frei": false
    },
    "ledger": [
+    {
+     "t": 1798807170,
+     "ep": "BEAT  /herz",
+     "eur": -0.05,
+     "info": ""
+    },
     {
      "t": 1798786488,
      "ep": "BEAT  /herz",
@@ -211,16 +217,9 @@
      "ep": "BEAT  /herz",
      "eur": -0.05,
      "info": ""
-    },
-    {
-     "t": 1798377413,
-     "ep": "BEAT  /herz",
-     "eur": -0.05,
-     "info": ""
     }
    ],
    "puls": [
-    3.76,
     3.41,
     3.36,
     3.31,
@@ -267,12 +266,13 @@
     0.21,
     0.16,
     0.11,
-    0.06
+    0.06,
+    0.01
    ],
    "kinder": [],
    "letztes_panel": 1798658782,
    "geschaeft_seit": 1798658781,
-   "wallet": 0.06
+   "wallet": 0.01
   }
  ],
  "feed": [
@@ -410,12 +410,12 @@
  "statistik": {
   "lebend": 1,
   "tot": 0,
-  "wallets": 0.06,
+  "wallets": 0.01,
   "einnahmen": 0.0,
-  "verbrauch": 9.94,
+  "verbrauch": 9.99,
   "shops": 1,
-  "gewinn": -9.94
+  "gewinn": -9.99
  },
  "paypal": false,
- "updated": 1798786488
+ "updated": 1798807170
 }
