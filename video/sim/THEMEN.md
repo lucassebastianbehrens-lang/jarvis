@@ -65,7 +65,7 @@
 - [x] Staubsauger-Roboter vs Akkustaubsauger – 70 qm Wohnung, Strom & Zeit (sim-44-staubsauger-roboter-vs-akkusta)
 - [x] Besen vs Staubsauger – wer reinigt 30 m² schneller? (sim-45-besen-vs-staubsauger)
 - [x] Eimer Wasser vs Sprühflasche – wer verbraucht beim Fensterputzen weniger Wasser? (sim-46-eimer-wasser-vs-spruehflasche)
-- [ ] Kabelgebundene Maus vs Wireless‑Maus – welcher verbraucht über 8 Stunden weniger Strom?
+- [x] Kabelgebundene Maus vs Wireless‑Maus – welcher verbraucht über 8 Stunden weniger Strom? (sim-47-kabelgebundene-maus-vs-wireles)
 - [ ] Papierstrohhalm vs Metallstrohhalm – welcher verursacht nach einem Tag weniger Müll?
 - [ ] Cerankochfeld vs Induktionskochfeld – wer kocht 1 l Suppe schneller?
 - [ ] Wasserkocher vs Mikrowelle – welche Methode erhitzt 0,5 l Wasser schneller?

@@ -1,0 +1,106 @@
+{
+  "id": "sim-47-kabelgebundene-maus-vs-wireles",
+  "titel": [
+    "KABEL",
+    "DRITTE"
+  ],
+  "frage": [
+    "8 Stunden Betrieb –",
+    "WER VERBRAUCHT WENIGER?"
+  ],
+  "a": {
+    "name": "Kabelmaus",
+    "figur": "auto",
+    "dauer_s": 30.0,
+    "menge": 0.8,
+    "info": "0,8 Wh"
+  },
+  "b": {
+    "name": "Kabellose Maus",
+    "figur": "rad",
+    "dauer_s": 20.0,
+    "menge": 0.17,
+    "info": "0,17 Wh"
+  },
+  "modell": {
+    "typ": "generisch",
+    "einheit": "Wh",
+    "zaehler": "Energieverbrauch",
+    "besser": "weniger"
+  },
+  "skala": [
+    "Start",
+    "Mitte",
+    "Ziel"
+  ],
+  "ergebnis": "etwa {p} % weniger",
+  "lines": [
+    {
+      "phase": "intro",
+      "t": "Welcher Mäusetyp spart mehr Strom?"
+    },
+    {
+      "phase": "race",
+      "t": "Die kabelgebundene Maus nutzt konstant 0,1 W, das sind 0,8 Wh in acht Stunden."
+    },
+    {
+      "phase": "race",
+      "t": "Die kabellose Maus liegt bei durchschnittlich 0,021 W, das sind 0,17 Wh in acht Stunden."
+    },
+    {
+      "phase": "result",
+      "t": "Ergebnis: Die kabellose Maus verbraucht etwa 79 Prozent weniger Energie."
+    },
+    {
+      "phase": "result",
+      "t": "Was hättest du getippt? Schreib es in die Kommentare."
+    }
+  ],
+  "hooks": [
+    "Welcher Mäusetyp spart mehr Strom?",
+    "Nur 0,17 Wh für 8 Stunden – kaum zu glauben!",
+    "Kabelmäuse verbrauchen mehr als drahtlose Geräte"
+  ],
+  "kommentar_frage": "Was hättest du getippt?",
+  "caption": "Kabel vs. Wireless – welcher Maus spart über 8 Stunden mehr Energie? ⚡️ Was hättest du getippt? 👇",
+  "hashtags": [
+    "#simulation",
+    "#energie",
+    "#maus",
+    "#stromverbrauch",
+    "#technik"
+  ],
+  "quelle": "Herstellerangaben (typische kabelgebundene Maus, typische kabellose Maus); Berechnung (Durchschnittsverbrauch, 8 h); Umweltbundesamt 2022",
+  "fakten": [
+    {
+      "satz": "Ein typisches kabelgebundenes Mausmodell verbraucht im Betrieb etwa 0,1 W (5 V × 20 mA).",
+      "wert": "0.1 W",
+      "quelle": "Herstellerangaben, z. B. Logitech G203"
+    },
+    {
+      "satz": "Ein typisches kabelloses Mausmodell verbraucht im aktiven Betrieb etwa 0,2 W (3,7 V × 55 mA) und im Standby ca. 0,001 W (3,7 V × 0,3 mA).",
+      "wert": "0.2 W aktiv, 0.001 W standby",
+      "quelle": "Herstellerangaben, z. B. Logitech MX Master 3"
+    },
+    {
+      "satz": "Bei einer angenommenen Nutzung von 10 % aktiver Zeit und 90 % Standby ergibt sich ein durchschnittlicher Verbrauch von ca. 0,021 W für die kabellose Maus.",
+      "wert": "0.021 W",
+      "quelle": "Berechnung aus obigen Werten"
+    },
+    {
+      "satz": "Der durchschnittliche Stromverbrauch einer kabelgebundenen Maus über 8 h beträgt ca. 0,8 Wh (0,1 W × 8 h).",
+      "wert": "0.8 Wh",
+      "quelle": "Berechnung"
+    },
+    {
+      "satz": "Der durchschnittliche Stromverbrauch einer kabellosen Maus über 8 h beträgt ca. 0,17 Wh (0,021 W × 8 h).",
+      "wert": "0.17 Wh",
+      "quelle": "Berechnung"
+    },
+    {
+      "satz": "Der CO₂‑Emissionsfaktor für deutschen Strom liegt 2022 bei 0,366 kg CO₂‑Äq./kWh (Umweltbundesamt).",
+      "wert": "0.366 kg CO₂/kWh",
+      "quelle": "Umweltbundesamt 2022"
+    }
+  ]
+}
