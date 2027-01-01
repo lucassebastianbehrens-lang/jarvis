@@ -11,7 +11,7 @@
   {
    "id": "A-0001",
    "name": "Agent #0001",
-   "status": "lebt",
+   "status": "tot",
    "phase": "verkaufen",
    "geboren": 1796044346,
    "eltern": null,
@@ -220,7 +220,6 @@
     }
    ],
    "puls": [
-    3.41,
     3.36,
     3.31,
     3.26,
@@ -267,15 +266,22 @@
     0.16,
     0.11,
     0.06,
+    0.01,
     0.01
    ],
    "kinder": [],
    "letztes_panel": 1798658782,
    "geschaeft_seit": 1798658781,
-   "wallet": 0.01
+   "wallet": 0.01,
+   "gestorben": 1798821703
   }
  ],
  "feed": [
+  {
+   "t": 1798821703,
+   "a": "A-0001",
+   "text": "💀 Wallet 0,00 € – Prozess beendet. Verdient: 0.00 €, verbraucht: 9.99 €"
+  },
   {
    "t": 1798658782,
    "a": "A-0001",
@@ -408,14 +414,14 @@
   }
  ],
  "statistik": {
-  "lebend": 1,
-  "tot": 0,
-  "wallets": 0.01,
+  "lebend": 0,
+  "tot": 1,
+  "wallets": 0,
   "einnahmen": 0.0,
   "verbrauch": 9.99,
   "shops": 1,
   "gewinn": -9.99
  },
  "paypal": false,
- "updated": 1798807170
+ "updated": 1798821703
 }
