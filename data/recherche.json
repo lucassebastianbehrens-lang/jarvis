@@ -1,12 +1,9 @@
 {
  "v2": 1,
- "updated": 1798704396,
- "fazit": "Mit diesen sechs Tools kann Lucas seine Online‑Geschäfte automatisieren, qualitativ hochwertiger Content erstellen und tiefgehende Analysen erhalten – alles mit kostenlosen oder Open‑Source‑Lösungen.",
- "web": "**1. TikTok AI Video (eingebautes Feature)** – Mit nur einem Foto und einem kurzen Prompt erzeugt TikTok in‑App ein animiertes Video inkl. Sound – vollständig ohne externe Apps. 【8†L29-L33】\n\n**2. Seedance 2.0 (ByteDance)** – Das frontier‑Modell erzeugt hyperrealistische Promi‑ und Superhelden‑Clips, die seit Dezember 2026 viral gehen. 【11†L34-L36】\n\n**3. Symphony Creative Studio** – TikToks kostenlose All‑in‑One‑Suite für Text‑zu‑Video, Avatare, Auto‑Editing und mehrsprachiges Dubbing, direkt im Creator‑Center. 【11†L104-L108】\n\n**4. SkillzBench „viral‑tiktok‑content“ (Skill)** – Ein KI‑Skill, der in einem Satz TikTok‑Skripte, Hooks und Video‑Ideen generiert, optimiert für das For‑You‑Page‑Ranking. 【10†L8-L9】【10†L21-L24】\n\n**5. FernTool (MCP‑Server)** – Kostenloser, schlüssel­loser Server mit 30 Alltags‑Utilities (IP‑Lookup, WHOIS, DNS, QR‑Code‑Erstellung u. a.). 【16†L18-L22】\n\n**6. FindUtils MCP** – 388 Entwickler‑Utilities (Rechnungs‑Generierung, UI‑Specs, Diff‑Tools usw.) ohne Anmeldung nutzbar. 【16†L28-L33】\n\n**7. Parlel (MCP‑Server)** – Kostenlose Suche nach Personen, Unternehmen und offenen Stellen; 8 Tools für HR‑ und Markt‑Research. 【16†L37-L44】\n\n**8. CleverUtils MCP Server** – Datei‑Konverter mit über 200 Formaten (Audio, Video, Bild, PDF, 3D‑Dateien) – komplett ohne API‑Key. 【16†L46-L55】\n\n*Alle genannten Tools/Skills sind in den letzten 7 Tagen (Stand 31. Dez 2026) aktiv bzw. wurden gerade veröffentlicht bzw. viral genutzt.*",
- "neu": [
-  "b00acd794a",
-  "543abeeb3b"
- ],
+ "updated": 1798792568,
+ "fazit": "",
+ "web": "**1. Grok Bot AI Team** – ein Netzwerk spezialisierter KI‑Bots, das TikTok‑Trends recherchiert, Slideshows erstellt und über Postiz automatisch postet【12†L19-L23】  \n**2. Seedance 2.0** – ByteDays neuestes Text‑zu‑Video‑Modell, das in TikToks Symphony‑Ad‑Toolkit realistische Clips aus Prompt‑Eingaben generiert【4†L10-L16】  \n**3. Vivideo AI‑Video‑Generator** – erzeugt aus einem kurzen Prompt sofort TikTok‑fertige 9:16‑Videos; das erste Video ist kostenlos und ohne Karte nutzbar【13†L590-L595】  \n**4. AI USB Hub** – kostenloses Tool, das einem KI‑Agenten erlaubt, per Befehl einzelne USB‑Geräte nacheinander neu zu starten【17†L30-L33】  \n**5. CPM‑o Desktop** – Desktop‑App, mit der man seinem KI‑Agenten über Sprache oder Chat Anweisungen geben kann, während dieser im Hintergrund arbeitet【17†L48-L51】  \n**6. Nuko** – browserbasierter Motion‑Design‑Editor, der AI nutzt, um animierte Bewegungs‑ und Übergangseffekte zu erzeugen【17†L64-L66】  \n**7. ClipStyles** – ein Video‑Editor, der speziell für Claude entwickelt wurde und automatisch fertige Reels aus Text‑Promptes erstellt【17†L72-L75】  \n**8. Claude Cross‑Project Messaging** – ermöglicht es verschiedenen Claude‑Instanzen, direkt miteinander zu kommunizieren und Aufgaben zu delegieren【17†L88-L90】\n\n*Alle Links führen zu den jeweiligen Quellen, die die genannten Funktionen bestätigen.*",
+ "neu": [],
  "items": [
   {
    "titel": "bleed",
