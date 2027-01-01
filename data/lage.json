@@ -1,14 +1,20 @@
 {
- "updated": 1798836570,
- "lagebild": "Der anhaltende Konflikt zwischen Russland und der Ukraine prägt weiterhin das weltweite Sicherheitsumfeld. Die EU hat ein Verbot für Importe von russischem Flüssiggas in Kraft gesetzt, was die Energie‑ und Kraftstoffpreise in Deutschland stark ansteigen lässt. Diese Preisentwicklung drückt zudem auf die deutschen Börsenkurse und betrifft Lucas unmittelbar.",
+ "updated": 1798847196,
+ "lagebild": "Der aktuelle militärische Angriff der USA und Israels auf den Iran dominiert die weltweite Agenda. Parallel dazu hat die EU ein Verbot für Importe von russischem Flüssiggas in Kraft gesetzt, was die globalen Energiemärkte belastet. Lucas in Deutschland spürt die Folgen sofort in höheren Spritpreisen und schwankenden Börsenkursen.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 26,
-   "heiss": 12,
+   "anzahl": 27,
+   "heiss": 13,
    "meldungen": [
+    {
+     "titel": "USA und Israel greifen Iran an",
+     "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
      "text": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
@@ -38,12 +44,6 @@
      "text": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien. Haushalte sind ohne Strom, einige Viertel wurden evakuiert. In Pasadena wurde die traditionsreiche Neujahrsparade verschoben.",
      "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
      "quelle": "tagesschau"
-    },
-    {
-     "titel": "Hintergrund: Wer hat welche Macht in Kuba?",
-     "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
-     "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
-     "quelle": "tagesschau"
     }
    ]
   },
@@ -61,12 +61,6 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-     "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
-     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-     "quelle": "tagesschau"
-    },
-    {
      "titel": "tagesschau 20:00 Uhr",
      "text": "Mehr als 400 Festnahmen an Silvester in Berlin, Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana, Tote bei israelischen Angriffen im Gazastreifen, Papst Leo XIV. ruft zum neuen Jahr zu Frieden und Versöhnung auf,",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709502.html",
@@ -76,6 +70,12 @@
      "titel": "Mirja Fiedler, RBB, zur vorläufigen Silvesterbilanz für Berlin",
      "text": "Mirja Fiedler, RBB, zur vorläufigen Silvesterbilanz für Berlin",
      "url": "https://www.tagesschau.de/video/video-1709220.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -96,15 +96,9 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 15,
-   "heiss": 10,
+   "anzahl": 14,
+   "heiss": 9,
    "meldungen": [
-    {
-     "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
      "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
@@ -115,6 +109,12 @@
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -141,19 +141,19 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 12,
-   "heiss": 11,
+   "anzahl": 11,
+   "heiss": 10,
    "meldungen": [
-    {
-     "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-     "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
-     "quelle": "tagesschau"
-    },
     {
      "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -186,9 +186,15 @@
    "land": "Iran",
    "lat": 32.4,
    "lon": 53.7,
-   "anzahl": 8,
-   "heiss": 7,
+   "anzahl": 9,
+   "heiss": 8,
    "meldungen": [
+    {
+     "titel": "USA und Israel greifen Iran an",
+     "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
      "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
@@ -218,12 +224,6 @@
      "text": "Trotz monatelanger Spannungen in der Region und der wirtschaftlichen Folgen des Iran-Krieges können Unternehmerinnen in den Golfstaaten auf ein erfolgreiches Jahr zurückblicken. Was treibt ihren Erfolg an?",
      "url": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-führungspositionen/a-80088657?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
-    },
-    {
-     "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-     "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
-     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -231,9 +231,15 @@
    "land": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "anzahl": 9,
-   "heiss": 6,
+   "anzahl": 10,
+   "heiss": 7,
    "meldungen": [
+    {
+     "titel": "USA und Israel greifen Iran an",
+     "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
      "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
@@ -262,12 +268,6 @@
      "titel": "Erneut Proteste gegen Regierung in Israel",
      "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
-     "text": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
      "quelle": "tagesschau"
     }
    ]
@@ -318,6 +318,45 @@
    ]
   },
   {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 5,
+   "heiss": 3,
+   "meldungen": [
+    {
+     "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
+     "text": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "text": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1709524.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+     "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
+     "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
+     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
@@ -337,9 +376,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Tote nach israelischen Angriffen im Gazastreifen",
-     "text": "Tote nach israelischen Angriffen im Gazastreifen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709492.html",
+     "titel": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen",
+     "text": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1709520.html",
      "quelle": "tagesschau"
     },
     {
@@ -397,39 +436,6 @@
      "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
      "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
      "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 4,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
-     "text": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-     "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
-     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-     "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
-     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
-     "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
-     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -582,6 +588,39 @@
    ]
   },
   {
+   "land": "Großbritannien",
+   "lat": 54.0,
+   "lon": -2.5,
+   "anzahl": 4,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+     "text": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
+     "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
+     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
+     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "text": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1709524.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
+     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
+     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
    "land": "Schweiz",
    "lat": 46.8,
    "lon": 8.2,
@@ -599,33 +638,6 @@
      "text": "Mehr als 400 Festnahmen an Silvester in Berlin, Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana, Tote bei israelischen Angriffen im Gazastreifen, Papst Leo XIV. ruft zum neuen Jahr zu Frieden und Versöhnung auf,",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709502.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Großbritannien",
-   "lat": 54.0,
-   "lon": -2.5,
-   "anzahl": 3,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
-     "text": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
-     "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kein leichtes Jahr für die britische Königsfamilie",
-     "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
-     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-     "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-     "url": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -807,9 +819,9 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46352,
+   "wert": 44777,
    "einheit": "€",
-   "pct": -0.61,
+   "pct": -4.12,
    "verlauf": [
     46463,
     46060,
@@ -818,20 +830,20 @@
     45203,
     47147,
     46781,
-    46351
+    44848
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1522.62,
+   "wert": 1466.05,
    "einheit": "€",
-   "pct": 1.28
+   "pct": -3.09
   },
   {
    "name": "Solana",
-   "wert": 57.32,
+   "wert": 55.46,
    "einheit": "€",
-   "pct": 1.93
+   "pct": -1.9
   },
   {
    "name": "EUR/CHF",
