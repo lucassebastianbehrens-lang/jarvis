@@ -1,6 +1,6 @@
 {
- "updated": 1798760417,
- "lagebild": "Der Ukraine‑Krieg bleibt das vorrangige globale Thema, wobei ein großer Gefangenenaustausch zwischen der Ukraine und Russland abgeschlossen wurde. Gleichzeitig führt Russland neue Angriffe vor einer Feuerpause durch, und Präsident Selenskyj warnt vor weiterer Gewalt. Für Lucas in Deutschland bedeutet diese Lage, dass die Entwicklungen die Preise, die Spritkosten und die Börsenkurse direkt beeinflussen.",
+ "updated": 1798775078,
+ "lagebild": "Der Ukraine‑Russland‑Konflikt bleibt das wichtigste globale Ereignis, gekennzeichnet durch neue Angriffe und den Abschluss des größten Gefangenaustauschs. In Deutschland spürt Lucas die Folgen sofort: Die Energie‑ und Spritpreise steigen stark. Zudem führen die geopolitischen Spannungen zu erheblichen Schwankungen an der Börse, die Lucas unmittelbar betreffen.",
  "orte": [
   {
    "land": "USA",
@@ -51,13 +51,19 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 27,
+   "anzahl": 28,
    "heiss": 8,
    "meldungen": [
     {
      "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
      "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+     "text": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
      "quelle": "tagesschau"
     },
     {
@@ -82,12 +88,6 @@
      "titel": "Diese positiven Trends brachte 2026",
      "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bis",
      "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
-     "text": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -783,31 +783,31 @@
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 46643,
+   "wert": 46673,
    "einheit": "€",
-   "pct": -0.98,
+   "pct": -3.06,
    "verlauf": [
-    45939,
     46463,
     46060,
     46024,
     45901,
     45203,
     47147,
-    46425
+    46781,
+    46676
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1512.77,
+   "wert": 1509.27,
    "einheit": "€",
-   "pct": 0.96
+   "pct": -2.71
   },
   {
    "name": "Solana",
-   "wert": 56.53,
+   "wert": 56.89,
    "einheit": "€",
-   "pct": -0.38
+   "pct": -1.51
   },
   {
    "name": "EUR/CHF",
