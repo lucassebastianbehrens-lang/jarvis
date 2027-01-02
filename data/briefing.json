@@ -1,49 +1,38 @@
 {
- "t": 1798810375,
- "datum": "Freitag, 01.01.2027",
- "fazit": "12 Bots haben 48 Aufträge erledigt (3 mit Fehler), die Krypto‑ und Memecoin‑Bots liegen bei 936,26 €/746,17 € Spielgeld ohne Trades, wir haben 2 neue Aufträge (z. B. „Cemetery Grave Photography“) und 7 Wächter‑Probleme, wobei Ava sich selbst neu gestartet hat. Wichtigste Sache: Die beiden neuen Aufträge sofort prüfen und priorisieren.",
+ "t": 1798891518,
+ "datum": "Samstag, 02.01.2027",
+ "fazit": "Heute haben 12 Bots 51 Aufträge erledigt (5 mit Fehlern), neue Aufträge und Tools gefunden, aber die Krypto‑ und Memecoin‑Bots bleiben unverändert. Wichtig: Halte den Trader Toni im Blick, sein letzter Lauf liegt bereits 6 Stunden zurück.",
  "zeilen": [
-  "🤖 12 Bots haben 48 Aufträge erledigt, 3 mit Fehler.",
+  "🤖 12 Bots haben 51 Aufträge erledigt, 5 mit Fehler.",
   "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
   "📈 Memecoin-Bot: 746,17 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-  "🔭 2 neue Aufträge gefunden, z. B. „Cemetery Grave Photography“.",
-  "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
-  "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Agentin Ada, Postbote Paul."
+  "🔭 3 neue Aufträge gefunden, z. B. „CPD Course Review - NMC Registered Nurse“.",
+  "📚 3 neue Tools/Trends entdeckt – Top: picgrep.",
+  "🛡️ Wächter: 3 Problem(e) – Trader Toni: letzter Lauf vor 6 h (erwartet alle 2 h) → selbst gestartet",
+  "🔧 Selbst repariert: Trader Toni, Postbote Paul."
  ],
  "bots": [
-  {
-   "name": "Agentin Ada",
-   "icon": "🛰️",
-   "ok": 7,
-   "fehler": 0
-  },
-  {
-   "name": "Trader Toni",
-   "icon": "📈",
-   "ok": 7,
-   "fehler": 0
-  },
   {
    "name": "Regisseurin Rita",
    "icon": "🎬",
    "ok": 4,
-   "fehler": 3
+   "fehler": 5
+  },
+  {
+   "name": "Trader Toni",
+   "icon": "📈",
+   "ok": 8,
+   "fehler": 0
   },
   {
    "name": "Postbote Paul",
    "icon": "📮",
-   "ok": 5,
+   "ok": 7,
    "fehler": 0
   },
   {
-   "name": "Automaton-Schwarm",
-   "icon": "🧬",
-   "ok": 5,
-   "fehler": 0
-  },
-  {
-   "name": "Automaton Ava",
-   "icon": "🧬",
+   "name": "Agentin Ada",
+   "icon": "🛰️",
    "ok": 5,
    "fehler": 0
   },
@@ -54,33 +43,45 @@
    "fehler": 0
   },
   {
+   "name": "Automaton Ava",
+   "icon": "🧬",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
+   "name": "Automaton-Schwarm",
+   "icon": "🧬",
+   "ok": 4,
+   "fehler": 0
+  },
+  {
    "name": "Meme-Makler Max",
    "icon": "🎰",
-   "ok": 4,
+   "ok": 3,
    "fehler": 0
   },
   {
    "name": "Royale",
    "icon": "🎰",
+   "ok": 3,
+   "fehler": 0
+  },
+  {
+   "name": "Scout Sam",
+   "icon": "🔭",
    "ok": 2,
+   "fehler": 0
+  },
+  {
+   "name": "Butler Bruno",
+   "icon": "🎩",
+   "ok": 1,
    "fehler": 0
   },
   {
    "name": "Forscherin Frieda",
    "icon": "📚",
    "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Scout Sam",
-   "icon": "🔭",
-   "ok": 1,
-   "fehler": 0
-  },
-  {
-   "name": "Butler Bruno",
-   "icon": "🎩",
-   "ok": 0,
    "fehler": 0
   }
  ],
@@ -100,8 +101,37 @@
    "pnl": 0
   }
  },
- "neu": [],
+ "neu": [
+  {
+   "titel": "picgrep",
+   "nutzen": "Beschleunigt Lucas‘ Suche nach passenden Bild‑Assets für Etsy‑Templates und Social‑Media‑Posts",
+   "url": "https://github.com/sunmodza/picgrep"
+  },
+  {
+   "titel": "paddock",
+   "nutzen": "Kann Lucas’ Jarvis zu einem selbst‑optimierenden Agenten machen, der Content‑Performance analysiert und automatisch anpasst",
+   "url": "https://github.com/wenfengwang/paddock"
+  },
+  {
+   "titel": "voicedive",
+   "nutzen": "Ermöglicht Lucas, per Sprache Jarvis‑Aufgaben zu starten, z. B. neue TikTok‑Videos generieren, während er im Schichtbetrieb multitaskt",
+   "url": "https://github.com/KinGao294/voicedive"
+  }
+ ],
  "verlauf": [
+  {
+   "t": 1798810375,
+   "datum": "Freitag, 01.01.2027",
+   "fazit": "12 Bots haben 48 Aufträge erledigt (3 mit Fehler), die Krypto‑ und Memecoin‑Bots liegen bei 936,26 €/746,17 € Spielgeld ohne Trades, wir haben 2 neue Aufträge (z. B. „Cemetery Grave Photography“) und 7 Wächter‑Probleme, wobei Ava sich selbst neu gestartet hat. Wichtigste Sache: Die beiden neuen Aufträge sofort prüfen und priorisieren.",
+   "zeilen": [
+    "🤖 12 Bots haben 48 Aufträge erledigt, 3 mit Fehler.",
+    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "📈 Memecoin-Bot: 746,17 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
+    "🔭 2 neue Aufträge gefunden, z. B. „Cemetery Grave Photography“.",
+    "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
+    "🔧 Selbst repariert: Automaton Ava, Automaton-Schwarm, Trader Toni, Royale, Agentin Ada, Postbote Paul."
+   ]
+  },
   {
    "t": 1798721952,
    "datum": "Donnerstag, 31.12.2026",
@@ -279,20 +309,6 @@
     "📚 3 neue Tools/Trends entdeckt – Top: goldcage.",
     "🛡️ Wächter: 3 Problem(e) – Automaton-Schwarm: letzter Lauf vor 6 h (erwartet alle 5 h) → selbst gestartet",
     "🔧 Selbst repariert: Automaton-Schwarm, Agentin Ada, Postbote Paul."
-   ]
-  },
-  {
-   "t": 1797592253,
-   "datum": "Freitag, 18.12.2026",
-   "fazit": "Deine 12 Bots haben heute 56 Aufträge erledigt (4 mit Fehlern), ein neuer Social‑Media‑Post‑Auftrag kam rein und das Trend‑Tool opentv wurde entdeckt. Wichtig: Achte darauf, dass Wächter‑Bot Ava rechtzeitig neu startet.",
-   "zeilen": [
-    "🤖 12 Bots haben 56 Aufträge erledigt, 4 mit Fehler.",
-    "📈 Krypto-Bot: 936,26 € (+0,00 € in 24 h), 0 Trades – Spielgeld",
-    "📈 Memecoin-Bot: 755,42 € (+6,24 € in 24 h), 0 Trades – Spielgeld",
-    "🔭 1 neue Aufträge gefunden, z. B. „10 Social-Media-Posts für Ihr lokales Unternehmen“.",
-    "📚 1 neue Tools/Trends entdeckt – Top: opentv.",
-    "🛡️ Wächter: 7 Problem(e) – Automaton Ava: letzter Lauf vor 5 h (erwartet alle 5 h) → selbst gestartet",
-    "🔧 Selbst repariert: Automaton Ava, Trader Toni, Meme-Makler Max, Agentin Ada, Postbote Paul."
    ]
   }
  ]
