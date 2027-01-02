@@ -1,10 +1,47 @@
 {
  "v2": 1,
- "updated": 1798792568,
- "fazit": "",
- "web": "**1. Grok Bot AI Team** – ein Netzwerk spezialisierter KI‑Bots, das TikTok‑Trends recherchiert, Slideshows erstellt und über Postiz automatisch postet【12†L19-L23】  \n**2. Seedance 2.0** – ByteDays neuestes Text‑zu‑Video‑Modell, das in TikToks Symphony‑Ad‑Toolkit realistische Clips aus Prompt‑Eingaben generiert【4†L10-L16】  \n**3. Vivideo AI‑Video‑Generator** – erzeugt aus einem kurzen Prompt sofort TikTok‑fertige 9:16‑Videos; das erste Video ist kostenlos und ohne Karte nutzbar【13†L590-L595】  \n**4. AI USB Hub** – kostenloses Tool, das einem KI‑Agenten erlaubt, per Befehl einzelne USB‑Geräte nacheinander neu zu starten【17†L30-L33】  \n**5. CPM‑o Desktop** – Desktop‑App, mit der man seinem KI‑Agenten über Sprache oder Chat Anweisungen geben kann, während dieser im Hintergrund arbeitet【17†L48-L51】  \n**6. Nuko** – browserbasierter Motion‑Design‑Editor, der AI nutzt, um animierte Bewegungs‑ und Übergangseffekte zu erzeugen【17†L64-L66】  \n**7. ClipStyles** – ein Video‑Editor, der speziell für Claude entwickelt wurde und automatisch fertige Reels aus Text‑Promptes erstellt【17†L72-L75】  \n**8. Claude Cross‑Project Messaging** – ermöglicht es verschiedenen Claude‑Instanzen, direkt miteinander zu kommunizieren und Aufgaben zu delegieren【17†L88-L90】\n\n*Alle Links führen zu den jeweiligen Quellen, die die genannten Funktionen bestätigen.*",
- "neu": [],
+ "updated": 1798876548,
+ "fazit": "Die sechs ausgewählten Tools maximieren Lucas' kostenlose Content‑Produktion, Automatisierung und Agenten‑Intelligenz und lassen sich nahtlos in seine Jarvis‑Plattform integrieren.",
+ "web": "**1. Luma AI – Dream Machine** – Erzeugt kurze Videos aus einem einzelnen Bild per Texteingabe; läuft seit Juni 2024 und ist sofort auf TikTok viral (z. B. „AI‑Time‑Traveller“-Trend)【9†L11-L13】【9†L45-L48】  \n\n**2. Viggle AI** – Plattform, mit der du dein eigenes Gesicht/Charakter in über 10.000 virale Video‑Clips einfügst und komplette Szenen neu erstellst【2†L6-L9】  \n\n**3. Unsloth Creative Studio** – Kostenloses, Open‑Source‑Desktop‑Tool, das Bild‑, Video‑ und Audio‑Generierung lokal auf deinem Rechner ermöglicht【18†L32-L38】  \n\n**4. YapShelf** – Chrome‑Erweiterung (Open‑Source), speichert Chats von ChatGPT, Claude, Gemini u. a. lokal, durchsuchbar und mit Notizen erweiterbar【21†L12-L15】  \n\n**5. Anvil** – Gratis‑Desktop‑App zum Feintuning offener Modelle auf deiner Maschine; ein Coding‑Agent (Claude Code, Codex…) steuert den Trainingsprozess【23†L14-L18】  \n\n**6. Stem Fission (Meta)** – Open‑Source‑Modell, das einen fertigen Song in Gesang, Drums, Bass und Rest‑Spuren aufteilt; MIT‑Lizenz, per GPU‑Befehl ausführbar【25†L31-L38】  \n\n**7. MiniCPM‑o 5.5 (via CPM‑o Desktop)** – 35 B‑Modell mit vollem Duplex‑Multimodal‑Input; lässt dich gleichzeitig sprechen und Aufgaben von einem Hintergrund‑Modell erledigen【27†L25-L28】【27†L70-L74】  \n\n**8. SeedWorld (ByteDance)** – Vorschau‑Tool zum Erstellen interaktiver 4D‑Welten (Text, Bild, Video, Sketch → Objekte, Kameras, Ereignisse); getrennte Steuerung von Bewegung und Sound【29†L23-L30】【29†L52-L56】\n\n*Alle genannten Tools sind entweder kostenlos oder Open‑Source und wurden in den letzten 7 Tagen (Stand 02.01.2027) veröffentlicht bzw. erlangen gerade virale Aufmerksamkeit auf TikTok.*",
+ "neu": [
+  "cd0de28b83",
+  "07811dd5a0",
+  "3380365cf7"
+ ],
  "items": [
+  {
+   "titel": "picgrep",
+   "url": "https://github.com/sunmodza/picgrep",
+   "quelle": "GitHub",
+   "was": "Rust‑basiertes Tool zum Durchsuchen lokaler Bildbestände nach Objekten, Layouts, OCR und CLIP‑Ähnlichkeiten",
+   "nutzen": "Beschleunigt Lucas‘ Suche nach passenden Bild‑Assets für Etsy‑Templates und Social‑Media‑Posts",
+   "vorschlag": "Jarvis‑Skill, die picgrep nutzt, um aus einem Ordner das passendste Bild für ein angegebenes Stichwort zu liefern",
+   "punkte": 79,
+   "id": "cd0de28b83",
+   "t": 1798876548
+  },
+  {
+   "titel": "paddock",
+   "url": "https://github.com/wenfengwang/paddock",
+   "quelle": "GitHub",
+   "was": "Open‑Source‑Plattform zum Bau selbst‑verbessernder, immer‑eingeschalteter KI‑Agenten",
+   "nutzen": "Kann Lucas’ Jarvis zu einem selbst‑optimierenden Agenten machen, der Content‑Performance analysiert und automatisch anpasst",
+   "vorschlag": "Jarvis‑Erweiterung, die paddock‑Agenten als Hintergrund‑Worker laufen lässt und deren Feedback in Groq‑Prompt‑Loops integriert",
+   "punkte": 76,
+   "id": "07811dd5a0",
+   "t": 1798876548
+  },
+  {
+   "titel": "voicedive",
+   "url": "https://github.com/KinGao294/voicedive",
+   "quelle": "GitHub",
+   "was": "Open‑Source‑Swift‑App für Sprachsteuerung von macOS‑Apps und KI‑Agenten",
+   "nutzen": "Ermöglicht Lucas, per Sprache Jarvis‑Aufgaben zu starten, z. B. neue TikTok‑Videos generieren, während er im Schichtbetrieb multitaskt",
+   "vorschlag": "Ein Jarvis‑Endpoint, der Sprachbefehle von voicedive empfängt und sofort entsprechende Aktionen ausführt",
+   "punkte": 73,
+   "id": "3380365cf7",
+   "t": 1798876548
+  },
   {
    "titel": "bleed",
    "url": "https://github.com/anomalyco/bleed",
@@ -631,39 +668,6 @@
    "punkte": 85,
    "id": "f4eefa6ae3",
    "t": 1797424559
-  },
-  {
-   "titel": "freefall",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "quelle": "GitHub",
-   "was": "Voice‑ und Screen‑Agent für macOS, kompatibel mit beliebigen Modellen",
-   "nutzen": "Ermöglicht Jarvis, Sprachbefehle und Bildschirminteraktion zu nutzen, ohne sich um Modell‑Kompatibilität kümmern zu müssen",
-   "vorschlag": "Integriere freefall als Service in Jarvis, sodass Benutzer per Stimme Aktionen auslösen können; nutze die API für Bildschirmaufzeichnungen in TikTok‑Videos",
-   "punkte": 90,
-   "id": "32ef6ef289",
-   "t": 1797366557
-  },
-  {
-   "titel": "geminidock",
-   "url": "https://github.com/hejingzhouai/geminidock",
-   "quelle": "GitHub",
-   "was": "CLI‑Wrapper für macOS Gemini, ohne Popup‑Fenster, mit MCP‑Subagenten",
-   "nutzen": "Stellt sicher, dass Jarvis nahtlos mit Gemini-Modellen kommunizieren kann, während es im Hintergrund läuft",
-   "vorschlag": "Binde geminidock als Backend‑Modul in Jarvis ein und nutze seine CLI für Aufgaben wie Texterstellung und Zusammenfassung",
-   "punkte": 80,
-   "id": "6dac439a25",
-   "t": 1797366557
-  },
-  {
-   "titel": "Odysseus",
-   "url": "https://tungf.com/odysseus-ai-video-skill-one-sentence-a-finished-video/",
-   "quelle": "Web",
-   "was": "Kostenloses Tool, das einen Satz in ein vollwertiges Video (Skript, Voice‑over, Animation, Thumbnail) umwandelt",
-   "nutzen": "Vereinfacht die Produktion von TikTok‑KI‑Videos, spart Zeit bei Skripterstellung und Voice‑Over",
-   "vorschlag": "Nutze Odysseus über eine GitHub‑Action, um automatisch Video‑Assets für jeden TikTok‑Post zu generieren und in Jarvis zu speichern",
-   "punkte": 88,
-   "id": "8c27ba5b53",
-   "t": 1797366557
   }
  ]
 }
