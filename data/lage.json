@@ -1,17 +1,17 @@
 {
- "updated": 1798847196,
- "lagebild": "Der aktuelle militärische Angriff der USA und Israels auf den Iran dominiert die weltweite Agenda. Parallel dazu hat die EU ein Verbot für Importe von russischem Flüssiggas in Kraft gesetzt, was die globalen Energiemärkte belastet. Lucas in Deutschland spürt die Folgen sofort in höheren Spritpreisen und schwankenden Börsenkursen.",
+ "updated": 1798871668,
+ "lagebild": "Weltweit prägt das neue militärische Konfliktgeschehen, da USA und Israel Iran angegriffen haben und die Ukraine‑Kriegssituation mit erneuten Raketenalarmen eskaliert. In Europa hat die EU das Verbot für Importe von russischem Flüssiggas beschlossen, wodurch die Energieversorgung und damit die Sprit‑ und Strompreise in Deutschland stark belastet werden. Diese geopolitischen Spannungen drücken die deutschen Börsenkurse, was Lucas’ Geldanlage und die allgemeine Preisentwicklung direkt betrifft.",
  "orte": [
   {
    "land": "USA",
    "lat": 39.8,
    "lon": -98.6,
-   "anzahl": 27,
-   "heiss": 13,
+   "anzahl": 26,
+   "heiss": 14,
    "meldungen": [
     {
      "titel": "USA und Israel greifen Iran an",
-     "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+     "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
      "quelle": "tagesschau"
     },
@@ -51,9 +51,15 @@
    "land": "Deutschland",
    "lat": 51.2,
    "lon": 10.4,
-   "anzahl": 23,
-   "heiss": 7,
+   "anzahl": 27,
+   "heiss": 8,
    "meldungen": [
+    {
+     "titel": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+     "text": "Wenn Frankreich im Frühjahr einen neuen Präsidenten wählt, müssen sich Deutschland und die EU auf schwierige Zeiten einstellen. Die führenden Kandidaten Le Pen und Mélenchon setzen auf strikte Distanz zu Berlin und Brüssel. Von J. Borutta.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
      "text": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac und Mehmet Uksul.",
@@ -73,21 +79,15 @@
      "quelle": "tagesschau"
     },
     {
+     "titel": "Das ändert sich 2027 in der Klimapolitik",
+     "text": "Nach langem Streit hat die Bundesregierung wichtige Entscheidungen für 2027 getroffen: Die Stromsteuer soll sinken, Solaranlagen werden doch weiter gefördert. Wer seine Heizung austauschen möchte, muss einiges beachten. Von Lara Shehada.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
+     "quelle": "tagesschau"
+    },
+    {
      "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
      "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mindestlohn auf 14,60 Euro gestiegen",
-     "text": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
-     "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-     "text": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -96,19 +96,19 @@
    "land": "Russland",
    "lat": 61.5,
    "lon": 90.0,
-   "anzahl": 14,
-   "heiss": 9,
+   "anzahl": 16,
+   "heiss": 10,
    "meldungen": [
+    {
+     "titel": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+     "text": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+     "quelle": "tagesschau"
+    },
     {
      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
      "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
      "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
-     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
      "quelle": "tagesschau"
     },
     {
@@ -130,9 +130,9 @@
      "quelle": "tagesschau"
     },
     {
-     "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-     "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
      "quelle": "tagesschau"
     }
    ]
@@ -141,13 +141,13 @@
    "land": "Ukraine",
    "lat": 49.0,
    "lon": 31.3,
-   "anzahl": 11,
-   "heiss": 10,
+   "anzahl": 12,
+   "heiss": 11,
    "meldungen": [
     {
-     "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
-     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "titel": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+     "text": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
      "quelle": "tagesschau"
     },
     {
@@ -183,60 +183,15 @@
    ]
   },
   {
-   "land": "Iran",
-   "lat": 32.4,
-   "lon": 53.7,
-   "anzahl": 9,
+   "land": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "anzahl": 12,
    "heiss": 8,
    "meldungen": [
     {
      "titel": "USA und Israel greifen Iran an",
-     "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
-     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
-     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-     "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-     "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
-     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Golfstaaten: Immer mehr Frauen in Führungspositionen",
-     "text": "Trotz monatelanger Spannungen in der Region und der wirtschaftlichen Folgen des Iran-Krieges können Unternehmerinnen in den Golfstaaten auf ein erfolgreiches Jahr zurückblicken. Was treibt ihren Erfolg an?",
-     "url": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-führungspositionen/a-80088657?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
-   "land": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "anzahl": 10,
-   "heiss": 7,
-   "meldungen": [
-    {
-     "titel": "USA und Israel greifen Iran an",
-     "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+     "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
      "quelle": "tagesschau"
     },
@@ -269,6 +224,141 @@
      "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
      "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Iran",
+   "lat": 32.4,
+   "lon": 53.7,
+   "anzahl": 10,
+   "heiss": 9,
+   "meldungen": [
+    {
+     "titel": "USA und Israel greifen Iran an",
+     "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Pressefreiheit: Wie ARD-Journalisten aus Iran berichten",
+     "text": "Die Bedingungen für freie Berichterstattung aus Iran sind schlecht. Trotzdem ist es möglich, mit Menschen aus dem Land zu sprechen. Das zeigen auch jüngere Beispiele aus tagesschau und tagesthemen. Ein Gastbeitrag von Natalie Amiri.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-berichterstattung-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+     "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Liveblog: ++ Israel startet neue Angriffswelle in Iran ++",
+     "text": "Die israelische Armee hat nach eigenen Angaben eine neue Angriffswelle auf Ziele in Iran gestartet. Das Militär meldet zudem weitere Raketen aus Iran, die israelische Luftabwehr sei im Einsatz.",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+     "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "lat": 46.2,
+   "lon": 2.2,
+   "anzahl": 6,
+   "heiss": 4,
+   "meldungen": [
+    {
+     "titel": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+     "text": "Wenn Frankreich im Frühjahr einen neuen Präsidenten wählt, müssen sich Deutschland und die EU auf schwierige Zeiten einstellen. Die führenden Kandidaten Le Pen und Mélenchon setzen auf strikte Distanz zu Berlin und Brüssel. Von J. Borutta.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
+     "text": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "text": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1709524.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+     "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
+     "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
+     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    }
+   ]
+  },
+  {
+   "land": "China",
+   "lat": 35.9,
+   "lon": 104.2,
+   "anzahl": 10,
+   "heiss": 2,
+   "meldungen": [
+    {
+     "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
+     "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+     "text": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "Sturm \"Eric\", Beihai-Park Peking, Jogyesa-Tempel Seoul",
+     "text": "Sturm \"Eric\", Beihai-Park Peking, Jogyesa-Tempel Seoul",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10662.html",
+     "quelle": "tagesschau"
+    },
+    {
+     "titel": "China protestiert gegen US-Auto-Importverbot",
+     "text": "Die Volksrepublik gibt sich verschnupft und erklärt ihre \"entschiedene Ablehnung\". Mit dem Verbot hätten die USA \"den Begriff der nationalen Sicherheit überdehnt\", so das Außenministerium in Peking.",
+     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Auf der Suche nach Unsterblichkeit: Wie das Feuerwerk entstand",
+     "text": "Vom alten China über die Schlachtfelder bis an die Königshöfe Europas: Die Geschichte des Feuerwerks birgt einige Überraschungen. Wie aus einer explosiven Mischung ein Symbol für Freude und Feierlichkeiten wurde.",
+     "url": "https://www.dw.com/de/auf-der-suche-nach-unsterblichkeit-wie-das-feuerwerk-entstand/a-80271201?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
+    },
+    {
+     "titel": "Trump nach US-Militärschlag gegen Kuba unter Druck",
+     "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
+     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf",
+     "quelle": "DW"
     }
    ]
   },
@@ -318,45 +408,6 @@
    ]
   },
   {
-   "land": "Frankreich",
-   "lat": 46.2,
-   "lon": 2.2,
-   "anzahl": 5,
-   "heiss": 3,
-   "meldungen": [
-    {
-     "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
-     "text": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
-     "text": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1709524.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-     "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
-     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-     "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
-     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "Mehr als 20 Tote bei Massenpanik in Kamerun",
-     "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
-     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    }
-   ]
-  },
-  {
    "land": "Gaza",
    "lat": 31.4,
    "lon": 34.4,
@@ -396,46 +447,34 @@
    ]
   },
   {
-   "land": "China",
-   "lat": 35.9,
-   "lon": 104.2,
-   "anzahl": 9,
-   "heiss": 1,
+   "land": "Belgien/EU",
+   "lat": 50.8,
+   "lon": 4.4,
+   "anzahl": 4,
+   "heiss": 3,
    "meldungen": [
     {
-     "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
-     "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+     "titel": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+     "text": "Wenn Frankreich im Frühjahr einen neuen Präsidenten wählt, müssen sich Deutschland und die EU auf schwierige Zeiten einstellen. Die führenden Kandidaten Le Pen und Mélenchon setzen auf strikte Distanz zu Berlin und Brüssel. Von J. Borutta.",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "Sturm \"Eric\", Beihai-Park Peking, Jogyesa-Tempel Seoul",
-     "text": "Sturm \"Eric\", Beihai-Park Peking, Jogyesa-Tempel Seoul",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10662.html",
+     "titel": "Wie die EU größer werden soll",
+     "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickh",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
      "quelle": "tagesschau"
     },
     {
-     "titel": "China protestiert gegen US-Auto-Importverbot",
-     "text": "Die Volksrepublik gibt sich verschnupft und erklärt ihre \"entschiedene Ablehnung\". Mit dem Verbot hätten die USA \"den Begriff der nationalen Sicherheit überdehnt\", so das Außenministerium in Peking.",
-     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf",
+     "titel": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+     "text": "Künftig darf kein LNG aus Russland mehr in die Europäische Union importiert werden. Ein entsprechendes Verbot gilt seit dem Jahreswechsel. Hintergrund ist der Ukraine-Krieg.",
+     "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     },
     {
-     "titel": "Auf der Suche nach Unsterblichkeit: Wie das Feuerwerk entstand",
-     "text": "Vom alten China über die Schlachtfelder bis an die Königshöfe Europas: Die Geschichte des Feuerwerks birgt einige Überraschungen. Wie aus einer explosiven Mischung ein Symbol für Freude und Feierlichkeiten wurde.",
-     "url": "https://www.dw.com/de/auf-der-suche-nach-unsterblichkeit-wie-das-feuerwerk-entstand/a-80271201?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Trump nach US-Militärschlag gegen Kuba unter Druck",
-     "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
-     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
-     "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
-     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf",
+     "titel": "Litauens EU-Ratsvorsitz: Europa vor schwierigen Aufgaben",
+     "text": "Sicherheit, Ukraine-Krieg und Streit um das Verbrenner-Aus: Litauen steht während seines EU-Ratsvorsitzes vor großen Herausforderungen. Besonders die Verteidigung Europas soll gestärkt werden.",
+     "url": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-rdf",
      "quelle": "DW"
     }
    ]
@@ -503,33 +542,6 @@
      "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
      "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
-   "land": "Belgien/EU",
-   "lat": 50.8,
-   "lon": 4.4,
-   "anzahl": 3,
-   "heiss": 2,
-   "meldungen": [
-    {
-     "titel": "Wie die EU größer werden soll",
-     "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickh",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
-     "quelle": "tagesschau"
-    },
-    {
-     "titel": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
-     "text": "Künftig darf kein LNG aus Russland mehr in die Europäische Union importiert werden. Ein entsprechendes Verbot gilt seit dem Jahreswechsel. Hintergrund ist der Ukraine-Krieg.",
-     "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
-    },
-    {
-     "titel": "Litauens EU-Ratsvorsitz: Europa vor schwierigen Aufgaben",
-     "text": "Sicherheit, Ukraine-Krieg und Streit um das Verbrenner-Aus: Litauen steht während seines EU-Ratsvorsitzes vor großen Herausforderungen. Besonders die Verteidigung Europas soll gestärkt werden.",
-     "url": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-rdf",
-     "quelle": "DW"
     }
    ]
   },
@@ -744,21 +756,6 @@
    ]
   },
   {
-   "land": "Venezuela",
-   "lat": 6.4,
-   "lon": -66.6,
-   "anzahl": 1,
-   "heiss": 0,
-   "meldungen": [
-    {
-     "titel": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
-     "text": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
-     "quelle": "tagesschau"
-    }
-   ]
-  },
-  {
    "land": "Spanien",
    "lat": 40.4,
    "lon": -3.7,
@@ -769,6 +766,21 @@
      "titel": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
      "text": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+     "quelle": "tagesschau"
+    }
+   ]
+  },
+  {
+   "land": "Venezuela",
+   "lat": 6.4,
+   "lon": -66.6,
+   "anzahl": 1,
+   "heiss": 0,
+   "meldungen": [
+    {
+     "titel": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+     "text": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
      "quelle": "tagesschau"
     }
    ]
@@ -811,39 +823,39 @@
    "quelle": "tagesschau"
   },
   {
-   "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-   "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+   "titel": "Thailand nimmt Abschied von früherer Königin Sirikit",
+   "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
    "quelle": "tagesschau"
   }
  ],
  "maerkte": [
   {
    "name": "Bitcoin",
-   "wert": 44777,
+   "wert": 44437,
    "einheit": "€",
-   "pct": -4.12,
+   "pct": -5.03,
    "verlauf": [
-    46463,
     46060,
     46024,
     45901,
     45203,
     47147,
     46781,
-    44848
+    44855,
+    44441
    ]
   },
   {
    "name": "Ethereum",
-   "wert": 1466.05,
+   "wert": 1446.81,
    "einheit": "€",
-   "pct": -3.09
+   "pct": -4.78
   },
   {
    "name": "Solana",
-   "wert": 55.46,
+   "wert": 54.5,
    "einheit": "€",
-   "pct": -1.9
+   "pct": -4.29
   },
   {
    "name": "EUR/CHF",
